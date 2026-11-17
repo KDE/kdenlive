@@ -233,6 +233,19 @@ void ClipDurationDialog::accept()
     std::unordered_map<int, int> targetDurations;
     bool applyToAll = duration_for_all->isChecked() || !duration_for_all->isVisible();
 
+    // A ripple only moves the clips on the tracks of the resized clips, keep their groups in sync
+    std::vector<TimelineModel::RippleGroupState> rippleGroups;
+    if (rippleMode) {
+        std::unordered_set<int> rippledTracks;
+        for (int c : children) {
+            const int trackId = m_model->getItemTrackId(c);
+            if (m_model->isClip(c) && trackId > -1 && !m_model->trackIsLocked(trackId)) {
+                rippledTracks.insert(trackId);
+            }
+        }
+        rippleGroups = m_model->rippleGroupsState(rippledTracks, children);
+    }
+
     if (!rippleMode && applyToAll) {
         bool anyClipLacksSpace = false;
         int uniformFit = newDuration;
@@ -427,6 +440,9 @@ void ClipDurationDialog::accept()
                 }
             }
         }
+    }
+    if (result && !rippleGroups.empty()) {
+        result = m_model->syncRippledGroups(rippleGroups, undo, redo);
     }
     if (result) {
         pCore->pushUndo(undo, redo, i18n("Edit item"));
