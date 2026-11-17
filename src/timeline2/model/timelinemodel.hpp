@@ -658,6 +658,25 @@ public:
     bool requestItemRippleResize(const std::shared_ptr<TimelineItemModel> &timeline, int itemId, int size, bool right, bool logUndo, bool moveGuides, Fun &undo,
                                  Fun &redo, bool blockUndo = false);
 
+    /** @brief A group with clips on the tracks touched by a ripple operation and on other tracks, see rippleGroupsState() */
+    struct RippleGroupState
+    {
+        /** @brief Clips of the group on the rippled tracks, with their position before the ripple */
+        std::vector<std::pair<int, int>> rippledClips;
+        /** @brief Clips of the group on the other tracks, with their position before the ripple */
+        std::vector<std::pair<int, int>> partners;
+    };
+    /** @brief Remember the groups that have clips on @p rippledTracks and on other tracks.
+        A ripple only moves the clips of the tracks it is done on, so their group partners on other tracks
+        would get out of sync. Call syncRippledGroups() after the ripple to move them as well.
+        @param rippledTracks the tracks where the ripple is performed
+        @param ignoredItems the items resized by the ripple, their groups are left as they are */
+    std::vector<RippleGroupState> rippleGroupsState(const std::unordered_set<int> &rippledTracks, const std::unordered_set<int> &ignoredItems);
+    /** @brief Move the group partners recorded by rippleGroupsState() by the same offset as the rest of their group.
+        Groups whose clips on the rippled tracks did not all move by the same offset, and partners on locked tracks, are left alone.
+        @return false if a partner could not be moved */
+    bool syncRippledGroups(const std::vector<RippleGroupState> &groups, Fun &undo, Fun &redo);
+
     /** @brief Move ("slip") in and out point of a clip by the given offset
        This action is undoable
        @param itemId is the ID of the clip

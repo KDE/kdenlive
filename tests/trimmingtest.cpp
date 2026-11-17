@@ -1962,6 +1962,94 @@ TEST_CASE("Advanced trimming operations: Ripple", "[TrimmingRipple]")
         stateC();
     }
 
+    // BUG 526272: rippling clips moves the following clips of the track, their group partners on other tracks must follow
+    SECTION("Ripple resize moves grouped clips on other tracks")
+    {
+        // cid1 is rippled, cid2 and cid5 follow it and are grouped on two tracks, cid4 is not grouped
+        REQUIRE(timeline->requestClipMove(cid1, tid1, 0));
+        int l1 = timeline->getClipPlaytime(cid1);
+        REQUIRE(timeline->requestClipMove(cid2, tid1, l1));
+        REQUIRE(timeline->requestClipMove(cid5, tid2, l1));
+        timeline->requestClipsGroup(std::unordered_set<int>({cid2, cid5}), true, GroupType::Normal);
+        int l5 = timeline->getClipPlaytime(cid5);
+        int pos4 = l1 + l5 + 20;
+        REQUIRE(timeline->requestClipMove(cid4, tid2, pos4));
+
+        auto stateA = [&]() {
+            REQUIRE(timeline->checkConsistency());
+            REQUIRE(timeline->getClipPlaytime(cid1) == l1);
+            REQUIRE(timeline->getClipPosition(cid2) == l1);
+            REQUIRE(timeline->getClipPosition(cid5) == l1);
+            REQUIRE(timeline->getClipPosition(cid4) == pos4);
+        };
+        stateA();
+
+        // Ripple the end of cid1 shorter: the group moves left on both tracks, cid4 does not move
+        auto stateB = [&]() {
+            REQUIRE(timeline->checkConsistency());
+            REQUIRE(timeline->getClipPlaytime(cid1) == l1 - 5);
+            REQUIRE(timeline->getClipPosition(cid2) == l1 - 5);
+            REQUIRE(timeline->getClipPosition(cid5) == l1 - 5);
+            REQUIRE(timeline->getClipPosition(cid4) == pos4);
+        };
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 5, true) == l1 - 5);
+        stateB();
+
+        // Ripple it longer again: the group moves right on both tracks
+        auto stateC = [&]() {
+            REQUIRE(timeline->checkConsistency());
+            REQUIRE(timeline->getClipPlaytime(cid1) == l1 - 2);
+            REQUIRE(timeline->getClipPosition(cid2) == l1 - 2);
+            REQUIRE(timeline->getClipPosition(cid5) == l1 - 2);
+            REQUIRE(timeline->getClipPosition(cid4) == pos4);
+        };
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 2, true) == l1 - 2);
+        stateC();
+
+        undoStack->undo();
+        stateB();
+        undoStack->undo();
+        stateA();
+        undoStack->redo();
+        stateB();
+        undoStack->redo();
+        stateC();
+    }
+
+    SECTION("Ripple resize does not move grouped clips on a locked track")
+    {
+        REQUIRE(timeline->requestClipMove(cid1, tid1, 0));
+        int l1 = timeline->getClipPlaytime(cid1);
+        REQUIRE(timeline->requestClipMove(cid2, tid1, l1));
+        REQUIRE(timeline->requestClipMove(cid5, tid2, l1));
+        timeline->requestClipsGroup(std::unordered_set<int>({cid2, cid5}), true, GroupType::Normal);
+        timeline->setTrackLockedState(tid2, true);
+
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 5, true) == l1 - 5);
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPosition(cid2) == l1 - 5);
+        REQUIRE(timeline->getClipPosition(cid5) == l1);
+
+        undoStack->undo();
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPosition(cid2) == l1);
+        REQUIRE(timeline->getClipPosition(cid5) == l1);
+        timeline->setTrackLockedState(tid2, false);
+    }
+
+    SECTION("Ripple resize does not move ungrouped clips on other tracks")
+    {
+        REQUIRE(timeline->requestClipMove(cid1, tid1, 0));
+        int l1 = timeline->getClipPlaytime(cid1);
+        REQUIRE(timeline->requestClipMove(cid2, tid1, l1));
+        REQUIRE(timeline->requestClipMove(cid5, tid2, l1));
+
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 5, true) == l1 - 5);
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPosition(cid2) == l1 - 5);
+        REQUIRE(timeline->getClipPosition(cid5) == l1);
+    }
+
     SECTION("Ripple resize fullsized single track group (shorter)")
     {
         REQUIRE(timeline->requestClipMove(cid1, tid1, 5));

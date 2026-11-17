@@ -4475,6 +4475,19 @@ int TimelineModel::requestItemRippleResize(const std::shared_ptr<TimelineItemMod
             return true;
         };
     }
+    // The ripple moves the clips on the tracks of the resized items, remember the groups
+    // that also have clips on other tracks, to move them as well and keep them in sync
+    std::vector<RippleGroupState> rippleGroups;
+    if (isClip(itemId)) {
+        std::unordered_set<int> rippledTracks;
+        for (int id : all_items) {
+            const int trackId = getItemTrackId(id);
+            if (trackId > -1 && !trackIsLocked(trackId)) {
+                rippledTracks.insert(trackId);
+            }
+        }
+        rippleGroups = rippleGroupsState(rippledTracks, all_items);
+    }
     bool result = true;
     int finalPos = right ? in + size : out - size;
     int finalSize;
@@ -4493,6 +4506,9 @@ int TimelineModel::requestItemRippleResize(const std::shared_ptr<TimelineItemMod
         resizedCount++;
     }
     result = result && resizedCount != 0;
+    if (result && !rippleGroups.empty()) {
+        result = syncRippledGroups(rippleGroups, undo, redo);
+    }
     if (!result) {
         qDebug() << "resize aborted" << result;
         bool undone = undo();
@@ -4516,6 +4532,111 @@ int TimelineModel::requestItemRippleResize(const std::shared_ptr<TimelineItemMod
     int res = result ? size : -1;
     TRACE_RES(res);
     return res;
+}
+
+std::vector<TimelineModel::RippleGroupState> TimelineModel::rippleGroupsState(const std::unordered_set<int> &rippledTracks,
+                                                                              const std::unordered_set<int> &ignoredItems)
+{
+    std::vector<RippleGroupState> groups;
+    std::unordered_set<int> processedRoots;
+    for (int trackId : rippledTracks) {
+        if (!isTrack(trackId)) {
+            continue;
+        }
+        const std::unordered_set<int> items = getItemsInRange(trackId, 0, -1, false);
+        for (int item : items) {
+            if (!isClip(item) || !m_groups->isInGroup(item)) {
+                continue;
+            }
+            const int root = m_groups->getRootId(item);
+            if (processedRoots.count(root) > 0) {
+                continue;
+            }
+            processedRoots.insert(root);
+            RippleGroupState state;
+            bool ignored = false;
+            for (int leaf : m_groups->getLeaves(root)) {
+                if (ignoredItems.count(leaf) > 0) {
+                    ignored = true;
+                    break;
+                }
+                if (!isClip(leaf)) {
+                    continue;
+                }
+                const int leafTrack = getItemTrackId(leaf);
+                if (leafTrack == -1) {
+                    continue;
+                }
+                if (rippledTracks.count(leafTrack) > 0) {
+                    state.rippledClips.emplace_back(leaf, getItemPosition(leaf));
+                } else {
+                    state.partners.emplace_back(leaf, getItemPosition(leaf));
+                }
+            }
+            if (!ignored && !state.rippledClips.empty() && !state.partners.empty()) {
+                groups.push_back(state);
+            }
+        }
+    }
+    return groups;
+}
+
+bool TimelineModel::syncRippledGroups(const std::vector<RippleGroupState> &groups, Fun &undo, Fun &redo)
+{
+    // {clip id, target position}
+    std::vector<std::pair<int, int>> moves;
+    for (const RippleGroupState &group : groups) {
+        int offset = 0;
+        bool consistent = true;
+        bool first = true;
+        for (const auto &[clipId, position] : group.rippledClips) {
+            if (!isClip(clipId)) {
+                consistent = false;
+                break;
+            }
+            const int clipOffset = getItemPosition(clipId) - position;
+            if (!first && clipOffset != offset) {
+                // The ripple did not move this group as a whole, we can't know where the partners should go
+                consistent = false;
+                break;
+            }
+            offset = clipOffset;
+            first = false;
+        }
+        if (!consistent || offset == 0) {
+            continue;
+        }
+        for (const auto &[clipId, position] : group.partners) {
+            if (!isClip(clipId)) {
+                continue;
+            }
+            const int trackId = getItemTrackId(clipId);
+            if (trackId == -1 || trackIsLocked(trackId)) {
+                // A locked track is not touched by the ripple
+                continue;
+            }
+            const int target = position + offset;
+            if (getItemPosition(clipId) != target) {
+                moves.emplace_back(clipId, target);
+            }
+        }
+    }
+    // Move the clips that go the furthest in their direction first, so they don't collide with each other
+    std::sort(moves.begin(), moves.end(), [this](const std::pair<int, int> &a, const std::pair<int, int> &b) {
+        const bool aRight = a.second > getItemPosition(a.first);
+        const bool bRight = b.second > getItemPosition(b.first);
+        if (aRight != bRight) {
+            return aRight;
+        }
+        return aRight ? getItemPosition(a.first) > getItemPosition(b.first) : getItemPosition(a.first) < getItemPosition(b.first);
+    });
+    for (const auto &[clipId, target] : moves) {
+        if (requestClipMove(clipId, getItemTrackId(clipId), target, false, true, true, true, undo, redo) != MoveSuccess) {
+            qDebug() << "Could not move grouped clip" << clipId << "to" << target << "after ripple";
+            return false;
+        }
+    }
+    return true;
 }
 
 bool TimelineModel::requestItemRippleResize(const std::shared_ptr<TimelineItemModel> &timeline, int itemId, int size, bool right, bool logUndo, bool moveGuides,
