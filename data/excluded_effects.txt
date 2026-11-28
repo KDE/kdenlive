@@ -254,8 +254,6 @@ glsl.manager
 avfilter.colordetect
 avfilter.dctdnoiz
 avfilter.fspp
-# FREI0R.HQDN3D ALREADY EXISTS
-avfilter.hqdn3d
 
 #####################
 # NOT WORKING, OR NOT USEFUL ON THE TIMELINE OR HEAVY
