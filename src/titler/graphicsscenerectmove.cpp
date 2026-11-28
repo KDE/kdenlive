@@ -536,6 +536,11 @@ void MyTextItem::mouseDoubleClickEvent(QGraphicsSceneMouseEvent *evt)
         Q_EMIT cursorFormatChanged(this);
         return;
     }
+    if (evt->button() != Qt::LeftButton) {
+        // Ignore double click with other buttons, breaks item move
+        evt->ignore();
+        return;
+    }
     // if editor mode is off:
     // 1. turn editor mode on and set selected and focused:
     // SetTextInteraction(true);
@@ -1085,10 +1090,11 @@ void GraphicsSceneRectMove::mousePressEvent(QGraphicsSceneMouseEvent *e)
             m_selectedItem = item;
             if (item->type() == QGraphicsTextItem::Type) {
                 auto *t = static_cast<MyTextItem *>(item);
-                if (t->textInteractionFlags() & static_cast<int>((Qt::TextEditorInteraction) != 0)) {
+                if (t->textInteractionFlags() & static_cast<int>((Qt::TextEditorInteraction) != 0) && e->buttons() & Qt::LeftButton) {
                     QGraphicsScene::mousePressEvent(e);
                     return;
                 }
+                clearTextSelection();
                 t->setTextInteractionFlags(Qt::NoTextInteraction);
                 t->setFlag(QGraphicsItem::ItemSendsGeometryChanges, true);
                 setCursor(Qt::ClosedHandCursor);
