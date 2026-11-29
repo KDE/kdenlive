@@ -863,7 +863,7 @@ void GraphicsSceneRectMove::keyPressEvent(QKeyEvent *keyEvent)
         QGraphicsScene::keyPressEvent(keyEvent);
         return;
     }
-    if (m_selectedItem->type() == QGraphicsTextItem::Type) {
+    if (m_selectedItem && m_selectedItem->type() == QGraphicsTextItem::Type) {
         auto *t = static_cast<MyTextItem *>(m_selectedItem);
         if (t->textInteractionFlags() & Qt::TextEditorInteraction) {
             QGraphicsScene::keyPressEvent(keyEvent);
@@ -1094,7 +1094,7 @@ void GraphicsSceneRectMove::mousePressEvent(QGraphicsSceneMouseEvent *e)
                     QGraphicsScene::mousePressEvent(e);
                     return;
                 }
-                clearTextSelection();
+                clearTextSelection(false);
                 t->setTextInteractionFlags(Qt::NoTextInteraction);
                 t->setFlag(QGraphicsItem::ItemSendsGeometryChanges, true);
                 setCursor(Qt::ClosedHandCursor);
