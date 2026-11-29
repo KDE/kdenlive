@@ -257,8 +257,8 @@ bool MyTextItem::sceneEvent(QEvent *event)
             QClipboard *clipboard = QGuiApplication::clipboard();
             const QString clipContent = clipboard->text();
             if (!clipContent.isEmpty()) {
-                textCursor().removeSelectedText();
                 textCursor().insertText(clipContent);
+                Q_EMIT cursorFormatChanged(this);
             }
             return true;
         }
