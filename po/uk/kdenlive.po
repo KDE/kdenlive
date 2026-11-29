@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:08+0000\n"
-"PO-Revision-Date: 2026-11-15 14:04+0200\n"
+"POT-Creation-Date: 2026-11-29 01:05+0000\n"
+"PO-Revision-Date: 2026-11-28 12:36+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -8079,7 +8079,7 @@ msgstr "вгору,посередині,вниз"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, eventList)
 #: data/effects/dynamictext.xml:89 data/effects/dynamictext.xml:181
-#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1151
+#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1157
 #: src/ui/managesubtitles_ui.ui:216
 #, kde-format
 msgid "Text"
@@ -31073,13 +31073,7 @@ msgid "Zoom Level: %1/%2"
 msgstr "Масштаб: %1/%2"
 
 #: src/mainwindow.cpp:2398
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta "
-#| "drag</shortcut> to move a grouped clip to another track, <shortcut>Ctrl "
-#| "drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -31090,16 +31084,11 @@ msgstr ""
 "<shortcut>Shift + перетягування</shortcut> — пружне позначення, "
 "<shortcut>Shift + клацання</shortcut> — позначення декількох ділянок,  "
 "<shortcut>Meta + перетягування</shortcut> — пересування згрупованого кліпу "
-"на іншу доріжку,<shortcut>Ctrl + перетягування</shortcut> — панорамування"
+"на іншу доріжку,<shortcut>Ctrl + перетягування</shortcut> — панорамування, "
+"<shortcut>Shift-наведення</shortcut> — гортання"
 
 #: src/mainwindow.cpp:2402
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta + "
-#| "Alt drag</shortcut> to move a grouped clip to another track, "
-#| "<shortcut>Ctrl drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -31111,7 +31100,7 @@ msgstr ""
 "<shortcut>Shift + клацання</shortcut> — позначення декількох ділянок,  "
 "<shortcut>Meta + Alt + перетягування</shortcut> — пересування згрупованого "
 "кліпу на іншу доріжку,<shortcut>Ctrl + перетягування</shortcut> — "
-"панорамування"
+"панорамування, <shortcut>Shift-наведення</shortcut> — гортання"
 
 #: src/mainwindow.cpp:2406
 #, kde-format

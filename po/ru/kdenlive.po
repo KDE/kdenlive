@@ -20,8 +20,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:08+0000\n"
-"PO-Revision-Date: 2026-11-15 09:42+0200\n"
+"POT-Creation-Date: 2026-11-29 01:05+0000\n"
+"PO-Revision-Date: 2026-11-28 15:10+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -8129,7 +8129,7 @@ msgstr "По верхнему краю,По центру,По нижнему к�
 
 #. i18n: ectx: property (text), widget (QTreeWidget, eventList)
 #: data/effects/dynamictext.xml:89 data/effects/dynamictext.xml:181
-#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1151
+#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1157
 #: src/ui/managesubtitles_ui.ui:216
 #, kde-format
 msgid "Text"
@@ -31193,13 +31193,7 @@ msgid "Zoom Level: %1/%2"
 msgstr "Уровень масштабирования: %1/%2"
 
 #: src/mainwindow.cpp:2398
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta "
-#| "drag</shortcut> to move a grouped clip to another track, <shortcut>Ctrl "
-#| "drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -31210,16 +31204,11 @@ msgstr ""
 "<shortcut>Shift + перемещение</shortcut>: создание прямоугольной области "
 "выделения, <shortcut>Shift + щелчок</shortcut>: множественный выбор, "
 "<shortcut>Meta + перемещение</shortcut>: перемещение сгруппированного клипа "
-"на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг."
+"на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг, "
+"<shortcut>Shift + наведение</shortcut>: прокрутка."
 
 #: src/mainwindow.cpp:2402
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta + "
-#| "Alt drag</shortcut> to move a grouped clip to another track, "
-#| "<shortcut>Ctrl drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -31230,7 +31219,8 @@ msgstr ""
 "<shortcut>Shift + перемещение</shortcut>: создание прямоугольной области "
 "выделения, <shortcut>Shift + щелчок</shortcut>: множественный выбор, "
 "<shortcut>Meta + Alt + перемещение</shortcut>: перемещение сгруппированного "
-"клипа на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг."
+"клипа на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг, "
+"<shortcut>Shift + наведение</shortcut>: прокрутка."
 
 #: src/mainwindow.cpp:2406
 #, kde-format

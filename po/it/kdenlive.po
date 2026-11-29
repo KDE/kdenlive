@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:08+0000\n"
+"POT-Creation-Date: 2026-11-29 01:05+0000\n"
 "PO-Revision-Date: 2026-11-16 17:49+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -8130,7 +8130,7 @@ msgstr "Sopra,Al centro,Sotto"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, eventList)
 #: data/effects/dynamictext.xml:89 data/effects/dynamictext.xml:181
-#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1151
+#: data/effects/gpstext.xml:8 src/titler/graphicsscenerectmove.cpp:1157
 #: src/ui/managesubtitles_ui.ui:216
 #, kde-format
 msgid "Text"
