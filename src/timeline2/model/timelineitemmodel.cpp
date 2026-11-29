@@ -814,7 +814,6 @@ void TimelineItemModel::buildTrackCompositing(bool rebuild)
     }
     QScopedPointer<Mlt::Field> field(m_tractor->field());
     QScopedPointer<Mlt::Service> service(m_tractor->field());
-    field->block();
     QString composite;
     if (pCore->currentDoc()->getSequenceProperty(m_uuid, QStringLiteral("compositing"), QStringLiteral("1")).toInt() > 0) {
         composite = TransitionsRepository::get()->getCompositingTransition();
@@ -824,42 +823,45 @@ void TimelineItemModel::buildTrackCompositing(bool rebuild)
     }
     int videoTracks = 0;
     int audioTracks = 0;
-    auto it = m_allTracks.cbegin();
-    while (it != m_allTracks.cend()) {
-        if (!composite.isEmpty() && !(*it)->isAudioTrack()) {
-            // video track, add composition
-            int trackPos = getTrackMltIndex((*it)->getId());
-            std::unique_ptr<Mlt::Transition> transition = TransitionsRepository::get()->getTransition(composite);
-            transition->set("internal_added", 237);
-            transition->set("always_active", 1);
-            transition->set_tracks(0, trackPos);
-            field->plant_transition(*transition.get(), 0, trackPos);
-            videoTracks++;
+    if (m_allTracks.size() > 0) {
+        field->block();
+        auto it = m_allTracks.cbegin();
+        while (it != m_allTracks.cend()) {
+            if (!composite.isEmpty() && !(*it)->isAudioTrack()) {
+                // video track, add composition
+                int trackPos = getTrackMltIndex((*it)->getId());
+                std::unique_ptr<Mlt::Transition> transition = TransitionsRepository::get()->getTransition(composite);
+                transition->set("internal_added", 237);
+                transition->set("always_active", 1);
+                transition->set_tracks(0, trackPos);
+                field->plant_transition(*transition.get(), 0, trackPos);
+                videoTracks++;
+            }
+            ++it;
         }
-        ++it;
-    }
-    // Audio mixes must be top down
-    it = m_allTracks.cend();
-    it--;
-    while (*it) {
-        if ((*it)->isAudioTrack()) {
-            // audio mix
-            int trackPos = getTrackMltIndex((*it)->getId());
-            std::unique_ptr<Mlt::Transition> transition = TransitionsRepository::get()->getTransition(QStringLiteral("mix"));
-            transition->set("internal_added", 237);
-            transition->set("always_active", 1);
-            transition->set("accepts_blanks", 1);
-            transition->set("sum", 1);
-            transition->set_tracks(0, trackPos);
-            field->plant_transition(*transition.get(), 0, trackPos);
-            audioTracks++;
-        }
-        if (it == m_allTracks.cbegin()) {
-            break;
-        }
+        // Audio mixes must be top down
+        it = m_allTracks.cend();
         it--;
+        while (*it) {
+            if ((*it)->isAudioTrack()) {
+                // audio mix
+                int trackPos = getTrackMltIndex((*it)->getId());
+                std::unique_ptr<Mlt::Transition> transition = TransitionsRepository::get()->getTransition(QStringLiteral("mix"));
+                transition->set("internal_added", 237);
+                transition->set("always_active", 1);
+                transition->set("accepts_blanks", 1);
+                transition->set("sum", 1);
+                transition->set_tracks(0, trackPos);
+                field->plant_transition(*transition.get(), 0, trackPos);
+                audioTracks++;
+            }
+            if (it == m_allTracks.cbegin()) {
+                break;
+            }
+            it--;
+        }
+        field->unblock();
     }
-    field->unblock();
     if (rebuild) {
         rebuildMixer();
     }
