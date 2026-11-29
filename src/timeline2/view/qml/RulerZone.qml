@@ -27,7 +27,6 @@ Rectangle {
     width: (frameOut - frameIn) * timeline.scaleFactor
     visible: frameOut > frameIn
 
-
     SystemPalette { id: activePalette }
 
     Rectangle {
@@ -102,8 +101,9 @@ Rectangle {
                         if (newPos < 0) {
                             newPos = rzone.frameIn + offset;
                         }
-                        rzone.frameOut += newPos - rzone.frameIn
-                        rzone.frameIn = newPos
+                        const zoneWidth = rzone.frameOut - rzone.frameIn
+                        rzone.timeline.zoneIn = newPos
+                        rzone.timeline.zoneOut = newPos + zoneWidth
                     }
                 }
             }
@@ -204,7 +204,7 @@ Rectangle {
                         if (newPos < 0) {
                             newPos = 0
                         }
-                        rzone.frameIn = rzone.frameOut > -1 ? Math.min(newPos, rzone.frameOut - 1) : newPos
+                        rzone.timeline.zoneIn = rzone.frameOut > -1 ? Math.min(newPos, rzone.frameOut - 1) : newPos
                     }
                 }
             }
@@ -249,7 +249,7 @@ Rectangle {
                 onPositionChanged: mouse => {
                     if (mouse.buttons === Qt.LeftButton) {
                         rzone.resizeActive = true
-                        rzone.frameOut = Math.max(
+                        rzone.timeline.zoneOut = Math.max(
                                                rzone.timeline.suggestSnapPoint(rzone.frameIn + Math.round((trimOut.x + trimOut.width) / rzone.timeline.scaleFactor),
                                                                            mouse.modifiers & Qt.ShiftModifier ? -1 : rzone.snapping),
                                                rzone.frameIn + 1)
