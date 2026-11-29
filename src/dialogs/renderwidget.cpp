@@ -1858,11 +1858,10 @@ void RenderWidget::setRenderStatus(const QString &dest, int status, const QStrin
         est.append(when.toString(QStringLiteral("hh:mm:ss")));
         QString t = i18n("Rendering finished in %1", est);
         item->setData(1, Qt::UserRole, t);
-
-        m_shareMenu->model()->setInputData(
-            QJsonObject{{QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(item->data(1, Qt::DisplayRole).toString()).name()},
-                        {QStringLiteral("urls"), QJsonArray({item->data(1, Qt::DisplayRole).toString()})}});
         m_shareMenu->model()->setPluginType(QStringLiteral("Export"));
+        m_shareMenu->model()->setInputData(
+            QJsonObject{{QStringLiteral("urls"), QJsonArray({QUrl::fromLocalFile(item->data(1, Qt::DisplayRole).toString()).toString()})},
+                        {QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(item->data(1, Qt::DisplayRole).toString()).name()}});
         m_shareMenu->reload();
 
         KNotification *notify = new KNotification(QStringLiteral("RenderFinished"));
@@ -2011,10 +2010,10 @@ void RenderWidget::slotCheckJob()
         }
         activate = true;
         if (current->status() == FINISHEDJOB) {
-            m_shareMenu->model()->setInputData(
-                QJsonObject{{QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(current->data(1, Qt::DisplayRole).toString()).name()},
-                            {QStringLiteral("urls"), QJsonArray({current->data(1, Qt::DisplayRole).toString()})}});
             m_shareMenu->model()->setPluginType(QStringLiteral("Export"));
+            m_shareMenu->model()->setInputData(
+                QJsonObject{{QStringLiteral("urls"), QJsonArray({QUrl::fromLocalFile(current->data(1, Qt::DisplayRole).toString()).toString()})},
+                            {QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(current->data(1, Qt::DisplayRole).toString()).name()}});
             m_shareMenu->reload();
             m_view.shareButton->setEnabled(true);
         } else {
