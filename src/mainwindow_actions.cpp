@@ -119,7 +119,9 @@ void MainWindow::setupActions()
     });
     connect(pCore.get(), &Core::switchTitleBars, this, [switchAction]() { switchAction->trigger(); });
 
-    QAction *showMixer = addAction(QStringLiteral("audiomixer_button"), i18n("Audio Mixer"), QIcon::fromTheme(QStringLiteral("view-media-equalizer")));
+    const QIcon mixerIcon = QIcon::hasThemeIcon(QStringLiteral("audio-mixer")) ? QIcon::fromTheme(QStringLiteral("audio-mixer"))
+                                                                               : QIcon::fromTheme(QStringLiteral("view-media-equalizer"));
+    QAction *showMixer = addAction(QStringLiteral("audiomixer_button"), i18n("Audio Mixer"), mixerIcon);
     showMixer->setCheckable(true);
 
     auto *favoriteEffects = new QWidgetAction(this);
