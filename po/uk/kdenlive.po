@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2026-11-28 12:36+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -22790,12 +22790,12 @@ msgstr ""
 "Замінюємо екземпляри кліпу <b>%1</b><br/>на активному монтажному столі\n"
 "кліпом <b>%2</b>"
 
-#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace audio"
 msgstr "Замінити звук"
 
-#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace video"
 msgstr "Замінити відео"
@@ -23494,7 +23494,7 @@ msgid "Transcode Without Saving"
 msgstr "Перекодувати без збереження"
 
 #: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
-#: src/timeline2/model/timelineitemmodel.cpp:1143
+#: src/timeline2/model/timelineitemmodel.cpp:1145
 #, kde-format
 msgid "Delete effect %1"
 msgstr "Вилучити ефект %1"
@@ -24944,8 +24944,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "Експортування даних позначок"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2389
-#: src/dialogs/renderwidget.cpp:2419 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
+#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -25421,7 +25421,7 @@ msgstr "Показати журнал"
 msgid "Show Xml"
 msgstr "Показати XML"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2163
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
 #, kde-format
 msgid "Waiting…"
 msgstr "Очікування…"
@@ -25687,7 +25687,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "Під час спроби обробки сталися вказані нижче помилки"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
 #, kde-format
 msgid ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25696,7 +25696,7 @@ msgstr ""
 "Файл запису завдань вже створено:<br /><b>%1</b><br />Перервіть виконання "
 "завдання, якщо бажаєте перезаписати цей файл…"
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2150
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
 #, kde-format
 msgid "Already running"
 msgstr "Вже працює"
@@ -25773,40 +25773,40 @@ msgstr "Лишилося менше %1 МБ доступної пам'яті."
 msgid "Rendering finished in %1"
 msgstr "Обробку завершено за %1"
 
-#: src/dialogs/renderwidget.cpp:1871
+#: src/dialogs/renderwidget.cpp:1870
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "Обробку %1 завершено за %2"
 
-#: src/dialogs/renderwidget.cpp:1874
+#: src/dialogs/renderwidget.cpp:1873
 #, kde-format
 msgid "First pass rendering of %1 finished"
 msgstr "Перший прохід обробки %1 завершено"
 
-#: src/dialogs/renderwidget.cpp:1897
+#: src/dialogs/renderwidget.cpp:1896
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>Спроба обробки завершилася в аварійному режимі</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1899
+#: src/dialogs/renderwidget.cpp:1898
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr ""
 "<strong>Спроба обробки %1 завершилася у аварійному режимі</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1971
+#: src/dialogs/renderwidget.cpp:1970
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
 msgstr "Ви справді хочете перервати виконання поточного завдання?"
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/renderwidget.cpp:2006
+#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "Перервати виконання"
 
-#: src/dialogs/renderwidget.cpp:1972 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:723
 #: src/project/dialogs/archivewidget.cpp:1409
@@ -25815,56 +25815,56 @@ msgstr "Перервати виконання"
 msgid "Abort"
 msgstr "Перервати"
 
-#: src/dialogs/renderwidget.cpp:1979
+#: src/dialogs/renderwidget.cpp:1978
 #, kde-format
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "Ви справді хочете вилучити завдання, яке очікує на виконання з черги?"
 
-#: src/dialogs/renderwidget.cpp:1979 src/dialogs/renderwidget.cpp:2009
+#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
 #, kde-format
 msgid "Remove Job"
 msgstr "Вилучити завдання"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2113
 #, kde-format
 msgid "Start Selected Scripts"
 msgstr "Виконати позначені скрипти"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2114 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "Виконати скрипт"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2114
 #, kde-format
 msgid "Delete Selected Scripts"
 msgstr "Вилучити позначені скрипти"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2115 src/dialogs/renderwidget.cpp:2187
+#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "Вилучити скрипт"
 
-#: src/dialogs/renderwidget.cpp:2116
+#: src/dialogs/renderwidget.cpp:2115
 #, kde-format
 msgid "Copy Selected Commands"
 msgstr "Скопіювати позначені команди"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2116 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
 #, kde-format
 msgid "Copy Command"
 msgstr "Скопіювати команду"
 
-#: src/dialogs/renderwidget.cpp:2138
+#: src/dialogs/renderwidget.cpp:2137
 #, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
 msgstr "Файл виводу даних %1 вже існує. Перезаписати його?"
 
-#: src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2185
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
@@ -25873,7 +25873,7 @@ msgstr[1] "Ви справді хочете вилучити %1 позначен
 msgstr[2] "Ви справді хочете вилучити %1 позначених скриптів?"
 msgstr[3] "Ви справді хочете вилучити позначений скрипт?"
 
-#: src/dialogs/renderwidget.cpp:2227
+#: src/dialogs/renderwidget.cpp:2226
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
@@ -25882,33 +25882,33 @@ msgstr ""
 "Команду обробки скопійовано до буфера обміну даними:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2429
+#: src/dialogs/renderwidget.cpp:2428
 #, kde-format
 msgid "Cannot start the waiting render jobs"
 msgstr "Не вдалося запустити завдання з обробки, які очікують у черзі"
 
-#: src/dialogs/renderwidget.cpp:2584
+#: src/dialogs/renderwidget.cpp:2583
 #, kde-format
 msgid "Rendered File Length: %1"
 msgstr "Тривалість обробленого файла: %1"
 
-#: src/dialogs/renderwidget.cpp:2587
+#: src/dialogs/renderwidget.cpp:2586
 #, kde-format
 msgid "Timecode Offset: %1"
 msgstr "Зсув часу: %1"
 
-#: src/dialogs/renderwidget.cpp:2592
+#: src/dialogs/renderwidget.cpp:2591
 #, kde-format
 msgid "Add clips in timeline before rendering"
 msgstr "Додати кліпи до монтажного столу до обробки"
 
-#: src/dialogs/renderwidget.cpp:2602
+#: src/dialogs/renderwidget.cpp:2601
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr ""
 "Місце для зберігання результатів є непридатним до запису — виберіть інше"
 
-#: src/dialogs/renderwidget.cpp:2607
+#: src/dialogs/renderwidget.cpp:2606
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
@@ -25917,7 +25917,7 @@ msgstr ""
 "Орієнтовний розмір файла результату обробки становитиме %1, але вільного "
 "місця на диску — лише %2. Обробка може завершитися невдачею."
 
-#: src/dialogs/renderwidget.cpp:2613
+#: src/dialogs/renderwidget.cpp:2612
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
@@ -25926,7 +25926,7 @@ msgstr ""
 "Місце на диску обмежене.Вільно %1, а для результати обробки потрібно "
 "приблизно %2."
 
-#: src/dialogs/renderwidget.cpp:2628
+#: src/dialogs/renderwidget.cpp:2627
 #, kde-format
 msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
@@ -25935,7 +25935,7 @@ msgstr[1] "<b>Не вистачає %1 використаних у проєкт�
 msgstr[2] "<b>Не вистачає %1 використаних у проєкті кліпів.</b>"
 msgstr[3] "<b>Не вистачає одного використаного у проєкті кліпу.</b>"
 
-#: src/dialogs/renderwidget.cpp:2630
+#: src/dialogs/renderwidget.cpp:2629
 #, kde-format
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
@@ -25944,12 +25944,12 @@ msgstr[1] "%1 пропущені кліпи (не використано)."
 msgstr[2] "%1 пропущених кліпів (не використано)."
 msgstr[3] "Один пропущений кліп (не використано)."
 
-#: src/dialogs/renderwidget.cpp:2632
+#: src/dialogs/renderwidget.cpp:2631
 #, kde-format
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "Не вистачає %1 кліпів (<b>у проєкті використано %2</b>)."
 
-#: src/dialogs/renderwidget.cpp:2776
+#: src/dialogs/renderwidget.cpp:2775
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -25970,7 +25970,7 @@ msgstr[3] ""
 "Усування черезрядковості в одне поле може удвічі зменшити вертикальну "
 "роздільність кліпу з усуненою черезрядковістю %2"
 
-#: src/dialogs/renderwidget.cpp:2816
+#: src/dialogs/renderwidget.cpp:2815
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -25979,12 +25979,12 @@ msgstr ""
 "Параметри швидкості кодека:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2836
+#: src/dialogs/renderwidget.cpp:2835
 #, kde-format
 msgid "Add to Current Project"
 msgstr "Додати до поточного проєкту"
 
-#: src/dialogs/renderwidget.cpp:2845
+#: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
 #: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
@@ -37424,20 +37424,20 @@ msgstr "Увімкнути стос ефектів доріжки"
 msgid "Disable Track Effect Stack"
 msgstr "Вимкнути стос ефектів доріжки"
 
-#: src/timeline2/model/timelineitemmodel.cpp:822
+#: src/timeline2/model/timelineitemmodel.cpp:821
 #, kde-format
 msgid "Could not setup track compositing, check your install"
 msgstr ""
 "Не вдалося налаштувати композицію доріжок, перевірте, чи належно встановлено "
 "програму"
 
-#: src/timeline2/model/timelineitemmodel.cpp:975
+#: src/timeline2/model/timelineitemmodel.cpp:977
 #, kde-format
 msgid "Clips replaced: %1. <b>Clips not replaced: %2</b>"
 msgstr "Замінено кліпів: %1. <b>Не замінено кліпів: %2</b>"
 
-#: src/timeline2/model/timelineitemmodel.cpp:977
-#: src/timeline2/model/timelineitemmodel.cpp:1004
+#: src/timeline2/model/timelineitemmodel.cpp:979
+#: src/timeline2/model/timelineitemmodel.cpp:1006
 #, kde-format
 msgid "One clip replaced"
 msgid_plural "%1 clips replaced"
@@ -37446,12 +37446,12 @@ msgstr[1] "Замінено %1 кліпи"
 msgstr[2] "Замінено %1 кліпів"
 msgstr[3] "Замінено один кліп"
 
-#: src/timeline2/model/timelineitemmodel.cpp:1002
+#: src/timeline2/model/timelineitemmodel.cpp:1004
 #, kde-format
 msgid "Clips replaced: %1, Clips too long: %2"
 msgstr "Замінено кліпів: %1, надто довгих кліпів: %2"
 
-#: src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace clip"
 msgstr "Замінити кліп"

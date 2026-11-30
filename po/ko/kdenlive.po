@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2024-02-10 00:08+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -22740,13 +22740,13 @@ msgid ""
 "with clip <b>%2</b>"
 msgstr ""
 
-#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:1010
 #, fuzzy, kde-format
 #| msgid "Record audio"
 msgid "Replace audio"
 msgstr "오디오 녹음"
 
-#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:1010
 #, fuzzy, kde-format
 #| msgid "Restore video"
 msgid "Replace video"
@@ -23466,7 +23466,7 @@ msgid "Transcode Without Saving"
 msgstr "트랜스코딩: %1"
 
 #: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
-#: src/timeline2/model/timelineitemmodel.cpp:1143
+#: src/timeline2/model/timelineitemmodel.cpp:1145
 #, kde-format
 msgid "Delete effect %1"
 msgstr "%1 효과 삭제"
@@ -24943,8 +24943,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "안내선 가져오기"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2389
-#: src/dialogs/renderwidget.cpp:2419 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
+#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -25441,7 +25441,7 @@ msgstr "로그 표시"
 msgid "Show Xml"
 msgstr "로그 표시"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2163
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
 #, kde-format
 msgid "Waiting…"
 msgstr "대기 중…"
@@ -25710,7 +25710,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "마커 삭제 중 오류"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
 #, fuzzy, kde-format
 #| msgid ""
 #| "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25722,7 +25722,7 @@ msgstr ""
 "파일을 기록하고 있는 작업이 있습니다:<br /><b>%1</b><br />파일에 덮어쓰려면 "
 "작업을 중단하십시오..."
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2150
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
 #, kde-format
 msgid "Already running"
 msgstr "이미 실행 중"
@@ -25800,41 +25800,41 @@ msgstr ""
 msgid "Rendering finished in %1"
 msgstr "렌더링 완료: %1"
 
-#: src/dialogs/renderwidget.cpp:1871
+#: src/dialogs/renderwidget.cpp:1870
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "%1 렌더링이 %2에 완료됨"
 
-#: src/dialogs/renderwidget.cpp:1874
+#: src/dialogs/renderwidget.cpp:1873
 #, fuzzy, kde-format
 #| msgid "Rendering of %1 finished in %2"
 msgid "First pass rendering of %1 finished"
 msgstr "%1 렌더링이 %2에 완료됨"
 
-#: src/dialogs/renderwidget.cpp:1897
+#: src/dialogs/renderwidget.cpp:1896
 #, fuzzy, kde-format
 #| msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>%1의 렌더링이 충돌했습니다</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1899
+#: src/dialogs/renderwidget.cpp:1898
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr "<strong>%1의 렌더링이 충돌했습니다</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1971
+#: src/dialogs/renderwidget.cpp:1970
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/renderwidget.cpp:2006
+#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "작업 중단"
 
-#: src/dialogs/renderwidget.cpp:1972 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:723
 #: src/project/dialogs/archivewidget.cpp:1409
@@ -25843,56 +25843,56 @@ msgstr "작업 중단"
 msgid "Abort"
 msgstr "중단"
 
-#: src/dialogs/renderwidget.cpp:1979
+#: src/dialogs/renderwidget.cpp:1978
 #, fuzzy, kde-format
 #| msgid "Do you want to overwrite the existing file?"
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "존재하는 파일에 덮어쓰시겠습니까?"
 
-#: src/dialogs/renderwidget.cpp:1979 src/dialogs/renderwidget.cpp:2009
+#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
 #, kde-format
 msgid "Remove Job"
 msgstr "작업 삭제"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2113
 #, fuzzy, kde-format
 #| msgid "Start Script"
 msgid "Start Selected Scripts"
 msgstr "스크립트 시작"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2114 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "스크립트 시작"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2114
 #, fuzzy, kde-format
 #| msgid "Delete Selected Item"
 msgid "Delete Selected Scripts"
 msgstr "선택한 항목 삭제"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2115 src/dialogs/renderwidget.cpp:2187
+#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "스크립트 삭제"
 
-#: src/dialogs/renderwidget.cpp:2116
+#: src/dialogs/renderwidget.cpp:2115
 #, fuzzy, kde-format
 #| msgid "Loop Selected Clip"
 msgid "Copy Selected Commands"
 msgstr "선택한 클립 반복"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2116 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
 #, fuzzy, kde-format
 #| msgid "Copy keyframes to clipboard"
 msgid "Copy Command"
 msgstr "키프레임을 클립보드에 복사"
 
-#: src/dialogs/renderwidget.cpp:2138
+#: src/dialogs/renderwidget.cpp:2137
 #, fuzzy, kde-format
 #| msgid ""
 #| "Output file %1 already exists.\n"
@@ -25902,62 +25902,62 @@ msgstr ""
 "출력 파일 %1이(가) 이미 있습니다.\n"
 "덮어쓰시겠습니까?"
 
-#: src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2185
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
 msgstr[0] ""
 
-#: src/dialogs/renderwidget.cpp:2227
+#: src/dialogs/renderwidget.cpp:2226
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
 "%1"
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2429
+#: src/dialogs/renderwidget.cpp:2428
 #, kde-format
 msgid "Cannot start the waiting render jobs"
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2584
+#: src/dialogs/renderwidget.cpp:2583
 #, fuzzy, kde-format
 #| msgid "Render Button"
 msgid "Rendered File Length: %1"
 msgstr "렌더 단추"
 
-#: src/dialogs/renderwidget.cpp:2587
+#: src/dialogs/renderwidget.cpp:2586
 #, fuzzy, kde-format
 #| msgid "Time offset"
 msgid "Timecode Offset: %1"
 msgstr "시간 오프셋"
 
-#: src/dialogs/renderwidget.cpp:2592
+#: src/dialogs/renderwidget.cpp:2591
 #, fuzzy, kde-format
 #| msgid "Select a clip to play"
 msgid "Add clips in timeline before rendering"
 msgstr "재생할 클립 선택"
 
-#: src/dialogs/renderwidget.cpp:2602
+#: src/dialogs/renderwidget.cpp:2601
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2607
+#: src/dialogs/renderwidget.cpp:2606
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
 "free disk space. Rendering might fail."
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2613
+#: src/dialogs/renderwidget.cpp:2612
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
 "There is %1 free disk space and the render result will roughly take %2."
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2628
+#: src/dialogs/renderwidget.cpp:2627
 #, fuzzy, kde-format
 #| msgid "You have %1 missing clip in your project."
 #| msgid_plural "You have %1 missing clips in your project."
@@ -25965,21 +25965,21 @@ msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
 msgstr[0] "프로젝트에 누락된 클립이 %1개 있습니다."
 
-#: src/dialogs/renderwidget.cpp:2630
+#: src/dialogs/renderwidget.cpp:2629
 #, fuzzy, kde-format
 #| msgid "Check missing clips"
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
 msgstr[0] "누락된 클립 확인"
 
-#: src/dialogs/renderwidget.cpp:2632
+#: src/dialogs/renderwidget.cpp:2631
 #, fuzzy, kde-format
 #| msgid "You have %1 missing clip in your project."
 #| msgid_plural "You have %1 missing clips in your project."
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "프로젝트에 누락된 클립이 %1개 있습니다."
 
-#: src/dialogs/renderwidget.cpp:2776
+#: src/dialogs/renderwidget.cpp:2775
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -25989,7 +25989,7 @@ msgid_plural ""
 "clips: %2"
 msgstr[0] ""
 
-#: src/dialogs/renderwidget.cpp:2816
+#: src/dialogs/renderwidget.cpp:2815
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -25998,13 +25998,13 @@ msgstr ""
 "코덱 속도 인자:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2836
+#: src/dialogs/renderwidget.cpp:2835
 #, fuzzy, kde-format
 #| msgid "Add to current project"
 msgid "Add to Current Project"
 msgstr "현재 프로젝트에 추가"
 
-#: src/dialogs/renderwidget.cpp:2845
+#: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
 #: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
 #, fuzzy, kde-format
@@ -37713,30 +37713,30 @@ msgstr "효과 사용"
 msgid "Disable Track Effect Stack"
 msgstr "효과 사용 안 함"
 
-#: src/timeline2/model/timelineitemmodel.cpp:822
+#: src/timeline2/model/timelineitemmodel.cpp:821
 #, kde-format
 msgid "Could not setup track compositing, check your install"
 msgstr "트랙 합성을 설정하지 못했습니다. 설치 상태를 확인하십시오"
 
-#: src/timeline2/model/timelineitemmodel.cpp:975
+#: src/timeline2/model/timelineitemmodel.cpp:977
 #, kde-format
 msgid "Clips replaced: %1. <b>Clips not replaced: %2</b>"
 msgstr ""
 
-#: src/timeline2/model/timelineitemmodel.cpp:977
-#: src/timeline2/model/timelineitemmodel.cpp:1004
+#: src/timeline2/model/timelineitemmodel.cpp:979
+#: src/timeline2/model/timelineitemmodel.cpp:1006
 #, fuzzy, kde-format
 #| msgid "No clip selected"
 msgid "One clip replaced"
 msgid_plural "%1 clips replaced"
 msgstr[0] "선택한 클립 없음"
 
-#: src/timeline2/model/timelineitemmodel.cpp:1002
+#: src/timeline2/model/timelineitemmodel.cpp:1004
 #, kde-format
 msgid "Clips replaced: %1, Clips too long: %2"
 msgstr ""
 
-#: src/timeline2/model/timelineitemmodel.cpp:1008
+#: src/timeline2/model/timelineitemmodel.cpp:1010
 #, fuzzy, kde-format
 #| msgid "Replace Clip"
 msgid "Replace clip"
