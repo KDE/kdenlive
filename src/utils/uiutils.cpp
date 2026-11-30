@@ -83,6 +83,12 @@ qreal UiUtils::getBaseSizeMedium()
     return fi.pixelSize();
 }
 
+// static
+bool UiUtils::containsNonLetter(const QString &str)
+{
+    return std::any_of(str.begin(), str.end(), [](const QChar &ch) { return !ch.isLetter(); });
+}
+
 bool UiUtils::isTrustedProxyProfile(QString proxyData, const QString &extension)
 {
     // FFmpeg option values can select file-writing filters and protocols, so
@@ -97,6 +103,93 @@ bool UiUtils::isTrustedProxyProfile(QString proxyData, const QString &extension)
         if (proxyData == trustedParams && extension == trustedExtension) {
             return true;
         }
+    }
+    // Check if extension contains non letter characters
+    if (containsNonLetter(extension)) {
+        qDebug() << ":::: Found unexpected proxy param: " << extension;
+        return false;
+    }
+    // Profile does not match an existing profile on the system. Check if it only contains trusted arguments
+    static QRegularExpression regexp("[ =,:-]");
+    const QStringList multipleArgs = {QStringLiteral("c"), QStringLiteral("vaapi"), QStringLiteral("vaapi0"), QStringLiteral("v"), QStringLiteral("a")};
+
+    const QStringList singleArgs = {QStringLiteral("%frameSize"),
+                                    QStringLiteral("%nvcodec"),
+                                    QStringLiteral("%width"),
+                                    QStringLiteral("128k"),
+                                    QStringLiteral("256k"),
+                                    QStringLiteral("30000k"),
+                                    QStringLiteral("aac"),
+                                    QStringLiteral("ab"),
+                                    QStringLiteral("ac3"),
+                                    QStringLiteral("ap10"),
+                                    QStringLiteral("bf"),
+                                    QStringLiteral("cbr"),
+                                    QStringLiteral("cfr"),
+                                    QStringLiteral("codec"),
+                                    QStringLiteral("connection_type"),
+                                    QStringLiteral("copy"),
+                                    QStringLiteral("crf"),
+                                    QStringLiteral("f"),
+                                    QStringLiteral("fast"),
+                                    QStringLiteral("filter_hw_device"),
+                                    QStringLiteral("format"),
+                                    QStringLiteral("fps_mode"),
+                                    QStringLiteral("g"),
+                                    QStringLiteral("h"),
+                                    QStringLiteral("h264_amf"),
+                                    QStringLiteral("h264_nvenc"),
+                                    QStringLiteral("h264_qsv"),
+                                    QStringLiteral("h264_vaapi"),
+                                    QStringLiteral("h264_videotoolbox"),
+                                    QStringLiteral("hevc_nvenc"),
+                                    QStringLiteral("hwaccel"),
+                                    QStringLiteral("hwaccel_output_format"),
+                                    QStringLiteral("hwupload"),
+                                    QStringLiteral("i"),
+                                    QStringLiteral("init_hw_device"),
+                                    QStringLiteral("libx264"),
+                                    QStringLiteral("mpeg2video"),
+                                    QStringLiteral("mjpeg"),
+                                    QStringLiteral("mjpeg_vaapi"),
+                                    QStringLiteral("mp4"),
+                                    QStringLiteral("nv12"),
+                                    QStringLiteral("pcm_s16le"),
+                                    QStringLiteral("preset"),
+                                    QStringLiteral("prores_ks"),
+                                    QStringLiteral("qp"),
+                                    QStringLiteral("qscale"),
+                                    QStringLiteral("rc"),
+                                    QStringLiteral("resize"),
+                                    QStringLiteral("scale"),
+                                    QStringLiteral("scale_vaapi"),
+                                    QStringLiteral("vb"),
+                                    QStringLiteral("vendor"),
+                                    QStringLiteral("veryfast"),
+                                    QStringLiteral("vf"),
+                                    QStringLiteral("vprofile"),
+                                    QStringLiteral("w"),
+                                    QStringLiteral("x11"),
+                                    QStringLiteral("yadif")};
+
+    QStringList documentParams = proxyData.split(regexp, Qt::SkipEmptyParts);
+    for (auto &allowed : multipleArgs) {
+        documentParams.removeAll(allowed);
+    }
+    for (auto &allowed : singleArgs) {
+        documentParams.removeOne(allowed);
+    }
+    // Now check if remaining args are numbers only
+    bool ok = true;
+    for (auto &param : documentParams) {
+        (void)param.toInt(&ok);
+        if (!ok) {
+            qDebug() << ":::: Found unexpected proxy param: " << param;
+            break;
+        }
+    }
+    if (ok) {
+        return true;
     }
     return false;
 }
