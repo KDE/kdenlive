@@ -29,6 +29,9 @@ public:
     [[nodiscard]] QFont getSmallestReadableFont();
     [[nodiscard]] qreal getBaseSizeMedium();
 
+private:
+    static bool containsNonLetter(const QString &str);
+
 public: // STATIC
     /** @returns a rotated version of the icon associated with @param iconName.
      *  It will be of size @param iconSize and @param rotation.
