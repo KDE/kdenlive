@@ -236,6 +236,17 @@ void TimelineWidget::populateActions(KActionCollection *actions)
     addThumbnailFormat(i18n("In/Out Frames"), QStringLiteral("0"));
     addThumbnailFormat(i18n("All Frames"), QStringLiteral("1"));
     addThumbnailFormat(i18n("No Thumbnails"), QStringLiteral("3"));
+    m_thumbsMenu->addSeparator();
+    QAction *thumbsToAllTracks = m_thumbsMenu->addAction(i18n("Apply to All Video Tracks"));
+    thumbsToAllTracks->setToolTip(i18n("Use the thumbnails display of this track on all video tracks"));
+    connect(thumbsToAllTracks, &QAction::triggered, this, [this]() {
+        const QString format = QString::number(timelineController.getActiveTrackProperty(QStringLiteral("kdenlive:thumbs_format")).toInt());
+        auto model = timelineController.getModel();
+        const QList<int> videoTracks = model->getTracksIds(false);
+        for (int tid : videoTracks) {
+            model->setTrackProperty(tid, QStringLiteral("kdenlive:thumbs_format"), format);
+        }
+    });
     m_headerMenu->addMenu(m_thumbsMenu);
     m_editGuideAcion = actions->action(QStringLiteral("edit_sequence_marker"));
     m_addClipMenu = new QMenu(i18n("Add Clip"), this);
@@ -252,8 +263,13 @@ void TimelineWidget::populateActions(KActionCollection *actions)
     connect(m_favEffects, &QMenu::triggered, this, [&](QAction *ac) { timelineController.addEffectToClip(ac->data().toString()); });
     connect(m_favCompositions, &QMenu::triggered, this, [&](QAction *ac) { timelineController.addCompositionToClip(ac->data().toString()); });
     connect(m_guideMenu, &QMenu::triggered, this, [&](QAction *ac) { timelineController.setPosition(ac->data().toInt()); });
-    connect(m_thumbsMenu, &QMenu::triggered, this,
-            [&](QAction *ac) { timelineController.setActiveTrackProperty(QStringLiteral("kdenlive:thumbs_format"), ac->data().toString()); });
+    connect(m_thumbsMenu, &QMenu::triggered, this, [&](QAction *ac) {
+        if (!ac->isCheckable()) {
+            // Not a thumbnails format, like "Apply to All Video Tracks"
+            return;
+        }
+        timelineController.setActiveTrackProperty(QStringLiteral("kdenlive:thumbs_format"), ac->data().toString());
+    });
     // Fix qml focus issue
     connect(m_headerMenu, &QMenu::aboutToHide, this, &TimelineWidget::slotUngrabHack, Qt::DirectConnection);
     connect(m_timelineClipMenu, &QMenu::aboutToHide, this, &TimelineWidget::slotUngrabHack, Qt::DirectConnection);
@@ -408,7 +424,7 @@ void TimelineWidget::showHeaderMenu()
         int currentThumbs = timelineController.getActiveTrackProperty(QStringLiteral("kdenlive:thumbs_format")).toInt();
         QList<QAction *> actions = m_thumbsMenu->actions();
         for (QAction *ac : std::as_const(actions)) {
-            if (ac->data().toInt() == currentThumbs) {
+            if (ac->isCheckable() && ac->data().toInt() == currentThumbs) {
                 ac->setChecked(true);
                 break;
             }
