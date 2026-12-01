@@ -1608,6 +1608,7 @@ void MainWindow::slotEditKeys()
         // Drop cached data
         guiFactory()->removeClient(this);
         guiFactory()->addClient(this);
+        saveNewToolbarConfig();
     });
     dialog->configure(true);
 }
