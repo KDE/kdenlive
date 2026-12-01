@@ -343,6 +343,9 @@ void MediaBrowser::slotViewDoubleClicked()
 
 void MediaBrowser::detectShortcutConflicts()
 {
+    if (!m_op) {
+        return;
+    }
     QList<QAction *> actions = m_op->allActions();
     QList<QKeySequence> shortcutsList;
     m_browserActions.clear();
