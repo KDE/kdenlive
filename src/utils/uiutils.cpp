@@ -16,6 +16,9 @@
 #include <QPixmap>
 #include <QStandardPaths>
 
+QString lastAllowedProxyParam;
+QString lastAllowedProxyExtension;
+
 const QStringList UiUtils::getProxySafeParams()
 {
     static QStringList allowedParams = {QStringLiteral("f"),        QStringLiteral("vf"),
@@ -86,14 +89,17 @@ qreal UiUtils::getBaseSizeMedium()
 // static
 bool UiUtils::containsNonLetter(const QString &str)
 {
-    return std::any_of(str.begin(), str.end(), [](const QChar &ch) { return !ch.isLetter(); });
+    return std::any_of(str.begin(), str.end(), [](const QChar &ch) { return !ch.isLetter() && !ch.isNumber(); });
 }
 
-bool UiUtils::isTrustedProxyProfile(QString proxyData, const QString &extension)
+bool UiUtils::isTrustedProxyProfile(const QString &originalProxyData, const QString &extension, QString *profileMessage)
 {
     // FFmpeg option values can select file-writing filters and protocols, so
     // option-name validation alone is insufficient for project-supplied data.
-    proxyData = proxyData.simplified().remove(QLatin1Char('\\'));
+    QString proxyData = originalProxyData.simplified().remove(QLatin1Char('\\'));
+    if (lastAllowedProxyParam == proxyData && lastAllowedProxyExtension == extension) {
+        return true;
+    }
     KConfig config(QStringLiteral("encodingprofiles.rc"), KConfig::CascadeConfig, QStandardPaths::AppDataLocation);
     const KConfigGroup group(&config, QStringLiteral("proxy"));
     const QMap<QString, QString> profiles = group.entryMap();
@@ -101,12 +107,18 @@ bool UiUtils::isTrustedProxyProfile(QString proxyData, const QString &extension)
         QString trustedParams = profile.value().section(QLatin1Char(';'), 0, 0).simplified().remove(QLatin1Char('\\'));
         const QString trustedExtension = profile.value().section(QLatin1Char(';'), 1, 1);
         if (proxyData == trustedParams && extension == trustedExtension) {
+            lastAllowedProxyParam = proxyData;
+            lastAllowedProxyExtension = extension;
             return true;
         }
     }
     // Check if extension contains non letter characters
     if (containsNonLetter(extension)) {
-        qDebug() << ":::: Found unexpected proxy param: " << extension;
+        qDebug() << ":::: Found unexpected proxy extension: " << extension;
+        if (profileMessage) {
+            *profileMessage = QStringLiteral("<span style=\"background-color:darkred;color:white\">%1</span>").arg(extension);
+            ;
+        }
         return false;
     }
     // Profile does not match an existing profile on the system. Check if it only contains trusted arguments
@@ -181,15 +193,43 @@ bool UiUtils::isTrustedProxyProfile(QString proxyData, const QString &extension)
     }
     // Now check if remaining args are numbers only
     bool ok = true;
+    QStringList unknownParams;
     for (auto &param : documentParams) {
         (void)param.toInt(&ok);
         if (!ok) {
+            unknownParams << param;
             qDebug() << ":::: Found unexpected proxy param: " << param;
-            break;
         }
     }
-    if (ok) {
+    if (unknownParams.isEmpty()) {
+        lastAllowedProxyParam = proxyData;
+        lastAllowedProxyExtension = extension;
         return true;
+    }
+    if (!profileMessage) {
+        return false;
+    }
+    *profileMessage = originalProxyData;
+    // Highlight problematic parameters
+    unknownParams.removeDuplicates();
+    const QList<QChar> separators = {QLatin1Char('='), QLatin1Char('-'), QLatin1Char(' '), QLatin1Char(','), QLatin1Char(':')};
+    int maxPos = profileMessage->length() - 1;
+    for (auto &p : unknownParams) {
+        int ix = profileMessage->indexOf(p);
+        while (ix > -1) {
+            // Check that char before is a separator
+            int nextPos = ix + p.size();
+            if (ix == 0 || separators.contains(profileMessage->at(ix - 1))) {
+                // Check that the char after is a separator
+                if (nextPos >= maxPos || separators.contains(profileMessage->at(nextPos))) {
+                    // Match, append highlight tags
+                    profileMessage->insert(nextPos, QStringLiteral("</span>"));
+                    profileMessage->insert(ix, QStringLiteral("<span style=\"background-color:darkred;color:white\">"));
+                    nextPos += 59; // Length of the added string
+                }
+            }
+            ix = profileMessage->indexOf(p, nextPos);
+        }
     }
     return false;
 }

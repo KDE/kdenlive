@@ -1940,11 +1940,12 @@ bool KdenliveDoc::loadDocumentProperties()
     if (!proxyparams.isEmpty()) {
         bool discard = false;
         bool localProfile = true;
+        QString returnMessage;
         const QString proxyExtension = m_documentProperties.value(QStringLiteral("proxyextension"));
         if (proxyExtension.length() > 8) {
             discard = true;
         } else {
-            localProfile = UiUtils::isTrustedProxyProfile(proxyparams, proxyExtension);
+            localProfile = UiUtils::isTrustedProxyProfile(proxyparams, proxyExtension, &returnMessage);
             if (localProfile) {
                 // Sanitize parameters. First check for forbidden params
                 const QStringList forbiddenArgs = UiUtils::getProxyForbiddenParams();
@@ -1977,7 +1978,7 @@ bool KdenliveDoc::loadDocumentProperties()
                                       "This will only affect newly created proxy clips. If you really need to keep this profile and understand the ffmpeg "
                                       "syntax and possible security risks, create a new proxy profile in the project settings with these "
                                       "parameters:<br><code>%2<br>Extension: %3</code>",
-                                      m_url.fileName(), proxyparams, proxyExtension);
+                                      m_url.fileName(), returnMessage.isEmpty() ? proxyparams : returnMessage, proxyExtension);
             }
             if (!silenceWarning && KMessageBox::warningContinueCancel(pCore->window(), warningMessage, QString(), KStandardGuiItem::cont(),
                                                                       KGuiItem(i18n("Abort Loading"))) != KMessageBox::Continue) {

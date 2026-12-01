@@ -292,7 +292,7 @@ void ProxyTask::run()
                     // Sanitize parameters
                     const QString sanitized = proxyParams.remove(QLatin1Char('\\'));
                     const QString proxyExtension = pCore->currentDoc()->getDocumentProperty(QStringLiteral("proxyextension"));
-                    if (!UiUtils::isTrustedProxyProfile(sanitized, proxyExtension)) {
+                    if (!UiUtils::isTrustedProxyProfile(sanitized, proxyExtension, nullptr)) {
                         proxyParams = pCore->currentDoc()->getAutoProxyProfile();
                     }
                     const QStringList forbiddenArgs = UiUtils::getProxyForbiddenParams();
