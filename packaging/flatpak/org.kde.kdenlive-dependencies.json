@@ -618,6 +618,7 @@
                 "-DMOD_PLACEBO=OFF",
                 "-DMOD_RNNOISE=OFF",
                 "-DCMAKE_PREFIX_PATH=/app",
+                "-DCMAKE_INCLUDE_PATH=/app/include",
                 "-DCMAKE_BUILD_TYPE=RelWithDebInfo"
             ],
             "sources": [
