@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 03:10+0000\n"
+"POT-Creation-Date: 2026-12-02 03:12+0000\n"
 "PO-Revision-Date: 2026-09-27 14:42+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -10176,7 +10176,7 @@ msgid "Simple color adjustment"
 msgstr "Enkel färgjustering"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2762 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10186,7 +10186,7 @@ msgstr "Röd"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
 #: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10198,7 +10198,7 @@ msgstr "Grön"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
 #: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15139,7 +15139,7 @@ msgstr "<b><u>Färgtonsskift</u></b> röd"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
 #: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
@@ -15147,7 +15147,7 @@ msgstr "Gul"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
 #: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:404
-#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:117
+#: src/doc/kdenlivedoc.cpp:2767 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Turkos"
@@ -20066,7 +20066,7 @@ msgstr "Brusreducering och ljudrestaurering"
 
 #: data/kdenliveeffectscategory.rc:94
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:82
-#: src/mainwindow_actions.cpp:580 src/scopes/colorscopes/vectorscope.cpp:144
+#: src/mainwindow_actions.cpp:582 src/scopes/colorscopes/vectorscope.cpp:144
 #, kde-format
 msgid "Tools"
 msgstr "Verktyg"
@@ -21376,27 +21376,27 @@ msgstr "Visar eller döljer nyckelbilder för klippet i tidslinjen"
 msgid "Exit Mask Mode ?"
 msgstr "Avsluta maskeringsläge?"
 
-#: src/assets/assetpanel.cpp:306
+#: src/assets/assetpanel.cpp:308
 #, kde-format
 msgid "%1 effects"
 msgstr "%1 effekter"
 
-#: src/assets/assetpanel.cpp:311 src/jobs/customjobtask.cpp:67
+#: src/assets/assetpanel.cpp:313 src/jobs/customjobtask.cpp:67
 #, kde-format
 msgid "%1 parameters"
 msgstr "%1 parametrar"
 
-#: src/assets/assetpanel.cpp:315
+#: src/assets/assetpanel.cpp:317
 #, kde-format
 msgid "Track %1 effects"
 msgstr "Spår %1 effekter"
 
-#: src/assets/assetpanel.cpp:320
+#: src/assets/assetpanel.cpp:322
 #, kde-format
 msgid "Bin %1 effects"
 msgstr "Korg %1 effekter"
 
-#: src/assets/assetpanel.cpp:524 src/bin/bin.cpp:4935
+#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4935
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -21404,19 +21404,19 @@ msgstr "Korg %1 effekter"
 msgid "Show log"
 msgstr "Visa logg"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4938
+#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4938
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
 msgid "Detailed log"
 msgstr "Detaljerad logg"
 
-#: src/assets/assetpanel.cpp:611
+#: src/assets/assetpanel.cpp:613
 #, kde-format
 msgid "You have a mask job running. Abort the task ?"
 msgstr "Ett maskeringsjobb kör. Avbryt uppgiften?"
 
-#: src/assets/assetpanel.cpp:612
+#: src/assets/assetpanel.cpp:614
 #, kde-format
 msgctxt "@action:button"
 msgid "Abort Mask Task"
@@ -21752,13 +21752,13 @@ msgid "Switch to curve editor view"
 msgstr "Byt till kurvredigeringsvisning"
 
 #: src/assets/view/widgets/keyframecontainer.cpp:155
-#: src/dialogs/timeremap.cpp:1743 src/mainwindow_actions.cpp:1023
+#: src/dialogs/timeremap.cpp:1743 src/mainwindow_actions.cpp:1025
 #, kde-format
 msgid "Go to previous keyframe"
 msgstr "Gå till föregående nyckelbild"
 
 #: src/assets/view/widgets/keyframecontainer.cpp:159
-#: src/dialogs/timeremap.cpp:1740 src/mainwindow_actions.cpp:1021
+#: src/dialogs/timeremap.cpp:1740 src/mainwindow_actions.cpp:1023
 #, kde-format
 msgid "Go to next keyframe"
 msgstr "Gå till nästa nyckelbild"
@@ -22653,12 +22653,12 @@ msgstr ""
 "Ersätter instanser av klipp <b>%1</b><br/>i aktiv tidslinje\n"
 "med klipp <b>%2</b>"
 
-#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:997
+#: src/bin/bin.cpp:2808 src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace audio"
 msgstr "Ersätt ljud"
 
-#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:997
+#: src/bin/bin.cpp:2811 src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace video"
 msgstr "Ersätt video"
@@ -23009,7 +23009,7 @@ msgstr "Ersätt klipp…"
 msgid "Replace Clip In Timeline…"
 msgstr "Ersätt klipp i tidslinje…"
 
-#: src/bin/bin.cpp:4793 src/mainwindow_actions.cpp:958
+#: src/bin/bin.cpp:4793 src/mainwindow_actions.cpp:960
 #, kde-format
 msgid "Duplicate Clip"
 msgstr "Duplicera klipp"
@@ -23259,7 +23259,7 @@ msgstr ""
 "Projektet behöver fler ljudspår för att hantera alla strömmar. Lägg till %1 "
 "ljudströmmar?"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1833
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1834
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Kan inte hitta klipp för att lägga till markör"
@@ -23347,7 +23347,7 @@ msgid "Transcode Without Saving"
 msgstr "Omkoda utan att spara"
 
 #: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
-#: src/timeline2/model/timelineitemmodel.cpp:1132
+#: src/timeline2/model/timelineitemmodel.cpp:1145
 #, kde-format
 msgid "Delete effect %1"
 msgstr "Ta bort effekt %1"
@@ -23357,7 +23357,7 @@ msgstr "Ta bort effekt %1"
 msgid "Project Bin"
 msgstr "Projektkorg"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3885
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3886
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Projektkorg %1"
@@ -23934,7 +23934,7 @@ msgstr "Lägg till ett delklipp"
 msgid "Rename Folder"
 msgstr "Byt namn på katalog"
 
-#: src/bin/projectitemmodel.cpp:1263 src/mainwindow_actions.cpp:635
+#: src/bin/projectitemmodel.cpp:1263 src/mainwindow_actions.cpp:637
 #, kde-format
 msgid "Remove Unused Media"
 msgstr "Ta bort oanvända media"
@@ -24604,7 +24604,7 @@ msgstr "Ersättningsklipp med alfa"
 
 #. i18n: ectx: Menu (timeline_preview)
 #: src/dialogs/encodingprofilesdialog.cpp:58 src/kdenliveui.rc:210
-#: src/mainwindow_actions.cpp:134
+#: src/mainwindow_actions.cpp:136
 #, kde-format
 msgid "Timeline Preview"
 msgstr "Förhandsgranskning av tidslinje"
@@ -24777,8 +24777,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "Exportera markördata"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2389
-#: src/dialogs/renderwidget.cpp:2419 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
+#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -25252,7 +25252,7 @@ msgstr "Visa logg"
 msgid "Show Xml"
 msgstr "Visa XML"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2163
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
 #, kde-format
 msgid "Waiting…"
 msgstr "Väntar…"
@@ -25518,7 +25518,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "Följande fel uppstod vid försök till återgivning"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
 #, kde-format
 msgid ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25527,7 +25527,7 @@ msgstr ""
 "Det finns redan ett jobb som skriver i filen:<br /><b>%1</b><br />Avbryt "
 "jobbet om du vill skriva över den…"
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2150
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
 #, kde-format
 msgid "Already running"
 msgstr "Kör redan"
@@ -25602,40 +25602,40 @@ msgstr "Mindre än %1 MB tillgängligt minne återstår."
 msgid "Rendering finished in %1"
 msgstr "Återgivning klar på %1"
 
-#: src/dialogs/renderwidget.cpp:1871
+#: src/dialogs/renderwidget.cpp:1870
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "Återgivning av %1 klar på %2"
 
-#: src/dialogs/renderwidget.cpp:1874
+#: src/dialogs/renderwidget.cpp:1873
 #, kde-format
 msgid "First pass rendering of %1 finished"
 msgstr "Första återgivningsomgången för %1 klar"
 
-#: src/dialogs/renderwidget.cpp:1897
+#: src/dialogs/renderwidget.cpp:1896
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>Återgivning kraschade</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1899
+#: src/dialogs/renderwidget.cpp:1898
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr "<strong>Återgivning av %1 kraschade</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1971
+#: src/dialogs/renderwidget.cpp:1970
 #, fuzzy, kde-format
 #| msgid "Are you sure you want to delete the layout %1?"
 msgid "Are you sure you want to abort the current job?"
 msgstr "Är du säker på att du vill ta bort layouten %1? "
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/renderwidget.cpp:2006
+#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "Avbryt jobb"
 
-#: src/dialogs/renderwidget.cpp:1972 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:853
 #: src/project/dialogs/archivewidget.cpp:1389
@@ -25644,56 +25644,56 @@ msgstr "Avbryt jobb"
 msgid "Abort"
 msgstr "Avbryt"
 
-#: src/dialogs/renderwidget.cpp:1979
+#: src/dialogs/renderwidget.cpp:1978
 #, fuzzy, kde-format
 #| msgid "Are you sure you want to delete the layout %1?"
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "Är du säker på att du vill ta bort layouten %1? "
 
-#: src/dialogs/renderwidget.cpp:1979 src/dialogs/renderwidget.cpp:2009
+#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
 #, kde-format
 msgid "Remove Job"
 msgstr "Ta bort jobb"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2113
 #, fuzzy, kde-format
 #| msgid "Start Script"
 msgid "Start Selected Scripts"
 msgstr "Starta skript"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2114 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "Starta skript"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2114
 #, fuzzy, kde-format
 #| msgid "Delete Selected Item"
 msgid "Delete Selected Scripts"
 msgstr "Ta bort markerat objekt"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2115 src/dialogs/renderwidget.cpp:2187
+#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "Ta bort skript"
 
-#: src/dialogs/renderwidget.cpp:2116
+#: src/dialogs/renderwidget.cpp:2115
 #, fuzzy, kde-format
 #| msgid "Loop Selected Clip"
 msgid "Copy Selected Commands"
 msgstr "Upprepa markerat klipp"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2116 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgid "Copy Command"
 msgstr "Kopiera till klippbordet"
 
-#: src/dialogs/renderwidget.cpp:2138
+#: src/dialogs/renderwidget.cpp:2137
 #, fuzzy, kde-format
 #| msgid ""
 #| "Output file %1 already exists.\n"
@@ -25703,7 +25703,7 @@ msgstr ""
 "Utdatafilen %1 finns redan.\n"
 "Vill du skriva över den?"
 
-#: src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2185
 #, fuzzy, kde-format
 #| msgid "Are you sure you want to delete the layout %1?"
 msgid "Are you sure you want to delete the selected script?"
@@ -25711,74 +25711,74 @@ msgid_plural "Are you sure you want to delete %1 selected scripts?"
 msgstr[0] "Är du säker på att du vill ta bort layouten %1? "
 msgstr[1] "Är du säker på att du vill ta bort layouten %1? "
 
-#: src/dialogs/renderwidget.cpp:2227
+#: src/dialogs/renderwidget.cpp:2226
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
 "%1"
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2429
+#: src/dialogs/renderwidget.cpp:2428
 #, fuzzy, kde-format
 #| msgid "Cannot start the MLT video backend!"
 msgid "Cannot start the waiting render jobs"
 msgstr "Kan inte starta videogränssnittet MLT."
 
-#: src/dialogs/renderwidget.cpp:2584
+#: src/dialogs/renderwidget.cpp:2583
 #, kde-format
 msgid "Rendered File Length: %1"
 msgstr "Återgiven fillängd: %1"
 
-#: src/dialogs/renderwidget.cpp:2587
+#: src/dialogs/renderwidget.cpp:2586
 #, fuzzy, kde-format
 #| msgid "Timecode Offset:"
 msgid "Timecode Offset: %1"
 msgstr "Tidskodsposition:"
 
-#: src/dialogs/renderwidget.cpp:2592
+#: src/dialogs/renderwidget.cpp:2591
 #, kde-format
 msgid "Add clips in timeline before rendering"
 msgstr "Lägg till klipp i tidslinje innan återgivning"
 
-#: src/dialogs/renderwidget.cpp:2602
+#: src/dialogs/renderwidget.cpp:2601
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr "Utdataplatsen är inte skrivbar, välj en annan plats"
 
-#: src/dialogs/renderwidget.cpp:2607
+#: src/dialogs/renderwidget.cpp:2606
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
 "free disk space. Rendering might fail."
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2613
+#: src/dialogs/renderwidget.cpp:2612
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
 "There is %1 free disk space and the render result will roughly take %2."
 msgstr ""
 
-#: src/dialogs/renderwidget.cpp:2628
+#: src/dialogs/renderwidget.cpp:2627
 #, kde-format
 msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
 msgstr[0] "<b>Ett saknat klipp används i projektet.</b>"
 msgstr[1] "<b>%1 saknade klipp används i projektet.</b>"
 
-#: src/dialogs/renderwidget.cpp:2630
+#: src/dialogs/renderwidget.cpp:2629
 #, kde-format
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
 msgstr[0] "Ett saknat klipp (oanvänt)."
 msgstr[1] "%1 saknade klipp (oanvända)."
 
-#: src/dialogs/renderwidget.cpp:2632
+#: src/dialogs/renderwidget.cpp:2631
 #, kde-format
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "%1 saknade klipp (<b>%2 använda i projektet</b>)."
 
-#: src/dialogs/renderwidget.cpp:2776
+#: src/dialogs/renderwidget.cpp:2775
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -25789,7 +25789,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/dialogs/renderwidget.cpp:2816
+#: src/dialogs/renderwidget.cpp:2815
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -25798,12 +25798,12 @@ msgstr ""
 "Hastighetsparametrar för kodare:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2836
+#: src/dialogs/renderwidget.cpp:2835
 #, kde-format
 msgid "Add to Current Project"
 msgstr "Lägg till i aktuellt projekt"
 
-#: src/dialogs/renderwidget.cpp:2845
+#: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
 #: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
@@ -28390,7 +28390,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Textningsfilen:<br/>%1<br/>finns redan. Vill du skriva över den?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2448
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2449
 #, kde-format
 msgid "Overwrite"
 msgstr "Skriv över"
@@ -28520,7 +28520,7 @@ msgstr ""
 msgid "Error moving project folder: %1"
 msgstr "Fel när projektkatalogen skulle flyttas: %1"
 
-#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2723
+#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2724
 #: src/project/dialogs/archivewidget.cpp:304
 #, kde-format
 msgid "Untitled"
@@ -28594,7 +28594,7 @@ msgstr[1] "Ta bort ersättningsklipp"
 msgid "Clip type does not support proxies"
 msgstr "Klipptypen stöder inte ersättning"
 
-#: src/doc/kdenlivedoc.cpp:1967
+#: src/doc/kdenlivedoc.cpp:1968
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -28607,7 +28607,7 @@ msgstr ""
 "color:white\"><b>%2 -i input.mp4 %3 out.%4</b></code><br><br>Parametrarna "
 "kastas."
 
-#: src/doc/kdenlivedoc.cpp:1976
+#: src/doc/kdenlivedoc.cpp:1977
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -28617,19 +28617,19 @@ msgid ""
 "these parameters:<br><code>%2<br>Extension: %3</code>"
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:1983
+#: src/doc/kdenlivedoc.cpp:1984
 #, fuzzy, kde-format
 #| msgid "Abort rendering"
 msgid "Abort Loading"
 msgstr "Avbryt återgivning"
 
-#: src/doc/kdenlivedoc.cpp:2010
+#: src/doc/kdenlivedoc.cpp:2011
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Varning"
 
-#: src/doc/kdenlivedoc.cpp:2012
+#: src/doc/kdenlivedoc.cpp:2013
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -28640,7 +28640,7 @@ msgstr ""
 "ersättningar. Följande kommando kan köras:<br><br><code><b>%2 -i input.mp4 "
 "%3 out.%4</b></code><br>Parametrarna ignoreras om de inte tillåts."
 
-#: src/doc/kdenlivedoc.cpp:2104
+#: src/doc/kdenlivedoc.cpp:2105
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -28650,19 +28650,19 @@ msgstr ""
 "Projektet använder en bildhastighet (%1) som inte är standard, det "
 "resulterar i felplacerade klipp och bildförskjutning."
 
-#: src/doc/kdenlivedoc.cpp:2115
+#: src/doc/kdenlivedoc.cpp:2116
 #, fuzzy, kde-format
 #| msgid "Project profile was not found, using default profile."
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "Projektprofilen hittades inte. Använder standardprofil."
 
-#: src/doc/kdenlivedoc.cpp:2226
+#: src/doc/kdenlivedoc.cpp:2227
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr "Varning: bilder/s ej standardiserat, justerar till närmaste heltal. "
 
-#: src/doc/kdenlivedoc.cpp:2257
+#: src/doc/kdenlivedoc.cpp:2258
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -28671,43 +28671,43 @@ msgstr ""
 "Den förvalda projektprofilen är %1, men klippets profil (%2) är %3.\n"
 "Vill du ändra den förvalda profilen för framtida projekt?"
 
-#: src/doc/kdenlivedoc.cpp:2259
+#: src/doc/kdenlivedoc.cpp:2260
 #, kde-format
 msgid "Change default project profile"
 msgstr "Ändra förvald projektprofil"
 
-#: src/doc/kdenlivedoc.cpp:2259
+#: src/doc/kdenlivedoc.cpp:2260
 #, kde-format
 msgid "Change default to %1"
 msgstr "Ändra standardvärde till %1"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2261
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Behåll nuvarande förval %1"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2261
 #, kde-format
 msgid "Ask me later"
 msgstr "Fråga igen senare"
 
-#: src/doc/kdenlivedoc.cpp:2280
+#: src/doc/kdenlivedoc.cpp:2281
 #, kde-format
 msgid "Switch"
 msgstr "Byt"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2282 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2283 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: src/doc/kdenlivedoc.cpp:2284
+#: src/doc/kdenlivedoc.cpp:2285
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Byt till profil %2 för klipp (%1)?"
 
-#: src/doc/kdenlivedoc.cpp:2289
+#: src/doc/kdenlivedoc.cpp:2290
 #, kde-format
 msgid ""
 "\n"
@@ -28716,7 +28716,7 @@ msgstr ""
 "\n"
 "Profilens rutor/s justerad från originalet %1"
 
-#: src/doc/kdenlivedoc.cpp:2293
+#: src/doc/kdenlivedoc.cpp:2294
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -28726,7 +28726,7 @@ msgstr ""
 "Skapa och byt till ny profil (%2 x %3, %4 rutor/s)?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3121 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3122 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -29613,7 +29613,7 @@ msgid "Generators"
 msgstr "Generatorer"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2788
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2789
 #, kde-format
 msgid "Extract Audio"
 msgstr "Extrahera ljud"
@@ -29680,7 +29680,7 @@ msgstr "Nu&varande spår"
 
 #. i18n: ectx: Menu (timeline_tracks)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropstracks)
-#: src/kdenliveui.rc:172 src/mainwindow_actions.cpp:1035
+#: src/kdenliveui.rc:172 src/mainwindow_actions.cpp:1037
 #: src/ui/configtimeline_ui.ui:265
 #, kde-format
 msgid "Tracks"
@@ -29717,7 +29717,7 @@ msgid "Current Monitor Overlay"
 msgstr "Aktuell skärmöverlagring"
 
 #. i18n: ectx: Menu (monitor_scaling)
-#: src/kdenliveui.rc:293 src/mainwindow_actions.cpp:720
+#: src/kdenliveui.rc:293 src/mainwindow_actions.cpp:722
 #, kde-format
 msgid "Preview Resolution"
 msgstr "Förhandsgranskningsupplösning"
@@ -30538,7 +30538,7 @@ msgstr "Städa"
 msgid "Undo History"
 msgstr "Ångringshistorik"
 
-#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:122
+#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:124
 #, kde-format
 msgid "Audio Mixer"
 msgstr "Ljudmixer"
@@ -30559,14 +30559,14 @@ msgstr "Lägg till effekt"
 msgid "Add Transition"
 msgstr "Lägg till övertoning"
 
-#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1229
+#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1231
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
 #, kde-format
 msgid "Transitions"
 msgstr "Övertoningar"
 
 #. i18n("Favorite Effects"));
-#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:126
+#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:128
 #, kde-format
 msgid "Favorite Effects"
 msgstr "Favoriteffekter"
@@ -30581,7 +30581,7 @@ msgstr ""
 "Klicka för att visa en lista med favoriteffekter. Dubbelklicka på en effekt "
 "för att lägga till den i det markerade klippet."
 
-#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:629
+#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:631
 #, kde-format
 msgid "Render…"
 msgstr "Återge…"
@@ -30741,7 +30741,7 @@ msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Allmänt"
 
-#: src/mainwindow.cpp:1678
+#: src/mainwindow.cpp:1679
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -30750,28 +30750,28 @@ msgstr ""
 "Tar bort Kdenlives inställningsfil och startar om programmet. Vill du "
 "fortsätta?"
 
-#: src/mainwindow.cpp:1679
+#: src/mainwindow.cpp:1680
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Nollställ inställning"
 
-#: src/mainwindow.cpp:1851 src/mainwindow.cpp:1878
+#: src/mainwindow.cpp:1852 src/mainwindow.cpp:1879
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Kan inte hitta klipp för att ta bort markör"
 
-#: src/mainwindow.cpp:1861 src/mainwindow.cpp:1917
+#: src/mainwindow.cpp:1862 src/mainwindow.cpp:1918
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Ingen markör hittades vid markeringens tid"
 
-#: src/mainwindow.cpp:1883 src/mainwindow.cpp:1893
+#: src/mainwindow.cpp:1884 src/mainwindow.cpp:1894
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Ett fel uppstod när markörer skulle tas bort"
 
-#: src/mainwindow.cpp:1910 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1911 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -30781,46 +30781,46 @@ msgstr "Ett fel uppstod när markörer skulle tas bort"
 msgid "Cannot find clip to edit marker"
 msgstr "Kan inte hitta klipp för att redigera markör"
 
-#: src/mainwindow.cpp:1962
+#: src/mainwindow.cpp:1963
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "Markörkategorin finns inte"
 
-#: src/mainwindow.cpp:2097 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2098 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Skriv över zon"
 
-#: src/mainwindow.cpp:2099 src/mainwindow.cpp:2118
+#: src/mainwindow.cpp:2100 src/mainwindow.cpp:2119
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Kunde inte infoga zon"
 
-#: src/mainwindow.cpp:2109
+#: src/mainwindow.cpp:2110
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "Inget klipp valt i projektkorg"
 
-#: src/mainwindow.cpp:2116 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2117 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Insert zone"
 msgstr "Infoga zon"
 
-#: src/mainwindow.cpp:2183
+#: src/mainwindow.cpp:2184
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Kan inte lägga till effekt i aktivt objekt"
 
-#: src/mainwindow.cpp:2245
+#: src/mainwindow.cpp:2246
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Zoomnivå: %1/%2"
 
-#: src/mainwindow.cpp:2399
+#: src/mainwindow.cpp:2400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30833,7 +30833,7 @@ msgstr ""
 "shortcut> för att flytta ett grupperat klipp till ett annat spår. "
 "<shortcut>Ctrl drag</shortcut> för att panorera"
 
-#: src/mainwindow.cpp:2403
+#: src/mainwindow.cpp:2404
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30847,24 +30847,24 @@ msgstr ""
 "shortcut> för att flytta ett grupperat klipp till ett annat spår. "
 "<shortcut>Ctrl drag</shortcut> för att panorera"
 
-#: src/mainwindow.cpp:2406
+#: src/mainwindow.cpp:2407
 #, kde-format
 msgid "Select"
 msgstr "Markera"
 
-#: src/mainwindow.cpp:2408
+#: src/mainwindow.cpp:2409
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>Skift</shortcut> för att förhandsgranska urklippt bildruta"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2409 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2410 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Skärverktyg"
 
-#: src/mainwindow.cpp:2413
+#: src/mainwindow.cpp:2414
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30875,12 +30875,12 @@ msgstr ""
 "<shortcut>Skift</shortcut> för att också flytta flaggor. Båda väljarna kan "
 "kombineras."
 
-#: src/mainwindow.cpp:2414
+#: src/mainwindow.cpp:2415
 #, kde-format
 msgid "Spacer"
 msgstr "Mellanrum"
 
-#: src/mainwindow.cpp:2416
+#: src/mainwindow.cpp:2417
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30890,13 +30890,13 @@ msgstr ""
 "<shortcut>Klicka</shortcut> på ett objekt för att glida, <shortcut>Skift-"
 "klicka</shortcut> för att bara låta det aktuella objektet i gruppen glida."
 
-#: src/mainwindow.cpp:2417
+#: src/mainwindow.cpp:2418
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Glid"
 
-#: src/mainwindow.cpp:2422
+#: src/mainwindow.cpp:2423
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30909,13 +30909,13 @@ msgstr ""
 "shortcut> för att markera ett objekt i en grupp, <shortcut>Ctrl drag</"
 "shortcut> för att panorera"
 
-#: src/mainwindow.cpp:2424
+#: src/mainwindow.cpp:2425
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Rippel"
 
-#: src/mainwindow.cpp:2430
+#: src/mainwindow.cpp:2431
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30925,109 +30925,109 @@ msgstr ""
 "<shortcut>Klicka</shortcut> på en spårvisning på projektskärmen för att "
 "lyfta alla spår utom det aktiva."
 
-#: src/mainwindow.cpp:2431 src/mainwindow_actions.cpp:545
+#: src/mainwindow.cpp:2432 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Flerkamera"
 
-#: src/mainwindow.cpp:2446
+#: src/mainwindow.cpp:2447
 #, kde-format
 msgid "Insert"
 msgstr "Infoga"
 
-#: src/mainwindow.cpp:2678 src/mainwindow.cpp:2680
+#: src/mainwindow.cpp:2679 src/mainwindow.cpp:2681
 #, kde-format
 msgid "Scopes"
 msgstr "Oscilloskop"
 
-#: src/mainwindow.cpp:2685
+#: src/mainwindow.cpp:2686
 #, kde-format
 msgid "Project Bins"
 msgstr "Projektkorgar"
 
-#: src/mainwindow.cpp:2762
+#: src/mainwindow.cpp:2763
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Klippjobb"
 
-#: src/mainwindow.cpp:2781
+#: src/mainwindow.cpp:2782
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Anpassa klippjobb…"
 
-#: src/mainwindow.cpp:2787
+#: src/mainwindow.cpp:2788
 #, kde-format
 msgid "Transcoders"
 msgstr "Omkodare"
 
-#: src/mainwindow.cpp:2854
+#: src/mainwindow.cpp:2855
 #, kde-format
 msgid "-merged"
 msgstr "-sammanfogad"
 
-#: src/mainwindow.cpp:2857
+#: src/mainwindow.cpp:2858
 #, kde-format
 msgid "-stream-%1"
 msgstr "-ström-%1"
 
-#: src/mainwindow.cpp:2890 src/mainwindow.cpp:3228
+#: src/mainwindow.cpp:2891 src/mainwindow.cpp:3229
 #, kde-format
 msgid "Interface"
 msgstr "Gränssnitt"
 
-#: src/mainwindow.cpp:2961
+#: src/mainwindow.cpp:2962
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Filer att omkoda"
 
-#: src/mainwindow.cpp:3135
+#: src/mainwindow.cpp:3136
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Projektfilen kunde inte sparas för arkivering."
 
-#: src/mainwindow.cpp:3143
+#: src/mainwindow.cpp:3144
 #, kde-format
 msgid "Archiving project"
 msgstr "Arkiverar projekt"
 
-#: src/mainwindow.cpp:3242
+#: src/mainwindow.cpp:3243
 #, kde-format
 msgid "Raise %1"
 msgstr "Höj %1"
 
-#: src/mainwindow.cpp:3313
+#: src/mainwindow.cpp:3314
 #, kde-format
 msgid "Icon Size"
 msgstr "Ikonstorlek"
 
-#: src/mainwindow.cpp:3317
+#: src/mainwindow.cpp:3318
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "Standard:"
 
-#: src/mainwindow.cpp:3338 src/mainwindow.cpp:3366
+#: src/mainwindow.cpp:3339 src/mainwindow.cpp:3367
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Liten (%1x%2)"
 
-#: src/mainwindow.cpp:3340 src/mainwindow.cpp:3368
+#: src/mainwindow.cpp:3341 src/mainwindow.cpp:3369
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Medium (%1x%2)"
 
-#: src/mainwindow.cpp:3342 src/mainwindow.cpp:3370
+#: src/mainwindow.cpp:3343 src/mainwindow.cpp:3371
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Stor (%1x%2)"
 
-#: src/mainwindow.cpp:3344 src/mainwindow.cpp:3372
+#: src/mainwindow.cpp:3345 src/mainwindow.cpp:3373
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Enorm (%1x%2)"
 
-#: src/mainwindow.cpp:3428
+#: src/mainwindow.cpp:3429
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
@@ -31036,22 +31036,22 @@ msgstr ""
 "Det här döljer menyraden fullständigt. Du kan visa den igen genom att skriva "
 "Ctrl+M.."
 
-#: src/mainwindow.cpp:3428
+#: src/mainwindow.cpp:3429
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Dölj menyrad"
 
-#: src/mainwindow.cpp:4062
+#: src/mainwindow.cpp:4063
 #, kde-format
 msgid "Go to download page"
 msgstr "Gå till nerladdningssida"
 
-#: src/mainwindow.cpp:4068
+#: src/mainwindow.cpp:4069
 #, kde-format
 msgid "Never check again"
 msgstr "Kontrollera aldrig igen"
 
-#: src/mainwindow.cpp:4071
+#: src/mainwindow.cpp:4072
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31060,7 +31060,7 @@ msgstr ""
 "Versionen av Kdenlive är äldre än ett år. Vi rekommenderar dig starkt att "
 "uppgradera."
 
-#: src/mainwindow.cpp:4075
+#: src/mainwindow.cpp:4076
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31068,7 +31068,7 @@ msgstr ""
 "Versionen av Kdenlive är äldre än sex månader. Vi uppmuntrar dig att "
 "uppgradera."
 
-#: src/mainwindow.cpp:4117
+#: src/mainwindow.cpp:4118
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Kontrollerar storlek på data lagrad i cache"
@@ -31091,7 +31091,7 @@ msgstr ""
 msgid "Show Title Bars"
 msgstr "Visa titelrader"
 
-#: src/mainwindow_actions.cpp:130
+#: src/mainwindow_actions.cpp:132
 #, kde-format
 msgctxt ""
 "@intoolbar the name of the action to place an export/render button in a "
@@ -31099,106 +31099,106 @@ msgctxt ""
 msgid "Render Button"
 msgstr "Återgivningsknapp"
 
-#: src/mainwindow_actions.cpp:139
+#: src/mainwindow_actions.cpp:141
 #, fuzzy, kde-format
 #| msgid "Delete selection"
 msgid "Delete Timeline Selection"
 msgstr "Ta bort markering"
 
-#: src/mainwindow_actions.cpp:141
+#: src/mainwindow_actions.cpp:143
 #: src/timeline2/view/qml/AudioRecordButton.qml:155
 #: src/timeline2/view/qml/AudioRecordButton.qml:268
 #, kde-format
 msgid "Record"
 msgstr "Spela in"
 
-#: src/mainwindow_actions.cpp:142
+#: src/mainwindow_actions.cpp:144
 #, kde-format
 msgid "Switch to next Sequence"
 msgstr "Byt till nästa sekvens"
 
-#: src/mainwindow_actions.cpp:143
+#: src/mainwindow_actions.cpp:145
 #, kde-format
 msgid "Switch to previous Sequence"
 msgstr "Byt till föregående sekvens"
 
-#: src/mainwindow_actions.cpp:146 src/monitor/monitor.cpp:704
+#: src/mainwindow_actions.cpp:148 src/monitor/monitor.cpp:704
 #, kde-format
 msgid "Create Marker from Zone"
 msgstr "Skapa markör från zon"
 
-#: src/mainwindow_actions.cpp:148 src/monitor/monitor.cpp:709
+#: src/mainwindow_actions.cpp:150 src/monitor/monitor.cpp:709
 #: src/monitor/monitor.cpp:734
 #, kde-format
 msgid "Create Marker from Zone Quickly"
 msgstr "Skapa snabbt markör från zon"
 
-#: src/mainwindow_actions.cpp:150
+#: src/mainwindow_actions.cpp:152
 #, kde-format
 msgid "All Tracks"
 msgstr "Alla spår"
 
-#: src/mainwindow_actions.cpp:151
+#: src/mainwindow_actions.cpp:153
 #, kde-format
 msgid "Selected Track"
 msgstr "Markerat spår"
 
-#: src/mainwindow_actions.cpp:152
+#: src/mainwindow_actions.cpp:154
 #, kde-format
 msgid "Separate Channels"
 msgstr "Separata kanaler"
 
-#: src/mainwindow_actions.cpp:157
+#: src/mainwindow_actions.cpp:159
 #, kde-format
 msgid "Normalize Audio Thumbnails"
 msgstr "Normalisera ljudminiatyrer"
 
-#: src/mainwindow_actions.cpp:161
+#: src/mainwindow_actions.cpp:163
 #, kde-format
 msgid "Preview Using Proxy Clips"
 msgstr "Förhandsgranska med användning av ersättningsklipp"
 
-#: src/mainwindow_actions.cpp:165
+#: src/mainwindow_actions.cpp:167
 #, kde-format
 msgid "Automatic Preview"
 msgstr "Automatisk förhandsgranskning"
 
-#: src/mainwindow_actions.cpp:170 src/monitor/recmanager.cpp:100
+#: src/mainwindow_actions.cpp:172 src/monitor/recmanager.cpp:100
 #, kde-format
 msgid "Configure Recording"
 msgstr "Anpassa inspelning"
 
-#: src/mainwindow_actions.cpp:172
+#: src/mainwindow_actions.cpp:174
 #, kde-format
 msgid "Only show reviewed items"
 msgstr "Visa bara granskade objekt"
 
-#: src/mainwindow_actions.cpp:176
+#: src/mainwindow_actions.cpp:178
 #, kde-format
 msgid "Only show 10 bit compatible items"
 msgstr "Visa bara objekt kompatibla med 10 bitar"
 
-#: src/mainwindow_actions.cpp:193
+#: src/mainwindow_actions.cpp:195
 #, kde-format
 msgid "Normal Mode"
 msgstr "Normalläge"
 
-#: src/mainwindow_actions.cpp:200
+#: src/mainwindow_actions.cpp:202
 #, kde-format
 msgid "Overwrite Mode"
 msgstr "Överskrivningsläge"
 
-#: src/mainwindow_actions.cpp:207
+#: src/mainwindow_actions.cpp:209
 #, kde-format
 msgid "Insert Mode"
 msgstr "Infogningsläge"
 
-#: src/mainwindow_actions.cpp:211
+#: src/mainwindow_actions.cpp:213
 #, kde-format
 msgid "Timeline Edit Mode"
 msgstr "Redigeringsläge för tidslinje"
 
-#: src/mainwindow_actions.cpp:213
+#: src/mainwindow_actions.cpp:215
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31208,17 +31208,17 @@ msgstr ""
 "Byter mellan normal, skriv över, och infoga. Bestämmer förvald åtgärd när "
 "klipp hanteras i tidslinjen."
 
-#: src/mainwindow_actions.cpp:222
+#: src/mainwindow_actions.cpp:224
 #, kde-format
 msgid "Do not Use Timeline Zone for Insert"
 msgstr "Använd inte tidslinjezon för infoga"
 
-#: src/mainwindow_actions.cpp:222
+#: src/mainwindow_actions.cpp:224
 #, kde-format
 msgid "Use Timeline Zone for Insert"
 msgstr "Använd tidslinjezon för infoga"
 
-#: src/mainwindow_actions.cpp:223
+#: src/mainwindow_actions.cpp:225
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31226,83 +31226,83 @@ msgid ""
 msgstr ""
 "Byter mellan att använda tidslinjens zon för att infoga (på) eller inte (av)."
 
-#: src/mainwindow_actions.cpp:230
+#: src/mainwindow_actions.cpp:232
 #, kde-format
 msgid "Enable Track Compositing"
 msgstr "Aktivera spårkomposition"
 
-#: src/mainwindow_actions.cpp:236
+#: src/mainwindow_actions.cpp:238
 #, kde-format
 msgid "Split Audio Tracks"
 msgstr "Dela ljudspår"
 
-#: src/mainwindow_actions.cpp:242
+#: src/mainwindow_actions.cpp:244
 #, kde-format
 msgid "Split Audio Tracks (reverse)"
 msgstr "Dela ljudspår (omvänt)"
 
-#: src/mainwindow_actions.cpp:248
+#: src/mainwindow_actions.cpp:250
 #, kde-format
 msgid "Mixed Audio tracks"
 msgstr "Blandade ljudspår"
 
-#: src/mainwindow_actions.cpp:261 src/mainwindow_actions.cpp:422
+#: src/mainwindow_actions.cpp:263 src/mainwindow_actions.cpp:424
 #, kde-format
 msgid "Zoom In Audio Waveforms"
 msgstr "Zooma in ljudvågformer"
 
-#: src/mainwindow_actions.cpp:262 src/mainwindow_actions.cpp:430
+#: src/mainwindow_actions.cpp:264 src/mainwindow_actions.cpp:432
 #, kde-format
 msgid "Zoom Out Audio Waveforms"
 msgstr "Zooma ut ljudvågformer"
 
-#: src/mainwindow_actions.cpp:263
+#: src/mainwindow_actions.cpp:265
 #, kde-format
 msgid "Reset Audio Waveform Zoom"
 msgstr "Återställ zoom för ljudvågformer"
 
-#: src/mainwindow_actions.cpp:264
+#: src/mainwindow_actions.cpp:266
 #, kde-format
 msgid "Cycle Audio Waveform Zoom Levels"
 msgstr "Gå igenom zoomnivåer för ljudvågformer"
 
-#: src/mainwindow_actions.cpp:277 src/project/dialogs/slideshowclip.cpp:85
+#: src/mainwindow_actions.cpp:279 src/project/dialogs/slideshowclip.cpp:85
 #, kde-format
 msgid "hh:mm:ss:ff"
 msgstr "tt:mm:ss:bb"
 
-#: src/mainwindow_actions.cpp:278 src/project/dialogs/slideshowclip.cpp:86
+#: src/mainwindow_actions.cpp:280 src/project/dialogs/slideshowclip.cpp:86
 #, kde-format
 msgid "Frames"
 msgstr "Bildrutor"
 
-#: src/mainwindow_actions.cpp:290
+#: src/mainwindow_actions.cpp:292
 #, kde-format
 msgid "Edit Subtitle Tool"
 msgstr "Verktyg för textningsredigering"
 
-#: src/mainwindow_actions.cpp:291
+#: src/mainwindow_actions.cpp:293
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the subtitle track in the timeline."
 msgstr "Visar eller döljer textningsspår i tidslinjen."
 
-#: src/mainwindow_actions.cpp:298 src/titler/titlewidget.cpp:444
+#: src/mainwindow_actions.cpp:300 src/titler/titlewidget.cpp:444
 #, kde-format
 msgid "Selection Tool"
 msgstr "Markeringsverktyg"
 
-#: src/mainwindow_actions.cpp:303
+#: src/mainwindow_actions.cpp:305
 #, kde-format
 msgid "Razor Tool"
 msgstr "Skärverktyg"
 
-#: src/mainwindow_actions.cpp:308
+#: src/mainwindow_actions.cpp:310
 #, kde-format
 msgid "Spacer Tool"
 msgstr "Mellanrumsverktyg"
 
-#: src/mainwindow_actions.cpp:311
+#: src/mainwindow_actions.cpp:313
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31312,12 +31312,12 @@ msgstr ""
 "När aktiverat, grupperas separata klipp i tidslinjen vid klick och drag med "
 "musen och skapar eller tar bort mellanrum mellan klipp."
 
-#: src/mainwindow_actions.cpp:316
+#: src/mainwindow_actions.cpp:318
 #, kde-format
 msgid "Ripple Tool"
 msgstr "Rippelverktyg"
 
-#: src/mainwindow_actions.cpp:319
+#: src/mainwindow_actions.cpp:321
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31331,12 +31331,12 @@ msgstr ""
 #.
 #. m_buttonRollTool->setCheckable(true);
 #. m_buttonRollTool->setChecked(false);
-#: src/mainwindow_actions.cpp:329
+#: src/mainwindow_actions.cpp:331
 #, kde-format
 msgid "Slip Tool"
 msgstr "Glidverktyg"
 
-#: src/mainwindow_actions.cpp:330
+#: src/mainwindow_actions.cpp:332
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31346,27 +31346,27 @@ msgstr ""
 "När aktiverat, glider klippet under det givna fönstret fram och tillbaka när "
 "det dras."
 
-#: src/mainwindow_actions.cpp:334
+#: src/mainwindow_actions.cpp:336
 #, kde-format
 msgid "Multicam Tool"
 msgstr "Flerkameraverktyg"
 
-#: src/mainwindow_actions.cpp:355
+#: src/mainwindow_actions.cpp:357
 #, kde-format
 msgid "Collapse/Expand Item"
 msgstr "Dra ihop eller expandera objekt"
 
-#: src/mainwindow_actions.cpp:359
+#: src/mainwindow_actions.cpp:361
 #, kde-format
 msgid "Collapse/Expand All Items"
 msgstr "Dra ihop eller expandera alla objekt"
 
-#: src/mainwindow_actions.cpp:363
+#: src/mainwindow_actions.cpp:365
 #, kde-format
 msgid "Mix Clips"
 msgstr "Mixa klipp"
 
-#: src/mainwindow_actions.cpp:365
+#: src/mainwindow_actions.cpp:367
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31376,12 +31376,12 @@ msgstr ""
 "Skapar en övertoning mellan det markerade klippet och det intilliggande "
 "närmast uppspelningspositionen."
 
-#: src/mainwindow_actions.cpp:372
+#: src/mainwindow_actions.cpp:374
 #, kde-format
 msgid "Show Video Thumbnails"
 msgstr "Visa videominiatyrbilder"
 
-#: src/mainwindow_actions.cpp:373
+#: src/mainwindow_actions.cpp:375
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31390,12 +31390,12 @@ msgid ""
 msgstr ""
 "Visar eller döljer videominiatyrer för klippen i tidslinjen (förval är på)."
 
-#: src/mainwindow_actions.cpp:381
+#: src/mainwindow_actions.cpp:383
 #, kde-format
 msgid "Show Audio Thumbnails"
 msgstr "Visa ljudminiatyrer"
 
-#: src/mainwindow_actions.cpp:382
+#: src/mainwindow_actions.cpp:384
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31404,37 +31404,37 @@ msgid ""
 msgstr ""
 "Visar eller döljer ljudminiatyrer för klippen i tidslinjen (förval är på)."
 
-#: src/mainwindow_actions.cpp:405 src/mainwindow_actions.cpp:460
+#: src/mainwindow_actions.cpp:407 src/mainwindow_actions.cpp:462
 #, kde-format
 msgid "%1×"
 msgstr "%1 ×"
 
-#: src/mainwindow_actions.cpp:441
+#: src/mainwindow_actions.cpp:443
 #, kde-format
 msgid "Click to reset Audio Waveform Zoom"
 msgstr "Klicka för att återställa zoom för ljudvågformer"
 
-#: src/mainwindow_actions.cpp:447
+#: src/mainwindow_actions.cpp:449
 #, kde-format
 msgid "Current Audio Waveform Zoom Level"
 msgstr "Nuvarande zoomnivå för ljudvågformer"
 
-#: src/mainwindow_actions.cpp:474
+#: src/mainwindow_actions.cpp:476
 #, kde-format
 msgid "Audio Thumbnails"
 msgstr "Ljudminiatyrer:"
 
-#: src/mainwindow_actions.cpp:477
+#: src/mainwindow_actions.cpp:479
 #, kde-format
 msgid "Show Markers Comments"
 msgstr "Visa kommentarer för markörer"
 
-#: src/mainwindow_actions.cpp:483
+#: src/mainwindow_actions.cpp:485
 #, kde-format
 msgid "Snap"
 msgstr "Lås"
 
-#: src/mainwindow_actions.cpp:484
+#: src/mainwindow_actions.cpp:486
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31444,23 +31444,23 @@ msgstr ""
 "Sätter på eller stänger av låsfunktionen (klipp låses till "
 "uppspelningspositionen, markörer, flaggor, och annat)."
 
-#: src/mainwindow_actions.cpp:489
+#: src/mainwindow_actions.cpp:491
 #, kde-format
 msgid "Show Clip Names"
 msgstr "Visa klippnamn"
 
-#: src/mainwindow_actions.cpp:490
+#: src/mainwindow_actions.cpp:492
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the display of clip names and info in timeline."
 msgstr "Visar eller döljer klippnamn och information i tidslinjen."
 
-#: src/mainwindow_actions.cpp:495
+#: src/mainwindow_actions.cpp:497
 #, kde-format
 msgid "Mouse Zoom on Playhead"
 msgstr "Zoomning med mus på uppspelningsposition"
 
-#: src/mainwindow_actions.cpp:496
+#: src/mainwindow_actions.cpp:498
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the mouse zoom on playhead feature (default is Off)."
@@ -31468,23 +31468,23 @@ msgstr ""
 "Visar eller döljer funktionen för zoomning med musen på "
 "uppspelningspositionen (standardvärdet är Av)."
 
-#: src/mainwindow_actions.cpp:502
+#: src/mainwindow_actions.cpp:504
 #, kde-format
 msgid "Show Color Tags in Timeline"
 msgstr "Visa färgetiketter i tidslinje"
 
-#: src/mainwindow_actions.cpp:503
+#: src/mainwindow_actions.cpp:505
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the display of clip tags in the timeline (default is On)."
 msgstr "Visar eller döljer klippetiketter i tidslinjen (förval är på)."
 
-#: src/mainwindow_actions.cpp:509
+#: src/mainwindow_actions.cpp:511
 #, kde-format
 msgid "Fit Zoom to Project"
 msgstr "Anpassa zoomnivå till projekt"
 
-#: src/mainwindow_actions.cpp:510
+#: src/mainwindow_actions.cpp:512
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31492,14 +31492,14 @@ msgid ""
 msgstr ""
 "Justera zoomnivå så att hela projektet får plats i tidslinjens fönster."
 
-#: src/mainwindow_actions.cpp:535
+#: src/mainwindow_actions.cpp:537
 #, kde-format
 msgid "Experimental GPU processing enabled - not for production"
 msgstr ""
 "Experimentell behandling med grafikprocessorer aktiverad - inte för "
 "produktion"
 
-#: src/mainwindow_actions.cpp:546
+#: src/mainwindow_actions.cpp:548
 #, kde-format
 msgid "Active tool and editing mode"
 msgstr "Aktivt verktyg och redigeringsläge"
@@ -31507,232 +31507,232 @@ msgstr "Aktivt verktyg och redigeringsläge"
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, encoder_threads)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, gopSpinner)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, bFramesSpinner)
-#: src/mainwindow_actions.cpp:600 src/ui/editrenderpreset_ui.ui:550
+#: src/mainwindow_actions.cpp:602 src/ui/editrenderpreset_ui.ui:550
 #: src/ui/editrenderpreset_ui.ui:693 src/ui/renderwidget_ui.ui:784
 #, kde-format
 msgid "Auto"
 msgstr "Automatisk"
 
-#: src/mainwindow_actions.cpp:605
+#: src/mainwindow_actions.cpp:607
 #, kde-format
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: src/mainwindow_actions.cpp:610
+#: src/mainwindow_actions.cpp:612
 #, kde-format
 msgid "DirectX (ANGLE)"
 msgstr "DirectX (ANGLE)"
 
-#: src/mainwindow_actions.cpp:615
+#: src/mainwindow_actions.cpp:617
 #, kde-format
 msgid "Software OpenGL"
 msgstr "OpenGL med programvara"
 
-#: src/mainwindow_actions.cpp:625
+#: src/mainwindow_actions.cpp:627
 #, kde-format
 msgid "Run Config Wizard…"
 msgstr "Kör inställningsguiden…"
 
-#: src/mainwindow_actions.cpp:626
+#: src/mainwindow_actions.cpp:628
 #, kde-format
 msgid "Project Settings…"
 msgstr "Projektinställningar…"
 
-#: src/mainwindow_actions.cpp:632
+#: src/mainwindow_actions.cpp:634
 #, kde-format
 msgid "Stop Render"
 msgstr "Stoppa återgivning"
 
-#: src/mainwindow_actions.cpp:637
+#: src/mainwindow_actions.cpp:639
 #, kde-format
 msgid "Reset Configuration…"
 msgstr "Återställ inställning…"
 
-#: src/mainwindow_actions.cpp:641 src/mainwindow_actions.cpp:647
-#: src/mainwindow_actions.cpp:653 src/mainwindow_actions.cpp:659
+#: src/mainwindow_actions.cpp:643 src/mainwindow_actions.cpp:649
+#: src/mainwindow_actions.cpp:655 src/mainwindow_actions.cpp:661
 #: src/monitor/monitor.cpp:400 src/monitor/monitormanager.cpp:553
 #: src/monitor/monitormanager.cpp:559
 #, kde-format
 msgid "Pause"
 msgstr "Paus"
 
-#: src/mainwindow_actions.cpp:641
+#: src/mainwindow_actions.cpp:643
 #, kde-format
 msgid "Play Zone From Cursor"
 msgstr "Spela zon från markör"
 
-#: src/mainwindow_actions.cpp:647
+#: src/mainwindow_actions.cpp:649
 #, kde-format
 msgid "Play Zone"
 msgstr "Spela zon"
 
-#: src/mainwindow_actions.cpp:653
+#: src/mainwindow_actions.cpp:655
 #, kde-format
 msgid "Loop Zone"
 msgstr "Upprepa zon"
 
-#: src/mainwindow_actions.cpp:659
+#: src/mainwindow_actions.cpp:661
 #, kde-format
 msgid "Loop Selected Clip"
 msgstr "Upprepa markerat klipp"
 
-#: src/mainwindow_actions.cpp:665
+#: src/mainwindow_actions.cpp:667
 #, kde-format
 msgid "Transcode Clips…"
 msgstr "Omkoda klipp…"
 
-#: src/mainwindow_actions.cpp:666
+#: src/mainwindow_actions.cpp:668
 #, kde-format
 msgid "OpenTimelineIO E&xport…"
 msgstr "OpenTimelineIO e&xport…"
 
-#: src/mainwindow_actions.cpp:670
+#: src/mainwindow_actions.cpp:672
 #, kde-format
 msgid "OpenTimelineIO &Import…"
 msgstr "OpenTimelineIO &import…"
 
-#: src/mainwindow_actions.cpp:675
+#: src/mainwindow_actions.cpp:677
 #, kde-format
 msgid "Archive Project…"
 msgstr "Arkivera projekt…"
 
-#: src/mainwindow_actions.cpp:677
+#: src/mainwindow_actions.cpp:679
 #, kde-format
 msgid "Switch Monitor"
 msgstr "Byt skärm"
 
-#: src/mainwindow_actions.cpp:678
+#: src/mainwindow_actions.cpp:680
 #, kde-format
 msgid "Focus Timecode"
 msgstr "Fokusera tidskod"
 
-#: src/mainwindow_actions.cpp:679
+#: src/mainwindow_actions.cpp:681
 #, kde-format
 msgid "Expand Clip"
 msgstr "Expandera klipp"
 
-#: src/mainwindow_actions.cpp:681
+#: src/mainwindow_actions.cpp:683
 #, kde-format
 msgid "Monitor Info Overlay"
 msgstr "Överlagrad information på skärm"
 
-#: src/mainwindow_actions.cpp:686
+#: src/mainwindow_actions.cpp:688
 #, kde-format
 msgid "Monitor Overlay Timecode"
 msgstr "Tidskod överlagrad på skärmen"
 
-#: src/mainwindow_actions.cpp:691
+#: src/mainwindow_actions.cpp:693
 #, kde-format
 msgid "Monitor Overlay Playback Fps"
 msgstr "Bildrutor/s för överlagrad uppspelning på skärm"
 
-#: src/mainwindow_actions.cpp:696
+#: src/mainwindow_actions.cpp:698
 #, kde-format
 msgid "Monitor Overlay Markers"
 msgstr "Markörer överlagrade på skärmen"
 
-#: src/mainwindow_actions.cpp:701
+#: src/mainwindow_actions.cpp:703
 #, kde-format
 msgid "Monitor Overlay Audio Waveform"
 msgstr "Ljudvågform överlagrad på skärmen"
 
-#: src/mainwindow_actions.cpp:706
+#: src/mainwindow_actions.cpp:708
 #, kde-format
 msgid "Monitor Overlay Clip Jobs"
 msgstr "Klippjobb överlagrade på skärmen"
 
-#: src/mainwindow_actions.cpp:724
+#: src/mainwindow_actions.cpp:726
 #, kde-format
 msgid "Full Resolution (1:1)"
 msgstr "Full upplösning (1:1)"
 
-#: src/mainwindow_actions.cpp:728 src/monitor/monitor.cpp:235
+#: src/mainwindow_actions.cpp:730 src/monitor/monitor.cpp:235
 #, kde-format
 msgid "1080p"
 msgstr "1080p"
 
-#: src/mainwindow_actions.cpp:732 src/monitor/monitor.cpp:235
+#: src/mainwindow_actions.cpp:734 src/monitor/monitor.cpp:235
 #, kde-format
 msgid "720p"
 msgstr "720p"
 
-#: src/mainwindow_actions.cpp:736 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:738 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "540p"
 msgstr "540p"
 
-#: src/mainwindow_actions.cpp:740 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:742 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "360p"
 msgstr "360p"
 
-#: src/mainwindow_actions.cpp:744 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:746 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "270p"
 msgstr "270p"
 
-#: src/mainwindow_actions.cpp:778
+#: src/mainwindow_actions.cpp:780
 #, kde-format
 msgid "Real Time (drop frames)"
 msgstr "Realtid (hoppa över bildrutor)"
 
-#: src/mainwindow_actions.cpp:784
+#: src/mainwindow_actions.cpp:786
 #, kde-format
 msgid "Insert Zone in Project Bin"
 msgstr "Infoga zon i projektkorg"
 
-#: src/mainwindow_actions.cpp:786
+#: src/mainwindow_actions.cpp:788
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Creates a new clip in the project bin from the defined zone."
 msgstr "Skapar ett nytt klipp i projektkorgen från den definierade zonen."
 
-#: src/mainwindow_actions.cpp:789
+#: src/mainwindow_actions.cpp:791
 #, kde-format
 msgid "Go to Previous Snap Point"
 msgstr "Gå till föregående låspunkt"
 
-#: src/mainwindow_actions.cpp:791
+#: src/mainwindow_actions.cpp:793
 #, kde-format
 msgid "Go to Next Snap Point"
 msgstr "Gå till nästa låspunkt"
 
-#: src/mainwindow_actions.cpp:794
+#: src/mainwindow_actions.cpp:796
 #, kde-format
 msgid "Go to Clip Start"
 msgstr "Gå till klippets början"
 
-#: src/mainwindow_actions.cpp:796
+#: src/mainwindow_actions.cpp:798
 #, kde-format
 msgid "Go to Clip End"
 msgstr "Gå till klippets slut"
 
-#: src/mainwindow_actions.cpp:798
+#: src/mainwindow_actions.cpp:800
 #, kde-format
 msgid "Go to Previous Marker"
 msgstr "Gå till föregående markör"
 
-#: src/mainwindow_actions.cpp:800
+#: src/mainwindow_actions.cpp:802
 #, kde-format
 msgid "Go to Next Marker"
 msgstr "Gå till nästa markör"
 
-#: src/mainwindow_actions.cpp:802
+#: src/mainwindow_actions.cpp:804
 #, kde-format
 msgid "Align Playhead to Mouse Position"
 msgstr "Justera uppspelning till musposition"
 
-#: src/mainwindow_actions.cpp:805
+#: src/mainwindow_actions.cpp:807
 #, kde-format
 msgid "Grab Current Item"
 msgstr "Välj nuvarande objekt"
 
-#: src/mainwindow_actions.cpp:808
+#: src/mainwindow_actions.cpp:810
 #, kde-format
 msgid "Overwrite Clip Zone in Timeline"
 msgstr "Skriv över klippzon i tidslinje"
 
-#: src/mainwindow_actions.cpp:810
+#: src/mainwindow_actions.cpp:812
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31744,12 +31744,12 @@ msgstr ""
 "projektkorgen på uppspelningspositionen i den aktiva tidslinjen. Klipp på "
 "infogningspositionen klipps ut och skrivs över."
 
-#: src/mainwindow_actions.cpp:812
+#: src/mainwindow_actions.cpp:814
 #, kde-format
 msgid "Insert Clip Zone in Timeline"
 msgstr "Infoga klippzon i tidslinje"
 
-#: src/mainwindow_actions.cpp:814
+#: src/mainwindow_actions.cpp:816
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31761,12 +31761,12 @@ msgstr ""
 "projektkorgen på uppspelningspositionen i den aktiva tidslinjen. Klipp på "
 "infogningspositionen klipps ut och skiftas åt höger."
 
-#: src/mainwindow_actions.cpp:816
+#: src/mainwindow_actions.cpp:818
 #, kde-format
 msgid "Extract Timeline Zone"
 msgstr "Extrahera tidslinjezon"
 
-#: src/mainwindow_actions.cpp:818
+#: src/mainwindow_actions.cpp:820
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31776,12 +31776,12 @@ msgstr ""
 "Klicka på att ta bort tidslinjens zon från tidslinjen. Alla klipp till höger "
 "skiftas åt vänster."
 
-#: src/mainwindow_actions.cpp:819
+#: src/mainwindow_actions.cpp:821
 #, kde-format
 msgid "Lift Timeline Zone"
 msgstr "Lyft tidslinjezon"
 
-#: src/mainwindow_actions.cpp:821
+#: src/mainwindow_actions.cpp:823
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31791,12 +31791,12 @@ msgstr ""
 "Klicka på att ta bort tidslinjens zon från tidslinjen. Alla klipp till höger "
 "förblir på sina positioner."
 
-#: src/mainwindow_actions.cpp:823
+#: src/mainwindow_actions.cpp:825
 #, kde-format
 msgid "Add Preview Zone"
 msgstr "Lägg till förhandsgranskningszon"
 
-#: src/mainwindow_actions.cpp:824
+#: src/mainwindow_actions.cpp:826
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31805,12 +31805,12 @@ msgstr ""
 "Lägg till den för närvarande definierade tidslinjens eller markeringens zon "
 "som förhandsgranskningszon för återgivning"
 
-#: src/mainwindow_actions.cpp:826 src/timeline2/view/previewmanager.cpp:595
+#: src/mainwindow_actions.cpp:828 src/timeline2/view/previewmanager.cpp:595
 #, kde-format
 msgid "Remove Preview Zone"
 msgstr "Ta bort förhandsgranskningszon"
 
-#: src/mainwindow_actions.cpp:829
+#: src/mainwindow_actions.cpp:831
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31821,23 +31821,23 @@ msgstr ""
 "som förhandsgranskningszon för återgivning. Observera att det kan lämna gap "
 "i förhandsgranskningszonerna för återgivning."
 
-#: src/mainwindow_actions.cpp:831 src/timeline2/view/previewmanager.cpp:516
+#: src/mainwindow_actions.cpp:833 src/timeline2/view/previewmanager.cpp:516
 #, kde-format
 msgid "Remove All Preview Zones"
 msgstr "Ta bort alla förhandsgranskningszoner"
 
-#: src/mainwindow_actions.cpp:832
+#: src/mainwindow_actions.cpp:834
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Remove all preview render zones."
 msgstr "Ta bort alla förhandsåtergivningszoner."
 
-#: src/mainwindow_actions.cpp:833
+#: src/mainwindow_actions.cpp:835
 #, kde-format
 msgid "Start Preview Render"
 msgstr "Starta förhandsåtergivning"
 
-#: src/mainwindow_actions.cpp:836
+#: src/mainwindow_actions.cpp:838
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31850,256 +31850,256 @@ msgstr ""
 "neråtpilikonen för att få en lista med alternativ (till exempel: lägg till "
 "förhandsåtergivningszon, ta bort alla zoner)."
 
-#: src/mainwindow_actions.cpp:838
+#: src/mainwindow_actions.cpp:840
 #, kde-format
 msgid "Stop Preview Render"
 msgstr "Stoppa förhandsåtergivning"
 
-#: src/mainwindow_actions.cpp:840
+#: src/mainwindow_actions.cpp:842
 #, kde-format
 msgid "Adjust Timeline Zone to Selection"
 msgstr "Justera tidslinjezon till markering"
 
-#: src/mainwindow_actions.cpp:842
+#: src/mainwindow_actions.cpp:844
 #, kde-format
 msgid "Select Clip"
 msgstr "Markera klipp"
 
-#: src/mainwindow_actions.cpp:843
+#: src/mainwindow_actions.cpp:845
 #, kde-format
 msgid "Deselect Clip"
 msgstr "Avmarkera klipp"
 
-#: src/mainwindow_actions.cpp:844
+#: src/mainwindow_actions.cpp:846
 #, kde-format
 msgid "Add Clip to Selection"
 msgstr "Lägg till klipp i markering"
 
-#: src/mainwindow_actions.cpp:846
+#: src/mainwindow_actions.cpp:848
 #, kde-format
 msgid "Select Transition"
 msgstr "Markera övertoning"
 
-#: src/mainwindow_actions.cpp:848
+#: src/mainwindow_actions.cpp:850
 #, kde-format
 msgid "Deselect Transition"
 msgstr "Avmarkera övertoning"
 
-#: src/mainwindow_actions.cpp:850
+#: src/mainwindow_actions.cpp:852
 #, kde-format
 msgid "Add Transition to Selection"
 msgstr "Lägg till övertoning i markering"
 
-#: src/mainwindow_actions.cpp:853
+#: src/mainwindow_actions.cpp:855
 #, kde-format
 msgid "Delete All Markers"
 msgstr "Ta bort alla markörer"
 
-#: src/mainwindow_actions.cpp:855
+#: src/mainwindow_actions.cpp:857
 #, kde-format
 msgid "Add Marker Quickly"
 msgstr "Lägg snabbt till markör"
 
-#: src/mainwindow_actions.cpp:859
+#: src/mainwindow_actions.cpp:861
 #, kde-format
 msgid "Add Marker Category 1"
 msgstr "Lägg till markör kategori 1"
 
-#: src/mainwindow_actions.cpp:863
+#: src/mainwindow_actions.cpp:865
 #, kde-format
 msgid "Add Marker Category 2"
 msgstr "Lägg till markör kategori 2"
 
-#: src/mainwindow_actions.cpp:867
+#: src/mainwindow_actions.cpp:869
 #, kde-format
 msgid "Add Marker Category 3"
 msgstr "Lägg till markör kategori 3"
 
-#: src/mainwindow_actions.cpp:871
+#: src/mainwindow_actions.cpp:873
 #, kde-format
 msgid "Add Marker Category 4"
 msgstr "Lägg till markör kategori 4"
 
-#: src/mainwindow_actions.cpp:875
+#: src/mainwindow_actions.cpp:877
 #, kde-format
 msgid "Add Marker Category 5"
 msgstr "Lägg till markör kategori 5"
 
-#: src/mainwindow_actions.cpp:879
+#: src/mainwindow_actions.cpp:881
 #, kde-format
 msgid "Add Marker Category 6"
 msgstr "Lägg till markör kategori 6"
 
-#: src/mainwindow_actions.cpp:883
+#: src/mainwindow_actions.cpp:885
 #, kde-format
 msgid "Add Marker Category 7"
 msgstr "Lägg till markör kategori 7"
 
-#: src/mainwindow_actions.cpp:887
+#: src/mainwindow_actions.cpp:889
 #, kde-format
 msgid "Add Marker Category 8"
 msgstr "Lägg till markör kategori 8"
 
-#: src/mainwindow_actions.cpp:891
+#: src/mainwindow_actions.cpp:893
 #, kde-format
 msgid "Add Marker Category 9"
 msgstr "Lägg till markör kategori 9"
 
-#: src/mainwindow_actions.cpp:895
+#: src/mainwindow_actions.cpp:897
 #, kde-format
 msgid "Add Marker Category 10"
 msgstr "Lägg till markör kategori 10"
 
-#: src/mainwindow_actions.cpp:899
+#: src/mainwindow_actions.cpp:901
 #, kde-format
 msgid "Current Selection"
 msgstr "Nuvarande markering"
 
-#: src/mainwindow_actions.cpp:901
+#: src/mainwindow_actions.cpp:903
 #, kde-format
 msgid "Add Marker"
 msgstr "Lägg till markör"
 
-#: src/mainwindow_actions.cpp:904
+#: src/mainwindow_actions.cpp:906
 #, kde-format
 msgid "Delete Marker"
 msgstr "Ta bort markör"
 
-#: src/mainwindow_actions.cpp:907
+#: src/mainwindow_actions.cpp:909
 #, kde-format
 msgid "Edit Marker…"
 msgstr "Redigera markör…"
 
-#: src/mainwindow_actions.cpp:912
+#: src/mainwindow_actions.cpp:914
 #: src/timeline2/model/timelinefunctions.cpp:1336
 #, kde-format
 msgid "Restore Audio"
 msgstr "Återställ ljud"
 
-#: src/mainwindow_actions.cpp:915
+#: src/mainwindow_actions.cpp:917
 #, kde-format
 msgid "Extract Clip"
 msgstr "Packa upp klipp"
 
-#: src/mainwindow_actions.cpp:919
+#: src/mainwindow_actions.cpp:921
 #, kde-format
 msgid "Save Clip Part to Bin"
 msgstr "Spara klippdel i korg"
 
-#: src/mainwindow_actions.cpp:922
+#: src/mainwindow_actions.cpp:924
 #, fuzzy, kde-format
 #| msgid "Loop Selected Clip"
 msgid "Enable Selected Clips"
 msgstr "Upprepa markerat klipp"
 
-#: src/mainwindow_actions.cpp:924
+#: src/mainwindow_actions.cpp:926
 #, fuzzy, kde-format
 #| msgid "Disable Clip"
 msgid "Disable Selected Clips"
 msgstr "Inaktivera klipp"
 
-#: src/mainwindow_actions.cpp:929
+#: src/mainwindow_actions.cpp:931
 #, kde-format
 msgid "Set Audio Reference"
 msgstr "Ställ in ljudreferens"
 
-#: src/mainwindow_actions.cpp:932
+#: src/mainwindow_actions.cpp:934
 #, kde-format
 msgid "Align Audio to Reference"
 msgstr "Justera ljud till referens"
 
-#: src/mainwindow_actions.cpp:936
+#: src/mainwindow_actions.cpp:938
 #, kde-format
 msgid "Set Timecode Reference"
 msgstr "Ställ in tidskodsreferens"
 
-#: src/mainwindow_actions.cpp:938
+#: src/mainwindow_actions.cpp:940
 #, kde-format
 msgid "Align Timecode to Reference"
 msgstr "Justera tidskod till referens"
 
-#: src/mainwindow_actions.cpp:942
+#: src/mainwindow_actions.cpp:944
 #, kde-format
 msgid "Edit Duration"
 msgstr "Redigera längd"
 
-#: src/mainwindow_actions.cpp:946
+#: src/mainwindow_actions.cpp:948
 #, kde-format
 msgid "Change Speed"
 msgstr "Ändra hastighet"
 
-#: src/mainwindow_actions.cpp:949
+#: src/mainwindow_actions.cpp:951
 #, kde-format
 msgid "Time Remap"
 msgstr "Tidsombildning"
 
-#: src/mainwindow_actions.cpp:953
+#: src/mainwindow_actions.cpp:955
 #, kde-format
 msgid "Clip in Project Bin"
 msgstr "Klipp i projektkorg"
 
-#: src/mainwindow_actions.cpp:956
+#: src/mainwindow_actions.cpp:958
 #, kde-format
 msgid "Search Bin Clip…"
 msgstr "Sök efter korgklipp…"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CutJobDialog_UI)
-#: src/mainwindow_actions.cpp:962 src/ui/cutjobdialog_ui.ui:18
+#: src/mainwindow_actions.cpp:964 src/ui/cutjobdialog_ui.ui:18
 #, kde-format
 msgid "Cut Clip"
 msgstr "Skär klipp"
 
-#: src/mainwindow_actions.cpp:964
+#: src/mainwindow_actions.cpp:966
 #, kde-format
 msgid "Replace with Bin Selection"
 msgstr "Ersätt med korgmarkering"
 
-#: src/mainwindow_actions.cpp:967
+#: src/mainwindow_actions.cpp:969
 #, kde-format
 msgid "Cut All Clips"
 msgstr "Skär alla klipp"
 
-#: src/mainwindow_actions.cpp:969
+#: src/mainwindow_actions.cpp:971
 #, kde-format
 msgid "Delete Selected Item"
 msgstr "Ta bort markerat objekt"
 
-#: src/mainwindow_actions.cpp:972
+#: src/mainwindow_actions.cpp:974
 #, kde-format
 msgid "Resize Item Start"
 msgstr "Ändra storlek på objektets början"
 
-#: src/mainwindow_actions.cpp:975
+#: src/mainwindow_actions.cpp:977
 #, kde-format
 msgid "Resize Item End"
 msgstr "Ändra storlek på objektets slut"
 
-#: src/mainwindow_actions.cpp:979
+#: src/mainwindow_actions.cpp:981
 #, kde-format
 msgid "Paste Effects"
 msgstr "Klistra in effekter"
 
-#: src/mainwindow_actions.cpp:982
+#: src/mainwindow_actions.cpp:984
 #, kde-format
 msgid "Remove Effects"
 msgstr "Ta bort effekter"
 
-#: src/mainwindow_actions.cpp:986
+#: src/mainwindow_actions.cpp:988
 #, kde-format
 msgid "Group Clips"
 msgstr "Gruppera klipp"
 
-#: src/mainwindow_actions.cpp:990
+#: src/mainwindow_actions.cpp:992
 #, kde-format
 msgid "Ungroup Clips"
 msgstr "Dela upp klipp"
 
-#: src/mainwindow_actions.cpp:995
+#: src/mainwindow_actions.cpp:997
 #, kde-format
 msgid "Create Sequence from Selection"
 msgstr "Skapa sekvens från markering"
 
-#: src/mainwindow_actions.cpp:998
+#: src/mainwindow_actions.cpp:1000
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32110,12 +32110,12 @@ msgstr ""
 "tidslinjen till ett nytt sekvensklipp som kan öppnas under en annan "
 "tidslinjeflik."
 
-#: src/mainwindow_actions.cpp:1002
+#: src/mainwindow_actions.cpp:1004
 #, kde-format
 msgid "Copy Selection to New Sequence"
 msgstr "Kopiera markering till ny sekvens"
 
-#: src/mainwindow_actions.cpp:1005
+#: src/mainwindow_actions.cpp:1007
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32125,145 +32125,145 @@ msgstr ""
 "Kopierar klippet eller klippen som för närvarande är markerade i tidslinjen "
 "till ett nytt sekvensklipp som kan öppnas under en annan tidslinjeflik."
 
-#: src/mainwindow_actions.cpp:1018
+#: src/mainwindow_actions.cpp:1020
 #, kde-format
 msgid "Effect Keyframes"
 msgstr "Effektnyckelbilder"
 
-#: src/mainwindow_actions.cpp:1019 src/monitor/view/EffectToolBar.qml:115
+#: src/mainwindow_actions.cpp:1021 src/monitor/view/EffectToolBar.qml:115
 #, kde-format
 msgid "Add/Remove Keyframe"
 msgstr "Lägg till eller ta bort nyckelbild"
 
-#: src/mainwindow_actions.cpp:1028
+#: src/mainwindow_actions.cpp:1030
 #, kde-format
 msgid "Insert Space…"
 msgstr "Infoga mellanrum…"
 
-#: src/mainwindow_actions.cpp:1029
+#: src/mainwindow_actions.cpp:1031
 #, kde-format
 msgid "Remove Space"
 msgstr "Ta bort mellanrum"
 
-#: src/mainwindow_actions.cpp:1030
+#: src/mainwindow_actions.cpp:1032
 #, kde-format
 msgid "Remove All Spaces After Cursor"
 msgstr "Ta bort alla mellanrum efter markören"
 
-#: src/mainwindow_actions.cpp:1031
+#: src/mainwindow_actions.cpp:1033
 #, kde-format
 msgid "Remove All Clips After Cursor"
 msgstr "Ta bort alla klipp efter markören"
 
-#: src/mainwindow_actions.cpp:1032
+#: src/mainwindow_actions.cpp:1034
 #, kde-format
 msgid "Remove Space in All Tracks"
 msgstr "Ta bort mellanrum i alla spår"
 
-#: src/mainwindow_actions.cpp:1033
+#: src/mainwindow_actions.cpp:1035
 #, kde-format
 msgid "Switch Solo Audio Track"
 msgstr "Byt sololjudspår"
 
-#: src/mainwindow_actions.cpp:1036
+#: src/mainwindow_actions.cpp:1038
 #, kde-format
 msgctxt "@action"
 msgid "Insert Track…"
 msgstr "Infoga spår…"
 
-#: src/mainwindow_actions.cpp:1040
+#: src/mainwindow_actions.cpp:1042
 #, kde-format
 msgid "Fit all Tracks in View"
 msgstr "Anpassa alla spår till visningen"
 
-#: src/mainwindow_actions.cpp:1046
+#: src/mainwindow_actions.cpp:1048
 #: src/timeline2/view/timelinecontroller.cpp:5720
 #, kde-format
 msgid "Sequence effects"
 msgstr "Sekvenseffekter"
 
-#: src/mainwindow_actions.cpp:1053
+#: src/mainwindow_actions.cpp:1055
 #, kde-format
 msgid "Switch Track Target Audio Stream"
 msgstr "Byt spårets målljudström"
 
-#: src/mainwindow_actions.cpp:1057
+#: src/mainwindow_actions.cpp:1059
 #, kde-format
 msgid "Delete Track…"
 msgstr "Ta bort spår…"
 
-#: src/mainwindow_actions.cpp:1062
+#: src/mainwindow_actions.cpp:1064
 #, kde-format
 msgid "Move Track Up"
 msgstr "Flytta spår uppåt"
 
-#: src/mainwindow_actions.cpp:1066
+#: src/mainwindow_actions.cpp:1068
 #, kde-format
 msgid "Move Track Down"
 msgstr "Flytta spår neråt"
 
-#: src/mainwindow_actions.cpp:1070
+#: src/mainwindow_actions.cpp:1072
 #, kde-format
 msgid "Show Record Controls"
 msgstr "Visa inspelningskontroller"
 
-#: src/mainwindow_actions.cpp:1076
+#: src/mainwindow_actions.cpp:1078
 #, kde-format
 msgid "Select All in Current Track"
 msgstr "Markera allt i aktuellt spår"
 
-#: src/mainwindow_actions.cpp:1092
+#: src/mainwindow_actions.cpp:1094
 #, kde-format
 msgid "Manage Cached Data…"
 msgstr "Hantera data lagrad i cache…"
 
-#: src/mainwindow_actions.cpp:1095
+#: src/mainwindow_actions.cpp:1097
 #, kde-format
 msgid "Disable Timeline Preview"
 msgstr "Inaktivera förhandsgranskning av tidslinje"
 
-#: src/mainwindow_actions.cpp:1100
+#: src/mainwindow_actions.cpp:1102
 #, kde-format
 msgid "Add/Remove Timeline Marker"
 msgstr "Lägg till eller ta bort tidslinjemarkör"
 
-#: src/mainwindow_actions.cpp:1101
+#: src/mainwindow_actions.cpp:1103
 #, kde-format
 msgid "Delete Timeline Marker"
 msgstr "Ta bort tidslinjemarkör"
 
-#: src/mainwindow_actions.cpp:1102
+#: src/mainwindow_actions.cpp:1104
 #, kde-format
 msgid "Delete All Timeline Markers"
 msgstr "Ta bort alla tidslinjemarkörer"
 
-#: src/mainwindow_actions.cpp:1104 src/timeline2/view/timelinewidget.cpp:188
+#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:188
 #: src/timeline2/view/timelinewidget.cpp:218
 #, kde-format
 msgid "Identify Gaps"
 msgstr "Identifiera gap"
 
-#: src/mainwindow_actions.cpp:1105
+#: src/mainwindow_actions.cpp:1107
 #, kde-format
 msgid "Edit Timeline Marker…"
 msgstr "Redigera tidslinjemarkör…"
 
-#: src/mainwindow_actions.cpp:1107
+#: src/mainwindow_actions.cpp:1109
 #, kde-format
 msgid "Export Markers…"
 msgstr "Exportera markörer…"
 
-#: src/mainwindow_actions.cpp:1108
+#: src/mainwindow_actions.cpp:1110
 #, kde-format
 msgid "Search Marker…"
 msgstr "Sök efter markör…"
 
-#: src/mainwindow_actions.cpp:1111 src/mainwindow_actions.cpp:1114
+#: src/mainwindow_actions.cpp:1113 src/mainwindow_actions.cpp:1116
 #, kde-format
 msgid "Lock Timeline Markers"
 msgstr "Lås tidslinjemarkörer"
 
-#: src/mainwindow_actions.cpp:1116
+#: src/mainwindow_actions.cpp:1118
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32273,42 +32273,42 @@ msgstr ""
 "Lås tidslinjemarkörer. När de är låsta flyttas inte markörerna när "
 "mellanrumsverktyget används eller när tomrum infogas/tas bort i spår."
 
-#: src/mainwindow_actions.cpp:1118
+#: src/mainwindow_actions.cpp:1120
 #, kde-format
 msgid "Add Subtitle"
 msgstr "Lägg till textning"
 
-#: src/mainwindow_actions.cpp:1120
+#: src/mainwindow_actions.cpp:1122
 #, kde-format
 msgid "Disable Subtitle"
 msgstr "Inaktivera textning"
 
-#: src/mainwindow_actions.cpp:1121
+#: src/mainwindow_actions.cpp:1123
 #, kde-format
 msgid "Lock Subtitle"
 msgstr "Lås textning"
 
-#: src/mainwindow_actions.cpp:1123
+#: src/mainwindow_actions.cpp:1125
 #, kde-format
 msgid "Manage Subtitles"
 msgstr "Hantera textning"
 
-#: src/mainwindow_actions.cpp:1125
+#: src/mainwindow_actions.cpp:1127
 #, kde-format
 msgid "Import Subtitle File…"
 msgstr "Importera textningsfil…"
 
-#: src/mainwindow_actions.cpp:1127
+#: src/mainwindow_actions.cpp:1129
 #, kde-format
 msgid "Export Subtitle File…"
 msgstr "Exportera textningsfil…"
 
-#: src/mainwindow_actions.cpp:1128
+#: src/mainwindow_actions.cpp:1130
 #, kde-format
 msgid "Speech Recognition…"
 msgstr "Taligenkänning…"
 
-#: src/mainwindow_actions.cpp:1135
+#: src/mainwindow_actions.cpp:1137
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32318,107 +32318,107 @@ msgstr ""
 "Byter mellan att ha en <emphasis>menyrad</emphasis> och att ha en knapp med "
 "en <interface>hamburgermeny</interface> i huvudverktygsraden."
 
-#: src/mainwindow_actions.cpp:1164
+#: src/mainwindow_actions.cpp:1166
 #, kde-format
 msgid "Copy Debug Information"
 msgstr "Kopiera felsökningsinformation"
 
-#: src/mainwindow_actions.cpp:1166
+#: src/mainwindow_actions.cpp:1168
 #, kde-format
 msgid "Disable Timeline Effects"
 msgstr "Inaktivera tidslinjeeffekter"
 
-#: src/mainwindow_actions.cpp:1188
+#: src/mainwindow_actions.cpp:1190
 #, kde-format
 msgid "Track menu"
 msgstr "Spårmeny"
 
-#: src/mainwindow_actions.cpp:1192
+#: src/mainwindow_actions.cpp:1194
 #, kde-format
 msgid "Toggle Track Disabled"
 msgstr "Ändra inaktivering för spår"
 
-#: src/mainwindow_actions.cpp:1194
+#: src/mainwindow_actions.cpp:1196
 #, kde-format
 msgid "Toggle All Tracks Disabled"
 msgstr "Ändra inaktivering för alla spår"
 
-#: src/mainwindow_actions.cpp:1196
+#: src/mainwindow_actions.cpp:1198
 #, kde-format
 msgid "Toggle Track Lock"
 msgstr "Ändra låsning av spår"
 
-#: src/mainwindow_actions.cpp:1198
+#: src/mainwindow_actions.cpp:1200
 #, kde-format
 msgid "Toggle All Tracks Lock"
 msgstr "Ändra låsning av alla spår"
 
-#: src/mainwindow_actions.cpp:1200
+#: src/mainwindow_actions.cpp:1202
 #, kde-format
 msgid "Toggle Track Target"
 msgstr "Ändra mål för spår"
 
-#: src/mainwindow_actions.cpp:1202
+#: src/mainwindow_actions.cpp:1204
 #, kde-format
 msgid "Toggle Track Active"
 msgstr "Ändra spår till aktivt"
 
-#: src/mainwindow_actions.cpp:1204
+#: src/mainwindow_actions.cpp:1206
 #, kde-format
 msgid "Toggle All Tracks Active"
 msgstr "Ändra alla spår till aktiva"
 
-#: src/mainwindow_actions.cpp:1206
+#: src/mainwindow_actions.cpp:1208
 #, kde-format
 msgid "Switch All Tracks Active"
 msgstr "Byt alla spår till aktiva"
 
-#: src/mainwindow_actions.cpp:1208
+#: src/mainwindow_actions.cpp:1210
 #, kde-format
 msgid "Restore Current Clip Target Tracks"
 msgstr "Återställ målspår för nuvarande klipp"
 
-#: src/mainwindow_actions.cpp:1210
+#: src/mainwindow_actions.cpp:1212
 #, kde-format
 msgid "Add Project Note"
 msgstr "Lägg till projektanteckning"
 
-#: src/mainwindow_actions.cpp:1216
+#: src/mainwindow_actions.cpp:1218
 #, kde-format
 msgid "Select Audio Track %1"
 msgstr "Markera ljudspår %1"
 
-#: src/mainwindow_actions.cpp:1219
+#: src/mainwindow_actions.cpp:1221
 #, kde-format
 msgid "Select Video Track %1"
 msgstr "Markera videospår %1"
 
-#: src/mainwindow_actions.cpp:1223
+#: src/mainwindow_actions.cpp:1225
 #, kde-format
 msgid "Select Target %1"
 msgstr "Markera mål %1"
 
-#: src/mainwindow_actions.cpp:1239
+#: src/mainwindow_actions.cpp:1241
 #, kde-format
 msgid "Extract Frame…"
 msgstr "Extrahera bildruta…"
 
-#: src/mainwindow_actions.cpp:1242
+#: src/mainwindow_actions.cpp:1244
 #, kde-format
 msgid "Extract Frame to Project…"
 msgstr "Extrahera bildruta till projekt…"
 
-#: src/mainwindow_actions.cpp:1245
+#: src/mainwindow_actions.cpp:1247
 #, kde-format
 msgid "Extract Frame to Clipboard"
 msgstr "Extrahera bildruta till klippbord"
 
-#: src/mainwindow_actions.cpp:1275
+#: src/mainwindow_actions.cpp:1277
 #, kde-format
 msgid "Restore video"
 msgstr "Återställ video"
 
-#: src/mainwindow_actions.cpp:1275
+#: src/mainwindow_actions.cpp:1277
 #, kde-format
 msgid "Restore audio"
 msgstr "Återställ ljud"
@@ -36585,17 +36585,17 @@ msgstr "Vektorskop"
 msgid "Found an invalid sequence clip in Bin"
 msgstr "Hittade ett ogiltigt sekvensklipp i korg"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:303
-#: src/timeline2/model/builders/meltBuilder.cpp:548
+#: src/timeline2/model/builders/meltBuilder.cpp:304
 #: src/timeline2/model/builders/meltBuilder.cpp:558
+#: src/timeline2/model/builders/meltBuilder.cpp:568
 #, kde-format
 msgid ""
 "Invalid composition %1 found on track %2 at %3, compositing with track %4."
 msgstr ""
 "Ogiltig komposition %1 hittades på spår %2 vid %3, sammanfogar med spår %4."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:312
-#: src/timeline2/model/builders/meltBuilder.cpp:572
+#: src/timeline2/model/builders/meltBuilder.cpp:316
+#: src/timeline2/model/builders/meltBuilder.cpp:582
 #, kde-format
 msgid ""
 "Incorrect composition %1 found on track %2 at %3, compositing with track %4 "
@@ -36604,43 +36604,43 @@ msgstr ""
 "Felaktig komposition %1 hittades på spår %2 vid %3, sammanfogar med spår %4 "
 "var satt till tvingat spår."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:317
+#: src/timeline2/model/builders/meltBuilder.cpp:322
 #, kde-format
 msgid ""
 "Unknown composition %1 found on track %2 at %3, compositing with track %4."
 msgstr ""
 "Okänd komposition %1 hittades på spår %2 vid %3, sammanfogar med spår %4."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:327
-#: src/timeline2/model/builders/meltBuilder.cpp:586
+#: src/timeline2/model/builders/meltBuilder.cpp:332
+#: src/timeline2/model/builders/meltBuilder.cpp:596
 #, kde-format
 msgid "Invalid composition %1 found on track %2 at %3."
 msgstr "Ogiltig komposition %1 hittades på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:547
 #: src/timeline2/model/builders/meltBuilder.cpp:557
+#: src/timeline2/model/builders/meltBuilder.cpp:567
 #, kde-format
 msgid "%1 Composition (%2) with invalid track reference found and removed."
 msgstr "%1 komposition (%2) med ogiltig spårreferens hittades och togs bort."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:571
+#: src/timeline2/model/builders/meltBuilder.cpp:581
 #, kde-format
 msgid ""
 "%1 Composition was not applied on expected track, manually enforce the track."
 msgstr ""
 "%1 komposition infördes inte på förväntat spår, tvinga spåret manuellt."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:585
+#: src/timeline2/model/builders/meltBuilder.cpp:595
 #, kde-format
 msgid "%1 Invalid composition found and removed."
 msgstr "%1 ogiltig komposition hittades och togs bort"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:621
+#: src/timeline2/model/builders/meltBuilder.cpp:631
 #, kde-format
 msgid "Errors found when opening project file (%1)"
 msgstr "Fel hittades när projektfilen öppnades (%1)"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:625
+#: src/timeline2/model/builders/meltBuilder.cpp:635
 #, kde-format
 msgid ""
 "Some errors were detected in the project file.\n"
@@ -36653,142 +36653,142 @@ msgstr ""
 "listas under fliken projektanteckningar,\n"
 "granska dem för att säkerställa projektets integritet."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:627
-#: src/timeline2/model/builders/meltBuilder.cpp:629
+#: src/timeline2/model/builders/meltBuilder.cpp:637
+#: src/timeline2/model/builders/meltBuilder.cpp:639
 #, kde-format
 msgid "Problems found in your project file"
 msgstr "Problem hittades i projektfilen"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:703
 #: src/timeline2/model/builders/meltBuilder.cpp:713
+#: src/timeline2/model/builders/meltBuilder.cpp:723
 #, kde-format
 msgid "Incorrect Mix, clip %1 was removed at %2."
 msgstr "Felaktig mix, klipp %1 borttaget vid %2."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:704
+#: src/timeline2/model/builders/meltBuilder.cpp:714
 #, kde-format
 msgid "Incorrect mix found on track %1 at %2, clip %3 removed."
 msgstr "Felaktig mix hittades på spår %1 vid %2, klipp %3 borttaget."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:714
+#: src/timeline2/model/builders/meltBuilder.cpp:724
 #, kde-format
 msgid "Incorrect mix found at track %1 at %2, clip %3 removed."
 msgstr "Felaktig mix hittades på spår %1 vid %2, klipp %3 borttaget."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:785
-#: src/timeline2/model/builders/meltBuilder.cpp:806
-#: src/timeline2/model/builders/meltBuilder.cpp:819
-#: src/timeline2/model/builders/meltBuilder.cpp:841
+#: src/timeline2/model/builders/meltBuilder.cpp:795
+#: src/timeline2/model/builders/meltBuilder.cpp:816
+#: src/timeline2/model/builders/meltBuilder.cpp:829
+#: src/timeline2/model/builders/meltBuilder.cpp:851
 #, kde-format
 msgid "%1 Timeline clip (%2) without bin reference found and removed."
 msgstr "%1 tidslinjeklipp (%2) utan korgreferens hittades och togs bort."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:786
+#: src/timeline2/model/builders/meltBuilder.cpp:796
 #, kde-format
 msgid "Project corrupted. Clip %1 (%2) with invalid Id."
 msgstr "Projektet skadat. Klipp %1 (%2) med ogiltig identifierare."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:807
-#: src/timeline2/model/builders/meltBuilder.cpp:820
-#: src/timeline2/model/builders/meltBuilder.cpp:842
+#: src/timeline2/model/builders/meltBuilder.cpp:817
+#: src/timeline2/model/builders/meltBuilder.cpp:830
+#: src/timeline2/model/builders/meltBuilder.cpp:852
 #, kde-format
 msgid "Project corrupted. Clip %1 (%2) not found in project bin."
 msgstr "Projektet skadat. Klipp %1 (%2) hittades inte i projektkorgen."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:838
+#: src/timeline2/model/builders/meltBuilder.cpp:848
 #, kde-format
 msgid "%1 Timeline clip (%2) with incorrect bin reference found and recovered."
 msgstr ""
 "%1 tidslinjeklipp (%2) med felaktig korgreferens hittades och återställdes."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:839
+#: src/timeline2/model/builders/meltBuilder.cpp:849
 #, kde-format
 msgid "Invalid clip %1 (%2) not found in project bin, recovered."
 msgstr "Ogiltigt klipp %1 (%2) hittades inte i projektkorgen, återställt."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:921
-#: src/timeline2/model/builders/meltBuilder.cpp:954
+#: src/timeline2/model/builders/meltBuilder.cpp:931
+#: src/timeline2/model/builders/meltBuilder.cpp:964
 #, kde-format
 msgid "%1 Clip (%2) with missing mix found and resized"
 msgstr "%1 klipp (%2) med saknad mixning hittades och dess storlek ändrades"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:922
-#: src/timeline2/model/builders/meltBuilder.cpp:952
+#: src/timeline2/model/builders/meltBuilder.cpp:932
+#: src/timeline2/model/builders/meltBuilder.cpp:962
 #, kde-format
 msgid "Clip without mix %1 found and resized on track %2 at %3."
 msgstr ""
 "Klipp utan mixning %1 hittades och dess storlek ändrades på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:927
-#: src/timeline2/model/builders/meltBuilder.cpp:958
+#: src/timeline2/model/builders/meltBuilder.cpp:937
+#: src/timeline2/model/builders/meltBuilder.cpp:968
 #, kde-format
 msgid "Invalid clip without mix %1 found and removed on track %2 at %3."
 msgstr ""
 "Ogiltigt klipp utan mixning %1 hittades och togs bort på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:929
-#: src/timeline2/model/builders/meltBuilder.cpp:960
+#: src/timeline2/model/builders/meltBuilder.cpp:939
+#: src/timeline2/model/builders/meltBuilder.cpp:970
 #, kde-format
 msgid "%1 Clip (%2) with missing mix found and removed"
 msgstr "%1 klipp (%2) som saknar mixning hittades och togs bort"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:947
+#: src/timeline2/model/builders/meltBuilder.cpp:957
 #, kde-format
 msgid "Invalid clip %1 found on track %2 at %3."
 msgstr "Ogiltigt klipp %1 hittades på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:949
+#: src/timeline2/model/builders/meltBuilder.cpp:959
 #, kde-format
 msgid "%1 Invalid clip (%2) found and removed"
 msgstr "%1 ogiltigt klipp (%2) hittades och togs bort"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:971
+#: src/timeline2/model/builders/meltBuilder.cpp:981
 #, kde-format
 msgid "Clip %1 on incorrect subtrack found and fixed on track %2 at %3."
 msgstr ""
 "Klipp %1 eller felaktigt delspår hittades och rättades på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:973
+#: src/timeline2/model/builders/meltBuilder.cpp:983
 #, kde-format
 msgid "%1 Clip (%2) on incorrect subtrack found and fixed / %3"
 msgstr "Klipp %1 (%2) på felaktigt delspår hittades och rättades / %3"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:976
+#: src/timeline2/model/builders/meltBuilder.cpp:986
 #, kde-format
 msgid "Clip %1 on incorrect subtrack found on track %2 at %3."
 msgstr "Klipp %1 på felaktigt delspår hittades på spår %2 vid %3."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:978
+#: src/timeline2/model/builders/meltBuilder.cpp:988
 #, kde-format
 msgid "%1 Clip (%2) with incorrect subplaylist found"
 msgstr "%1 klipp (%2) med felaktig delspellista hittades"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:992
+#: src/timeline2/model/builders/meltBuilder.cpp:1002
 #, kde-format
 msgid "Removed clip %1 with no audio found in audio track "
 msgstr "Tog bort klipp %1 utan ljud hittat i ljudspår"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:995
+#: src/timeline2/model/builders/meltBuilder.cpp:1005
 #, kde-format
 msgid "Removed clip %1 with no video found in video track "
 msgstr "Tog bort klipp %1 utan video hittat i videospår"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:998
+#: src/timeline2/model/builders/meltBuilder.cpp:1008
 #, kde-format
 msgid "Removed clip %1 with incorrect audio or video type on track "
 msgstr "Tog bort klipp %1 med felaktig ljud- eller videotyp på spår"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:1001
+#: src/timeline2/model/builders/meltBuilder.cpp:1011
 #, kde-format
 msgid "Removed invalid clip %1."
 msgstr "Tog bort ogiltigt klipp %1."
 
-#: src/timeline2/model/builders/meltBuilder.cpp:1016
+#: src/timeline2/model/builders/meltBuilder.cpp:1026
 #, kde-format
 msgid "Repaired clip %1 tagged with no audio in track "
 msgstr "Reparerade klipp %1 markerat med inget ljud i spår"
 
-#: src/timeline2/model/builders/meltBuilder.cpp:1019
+#: src/timeline2/model/builders/meltBuilder.cpp:1029
 #, kde-format
 msgid "Repaired clip %1 tagged with no video in track "
 msgstr "Reparerade klipp %1 markerat med ingen video i spår"
@@ -37098,30 +37098,30 @@ msgstr "Aktivera spåreffektstapel"
 msgid "Disable Track Effect Stack"
 msgstr "Inaktivera spåreffektstapel"
 
-#: src/timeline2/model/timelineitemmodel.cpp:822
+#: src/timeline2/model/timelineitemmodel.cpp:821
 #, kde-format
 msgid "Could not setup track compositing, check your install"
 msgstr "Kunde inte ställa in spårkomposition, kontrollera installationen"
 
-#: src/timeline2/model/timelineitemmodel.cpp:964
+#: src/timeline2/model/timelineitemmodel.cpp:977
 #, kde-format
 msgid "Clips replaced: %1. <b>Clips not replaced: %2</b>"
 msgstr "Klipp ersatta: %1. <b>Klipp inte ersatta: %2</b>"
 
-#: src/timeline2/model/timelineitemmodel.cpp:966
-#: src/timeline2/model/timelineitemmodel.cpp:993
+#: src/timeline2/model/timelineitemmodel.cpp:979
+#: src/timeline2/model/timelineitemmodel.cpp:1006
 #, kde-format
 msgid "One clip replaced"
 msgid_plural "%1 clips replaced"
 msgstr[0] "Ett klipp ersatt"
 msgstr[1] "%1 klipp ersatta"
 
-#: src/timeline2/model/timelineitemmodel.cpp:991
+#: src/timeline2/model/timelineitemmodel.cpp:1004
 #, kde-format
 msgid "Clips replaced: %1, Clips too long: %2"
 msgstr "Klipp ersatta: %1, för långa klipp: %2"
 
-#: src/timeline2/model/timelineitemmodel.cpp:997
+#: src/timeline2/model/timelineitemmodel.cpp:1010
 #, kde-format
 msgid "Replace clip"
 msgstr "Ersätt klipp"
@@ -37378,59 +37378,59 @@ msgstr "Infoga komposition"
 msgid "Move composition"
 msgstr "Flytta komposition"
 
-#: src/timeline2/model/timelinemodel.cpp:6978
+#: src/timeline2/model/timelinemodel.cpp:7039
 #, kde-format
 msgid "Enable time remap"
 msgstr "Aktivera tidsombildning"
 
-#: src/timeline2/model/timelinemodel.cpp:7056
+#: src/timeline2/model/timelinemodel.cpp:7117
 #, kde-format
 msgid "Change speed failed"
 msgstr "Misslyckades ändra hastighet"
 
-#: src/timeline2/model/timelinemodel.cpp:7066
+#: src/timeline2/model/timelinemodel.cpp:7127
 #: src/timeline2/view/timelinecontroller.cpp:3455
 #, kde-format
 msgid "Change clip speed"
 msgstr "Ändra klipphastighet"
 
-#: src/timeline2/model/timelinemodel.cpp:7521
+#: src/timeline2/model/timelinemodel.cpp:7582
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Lock track"
 msgstr "Lås spår"
 
-#: src/timeline2/model/timelinemodel.cpp:7526
+#: src/timeline2/model/timelinemodel.cpp:7587
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Unlock track"
 msgstr "Lås upp spår"
 
-#: src/timeline2/model/timelinemodel.cpp:7560
-#: src/timeline2/model/timelinemodel.cpp:7622
+#: src/timeline2/model/timelinemodel.cpp:7621
+#: src/timeline2/model/timelinemodel.cpp:7683
 #, kde-format
 msgid "Change composition"
 msgstr "Ändra komposition"
 
-#: src/timeline2/model/timelinemodel.cpp:7574
+#: src/timeline2/model/timelinemodel.cpp:7635
 #, kde-format
 msgid "Cannot operate on grouped composition, please ungroup"
 msgstr "Kan inte använda grupperad komposition, dela upp den"
 
-#: src/timeline2/model/timelinemodel.cpp:7651
-#: src/timeline2/model/timelinemodel.cpp:7867
+#: src/timeline2/model/timelinemodel.cpp:7712
+#: src/timeline2/model/timelinemodel.cpp:7928
 #, kde-format
 msgid "Resize mix"
 msgstr "Ändra blandningsstorlek"
 
-#: src/timeline2/model/timelinemodel.cpp:7807
+#: src/timeline2/model/timelinemodel.cpp:7868
 #, kde-format
 msgid "Cannot resize mix"
 msgstr "Kan inte ändra storlek på blandning"
 
-#: src/timeline2/model/timelinemodel.cpp:7985
+#: src/timeline2/model/timelinemodel.cpp:8046
 #, kde-format
 msgid "Error initializing timeline preview"
 msgstr "Fel vid initiering av tidslinjeförhandsgranskning"
