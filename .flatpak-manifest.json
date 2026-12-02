@@ -83,7 +83,9 @@
             "config-opts": [
                 "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
                 "-DRELEASE_BUILD=OFF",
-                "-DBUILD_TESTING=OFF"
+                "-DBUILD_TESTING=OFF",
+                "-DCMAKE_PREFIX_PATH=/app",
+                "-DCMAKE_INCLUDE_PATH=/app/include"
             ],
             "post-install": [
                 "install -d /app/extensions/Plugins"
