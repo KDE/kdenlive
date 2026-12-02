@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:59+0000\n"
+"POT-Creation-Date: 2026-12-02 01:05+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -10122,7 +10122,7 @@ msgid "Simple color adjustment"
 msgstr "Jednoduché farebné prispôsobenie"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2762 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10132,7 +10132,7 @@ msgstr "Červená"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
 #: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10144,7 +10144,7 @@ msgstr "Zelená"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
 #: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15078,7 +15078,7 @@ msgstr "<b><u>Posun odtieňa</u></b> Červená"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
 #: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
@@ -15086,7 +15086,7 @@ msgstr "Žltá"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
 #: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:404
-#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:117
+#: src/doc/kdenlivedoc.cpp:2767 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Azúrová"
@@ -19988,7 +19988,7 @@ msgstr "Redukcia šumu a obnova zvuku"
 
 #: data/kdenliveeffectscategory.rc:94
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:82
-#: src/mainwindow_actions.cpp:580 src/scopes/colorscopes/vectorscope.cpp:144
+#: src/mainwindow_actions.cpp:582 src/scopes/colorscopes/vectorscope.cpp:144
 #, kde-format
 msgid "Tools"
 msgstr "Nástroje"
@@ -21659,13 +21659,13 @@ msgid "Switch to curve editor view"
 msgstr "Prepnúť na zobrazenie editora kriviek"
 
 #: src/assets/view/widgets/keyframecontainer.cpp:155
-#: src/dialogs/timeremap.cpp:1743 src/mainwindow_actions.cpp:1023
+#: src/dialogs/timeremap.cpp:1743 src/mainwindow_actions.cpp:1025
 #, kde-format
 msgid "Go to previous keyframe"
 msgstr "Prejsť na predchádzajúcu kľúčovú snímku"
 
 #: src/assets/view/widgets/keyframecontainer.cpp:159
-#: src/dialogs/timeremap.cpp:1740 src/mainwindow_actions.cpp:1021
+#: src/dialogs/timeremap.cpp:1740 src/mainwindow_actions.cpp:1023
 #, kde-format
 msgid "Go to next keyframe"
 msgstr "Prejsť na nasledujúcu kľúčovú snímku"
@@ -22921,7 +22921,7 @@ msgstr "Nahradiť klip"
 msgid "Replace Clip In Timeline…"
 msgstr "Nahradiť klip"
 
-#: src/bin/bin.cpp:4793 src/mainwindow_actions.cpp:958
+#: src/bin/bin.cpp:4793 src/mainwindow_actions.cpp:960
 #, kde-format
 msgid "Duplicate Clip"
 msgstr "Duplikovať klip"
@@ -23178,7 +23178,7 @@ msgstr ""
 "Váš projekt potrebuje viac zvukových stôp na spracovanie všetkých tokov. "
 "Pridať %1 zvukových stôp?"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1833
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1834
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Nie je možné nájsť klip pre pridanie značky"
@@ -23277,7 +23277,7 @@ msgstr "Vymazať efekt %1"
 msgid "Project Bin"
 msgstr "Kôš projektu"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3885
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3886
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Project Bin %1"
@@ -23858,7 +23858,7 @@ msgstr "Pridať podklip"
 msgid "Rename Folder"
 msgstr "Premenovať priečinok"
 
-#: src/bin/projectitemmodel.cpp:1263 src/mainwindow_actions.cpp:635
+#: src/bin/projectitemmodel.cpp:1263 src/mainwindow_actions.cpp:637
 #, kde-format
 msgid "Remove Unused Media"
 msgstr "Odstrániť nepoužívané médiá"
@@ -24530,7 +24530,7 @@ msgstr "Zástupné klipy s alfou"
 
 #. i18n: ectx: Menu (timeline_preview)
 #: src/dialogs/encodingprofilesdialog.cpp:58 src/kdenliveui.rc:210
-#: src/mainwindow_actions.cpp:134
+#: src/mainwindow_actions.cpp:136
 #, kde-format
 msgid "Timeline Preview"
 msgstr "Náhľad časovej osi"
@@ -28318,7 +28318,7 @@ msgid ""
 msgstr ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2448
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2449
 #, kde-format
 msgid "Overwrite"
 msgstr "Prepísať"
@@ -28442,7 +28442,7 @@ msgstr ""
 msgid "Error moving project folder: %1"
 msgstr "Chyba presunu priečinka projektu: %1"
 
-#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2723
+#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2724
 #: src/project/dialogs/archivewidget.cpp:304
 #, kde-format
 msgid "Untitled"
@@ -28519,7 +28519,7 @@ msgstr[2] "Odstrániť zástupných klipov"
 msgid "Clip type does not support proxies"
 msgstr "Typ klipu nepodporuje zastupovanie"
 
-#: src/doc/kdenlivedoc.cpp:1967
+#: src/doc/kdenlivedoc.cpp:1968
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -28532,7 +28532,7 @@ msgstr ""
 "\"><b>%2 -i input.mp4 %3 out.%4</b></code><br><br>Tieto parametre budú "
 "zahodené."
 
-#: src/doc/kdenlivedoc.cpp:1976
+#: src/doc/kdenlivedoc.cpp:1977
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -28547,18 +28547,18 @@ msgstr ""
 "rizikám, vytvorte v nastaveniach projektu nový profil proxy s týmito "
 "parametrami:<br><code>%2<br>Prípona: %3</code>"
 
-#: src/doc/kdenlivedoc.cpp:1983
+#: src/doc/kdenlivedoc.cpp:1984
 #, kde-format
 msgid "Abort Loading"
 msgstr "Prerušiť načítanie"
 
-#: src/doc/kdenlivedoc.cpp:2010
+#: src/doc/kdenlivedoc.cpp:2011
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Upozornenie"
 
-#: src/doc/kdenlivedoc.cpp:2012
+#: src/doc/kdenlivedoc.cpp:2013
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -28570,7 +28570,7 @@ msgstr ""
 "%3 out.%4</b></code><br><br>Tieto parametre budú zahodené, pokiaľ ich "
 "nepovolíte."
 
-#: src/doc/kdenlivedoc.cpp:2104
+#: src/doc/kdenlivedoc.cpp:2105
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -28580,20 +28580,20 @@ msgstr ""
 "Projekt používa neštandardný počet snímok za sekundu (%1), čo bude mať za "
 "následok nesprávne umiestnené klipy a posun snímok."
 
-#: src/doc/kdenlivedoc.cpp:2115
+#: src/doc/kdenlivedoc.cpp:2116
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "Video profil projektu je poškodený, použije sa predvolený"
 
-#: src/doc/kdenlivedoc.cpp:2226
+#: src/doc/kdenlivedoc.cpp:2227
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr ""
 "Upozornenie: neštandardný počet snímok za sekundu, upravujem na najbližšie "
 "celé číslo."
 
-#: src/doc/kdenlivedoc.cpp:2257
+#: src/doc/kdenlivedoc.cpp:2258
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -28602,43 +28602,43 @@ msgstr ""
 "Váš predvolený profil projektu je %1, ale profil vášho klipu (%2) je %3.\n"
 "Chcete zmeniť predvolený profil pre budúce projekty?"
 
-#: src/doc/kdenlivedoc.cpp:2259
+#: src/doc/kdenlivedoc.cpp:2260
 #, kde-format
 msgid "Change default project profile"
 msgstr "Zmeniť predvolený profil projektu"
 
-#: src/doc/kdenlivedoc.cpp:2259
+#: src/doc/kdenlivedoc.cpp:2260
 #, kde-format
 msgid "Change default to %1"
 msgstr "Zmeniť predvolené na %1"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2261
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Ponechať aktuálny predvolený %1"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2261
 #, kde-format
 msgid "Ask me later"
 msgstr "Opýtať sa neskôr"
 
-#: src/doc/kdenlivedoc.cpp:2280
+#: src/doc/kdenlivedoc.cpp:2281
 #, kde-format
 msgid "Switch"
 msgstr "Prepnúť"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2282 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2283 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/doc/kdenlivedoc.cpp:2284
+#: src/doc/kdenlivedoc.cpp:2285
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Prepnúť na profil %2 klipu (%1)?"
 
-#: src/doc/kdenlivedoc.cpp:2289
+#: src/doc/kdenlivedoc.cpp:2290
 #, kde-format
 msgid ""
 "\n"
@@ -28647,7 +28647,7 @@ msgstr ""
 "\n"
 "Fps profilu upravené z pôvodného %1"
 
-#: src/doc/kdenlivedoc.cpp:2293
+#: src/doc/kdenlivedoc.cpp:2294
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -28657,7 +28657,7 @@ msgstr ""
 "Vytvoriť a prepnúť na nový profil (%2x%3, %4 sn./s)?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3121 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3122 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -29532,7 +29532,7 @@ msgid "Generators"
 msgstr "Generátory"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2788
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2789
 #, kde-format
 msgid "Extract Audio"
 msgstr "Extrahovať zvuk"
@@ -29599,7 +29599,7 @@ msgstr "&Aktuálna stopa"
 
 #. i18n: ectx: Menu (timeline_tracks)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropstracks)
-#: src/kdenliveui.rc:172 src/mainwindow_actions.cpp:1035
+#: src/kdenliveui.rc:172 src/mainwindow_actions.cpp:1037
 #: src/ui/configtimeline_ui.ui:265
 #, kde-format
 msgid "Tracks"
@@ -29636,7 +29636,7 @@ msgid "Current Monitor Overlay"
 msgstr "Aktuálne prekrytie monitora"
 
 #. i18n: ectx: Menu (monitor_scaling)
-#: src/kdenliveui.rc:293 src/mainwindow_actions.cpp:720
+#: src/kdenliveui.rc:293 src/mainwindow_actions.cpp:722
 #, kde-format
 msgid "Preview Resolution"
 msgstr "Rozlíšenie náhľadu"
@@ -30453,7 +30453,7 @@ msgstr "Vyčistiť"
 msgid "Undo History"
 msgstr "História vrátení"
 
-#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:122
+#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:124
 #, kde-format
 msgid "Audio Mixer"
 msgstr "Zvukový mixér"
@@ -30474,14 +30474,14 @@ msgstr "Pridať efekt"
 msgid "Add Transition"
 msgstr "Pridať prechod"
 
-#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1229
+#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1231
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
 #, kde-format
 msgid "Transitions"
 msgstr "Prechody"
 
 #. i18n("Favorite Effects"));
-#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:126
+#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:128
 #, kde-format
 msgid "Favorite Effects"
 msgstr "Obľúbené efekty"
@@ -30496,7 +30496,7 @@ msgstr ""
 "Kliknutím zobrazíte zoznam obľúbených efektov. Dvojitým kliknutím na efekt "
 "ho pridáte k vybranému klipu."
 
-#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:629
+#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:631
 #, kde-format
 msgid "Render…"
 msgstr "Renderovanie"
@@ -30658,7 +30658,7 @@ msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Všeobecné"
 
-#: src/mainwindow.cpp:1678
+#: src/mainwindow.cpp:1679
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -30667,28 +30667,28 @@ msgstr ""
 "Tým sa vymaže konfiguračný súbor Kdenlive a aplikácia sa reštartuje. Chcete "
 "pokračovať?"
 
-#: src/mainwindow.cpp:1679
+#: src/mainwindow.cpp:1680
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Obnoviť konfiguráciu"
 
-#: src/mainwindow.cpp:1851 src/mainwindow.cpp:1878
+#: src/mainwindow.cpp:1852 src/mainwindow.cpp:1879
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Nie je možné nájsť klip pre odstránenie značky"
 
-#: src/mainwindow.cpp:1861 src/mainwindow.cpp:1917
+#: src/mainwindow.cpp:1862 src/mainwindow.cpp:1918
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Nebola nájdená žiadna značka na čase kurzora"
 
-#: src/mainwindow.cpp:1883 src/mainwindow.cpp:1893
+#: src/mainwindow.cpp:1884 src/mainwindow.cpp:1894
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Pri mazaní značiek sa vyskytla chyba"
 
-#: src/mainwindow.cpp:1910 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1911 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -30698,46 +30698,46 @@ msgstr "Pri mazaní značiek sa vyskytla chyba"
 msgid "Cannot find clip to edit marker"
 msgstr "Nie je možné nájsť klip pre úpravu značky"
 
-#: src/mainwindow.cpp:1962
+#: src/mainwindow.cpp:1963
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "Kategória značky neexistuje"
 
-#: src/mainwindow.cpp:2097 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2098 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Prepísať zónu"
 
-#: src/mainwindow.cpp:2099 src/mainwindow.cpp:2118
+#: src/mainwindow.cpp:2100 src/mainwindow.cpp:2119
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Nepodarilo sa vložiť zónu"
 
-#: src/mainwindow.cpp:2109
+#: src/mainwindow.cpp:2110
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "V koši projektu nie je vybraný žiadny klip"
 
-#: src/mainwindow.cpp:2116 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2117 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Insert zone"
 msgstr "Vložiť zónu"
 
-#: src/mainwindow.cpp:2183
+#: src/mainwindow.cpp:2184
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Nie je možné pridať efekt k aktívnej položke"
 
-#: src/mainwindow.cpp:2245
+#: src/mainwindow.cpp:2246
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Úroveň priblíženia: %1/%2"
 
-#: src/mainwindow.cpp:2398
+#: src/mainwindow.cpp:2399
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info:whatsthis"
 #| msgid ""
@@ -30756,7 +30756,7 @@ msgstr ""
 "click</shortcut> for multiple selection, <shortcut>Meta drag</shortcut> to "
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan"
 
-#: src/mainwindow.cpp:2402
+#: src/mainwindow.cpp:2403
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info:whatsthis"
 #| msgid ""
@@ -30776,24 +30776,24 @@ msgstr ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan"
 
-#: src/mainwindow.cpp:2406
+#: src/mainwindow.cpp:2407
 #, kde-format
 msgid "Select"
 msgstr "Vybrať"
 
-#: src/mainwindow.cpp:2408
+#: src/mainwindow.cpp:2409
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>Shift</shortcut> to preview cut frame"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2409 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2410 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Žiletka"
 
-#: src/mainwindow.cpp:2413
+#: src/mainwindow.cpp:2414
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30803,12 +30803,12 @@ msgstr ""
 "<shortcut>Ctrl</shortcut> to apply on current track only, <shortcut>Shift</"
 "shortcut> to also move guides. You can combine both modifiers."
 
-#: src/mainwindow.cpp:2414
+#: src/mainwindow.cpp:2415
 #, kde-format
 msgid "Spacer"
 msgstr "Nástroj medzery"
 
-#: src/mainwindow.cpp:2416
+#: src/mainwindow.cpp:2417
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30818,13 +30818,13 @@ msgstr ""
 "<shortcut>Click</shortcut> on an item to slip, <shortcut>Shift click</"
 "shortcut> for multiple selection"
 
-#: src/mainwindow.cpp:2417
+#: src/mainwindow.cpp:2418
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr " Šmyk "
 
-#: src/mainwindow.cpp:2422
+#: src/mainwindow.cpp:2423
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30836,13 +30836,13 @@ msgstr ""
 "click</shortcut> for multiple selection, <shortcut>Alt click</shortcut> to "
 "select an item in a group, <shortcut>Ctrl drag</shortcut> to pan"
 
-#: src/mainwindow.cpp:2424
+#: src/mainwindow.cpp:2425
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr " Vlnenie "
 
-#: src/mainwindow.cpp:2430
+#: src/mainwindow.cpp:2431
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30852,109 +30852,109 @@ msgstr ""
 "<shortcut>Click</shortcut> on a track view in the project monitor to perform "
 "a lift of all tracks except active one"
 
-#: src/mainwindow.cpp:2431 src/mainwindow_actions.cpp:545
+#: src/mainwindow.cpp:2432 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Multikamera"
 
-#: src/mainwindow.cpp:2446
+#: src/mainwindow.cpp:2447
 #, kde-format
 msgid "Insert"
 msgstr "Vložiť"
 
-#: src/mainwindow.cpp:2678 src/mainwindow.cpp:2680
+#: src/mainwindow.cpp:2679 src/mainwindow.cpp:2681
 #, kde-format
 msgid "Scopes"
 msgstr "Rozsahy"
 
-#: src/mainwindow.cpp:2685
+#: src/mainwindow.cpp:2686
 #, kde-format
 msgid "Project Bins"
 msgstr "Koše projektu"
 
-#: src/mainwindow.cpp:2762
+#: src/mainwindow.cpp:2763
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Úlohy klipu"
 
-#: src/mainwindow.cpp:2781
+#: src/mainwindow.cpp:2782
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Konfigurovať úlohy klipu…"
 
-#: src/mainwindow.cpp:2787
+#: src/mainwindow.cpp:2788
 #, kde-format
 msgid "Transcoders"
 msgstr "Transkódery"
 
-#: src/mainwindow.cpp:2854
+#: src/mainwindow.cpp:2855
 #, kde-format
 msgid "-merged"
 msgstr "Spojiť"
 
-#: src/mainwindow.cpp:2857
+#: src/mainwindow.cpp:2858
 #, kde-format
 msgid "-stream-%1"
 msgstr "-prúd-%1"
 
-#: src/mainwindow.cpp:2890 src/mainwindow.cpp:3228
+#: src/mainwindow.cpp:2891 src/mainwindow.cpp:3229
 #, kde-format
 msgid "Interface"
 msgstr "Rozhranie"
 
-#: src/mainwindow.cpp:2961
+#: src/mainwindow.cpp:2962
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Súbory na prekódovanie"
 
-#: src/mainwindow.cpp:3135
+#: src/mainwindow.cpp:3136
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Súbor projektu sa nepodarilo uložiť na archiváciu."
 
-#: src/mainwindow.cpp:3143
+#: src/mainwindow.cpp:3144
 #, kde-format
 msgid "Archiving project"
 msgstr "Archivovanie projektu"
 
-#: src/mainwindow.cpp:3242
+#: src/mainwindow.cpp:3243
 #, kde-format
 msgid "Raise %1"
 msgstr "Zdvihnúť %1"
 
-#: src/mainwindow.cpp:3313
+#: src/mainwindow.cpp:3314
 #, kde-format
 msgid "Icon Size"
 msgstr "Veľkosť ikon"
 
-#: src/mainwindow.cpp:3317
+#: src/mainwindow.cpp:3318
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "Predvolené"
 
-#: src/mainwindow.cpp:3338 src/mainwindow.cpp:3366
+#: src/mainwindow.cpp:3339 src/mainwindow.cpp:3367
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Malá (%1x%2)"
 
-#: src/mainwindow.cpp:3340 src/mainwindow.cpp:3368
+#: src/mainwindow.cpp:3341 src/mainwindow.cpp:3369
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Stredná (%1x%2)"
 
-#: src/mainwindow.cpp:3342 src/mainwindow.cpp:3370
+#: src/mainwindow.cpp:3343 src/mainwindow.cpp:3371
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Veľká (%1x%2)"
 
-#: src/mainwindow.cpp:3344 src/mainwindow.cpp:3372
+#: src/mainwindow.cpp:3345 src/mainwindow.cpp:3373
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Obrovská (%1x%2)"
 
-#: src/mainwindow.cpp:3428
+#: src/mainwindow.cpp:3429
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
@@ -30962,22 +30962,22 @@ msgid ""
 msgstr ""
 "Toto úplne skryje panel ponuky. Môžete ho znova zobraziť stlačením Ctrl+M."
 
-#: src/mainwindow.cpp:3428
+#: src/mainwindow.cpp:3429
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Skryť lištu ponuky"
 
-#: src/mainwindow.cpp:4062
+#: src/mainwindow.cpp:4063
 #, kde-format
 msgid "Go to download page"
 msgstr "Prejsť na stránku sťahovania"
 
-#: src/mainwindow.cpp:4068
+#: src/mainwindow.cpp:4069
 #, kde-format
 msgid "Never check again"
 msgstr "Nikdy viac nekontrolovať"
 
-#: src/mainwindow.cpp:4071
+#: src/mainwindow.cpp:4072
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -30986,14 +30986,14 @@ msgstr ""
 "Vaša verzia Kdenlive je staršia ako 1 rok, dôrazne vám odporúčame "
 "aktualizovať"
 
-#: src/mainwindow.cpp:4075
+#: src/mainwindow.cpp:4076
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr ""
 "Vaša verzia Kdenlive je staršia ako 6 mesiacov, odporúčame vám aktualizovať"
 
-#: src/mainwindow.cpp:4117
+#: src/mainwindow.cpp:4118
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Kontrola veľkosti údajov vyrovnávacej pamäte"
@@ -31017,7 +31017,7 @@ msgstr ""
 msgid "Show Title Bars"
 msgstr "Ukazovať titulkové pruhy"
 
-#: src/mainwindow_actions.cpp:130
+#: src/mainwindow_actions.cpp:132
 #, kde-format
 msgctxt ""
 "@intoolbar the name of the action to place an export/render button in a "
@@ -31025,105 +31025,105 @@ msgctxt ""
 msgid "Render Button"
 msgstr "Tlačidlo renderovania"
 
-#: src/mainwindow_actions.cpp:139
+#: src/mainwindow_actions.cpp:141
 #, kde-format
 msgid "Delete Timeline Selection"
 msgstr "Odstrániť výber na časovej osi"
 
-#: src/mainwindow_actions.cpp:141
+#: src/mainwindow_actions.cpp:143
 #: src/timeline2/view/qml/AudioRecordButton.qml:155
 #: src/timeline2/view/qml/AudioRecordButton.qml:268
 #, kde-format
 msgid "Record"
 msgstr "Nahrať"
 
-#: src/mainwindow_actions.cpp:142
+#: src/mainwindow_actions.cpp:144
 #, kde-format
 msgid "Switch to next Sequence"
 msgstr "Prepnúť na nasledujúcu sekvenciu"
 
-#: src/mainwindow_actions.cpp:143
+#: src/mainwindow_actions.cpp:145
 #, kde-format
 msgid "Switch to previous Sequence"
 msgstr "Prepnúť na predchádzajúcu sekvenciu"
 
-#: src/mainwindow_actions.cpp:146 src/monitor/monitor.cpp:704
+#: src/mainwindow_actions.cpp:148 src/monitor/monitor.cpp:704
 #, kde-format
 msgid "Create Marker from Zone"
 msgstr "Vytvoriť značku zo zóny"
 
-#: src/mainwindow_actions.cpp:148 src/monitor/monitor.cpp:709
+#: src/mainwindow_actions.cpp:150 src/monitor/monitor.cpp:709
 #: src/monitor/monitor.cpp:734
 #, kde-format
 msgid "Create Marker from Zone Quickly"
 msgstr "Rýchlo vytvoriť značku zo zóny"
 
-#: src/mainwindow_actions.cpp:150
+#: src/mainwindow_actions.cpp:152
 #, kde-format
 msgid "All Tracks"
 msgstr "Všetky stopy"
 
-#: src/mainwindow_actions.cpp:151
+#: src/mainwindow_actions.cpp:153
 #, kde-format
 msgid "Selected Track"
 msgstr "Vybraná stopa"
 
-#: src/mainwindow_actions.cpp:152
+#: src/mainwindow_actions.cpp:154
 #, kde-format
 msgid "Separate Channels"
 msgstr "Oddelené kanály"
 
-#: src/mainwindow_actions.cpp:157
+#: src/mainwindow_actions.cpp:159
 #, kde-format
 msgid "Normalize Audio Thumbnails"
 msgstr "Normalizovať zvukové náhľady"
 
-#: src/mainwindow_actions.cpp:161
+#: src/mainwindow_actions.cpp:163
 #, kde-format
 msgid "Preview Using Proxy Clips"
 msgstr "Vykresliť pomocou zástupných klipov"
 
-#: src/mainwindow_actions.cpp:165
+#: src/mainwindow_actions.cpp:167
 #, kde-format
 msgid "Automatic Preview"
 msgstr "Automatický náhľad"
 
-#: src/mainwindow_actions.cpp:170 src/monitor/recmanager.cpp:100
+#: src/mainwindow_actions.cpp:172 src/monitor/recmanager.cpp:100
 #, kde-format
 msgid "Configure Recording"
 msgstr "Nastaviť nahrávanie"
 
-#: src/mainwindow_actions.cpp:172
+#: src/mainwindow_actions.cpp:174
 #, kde-format
 msgid "Only show reviewed items"
 msgstr "Zobraziť iba skontrolované položky"
 
-#: src/mainwindow_actions.cpp:176
+#: src/mainwindow_actions.cpp:178
 #, kde-format
 msgid "Only show 10 bit compatible items"
 msgstr "Only show 10 bit compatible items"
 
-#: src/mainwindow_actions.cpp:193
+#: src/mainwindow_actions.cpp:195
 #, kde-format
 msgid "Normal Mode"
 msgstr "Normálny režim"
 
-#: src/mainwindow_actions.cpp:200
+#: src/mainwindow_actions.cpp:202
 #, kde-format
 msgid "Overwrite Mode"
 msgstr "Režim prepisovania"
 
-#: src/mainwindow_actions.cpp:207
+#: src/mainwindow_actions.cpp:209
 #, kde-format
 msgid "Insert Mode"
 msgstr "Mód vkladania"
 
-#: src/mainwindow_actions.cpp:211
+#: src/mainwindow_actions.cpp:213
 #, kde-format
 msgid "Timeline Edit Mode"
 msgstr "Režim úpravy časovej osi"
 
-#: src/mainwindow_actions.cpp:213
+#: src/mainwindow_actions.cpp:215
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31133,17 +31133,17 @@ msgstr ""
 "Prepína medzi normálnym, prepisovacím a vkladacím režimom. Určuje predvolenú "
 "akciu pri práci s klipmi v časovej osi."
 
-#: src/mainwindow_actions.cpp:222
+#: src/mainwindow_actions.cpp:224
 #, kde-format
 msgid "Do not Use Timeline Zone for Insert"
 msgstr "Nepoužívať zónu časovej osi na vloženie"
 
-#: src/mainwindow_actions.cpp:222
+#: src/mainwindow_actions.cpp:224
 #, kde-format
 msgid "Use Timeline Zone for Insert"
 msgstr "Použiť zónu časovej osi na vloženie"
 
-#: src/mainwindow_actions.cpp:223
+#: src/mainwindow_actions.cpp:225
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31152,83 +31152,83 @@ msgstr ""
 "Prepína medzi použitím zóny časovej osi na vkladanie (zapnuté) alebo nie "
 "(vypnuté)."
 
-#: src/mainwindow_actions.cpp:230
+#: src/mainwindow_actions.cpp:232
 #, kde-format
 msgid "Enable Track Compositing"
 msgstr "Kombinovanie stôp"
 
-#: src/mainwindow_actions.cpp:236
+#: src/mainwindow_actions.cpp:238
 #, kde-format
 msgid "Split Audio Tracks"
 msgstr "Rozdeliť zvukové stopy"
 
-#: src/mainwindow_actions.cpp:242
+#: src/mainwindow_actions.cpp:244
 #, kde-format
 msgid "Split Audio Tracks (reverse)"
 msgstr "Rozdeliť zvukové stopy (opačne)"
 
-#: src/mainwindow_actions.cpp:248
+#: src/mainwindow_actions.cpp:250
 #, kde-format
 msgid "Mixed Audio tracks"
 msgstr "Zmiešané zvukové stopy"
 
-#: src/mainwindow_actions.cpp:261 src/mainwindow_actions.cpp:422
+#: src/mainwindow_actions.cpp:263 src/mainwindow_actions.cpp:424
 #, kde-format
 msgid "Zoom In Audio Waveforms"
 msgstr "Priblížiť zvukové priebeh"
 
-#: src/mainwindow_actions.cpp:262 src/mainwindow_actions.cpp:430
+#: src/mainwindow_actions.cpp:264 src/mainwindow_actions.cpp:432
 #, kde-format
 msgid "Zoom Out Audio Waveforms"
 msgstr "Oddialiť zvukové priebeh"
 
-#: src/mainwindow_actions.cpp:263
+#: src/mainwindow_actions.cpp:265
 #, kde-format
 msgid "Reset Audio Waveform Zoom"
 msgstr "Resetovať priblíženie zvukovej vlny"
 
-#: src/mainwindow_actions.cpp:264
+#: src/mainwindow_actions.cpp:266
 #, kde-format
 msgid "Cycle Audio Waveform Zoom Levels"
 msgstr "Prechádzať úrovňami priblíženia zvukovej vlny"
 
-#: src/mainwindow_actions.cpp:277 src/project/dialogs/slideshowclip.cpp:85
+#: src/mainwindow_actions.cpp:279 src/project/dialogs/slideshowclip.cpp:85
 #, kde-format
 msgid "hh:mm:ss:ff"
 msgstr "hh:mm:ss:ff"
 
-#: src/mainwindow_actions.cpp:278 src/project/dialogs/slideshowclip.cpp:86
+#: src/mainwindow_actions.cpp:280 src/project/dialogs/slideshowclip.cpp:86
 #, kde-format
 msgid "Frames"
 msgstr "Rámce"
 
-#: src/mainwindow_actions.cpp:290
+#: src/mainwindow_actions.cpp:292
 #, kde-format
 msgid "Edit Subtitle Tool"
 msgstr "Nástroj na úpravu titulkov"
 
-#: src/mainwindow_actions.cpp:291
+#: src/mainwindow_actions.cpp:293
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the subtitle track in the timeline."
 msgstr "Prepína titulkovú stopu v časovej osi."
 
-#: src/mainwindow_actions.cpp:298 src/titler/titlewidget.cpp:444
+#: src/mainwindow_actions.cpp:300 src/titler/titlewidget.cpp:444
 #, kde-format
 msgid "Selection Tool"
 msgstr "Nástroj pre výber"
 
-#: src/mainwindow_actions.cpp:303
+#: src/mainwindow_actions.cpp:305
 #, kde-format
 msgid "Razor Tool"
 msgstr "Nástroj pre rez"
 
-#: src/mainwindow_actions.cpp:308
+#: src/mainwindow_actions.cpp:310
 #, kde-format
 msgid "Spacer Tool"
 msgstr "Nástroj pre medzeru"
 
-#: src/mainwindow_actions.cpp:311
+#: src/mainwindow_actions.cpp:313
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31238,12 +31238,12 @@ msgstr ""
 "Ak je vybrané, kliknutie a ťahanie myšou v časovej osi dočasne zoskupí "
 "oddelené klipy a vytvorí alebo odstráni priestor medzi klipmi."
 
-#: src/mainwindow_actions.cpp:316
+#: src/mainwindow_actions.cpp:318
 #, kde-format
 msgid "Ripple Tool"
 msgstr "Úprava zvlnenia"
 
-#: src/mainwindow_actions.cpp:319
+#: src/mainwindow_actions.cpp:321
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31257,12 +31257,12 @@ msgstr ""
 #.
 #. m_buttonRollTool->setCheckable(true);
 #. m_buttonRollTool->setChecked(false);
-#: src/mainwindow_actions.cpp:329
+#: src/mainwindow_actions.cpp:331
 #, kde-format
 msgid "Slip Tool"
 msgstr "Nástroj pre kĺzanie"
 
-#: src/mainwindow_actions.cpp:330
+#: src/mainwindow_actions.cpp:332
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31270,27 +31270,27 @@ msgid ""
 "and forth."
 msgstr "Keď je vybrané, ťahanie klipu posúva klip pod daným oknom tam a späť."
 
-#: src/mainwindow_actions.cpp:334
+#: src/mainwindow_actions.cpp:336
 #, kde-format
 msgid "Multicam Tool"
 msgstr "Nástroj pre viacero kamier"
 
-#: src/mainwindow_actions.cpp:355
+#: src/mainwindow_actions.cpp:357
 #, kde-format
 msgid "Collapse/Expand Item"
 msgstr "Zbaliť/Rozbaliť položku"
 
-#: src/mainwindow_actions.cpp:359
+#: src/mainwindow_actions.cpp:361
 #, kde-format
 msgid "Collapse/Expand All Items"
 msgstr "Zbaliť/Rozbaliť všetky položky"
 
-#: src/mainwindow_actions.cpp:363
+#: src/mainwindow_actions.cpp:365
 #, kde-format
 msgid "Mix Clips"
 msgstr "Miešanie klipov"
 
-#: src/mainwindow_actions.cpp:365
+#: src/mainwindow_actions.cpp:367
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31300,12 +31300,12 @@ msgstr ""
 "Vytvorí prechod na rovnakej stope medzi vybraným klipom a susedným klipom "
 "najbližšie k prehrávaciemu kurzoru."
 
-#: src/mainwindow_actions.cpp:372
+#: src/mainwindow_actions.cpp:374
 #, kde-format
 msgid "Show Video Thumbnails"
 msgstr "Ukazovať video náhľady"
 
-#: src/mainwindow_actions.cpp:373
+#: src/mainwindow_actions.cpp:375
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31315,12 +31315,12 @@ msgstr ""
 "Prepína zobrazenie video náhľadov pre klipy v časovej osi (predvolene "
 "Zapnuté)."
 
-#: src/mainwindow_actions.cpp:381
+#: src/mainwindow_actions.cpp:383
 #, kde-format
 msgid "Show Audio Thumbnails"
 msgstr "Ukazovať zvukové náhľady"
 
-#: src/mainwindow_actions.cpp:382
+#: src/mainwindow_actions.cpp:384
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31330,37 +31330,37 @@ msgstr ""
 "Prepína zobrazenie zvukových náhľadov pre klipy v časovej osi (predvolene "
 "Zapnuté)."
 
-#: src/mainwindow_actions.cpp:405 src/mainwindow_actions.cpp:460
+#: src/mainwindow_actions.cpp:407 src/mainwindow_actions.cpp:462
 #, kde-format
 msgid "%1×"
 msgstr "%1×"
 
-#: src/mainwindow_actions.cpp:441
+#: src/mainwindow_actions.cpp:443
 #, kde-format
 msgid "Click to reset Audio Waveform Zoom"
 msgstr "Kliknite na resetovanie priblíženia zvukovej vlny"
 
-#: src/mainwindow_actions.cpp:447
+#: src/mainwindow_actions.cpp:449
 #, kde-format
 msgid "Current Audio Waveform Zoom Level"
 msgstr "Aktuálna úroveň priblíženia zvukovej vlny"
 
-#: src/mainwindow_actions.cpp:474
+#: src/mainwindow_actions.cpp:476
 #, kde-format
 msgid "Audio Thumbnails"
 msgstr "Audio miniatúry"
 
-#: src/mainwindow_actions.cpp:477
+#: src/mainwindow_actions.cpp:479
 #, kde-format
 msgid "Show Markers Comments"
 msgstr "Ukazovať komentáre značiek"
 
-#: src/mainwindow_actions.cpp:483
+#: src/mainwindow_actions.cpp:485
 #, kde-format
 msgid "Snap"
 msgstr "Uchytiť"
 
-#: src/mainwindow_actions.cpp:484
+#: src/mainwindow_actions.cpp:486
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31370,46 +31370,46 @@ msgstr ""
 "Prepína funkciu prichytávania (klipy sa prichytávajú k prehrávačom, okrajom, "
 "značkám, vodítkam a iným prvkom)."
 
-#: src/mainwindow_actions.cpp:489
+#: src/mainwindow_actions.cpp:491
 #, kde-format
 msgid "Show Clip Names"
 msgstr "Zobraziť názvy klipov"
 
-#: src/mainwindow_actions.cpp:490
+#: src/mainwindow_actions.cpp:492
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the display of clip names and info in timeline."
 msgstr "Prepína zobrazenie názvov a informácií klipov v časovej osi."
 
-#: src/mainwindow_actions.cpp:495
+#: src/mainwindow_actions.cpp:497
 #, kde-format
 msgid "Mouse Zoom on Playhead"
 msgstr "Priblíženie myšou na kurzore prehrávania"
 
-#: src/mainwindow_actions.cpp:496
+#: src/mainwindow_actions.cpp:498
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the mouse zoom on playhead feature (default is Off)."
 msgstr ""
 "Prepína funkciu priblíženia myšou na hlavu prehrávania (predvolene vypnuté)."
 
-#: src/mainwindow_actions.cpp:502
+#: src/mainwindow_actions.cpp:504
 #, kde-format
 msgid "Show Color Tags in Timeline"
 msgstr "Zobraziť farebné štítky v časovej osi"
 
-#: src/mainwindow_actions.cpp:503
+#: src/mainwindow_actions.cpp:505
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the display of clip tags in the timeline (default is On)."
 msgstr "Prepína zobrazenie štítkov klipov v časovej osi (predvolene Zapnuté)."
 
-#: src/mainwindow_actions.cpp:509
+#: src/mainwindow_actions.cpp:511
 #, kde-format
 msgid "Fit Zoom to Project"
 msgstr "Prispôsobiť priblíženie projektu"
 
-#: src/mainwindow_actions.cpp:510
+#: src/mainwindow_actions.cpp:512
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31418,12 +31418,12 @@ msgstr ""
 "Nastaví úroveň priblíženia tak, aby sa celý projekt zmestil do okien časovej "
 "osi."
 
-#: src/mainwindow_actions.cpp:535
+#: src/mainwindow_actions.cpp:537
 #, kde-format
 msgid "Experimental GPU processing enabled - not for production"
 msgstr "Experimentálne spracovanie GPU povolené - nie pre produkciu"
 
-#: src/mainwindow_actions.cpp:546
+#: src/mainwindow_actions.cpp:548
 #, kde-format
 msgid "Active tool and editing mode"
 msgstr "Aktívny nástroj a režim úprav"
@@ -31431,232 +31431,232 @@ msgstr "Aktívny nástroj a režim úprav"
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, encoder_threads)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, gopSpinner)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, bFramesSpinner)
-#: src/mainwindow_actions.cpp:600 src/ui/editrenderpreset_ui.ui:550
+#: src/mainwindow_actions.cpp:602 src/ui/editrenderpreset_ui.ui:550
 #: src/ui/editrenderpreset_ui.ui:693 src/ui/renderwidget_ui.ui:784
 #, kde-format
 msgid "Auto"
 msgstr "Auto"
 
-#: src/mainwindow_actions.cpp:605
+#: src/mainwindow_actions.cpp:607
 #, kde-format
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: src/mainwindow_actions.cpp:610
+#: src/mainwindow_actions.cpp:612
 #, kde-format
 msgid "DirectX (ANGLE)"
 msgstr "DirectX (ANGLE)"
 
-#: src/mainwindow_actions.cpp:615
+#: src/mainwindow_actions.cpp:617
 #, kde-format
 msgid "Software OpenGL"
 msgstr "Softvérové OpenGL"
 
-#: src/mainwindow_actions.cpp:625
+#: src/mainwindow_actions.cpp:627
 #, kde-format
 msgid "Run Config Wizard…"
 msgstr "Spustiť konfiguračného sprievodcu"
 
-#: src/mainwindow_actions.cpp:626
+#: src/mainwindow_actions.cpp:628
 #, kde-format
 msgid "Project Settings…"
 msgstr "Nastavenia projektu"
 
-#: src/mainwindow_actions.cpp:632
+#: src/mainwindow_actions.cpp:634
 #, kde-format
 msgid "Stop Render"
 msgstr "Zastaviť renderovanie"
 
-#: src/mainwindow_actions.cpp:637
+#: src/mainwindow_actions.cpp:639
 #, kde-format
 msgid "Reset Configuration…"
 msgstr "Obnoviť konfiguráciu"
 
-#: src/mainwindow_actions.cpp:641 src/mainwindow_actions.cpp:647
-#: src/mainwindow_actions.cpp:653 src/mainwindow_actions.cpp:659
+#: src/mainwindow_actions.cpp:643 src/mainwindow_actions.cpp:649
+#: src/mainwindow_actions.cpp:655 src/mainwindow_actions.cpp:661
 #: src/monitor/monitor.cpp:400 src/monitor/monitormanager.cpp:553
 #: src/monitor/monitormanager.cpp:559
 #, kde-format
 msgid "Pause"
 msgstr "Pozastaviť"
 
-#: src/mainwindow_actions.cpp:641
+#: src/mainwindow_actions.cpp:643
 #, kde-format
 msgid "Play Zone From Cursor"
 msgstr "Prehrať zónu od kurzora"
 
-#: src/mainwindow_actions.cpp:647
+#: src/mainwindow_actions.cpp:649
 #, kde-format
 msgid "Play Zone"
 msgstr "Prehrať zónu"
 
-#: src/mainwindow_actions.cpp:653
+#: src/mainwindow_actions.cpp:655
 #, kde-format
 msgid "Loop Zone"
 msgstr "Opakovať v slučke zónu"
 
-#: src/mainwindow_actions.cpp:659
+#: src/mainwindow_actions.cpp:661
 #, kde-format
 msgid "Loop Selected Clip"
 msgstr "Opakovať v slučke vybraný klip"
 
-#: src/mainwindow_actions.cpp:665
+#: src/mainwindow_actions.cpp:667
 #, kde-format
 msgid "Transcode Clips…"
 msgstr "Prekódovať klipy"
 
-#: src/mainwindow_actions.cpp:666
+#: src/mainwindow_actions.cpp:668
 #, kde-format
 msgid "OpenTimelineIO E&xport…"
 msgstr "OpenTimelineIO E&xportovať…"
 
-#: src/mainwindow_actions.cpp:670
+#: src/mainwindow_actions.cpp:672
 #, kde-format
 msgid "OpenTimelineIO &Import…"
 msgstr "OpenTimelineIO &Importovať…"
 
-#: src/mainwindow_actions.cpp:675
+#: src/mainwindow_actions.cpp:677
 #, kde-format
 msgid "Archive Project…"
 msgstr "Archivovať projekt"
 
-#: src/mainwindow_actions.cpp:677
+#: src/mainwindow_actions.cpp:679
 #, kde-format
 msgid "Switch Monitor"
 msgstr "Prepnúť monitor"
 
-#: src/mainwindow_actions.cpp:678
+#: src/mainwindow_actions.cpp:680
 #, kde-format
 msgid "Focus Timecode"
 msgstr "Zaostrenie časového kódu"
 
-#: src/mainwindow_actions.cpp:679
+#: src/mainwindow_actions.cpp:681
 #, kde-format
 msgid "Expand Clip"
 msgstr "Expandovať klip"
 
-#: src/mainwindow_actions.cpp:681
+#: src/mainwindow_actions.cpp:683
 #, kde-format
 msgid "Monitor Info Overlay"
 msgstr "Monitor Info Overlay"
 
-#: src/mainwindow_actions.cpp:686
+#: src/mainwindow_actions.cpp:688
 #, kde-format
 msgid "Monitor Overlay Timecode"
 msgstr "Prekrytie monitora časový kód"
 
-#: src/mainwindow_actions.cpp:691
+#: src/mainwindow_actions.cpp:693
 #, kde-format
 msgid "Monitor Overlay Playback Fps"
 msgstr "Monitorovať FPS prehrávania"
 
-#: src/mainwindow_actions.cpp:696
+#: src/mainwindow_actions.cpp:698
 #, kde-format
 msgid "Monitor Overlay Markers"
 msgstr "Prekrytie monitora označníky"
 
-#: src/mainwindow_actions.cpp:701
+#: src/mainwindow_actions.cpp:703
 #, kde-format
 msgid "Monitor Overlay Audio Waveform"
 msgstr "Prekrytie monitora zvukový tvar vlny"
 
-#: src/mainwindow_actions.cpp:706
+#: src/mainwindow_actions.cpp:708
 #, kde-format
 msgid "Monitor Overlay Clip Jobs"
 msgstr "Prekrytie monitora bezpečné zóny"
 
-#: src/mainwindow_actions.cpp:724
+#: src/mainwindow_actions.cpp:726
 #, kde-format
 msgid "Full Resolution (1:1)"
 msgstr "Úplné Rozlíšenie (1:1)"
 
-#: src/mainwindow_actions.cpp:728 src/monitor/monitor.cpp:235
+#: src/mainwindow_actions.cpp:730 src/monitor/monitor.cpp:235
 #, kde-format
 msgid "1080p"
 msgstr "1080p"
 
-#: src/mainwindow_actions.cpp:732 src/monitor/monitor.cpp:235
+#: src/mainwindow_actions.cpp:734 src/monitor/monitor.cpp:235
 #, kde-format
 msgid "720p"
 msgstr "720p"
 
-#: src/mainwindow_actions.cpp:736 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:738 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "540p"
 msgstr "540p"
 
-#: src/mainwindow_actions.cpp:740 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:742 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "360p"
 msgstr "360p"
 
-#: src/mainwindow_actions.cpp:744 src/monitor/monitor.cpp:236
+#: src/mainwindow_actions.cpp:746 src/monitor/monitor.cpp:236
 #, kde-format
 msgid "270p"
 msgstr "270p"
 
-#: src/mainwindow_actions.cpp:778
+#: src/mainwindow_actions.cpp:780
 #, kde-format
 msgid "Real Time (drop frames)"
 msgstr "Reálny čas (vypustiť snímky)"
 
-#: src/mainwindow_actions.cpp:784
+#: src/mainwindow_actions.cpp:786
 #, kde-format
 msgid "Insert Zone in Project Bin"
 msgstr "Vložiť zónu do koša strome"
 
-#: src/mainwindow_actions.cpp:786
+#: src/mainwindow_actions.cpp:788
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Creates a new clip in the project bin from the defined zone."
 msgstr "Vytvorí nový klip v koši projektu z definovanej zóny."
 
-#: src/mainwindow_actions.cpp:789
+#: src/mainwindow_actions.cpp:791
 #, kde-format
 msgid "Go to Previous Snap Point"
 msgstr "Prejsť na predchádzajúcu zarážku"
 
-#: src/mainwindow_actions.cpp:791
+#: src/mainwindow_actions.cpp:793
 #, kde-format
 msgid "Go to Next Snap Point"
 msgstr "Prejsť na nasledujúcu zarážku"
 
-#: src/mainwindow_actions.cpp:794
+#: src/mainwindow_actions.cpp:796
 #, kde-format
 msgid "Go to Clip Start"
 msgstr "Prejsť na začiatok klipu"
 
-#: src/mainwindow_actions.cpp:796
+#: src/mainwindow_actions.cpp:798
 #, kde-format
 msgid "Go to Clip End"
 msgstr "Prejsť na koniec klipu"
 
-#: src/mainwindow_actions.cpp:798
+#: src/mainwindow_actions.cpp:800
 #, kde-format
 msgid "Go to Previous Marker"
 msgstr "Prejsť na predchádzajúcu značku"
 
-#: src/mainwindow_actions.cpp:800
+#: src/mainwindow_actions.cpp:802
 #, kde-format
 msgid "Go to Next Marker"
 msgstr "Prejsť na nasledujúcu značku"
 
-#: src/mainwindow_actions.cpp:802
+#: src/mainwindow_actions.cpp:804
 #, kde-format
 msgid "Align Playhead to Mouse Position"
 msgstr "Zarovnať Playhead na pozíciu myši"
 
-#: src/mainwindow_actions.cpp:805
+#: src/mainwindow_actions.cpp:807
 #, kde-format
 msgid "Grab Current Item"
 msgstr "Uchytiť aktuálnu položku"
 
-#: src/mainwindow_actions.cpp:808
+#: src/mainwindow_actions.cpp:810
 #, kde-format
 msgid "Overwrite Clip Zone in Timeline"
 msgstr "Prepísať zónu klipu v časovej osi"
 
-#: src/mainwindow_actions.cpp:810
+#: src/mainwindow_actions.cpp:812
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31668,12 +31668,12 @@ msgstr ""
 "pozíciu prehrávacieho kurzora v aktívnej časovej osi. Klipy na pozícii "
 "vloženia sú rozrezané a prepísané."
 
-#: src/mainwindow_actions.cpp:812
+#: src/mainwindow_actions.cpp:814
 #, kde-format
 msgid "Insert Clip Zone in Timeline"
 msgstr "Vložiť zónu klipu do časovej osi"
 
-#: src/mainwindow_actions.cpp:814
+#: src/mainwindow_actions.cpp:816
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31685,12 +31685,12 @@ msgstr ""
 "pozíciu prehrávacieho kurzora v aktívnej časovej osi. Klipy na pozícii "
 "vloženia sú rozrezané a posunuté doprava."
 
-#: src/mainwindow_actions.cpp:816
+#: src/mainwindow_actions.cpp:818
 #, kde-format
 msgid "Extract Timeline Zone"
 msgstr "Extrahovať časové pásmo"
 
-#: src/mainwindow_actions.cpp:818
+#: src/mainwindow_actions.cpp:820
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31700,12 +31700,12 @@ msgstr ""
 "Kliknutím odstránite zónu časovej osi z časovej osi. Všetky klipy napravo sa "
 "posunú doľava."
 
-#: src/mainwindow_actions.cpp:819
+#: src/mainwindow_actions.cpp:821
 #, kde-format
 msgid "Lift Timeline Zone"
 msgstr "Zdvihnúť zónu náhľadu"
 
-#: src/mainwindow_actions.cpp:821
+#: src/mainwindow_actions.cpp:823
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31715,12 +31715,12 @@ msgstr ""
 "Kliknutím odstránite zónu časovej osi z časovej osi. Všetky klipy napravo "
 "zostanú na svojom mieste."
 
-#: src/mainwindow_actions.cpp:823
+#: src/mainwindow_actions.cpp:825
 #, kde-format
 msgid "Add Preview Zone"
 msgstr "Pridať zónu náhľadu"
 
-#: src/mainwindow_actions.cpp:824
+#: src/mainwindow_actions.cpp:826
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31728,12 +31728,12 @@ msgid ""
 msgstr ""
 "Add the currently defined timeline/selection zone as a preview render zone"
 
-#: src/mainwindow_actions.cpp:826 src/timeline2/view/previewmanager.cpp:595
+#: src/mainwindow_actions.cpp:828 src/timeline2/view/previewmanager.cpp:595
 #, kde-format
 msgid "Remove Preview Zone"
 msgstr "Odstrániť zónu náhľadu"
 
-#: src/mainwindow_actions.cpp:829
+#: src/mainwindow_actions.cpp:831
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31743,23 +31743,23 @@ msgstr ""
 "Removes the currently defined timeline/selection zone from the preview "
 "render zone. Note that this can leave gaps in the preview render zones."
 
-#: src/mainwindow_actions.cpp:831 src/timeline2/view/previewmanager.cpp:516
+#: src/mainwindow_actions.cpp:833 src/timeline2/view/previewmanager.cpp:516
 #, kde-format
 msgid "Remove All Preview Zones"
 msgstr "Odstrániť všetky zóny náhľadu"
 
-#: src/mainwindow_actions.cpp:832
+#: src/mainwindow_actions.cpp:834
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Remove all preview render zones."
 msgstr "Odstrániť všetky zóny náhľadu"
 
-#: src/mainwindow_actions.cpp:833
+#: src/mainwindow_actions.cpp:835
 #, kde-format
 msgid "Start Preview Render"
 msgstr "Spustiť renderovanie náhľadu"
 
-#: src/mainwindow_actions.cpp:836
+#: src/mainwindow_actions.cpp:838
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31771,254 +31771,254 @@ msgstr ""
 "with complex and many effects).<nl/>Click on the down-arrow icon to get a "
 "list of options (for example: add preview render zone, remove all zones)."
 
-#: src/mainwindow_actions.cpp:838
+#: src/mainwindow_actions.cpp:840
 #, kde-format
 msgid "Stop Preview Render"
 msgstr "Zastaviť renderovanie náhľadu"
 
-#: src/mainwindow_actions.cpp:840
+#: src/mainwindow_actions.cpp:842
 #, kde-format
 msgid "Adjust Timeline Zone to Selection"
 msgstr "Prispôsobiť zónu časovej osi k výberu"
 
-#: src/mainwindow_actions.cpp:842
+#: src/mainwindow_actions.cpp:844
 #, kde-format
 msgid "Select Clip"
 msgstr "Vybrať klip"
 
-#: src/mainwindow_actions.cpp:843
+#: src/mainwindow_actions.cpp:845
 #, kde-format
 msgid "Deselect Clip"
 msgstr "Zrušiť výber klipu"
 
-#: src/mainwindow_actions.cpp:844
+#: src/mainwindow_actions.cpp:846
 #, kde-format
 msgid "Add Clip to Selection"
 msgstr "Pridať klip do výberu"
 
-#: src/mainwindow_actions.cpp:846
+#: src/mainwindow_actions.cpp:848
 #, kde-format
 msgid "Select Transition"
 msgstr "Vybrať prechod"
 
-#: src/mainwindow_actions.cpp:848
+#: src/mainwindow_actions.cpp:850
 #, kde-format
 msgid "Deselect Transition"
 msgstr "Zrušiť výber prechodu"
 
-#: src/mainwindow_actions.cpp:850
+#: src/mainwindow_actions.cpp:852
 #, kde-format
 msgid "Add Transition to Selection"
 msgstr "Pridať prechod do výberu"
 
-#: src/mainwindow_actions.cpp:853
+#: src/mainwindow_actions.cpp:855
 #, kde-format
 msgid "Delete All Markers"
 msgstr "Vymazať všetky značky"
 
-#: src/mainwindow_actions.cpp:855
+#: src/mainwindow_actions.cpp:857
 #, kde-format
 msgid "Add Marker Quickly"
 msgstr "Pridať rýchlo značku/vodidlo"
 
-#: src/mainwindow_actions.cpp:859
+#: src/mainwindow_actions.cpp:861
 #, kde-format
 msgid "Add Marker Category 1"
 msgstr "Pridať kategóriu značky 1"
 
-#: src/mainwindow_actions.cpp:863
+#: src/mainwindow_actions.cpp:865
 #, kde-format
 msgid "Add Marker Category 2"
 msgstr "Pridať kategóriu značky 2"
 
-#: src/mainwindow_actions.cpp:867
+#: src/mainwindow_actions.cpp:869
 #, kde-format
 msgid "Add Marker Category 3"
 msgstr "Pridať kategóriu značky 3"
 
-#: src/mainwindow_actions.cpp:871
+#: src/mainwindow_actions.cpp:873
 #, kde-format
 msgid "Add Marker Category 4"
 msgstr "Pridať kategóriu značky 4"
 
-#: src/mainwindow_actions.cpp:875
+#: src/mainwindow_actions.cpp:877
 #, kde-format
 msgid "Add Marker Category 5"
 msgstr "Pridať kategóriu značky 5"
 
-#: src/mainwindow_actions.cpp:879
+#: src/mainwindow_actions.cpp:881
 #, kde-format
 msgid "Add Marker Category 6"
 msgstr "Pridať kategóriu značky 6"
 
-#: src/mainwindow_actions.cpp:883
+#: src/mainwindow_actions.cpp:885
 #, kde-format
 msgid "Add Marker Category 7"
 msgstr "Pridať kategóriu značky 7"
 
-#: src/mainwindow_actions.cpp:887
+#: src/mainwindow_actions.cpp:889
 #, kde-format
 msgid "Add Marker Category 8"
 msgstr "Pridať kategóriu značky 8"
 
-#: src/mainwindow_actions.cpp:891
+#: src/mainwindow_actions.cpp:893
 #, kde-format
 msgid "Add Marker Category 9"
 msgstr "Pridať kategóriu značky 9"
 
-#: src/mainwindow_actions.cpp:895
+#: src/mainwindow_actions.cpp:897
 #, kde-format
 msgid "Add Marker Category 10"
 msgstr "Pridať kategóriu značky 10"
 
-#: src/mainwindow_actions.cpp:899
+#: src/mainwindow_actions.cpp:901
 #, kde-format
 msgid "Current Selection"
 msgstr "Aktuálny výber"
 
-#: src/mainwindow_actions.cpp:901
+#: src/mainwindow_actions.cpp:903
 #, kde-format
 msgid "Add Marker"
 msgstr "Pridať značku"
 
-#: src/mainwindow_actions.cpp:904
+#: src/mainwindow_actions.cpp:906
 #, kde-format
 msgid "Delete Marker"
 msgstr "Vymazať značku"
 
-#: src/mainwindow_actions.cpp:907
+#: src/mainwindow_actions.cpp:909
 #, kde-format
 msgid "Edit Marker…"
 msgstr "Upraviť značku"
 
-#: src/mainwindow_actions.cpp:912
+#: src/mainwindow_actions.cpp:914
 #: src/timeline2/model/timelinefunctions.cpp:1336
 #, kde-format
 msgid "Restore Audio"
 msgstr "Obnoviť zvuk"
 
-#: src/mainwindow_actions.cpp:915
+#: src/mainwindow_actions.cpp:917
 #, kde-format
 msgid "Extract Clip"
 msgstr "Extrahovať klip"
 
-#: src/mainwindow_actions.cpp:919
+#: src/mainwindow_actions.cpp:921
 #, kde-format
 msgid "Save Clip Part to Bin"
 msgstr "Uložiť výber časového pásma"
 
-#: src/mainwindow_actions.cpp:922
+#: src/mainwindow_actions.cpp:924
 #, kde-format
 msgid "Enable Selected Clips"
 msgstr "Povoliť vybrané klipy"
 
-#: src/mainwindow_actions.cpp:924
+#: src/mainwindow_actions.cpp:926
 #, kde-format
 msgid "Disable Selected Clips"
 msgstr "Zakázať vybrané klipy"
 
-#: src/mainwindow_actions.cpp:929
+#: src/mainwindow_actions.cpp:931
 #, kde-format
 msgid "Set Audio Reference"
 msgstr "Nastaviť zvukovú referenciu"
 
-#: src/mainwindow_actions.cpp:932
+#: src/mainwindow_actions.cpp:934
 #, kde-format
 msgid "Align Audio to Reference"
 msgstr "Zarovnať zvuk podľa referencie"
 
-#: src/mainwindow_actions.cpp:936
+#: src/mainwindow_actions.cpp:938
 #, kde-format
 msgid "Set Timecode Reference"
 msgstr "Nastaviť referenciu časového kódu"
 
-#: src/mainwindow_actions.cpp:938
+#: src/mainwindow_actions.cpp:940
 #, kde-format
 msgid "Align Timecode to Reference"
 msgstr "Zarovnať časový kód podľa referencie"
 
-#: src/mainwindow_actions.cpp:942
+#: src/mainwindow_actions.cpp:944
 #, kde-format
 msgid "Edit Duration"
 msgstr "Upraviť dĺžku trvania"
 
-#: src/mainwindow_actions.cpp:946
+#: src/mainwindow_actions.cpp:948
 #, kde-format
 msgid "Change Speed"
 msgstr "Zmeniť rýchlosť"
 
-#: src/mainwindow_actions.cpp:949
+#: src/mainwindow_actions.cpp:951
 #, kde-format
 msgid "Time Remap"
 msgstr "Premapovanie času"
 
-#: src/mainwindow_actions.cpp:953
+#: src/mainwindow_actions.cpp:955
 #, kde-format
 msgid "Clip in Project Bin"
 msgstr "Klip v koši projektu"
 
-#: src/mainwindow_actions.cpp:956
+#: src/mainwindow_actions.cpp:958
 #, kde-format
 msgid "Search Bin Clip…"
 msgstr "Hľadať klip v koši…"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CutJobDialog_UI)
-#: src/mainwindow_actions.cpp:962 src/ui/cutjobdialog_ui.ui:18
+#: src/mainwindow_actions.cpp:964 src/ui/cutjobdialog_ui.ui:18
 #, kde-format
 msgid "Cut Clip"
 msgstr "Strihať klip"
 
-#: src/mainwindow_actions.cpp:964
+#: src/mainwindow_actions.cpp:966
 #, kde-format
 msgid "Replace with Bin Selection"
 msgstr "Nahradiť výberom zo zásobníka"
 
-#: src/mainwindow_actions.cpp:967
+#: src/mainwindow_actions.cpp:969
 #, kde-format
 msgid "Cut All Clips"
 msgstr "Strihať všetky klipy"
 
-#: src/mainwindow_actions.cpp:969
+#: src/mainwindow_actions.cpp:971
 #, kde-format
 msgid "Delete Selected Item"
 msgstr "Vymazať vybranú položku"
 
-#: src/mainwindow_actions.cpp:972
+#: src/mainwindow_actions.cpp:974
 #, kde-format
 msgid "Resize Item Start"
 msgstr "Zmeniť veľkosť začiatku položky"
 
-#: src/mainwindow_actions.cpp:975
+#: src/mainwindow_actions.cpp:977
 #, kde-format
 msgid "Resize Item End"
 msgstr "Zmeniť veľkosť konca položky"
 
-#: src/mainwindow_actions.cpp:979
+#: src/mainwindow_actions.cpp:981
 #, kde-format
 msgid "Paste Effects"
 msgstr "Vložiť efekty"
 
-#: src/mainwindow_actions.cpp:982
+#: src/mainwindow_actions.cpp:984
 #, kde-format
 msgid "Remove Effects"
 msgstr "Odstrániť efekty"
 
-#: src/mainwindow_actions.cpp:986
+#: src/mainwindow_actions.cpp:988
 #, kde-format
 msgid "Group Clips"
 msgstr "Zoskupiť klipy"
 
-#: src/mainwindow_actions.cpp:990
+#: src/mainwindow_actions.cpp:992
 #, kde-format
 msgid "Ungroup Clips"
 msgstr "Zrušiť zoskupenie klipov"
 
-#: src/mainwindow_actions.cpp:995
+#: src/mainwindow_actions.cpp:997
 #, kde-format
 msgid "Create Sequence from Selection"
 msgstr "Vytvoriť sekvenciu z výberu"
 
-#: src/mainwindow_actions.cpp:998
+#: src/mainwindow_actions.cpp:1000
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32028,12 +32028,12 @@ msgstr ""
 "Pridá aktuálne vybraný klip alebo klipy z časovej osi do nového klipu "
 "sekvencie, ktorý je možné otvoriť v inej záložke časovej osi."
 
-#: src/mainwindow_actions.cpp:1002
+#: src/mainwindow_actions.cpp:1004
 #, kde-format
 msgid "Copy Selection to New Sequence"
 msgstr "Kopírovať výber do novej sekvencie"
 
-#: src/mainwindow_actions.cpp:1005
+#: src/mainwindow_actions.cpp:1007
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32043,145 +32043,145 @@ msgstr ""
 "Skopíruje klip(y) aktuálne vybrané v časovej osi do nového klipu sekvencie, "
 "ktorý možno otvoriť na inej karte časovej osi."
 
-#: src/mainwindow_actions.cpp:1018
+#: src/mainwindow_actions.cpp:1020
 #, kde-format
 msgid "Effect Keyframes"
 msgstr "Upraviť kľúčovú snímku"
 
-#: src/mainwindow_actions.cpp:1019 src/monitor/view/EffectToolBar.qml:115
+#: src/mainwindow_actions.cpp:1021 src/monitor/view/EffectToolBar.qml:115
 #, kde-format
 msgid "Add/Remove Keyframe"
 msgstr "Pridať/Odstrániť kľúčovú snímku"
 
-#: src/mainwindow_actions.cpp:1028
+#: src/mainwindow_actions.cpp:1030
 #, kde-format
 msgid "Insert Space…"
 msgstr "Vložiť medzeru"
 
-#: src/mainwindow_actions.cpp:1029
+#: src/mainwindow_actions.cpp:1031
 #, kde-format
 msgid "Remove Space"
 msgstr "Odstrániť medzeru"
 
-#: src/mainwindow_actions.cpp:1030
+#: src/mainwindow_actions.cpp:1032
 #, kde-format
 msgid "Remove All Spaces After Cursor"
 msgstr "Odstrániť všetky medzery za kurzorom"
 
-#: src/mainwindow_actions.cpp:1031
+#: src/mainwindow_actions.cpp:1033
 #, kde-format
 msgid "Remove All Clips After Cursor"
 msgstr "Odstrániť všetky klipy za kurzorom"
 
-#: src/mainwindow_actions.cpp:1032
+#: src/mainwindow_actions.cpp:1034
 #, kde-format
 msgid "Remove Space in All Tracks"
 msgstr "Odstrániť medzeru vo všetkých stopách"
 
-#: src/mainwindow_actions.cpp:1033
+#: src/mainwindow_actions.cpp:1035
 #, kde-format
 msgid "Switch Solo Audio Track"
 msgstr "Prepnúť sólo zvukovej stopy"
 
-#: src/mainwindow_actions.cpp:1036
+#: src/mainwindow_actions.cpp:1038
 #, kde-format
 msgctxt "@action"
 msgid "Insert Track…"
 msgstr "Vložiť stopu"
 
-#: src/mainwindow_actions.cpp:1040
+#: src/mainwindow_actions.cpp:1042
 #, kde-format
 msgid "Fit all Tracks in View"
 msgstr "Prispôsobiť všetky stopy na zobrazenie"
 
-#: src/mainwindow_actions.cpp:1046
+#: src/mainwindow_actions.cpp:1048
 #: src/timeline2/view/timelinecontroller.cpp:5720
 #, kde-format
 msgid "Sequence effects"
 msgstr "Efekty sekvencie"
 
-#: src/mainwindow_actions.cpp:1053
+#: src/mainwindow_actions.cpp:1055
 #, kde-format
 msgid "Switch Track Target Audio Stream"
 msgstr "Prepnúť cieľový zvukový prúd stopy"
 
-#: src/mainwindow_actions.cpp:1057
+#: src/mainwindow_actions.cpp:1059
 #, kde-format
 msgid "Delete Track…"
 msgstr "Vymazať stopu…"
 
-#: src/mainwindow_actions.cpp:1062
+#: src/mainwindow_actions.cpp:1064
 #, kde-format
 msgid "Move Track Up"
 msgstr "Presunúť stopu nahor"
 
-#: src/mainwindow_actions.cpp:1066
+#: src/mainwindow_actions.cpp:1068
 #, kde-format
 msgid "Move Track Down"
 msgstr "Presunúť stopu nadol"
 
-#: src/mainwindow_actions.cpp:1070
+#: src/mainwindow_actions.cpp:1072
 #, kde-format
 msgid "Show Record Controls"
 msgstr "Zobraziť ovládacie prvky nahrávania"
 
-#: src/mainwindow_actions.cpp:1076
+#: src/mainwindow_actions.cpp:1078
 #, kde-format
 msgid "Select All in Current Track"
 msgstr "Vybrať všetko v aktuálnej stope"
 
-#: src/mainwindow_actions.cpp:1092
+#: src/mainwindow_actions.cpp:1094
 #, kde-format
 msgid "Manage Cached Data…"
 msgstr "Spravovať údaje vyrovnávacej pamäte"
 
-#: src/mainwindow_actions.cpp:1095
+#: src/mainwindow_actions.cpp:1097
 #, kde-format
 msgid "Disable Timeline Preview"
 msgstr "Zakázať náhľad časovej osi"
 
-#: src/mainwindow_actions.cpp:1100
+#: src/mainwindow_actions.cpp:1102
 #, kde-format
 msgid "Add/Remove Timeline Marker"
 msgstr "Pridať/odstrániť značku časovej osi"
 
-#: src/mainwindow_actions.cpp:1101
+#: src/mainwindow_actions.cpp:1103
 #, kde-format
 msgid "Delete Timeline Marker"
 msgstr "Vymazať značku časovej osi"
 
-#: src/mainwindow_actions.cpp:1102
+#: src/mainwindow_actions.cpp:1104
 #, kde-format
 msgid "Delete All Timeline Markers"
 msgstr "Vymazať všetky značky časovej osi"
 
-#: src/mainwindow_actions.cpp:1104 src/timeline2/view/timelinewidget.cpp:188
+#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:188
 #: src/timeline2/view/timelinewidget.cpp:218
 #, kde-format
 msgid "Identify Gaps"
 msgstr "Identifikovať medzery"
 
-#: src/mainwindow_actions.cpp:1105
+#: src/mainwindow_actions.cpp:1107
 #, kde-format
 msgid "Edit Timeline Marker…"
 msgstr "Upraviť značku časovej osi…"
 
-#: src/mainwindow_actions.cpp:1107
+#: src/mainwindow_actions.cpp:1109
 #, kde-format
 msgid "Export Markers…"
 msgstr "Exportovať značky"
 
-#: src/mainwindow_actions.cpp:1108
+#: src/mainwindow_actions.cpp:1110
 #, kde-format
 msgid "Search Marker…"
 msgstr "Hľadať značku…"
 
-#: src/mainwindow_actions.cpp:1111 src/mainwindow_actions.cpp:1114
+#: src/mainwindow_actions.cpp:1113 src/mainwindow_actions.cpp:1116
 #, kde-format
 msgid "Lock Timeline Markers"
 msgstr "Zamknúť značky časovej osi"
 
-#: src/mainwindow_actions.cpp:1116
+#: src/mainwindow_actions.cpp:1118
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32191,42 +32191,42 @@ msgstr ""
 "Lock Timeline Markers. When locked, the markers won't move when using the "
 "spacer tool or inserting/removing blank in tracks."
 
-#: src/mainwindow_actions.cpp:1118
+#: src/mainwindow_actions.cpp:1120
 #, kde-format
 msgid "Add Subtitle"
 msgstr "Pridať titulky"
 
-#: src/mainwindow_actions.cpp:1120
+#: src/mainwindow_actions.cpp:1122
 #, kde-format
 msgid "Disable Subtitle"
 msgstr "Zakázať titulok"
 
-#: src/mainwindow_actions.cpp:1121
+#: src/mainwindow_actions.cpp:1123
 #, kde-format
 msgid "Lock Subtitle"
 msgstr "Zamknúť titulok"
 
-#: src/mainwindow_actions.cpp:1123
+#: src/mainwindow_actions.cpp:1125
 #, kde-format
 msgid "Manage Subtitles"
 msgstr "Titulky"
 
-#: src/mainwindow_actions.cpp:1125
+#: src/mainwindow_actions.cpp:1127
 #, kde-format
 msgid "Import Subtitle File…"
 msgstr "Importovať súbor titulkov…"
 
-#: src/mainwindow_actions.cpp:1127
+#: src/mainwindow_actions.cpp:1129
 #, kde-format
 msgid "Export Subtitle File…"
 msgstr "Exportovať súbor titulkov…"
 
-#: src/mainwindow_actions.cpp:1128
+#: src/mainwindow_actions.cpp:1130
 #, kde-format
 msgid "Speech Recognition…"
 msgstr "Rozpoznávanie reči…"
 
-#: src/mainwindow_actions.cpp:1135
+#: src/mainwindow_actions.cpp:1137
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -32236,107 +32236,107 @@ msgstr ""
 "This switches between having a <emphasis>Menubar</emphasis> and having a "
 "<interface>Hamburger Menu</interface> button in the main Toolbar."
 
-#: src/mainwindow_actions.cpp:1164
+#: src/mainwindow_actions.cpp:1166
 #, kde-format
 msgid "Copy Debug Information"
 msgstr "Kopírovať ladiace informácie"
 
-#: src/mainwindow_actions.cpp:1166
+#: src/mainwindow_actions.cpp:1168
 #, kde-format
 msgid "Disable Timeline Effects"
 msgstr "Zakázať efekty časovej osi"
 
-#: src/mainwindow_actions.cpp:1188
+#: src/mainwindow_actions.cpp:1190
 #, kde-format
 msgid "Track menu"
 msgstr "Ponuka stopy"
 
-#: src/mainwindow_actions.cpp:1192
+#: src/mainwindow_actions.cpp:1194
 #, kde-format
 msgid "Toggle Track Disabled"
 msgstr "Prepnúť stopy na zakázané"
 
-#: src/mainwindow_actions.cpp:1194
+#: src/mainwindow_actions.cpp:1196
 #, kde-format
 msgid "Toggle All Tracks Disabled"
 msgstr "Prepnúť všetky stopy na zakázané"
 
-#: src/mainwindow_actions.cpp:1196
+#: src/mainwindow_actions.cpp:1198
 #, kde-format
 msgid "Toggle Track Lock"
 msgstr "Prepnúť zámok stopy"
 
-#: src/mainwindow_actions.cpp:1198
+#: src/mainwindow_actions.cpp:1200
 #, kde-format
 msgid "Toggle All Tracks Lock"
 msgstr "Prepnúť všetky zámky stopy"
 
-#: src/mainwindow_actions.cpp:1200
+#: src/mainwindow_actions.cpp:1202
 #, kde-format
 msgid "Toggle Track Target"
 msgstr "Prepnúť cieľ stopy"
 
-#: src/mainwindow_actions.cpp:1202
+#: src/mainwindow_actions.cpp:1204
 #, kde-format
 msgid "Toggle Track Active"
 msgstr "Prepnúť aktivitu stopy"
 
-#: src/mainwindow_actions.cpp:1204
+#: src/mainwindow_actions.cpp:1206
 #, kde-format
 msgid "Toggle All Tracks Active"
 msgstr "Prepnúť všetky stopy na aktívne"
 
-#: src/mainwindow_actions.cpp:1206
+#: src/mainwindow_actions.cpp:1208
 #, kde-format
 msgid "Switch All Tracks Active"
 msgstr "Prepnúť všetky stopy na aktívne"
 
-#: src/mainwindow_actions.cpp:1208
+#: src/mainwindow_actions.cpp:1210
 #, kde-format
 msgid "Restore Current Clip Target Tracks"
 msgstr "Restore Current Clip Target Tracks"
 
-#: src/mainwindow_actions.cpp:1210
+#: src/mainwindow_actions.cpp:1212
 #, kde-format
 msgid "Add Project Note"
 msgstr "Pridať poznámku projektu"
 
-#: src/mainwindow_actions.cpp:1216
+#: src/mainwindow_actions.cpp:1218
 #, kde-format
 msgid "Select Audio Track %1"
 msgstr "Vybrať audio stopu %1"
 
-#: src/mainwindow_actions.cpp:1219
+#: src/mainwindow_actions.cpp:1221
 #, kde-format
 msgid "Select Video Track %1"
 msgstr "Vybrať video stopu %1"
 
-#: src/mainwindow_actions.cpp:1223
+#: src/mainwindow_actions.cpp:1225
 #, kde-format
 msgid "Select Target %1"
 msgstr "Vybrať cieľ %1"
 
-#: src/mainwindow_actions.cpp:1239
+#: src/mainwindow_actions.cpp:1241
 #, kde-format
 msgid "Extract Frame…"
 msgstr "Extrahovať snímku..."
 
-#: src/mainwindow_actions.cpp:1242
+#: src/mainwindow_actions.cpp:1244
 #, kde-format
 msgid "Extract Frame to Project…"
 msgstr "Extrahovať snímku do projektu..."
 
-#: src/mainwindow_actions.cpp:1245
+#: src/mainwindow_actions.cpp:1247
 #, kde-format
 msgid "Extract Frame to Clipboard"
 msgstr "Extrahovať snímku do schránky"
 
-#: src/mainwindow_actions.cpp:1275
+#: src/mainwindow_actions.cpp:1277
 #, kde-format
 msgid "Restore video"
 msgstr "Obnoviť video"
 
-#: src/mainwindow_actions.cpp:1275
+#: src/mainwindow_actions.cpp:1277
 #, kde-format
 msgid "Restore audio"
 msgstr "Obnoviť zvuk"
