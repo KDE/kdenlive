@@ -1800,8 +1800,10 @@ function getTrackColor(audio, header) {
 
             Item {
                 // Guide zone delimiter
+                width: root.width - root.headerWidth
                 Rectangle {
-                    width: rulercontainer.width
+                    anchors.left: parent.left
+                    anchors.right: parent.right
                     height: 1
                     anchors.top: parent.top
                     anchors.topMargin: ruler.guideLabelHeight
@@ -1811,7 +1813,8 @@ function getTrackColor(audio, header) {
 
                 // monitor zone
                 Rectangle {
-                    width: rulercontainer.width
+                    anchors.left: parent.left
+                    anchors.right: parent.right
                     height: 1
                     anchors.top: parent.top
                     anchors.topMargin: ruler.height - ruler.zoneHeight
@@ -1826,14 +1829,17 @@ function getTrackColor(audio, header) {
                 Flickable {
                     // Non-slider scroll area for the Ruler.
                     id: rulercontainer
-                    width: root.width - root.headerWidth
+                    anchors.left: parent.left
+                    anchors.right: parent.right
                     height: Math.round(K.UiUtils.baseSizeMedium * 2.5) + ruler.guideLabelHeight
                     contentX: scrollView.contentX
                     contentWidth: Math.max(parent.width, root.timeline.fullDuration * root.timeScale)
                     interactive: false
                     clip: true
                     onWidthChanged: {
-                        ruler.adjustStepSize()
+                        if (visible) {
+                            ruler.adjustStepSize()
+                        }
                     }
                     Ruler {
                         id: ruler
@@ -1883,14 +1889,16 @@ function getTrackColor(audio, header) {
                 MouseArea {
                     anchors.top: parent.top
                     height: rulercontainer.height
-                    width: rulercontainer.width
+                    anchors.left: parent.left
+                    anchors.right: parent.right
                     acceptedButtons: Qt.NoButton
                                 cursorShape: tracksArea.isCursorHidden ? Qt.BlankCursor : ruler.cursorShape
                 }
 
                 Item {
                     id: baseContainer
-                    width: root.width - root.headerWidth
+                    anchors.left: parent.left
+                    anchors.right: parent.right
                     height: root.height - ruler.height
                     y: ruler.height
                     clip: true

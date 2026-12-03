@@ -554,12 +554,9 @@ Item {
     // Ruler marks
     Item {
         id: timecodeContainer
-        anchors.top: parent.top
+        anchors.fill: parent
         anchors.topMargin: rulerRoot.guideLabelHeight
-        anchors.bottom: parent.bottom
         anchors.bottomMargin: rulerRoot.zoneHeight
-        anchors.left: parent.left
-        anchors.right: parent.right
     Repeater {
         id: tickRepeater
         model: Math.ceil(rulerRoot.rulercontainerWidth / rulerRoot.tickSpacing) + 2
