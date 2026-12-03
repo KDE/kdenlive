@@ -187,7 +187,7 @@ Rectangle {
     // frame ticks
     Repeater {
         id: rulerTicks
-        model: (ruler.duration > 0 && ruler.tickDistance > 0) ? (ruler.width / ruler.tickDistance + 2) : 0
+        model: (ruler.duration > 0 && ruler.tickDistance > 5) ? (ruler.width / ruler.tickDistance + 2) : 0
         Rectangle {
             required property int index
             x: index * ruler.tickDistance - (ruler.rulerZoomOffset % ruler.tickDistance)

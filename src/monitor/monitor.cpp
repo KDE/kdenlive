@@ -2134,6 +2134,8 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
     }
     m_activeControllerId.clear();
     if (m_controller) {
+        // Ensure no frame stays in the scope's queue
+        m_audioMeterWidget->clear();
         m_glMonitor->resetZoneMode();
         // store last audiothumb zoom / position
         double zoomFactor = m_glMonitor->getControllerProxy()->timeZoomFactor();
@@ -2174,8 +2176,6 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
     }
     disconnect(this, &Monitor::seekPosition, this, &Monitor::seekRemap);
     m_controller = controller;
-    // Ensure no frame stays in the scope's queue
-    m_audioMeterWidget->clear();
     // Check if the view had a monitor zoom that is not relevant (e.g. for audio clips)
     if (m_glMonitor->zoom() > 1.0f) {
         if (!m_controller || m_controller->clipType() == ClipType::Audio) {
@@ -2316,16 +2316,15 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
                 updatePlayAction(false);
             }
             m_audioMeterWidget->audioChannels = m_controller->audioInfo() ? m_controller->audioInfo()->channels() : 0;
+            m_glMonitor->updateAudioChannels(m_audioMeterWidget->audioChannels);
             m_controller->getMarkerModel()->registerSnapModel(m_snaps);
             m_glMonitor->getControllerProxy()->setClipProperties(m_controller->clipId().toInt(), m_controller->clipType(), m_controller->hasAudioAndVideo(),
                                                                  m_controller->clipName(), m_controller->audioSynced(), m_controller->getFilteredMarkerModel());
             if (!m_controller->hasVideo() || KdenliveSettings::displayClipMonitorInfo() & Monitor::AudioWaveformOverlay) {
                 if (m_audioMeterWidget->audioChannels == 0 || !m_controller->hasAudio()) {
-                    qDebug() << "=======\n\nSETTING AUDIO DATA IN MONITOR EMPTY!!!";
                     m_glMonitor->getControllerProxy()->setAudioThumb();
                 } else {
                     QList<int> streamIndexes = m_controller->activeStreams().keys();
-                    qDebug() << "=======\n\nSETTING AUDIO DATA IN MONITOR NOT EMPTY!!!";
                     if (streamIndexes.count() == 1 && streamIndexes.at(0) == INT_MAX) {
                         // Display all streams
                         streamIndexes = m_controller->audioStreams().keys();
@@ -3126,11 +3125,14 @@ void Monitor::setProducer(const QUuid uuid, std::shared_ptr<Mlt::Producer> produ
         }
         return;
     }
-    m_audioMeterWidget->audioChannels = pCore->audioChannels();
+    // Ensure no frame stays in the scope's queue
+    m_audioMeterWidget->clear();
     if (producer) {
         m_markerModel = pCore->currentDoc()->getGuideModel(pCore->currentTimelineId());
+        m_audioMeterWidget->audioChannels = pCore->audioChannels();
     } else {
         m_markerModel.reset();
+        displayAudioMonitor(false);
     }
     if (m_displayedUuid != uuid) {
         m_dirty = false;

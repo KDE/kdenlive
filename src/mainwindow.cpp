@@ -4265,7 +4265,6 @@ void MainWindow::disconnectTimeline(TimelineWidget *timeline, bool onClose)
     disconnect(m_projectMonitor, &Monitor::activateTrack, timeline->controller(), &TimelineController::activateTrackAndSelect);
     disconnect(pCore->library(), &LibraryWidget::saveTimelineSelection, timeline->controller(), &TimelineController::saveTimelineSelection);
     disconnect(pCore.get(), &Core::processDragEnd, timeline, &TimelineWidget::endDrag);
-    pCore->monitorManager()->projectMonitor()->setProducer(QUuid(), nullptr, -2);
     // Audio record actions
     disconnect(pCore.get(), &Core::recordAudio, timeline->controller(), &TimelineController::switchRecording);
 }
