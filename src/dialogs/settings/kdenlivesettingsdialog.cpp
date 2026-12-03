@@ -484,14 +484,7 @@ void KdenliveSettingsDialog::slotUpdateBreezeDrag(bool dragOnTitleBar)
 
 void KdenliveSettingsDialog::initCapturePage()
 {
-    m_configCapture.label->setVisible(false);
-    m_configCapture.kcfg_defaultcapture->setVisible(false);
-    m_configCapture.tabWidget->setCurrentIndex(KdenliveSettings::defaultcapture());
-#ifdef Q_WS_MAC
-    m_configCapture.tabWidget->setEnabled(false);
-    m_configCapture.kcfg_defaultcapture->setEnabled(false);
-    m_configCapture.label->setText(i18n("Capture is not yet available on Mac OS X."));
-#endif
+    m_configCapture.tabWidget->setTabVisible(2, false);
 
     connect(m_configCapture.kcfg_grab_capture_type, static_cast<void (QComboBox::*)(int)>(&QComboBox::currentIndexChanged), this,
             &KdenliveSettingsDialog::slotUpdateGrabRegionStatus);

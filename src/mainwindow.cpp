@@ -294,34 +294,6 @@ void MainWindow::init()
     auto dockGuides = addDock(i18n("Markers"), QStringLiteral("markers"), pCore->guidesList(), KDDockWidgets::Location_OnRight);
     dockGuides->close();
 
-    // Screen grab widget
-    QWidget *grabWidget = new QWidget(this);
-    auto *grabLayout = new QVBoxLayout;
-    grabWidget->setLayout(grabLayout);
-    auto *recToolbar = new QToolBar(grabWidget);
-    grabLayout->addWidget(recToolbar);
-    grabLayout->addStretch(10);
-    // Check number of monitors for FFmpeg screen capture
-    int screens = QApplication::screens().count();
-    if (screens > 1) {
-        auto *screenCombo = new QComboBox(recToolbar);
-        for (int ix = 0; ix < screens; ix++) {
-            screenCombo->addItem(i18n("Monitor %1", ix));
-        }
-        connect(screenCombo, static_cast<void (QComboBox::*)(int)>(&QComboBox::currentIndexChanged), m_clipMonitor, &Monitor::slotSetScreen);
-        recToolbar->addWidget(screenCombo);
-        // Update screen grab monitor choice in case we changed from fullscreen
-        screenCombo->setEnabled(KdenliveSettings::grab_capture_type() == 0);
-    }
-    // Screengrab record action
-    QAction *recAction = m_clipMonitor->recAction();
-    addAction(QStringLiteral("screengrab_record"), recAction);
-    recToolbar->addAction(recAction);
-    QAction *recConfig = actionCollection()->action(QStringLiteral("configure_recording"));
-    recToolbar->addAction(recConfig);
-    auto screenGrabDock = addDock(i18n("Screen Grab"), QStringLiteral("screengrab"), grabWidget);
-    screenGrabDock->close();
-
     // Audio spectrum scope
     m_audioSpectrum = new AudioGraphSpectrum(pCore->monitorManager());
     auto spectrumDock = addDock(i18n("Audio Spectrum"), QStringLiteral("audiospectrum"), m_audioSpectrum);
