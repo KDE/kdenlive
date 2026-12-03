@@ -2343,11 +2343,9 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
                                                                  m_controller->clipName(), m_controller->audioSynced(), m_controller->getFilteredMarkerModel());
             if (!m_controller->hasVideo() || KdenliveSettings::displayClipMonitorInfo() & Monitor::AudioWaveformOverlay) {
                 if (m_audioMeterWidget->audioChannels == 0 || !m_controller->hasAudio()) {
-                    qDebug() << "=======\n\nSETTING AUDIO DATA IN MONITOR EMPTY!!!";
                     m_glMonitor->getControllerProxy()->setAudioThumb();
                 } else {
                     QList<int> streamIndexes = m_controller->activeStreams().keys();
-                    qDebug() << "=======\n\nSETTING AUDIO DATA IN MONITOR NOT EMPTY!!!";
                     if (streamIndexes.count() == 1 && streamIndexes.at(0) == INT_MAX) {
                         // Display all streams
                         streamIndexes = m_controller->audioStreams().keys();
