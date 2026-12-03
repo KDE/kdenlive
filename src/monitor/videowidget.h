@@ -124,6 +124,8 @@ public:
     void updateImagePosition();
     /** @brief Enable/disable timer to hide mouse cursor in fullscreen */
     void enableMouseTimer(bool enable);
+    /** @brief Ensure the clip monitor audio levels match the source channels */
+    void updateAudioChannels(int channels);
 
 protected:
     void mouseReleaseEvent(QMouseEvent *event) override;
@@ -238,6 +240,7 @@ private:
     bool m_isLoopMode;
     int m_loopIn;
     int m_loopOut;
+    int m_audioChannels{-1};
     QPoint m_offset;
     MonitorProxy *m_proxy;
     std::unique_ptr<RenderThread> m_renderThread;

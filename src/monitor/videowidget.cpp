@@ -693,6 +693,13 @@ int VideoWidget::setProducer(const std::shared_ptr<Mlt::Producer> &producer, boo
     if (producer) {
         m_producer = std::move(producer);
     } else {
+        if (m_id == Kdenlive::ProjectMonitor) {
+            // null producer happens on project close
+            m_displayEvent.reset();
+            m_consumer->stop();
+            m_consumer->purge();
+            return false;
+        }
         m_producer = m_blackClip;
     }
     setProducerSpeed(0);
@@ -838,7 +845,12 @@ int VideoWidget::reconfigure()
             dropFrames = -dropFrames;
         }
         m_consumer->set("real_time", dropFrames);
-        m_consumer->set("channels", pCore->audioChannels());
+        if (m_audioChannels > -1) {
+            m_consumer->set("channels", m_audioChannels);
+        } else {
+            m_consumer->set("channels", pCore->audioChannels());
+        }
+        m_consumer->set("channel_layout", "auto");
         if (KdenliveSettings::previewScaling() > 1) {
             m_consumer->set("scale", 1.0 / KdenliveSettings::previewScaling());
         }
@@ -1467,4 +1479,14 @@ void VideoWidget::switchRuler(bool show)
     m_displayRulerHeight = m_rulerHeight;
     resizeVideo(width(), height());
     Q_EMIT m_proxy->rulerHeightChanged();
+}
+
+void VideoWidget::updateAudioChannels(int channels)
+{
+    m_audioChannels = channels;
+    if (!m_consumer) {
+        return;
+    }
+    m_consumer->set("channels", channels);
+    m_consumer->set("channel_layout", "auto");
 }
