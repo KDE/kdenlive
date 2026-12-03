@@ -2359,7 +2359,6 @@ void ProjectClip::refreshBounds()
 {
     QVector<QPoint> boundaries;
     uint currentCount = 0;
-    int lastUsedPos = 0;
     const QUuid uuid = pCore->currentTimelineId();
     if (m_registeredClipsByUuid.contains(uuid)) {
         const QList<int> clips = m_registeredClipsByUuid.value(uuid);
@@ -2369,7 +2368,6 @@ void ProjectClip::refreshBounds()
             QPoint point = timeline->getClipInDuration(c);
             if (!boundaries.contains(point)) {
                 boundaries << point;
-                lastUsedPos = qMax(lastUsedPos, point.x() + point.y());
             }
         }
     }

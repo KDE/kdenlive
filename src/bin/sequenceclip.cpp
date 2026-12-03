@@ -367,7 +367,7 @@ int SequenceClip::lastBound()
                 Q_ASSERT(false);
             }
             for (auto &cid : instances) {
-                QPoint p = timeline->getClipInDuration(cid);
+                const QPoint p = timeline->getClipInDuration(cid);
                 lastUsedFrame = qMax(lastUsedFrame, p.x() + p.y());
             }
         }

@@ -175,6 +175,7 @@ void TimelineTabs::doConnectCurrent(int ix, bool openInMonitor)
             m_activeTimeline->model()->updateDuration();
             std::pair<int, int> durations = m_activeTimeline->model()->durations();
             qDebug() << "::::: GOT SEQUENCES DURATIONS: " << durations;
+            bool forceUpate = false;
             if (durations.second > 0) {
                 int previousIndex = getTimelineIndex(previousTab);
                 const QString seqName = KLocalizedString::removeAcceleratorMarker(tabText(previousIndex));
@@ -187,8 +188,9 @@ void TimelineTabs::doConnectCurrent(int ix, bool openInMonitor)
                                                     KGuiItem(i18nc("@action:button", "Don't Resize"))) == KMessageBox::PrimaryAction) {
                     durations.second = 0;
                 }
+                forceUpate = true;
             }
-            pCore->bin()->updateSequenceClip(previousTab, durations, pos);
+            pCore->bin()->updateSequenceClip(previousTab, durations, pos, forceUpate);
         }
         pCore->window()->disconnectTimeline(m_activeTimeline);
         disconnectTimeline(m_activeTimeline);
