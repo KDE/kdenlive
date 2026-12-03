@@ -366,6 +366,7 @@
     </ul>
   </description>
   <releases>
+    <release version="25.12.4" date="2026-12-03"/>
     <release version="25.12.3" date="2026-03-05"/>
     <release version="25.12.2" date="2026-02-05"/>
     <release version="25.12.1" date="2026-01-08"/>
