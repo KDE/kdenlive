@@ -36,7 +36,6 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "profiles/profilemodel.hpp"
 #include "project/projectmanager.h"
 #include "qmlmanager.h"
-#include "recmanager.h"
 #include "scopes/monitoraudiolevel.h"
 #include "timeline2/model/snapmodel.hpp"
 #include "timeline2/view/timelinecontroller.h"
@@ -119,7 +118,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     , m_splitEffect(nullptr)
     , m_splitProducer(nullptr)
     , m_dragStarted(false)
-    , m_recManager(nullptr)
     , m_loopClipAction(nullptr)
     , m_contextMenu(nullptr)
     , m_markerMenu(nullptr)
@@ -288,10 +286,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     m_toolbar->addSeparator();
 
     if (id == Kdenlive::ClipMonitor) {
-        // Add options for recording
-        m_recManager = new RecManager(this);
-        connect(m_recManager, &RecManager::warningMessage, this, &Monitor::warningMessage);
-        connect(m_recManager, &RecManager::addClipToProject, this, &Monitor::addClipToProject);
         connect(m_glMonitor, &VideoWidget::startDrag, this, &Monitor::slotStartDrag);
         connect(pCore.get(), &Core::binClipDeleted, m_glMonitor->getControllerProxy(), &MonitorProxy::clipDeleted);
         // Show timeline clip usage
@@ -546,9 +540,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
 
     connect(m_timePos, SIGNAL(timeCodeEditingFinished()), this, SLOT(slotSeek()));
     layout->addWidget(m_toolbar);
-    if (m_recManager) {
-        layout->addWidget(m_recManager->toolbar());
-    }
     layout->addWidget(m_trimmingbar);
     m_trimmingbar->setVisible(false);
 
@@ -659,14 +650,6 @@ void Monitor::refreshIcons()
         newIcon = QIcon::fromTheme(ic.name());
         m->setInactiveIcon(newIcon);
     }
-}
-
-QAction *Monitor::recAction()
-{
-    if (m_recManager) {
-        return m_recManager->recAction();
-    }
-    return nullptr;
 }
 
 void Monitor::slotLockMonitor(bool lock)
@@ -2293,10 +2276,6 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
         connect(m_controller->getMarkerModel().get(), SIGNAL(rowsInserted(QModelIndex, int, int)), this, SLOT(checkOverlay()));
         connect(m_controller->getMarkerModel().get(), SIGNAL(rowsRemoved(QModelIndex, int, int)), this, SLOT(checkOverlay()));
 
-        if (m_recManager->toolbar()->isVisible()) {
-            // we are in record mode, don't display clip
-            return false;
-        }
         if (KdenliveSettings::rectimecode()) {
             m_timePos->setFrameOffset(qMax(0, m_controller->getStartTimecode()));
         }
@@ -2946,21 +2925,6 @@ void Monitor::slotAdjustEffectCompare()
         m_splitEffect->set("0", 0.5 - (percent - 0.5) * .666);
     }
     m_glMonitor->refresh();
-}
-
-void Monitor::slotSwitchRec(bool enable)
-{
-    if (!m_recManager) {
-        return;
-    }
-    if (enable) {
-        m_toolbar->setVisible(false);
-        m_recManager->toolbar()->setVisible(true);
-    } else if (m_recManager->toolbar()->isVisible()) {
-        m_recManager->stop();
-        m_toolbar->setVisible(true);
-        Q_EMIT refreshCurrentClip();
-    }
 }
 
 void Monitor::slotSwitchTrimming(bool enable)

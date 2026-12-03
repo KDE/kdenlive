@@ -31,7 +31,6 @@ class KDualAction;
 class KSelectAction;
 class KMessageWidget;
 class QScrollBar;
-class RecManager;
 class QmlManager;
 class QLabel;
 class VideoWidget;
@@ -118,8 +117,6 @@ public:
     void switchMonitorInfo(int code);
     void restart();
     void mute(bool) override;
-    /** @brief Returns the action displaying record toolbar */
-    QAction *recAction();
     void refreshIcons();
     /** @brief Send audio thumb data to qml for on monitor display */
     void prepareAudioThumb();
@@ -241,7 +238,6 @@ private:
     std::shared_ptr<MarkerListModel> m_markerModel{nullptr};
     int m_length;
     bool m_dragStarted;
-    RecManager *m_recManager;
     /** @brief The widget showing current time position **/
     TimecodeDisplay *m_timePos;
     KDualAction *m_playAction;
@@ -404,8 +400,6 @@ public Q_SLOTS:
     void slotSwitchCompare(bool enable);
     void slotMouseSeek(int eventDelta, uint modifiers) override;
     void slotSwitchFullScreen(bool minimizeOnly = false) override;
-    /** @brief Display or hide the record toolbar */
-    void slotSwitchRec(bool enable);
     /** @brief Display or hide the trimming toolbar and monitor scene*/
     void slotSwitchTrimming(bool enable);
     /** @brief Request QImage of current frame */

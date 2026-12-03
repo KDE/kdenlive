@@ -89,7 +89,7 @@ RecManager::RecManager(Monitor *parent)
     // m_device_selector->addItems(QStringList() << i18n("Firewire") << i18n("Webcam") << i18n("Screen Grab") << i18n("Blackmagic Decklink"));
     m_device_selector->addItem(i18n("Webcam"), Video4Linux);
     m_device_selector->addItem(i18n("Screen Grab"), ScreenGrab);
-    selectedIndex = m_device_selector->findData(KdenliveSettings::defaultcapture());
+    // selectedIndex = m_device_selector->findData(KdenliveSettings::defaultcapture());
 
     if (selectedIndex > -1) {
         m_device_selector->setCurrentIndex(selectedIndex);
@@ -102,7 +102,7 @@ RecManager::RecManager(Monitor *parent)
     m_recToolbar->addSeparator();
     m_switchRec = m_recToolbar->addAction(QIcon::fromTheme(QStringLiteral("list-add")), i18n("Show Record Control"));
     m_switchRec->setCheckable(true);
-    connect(m_switchRec, &QAction::toggled, m_monitor, &Monitor::slotSwitchRec);
+    // connect(m_switchRec, &QAction::toggled, m_monitor, &Monitor::slotSwitchRec);
     m_recToolbar->setVisible(false);
     slotVideoDeviceChanged();
     connect(m_monitor, &Monitor::screenChanged, this, &RecManager::slotSetScreen);
@@ -338,7 +338,7 @@ void RecManager::slotSetVolume(int volume)
 void RecManager::slotVideoDeviceChanged(int)
 {
     int currentItem = m_device_selector->currentData().toInt();
-    KdenliveSettings::setDefaultcapture(currentItem);
+    // KdenliveSettings::setDefaultcapture(currentItem);
     switch (currentItem) {
     case Video4Linux:
         m_playAction->setEnabled(true);
