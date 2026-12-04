@@ -49,6 +49,7 @@
   <name xml:lang="sv">Kdenlive</name>
   <name xml:lang="tr">Kdenlive</name>
   <name xml:lang="uk">Kdenlive</name>
+  <name xml:lang="uz">Kdenlive</name>
   <name xml:lang="zh-CN">Kdenlive</name>
   <name xml:lang="zh-TW">Kdenlive</name>
   <summary>Video editor</summary>
@@ -83,6 +84,7 @@
   <summary xml:lang="sv">Videoeditor</summary>
   <summary xml:lang="tr">Video düzenleyicisi</summary>
   <summary xml:lang="uk">Відеоредактор</summary>
+  <summary xml:lang="uz">Video muharriri</summary>
   <summary xml:lang="zh-CN">视频编辑器</summary>
   <summary xml:lang="zh-TW">影片編輯軟體</summary>
   <description>
@@ -116,6 +118,7 @@
     <p xml:lang="sv">Kdenlive är ett videoredigeringsprogram med stöd för många ljud- och videoformat. Det erbjuder avancerade redigeringsfunktioner, en mängd olika effekter och övergångar, färgkorrigering, efterproduktion av ljud och textningsverktyg. Dessutom ger det flexibiliteten att återge till praktiskt taget vilket format som helst.</p>
     <p xml:lang="tr">Kdenlive, birçok ses ve video biçimini destekleyen bir video düzenleme uygulamasıdır. Gelişmiş düzenleme özellikleri, çeşitli efektler ve geçişler, renk düzeltme, ses post-prodüksiyon ve alt yazı araçları sunar. Ek olarak, neredeyse seçtiğiniz herhangi bir biçime dönüştürme esnekliği de sağlar.</p>
     <p xml:lang="uk">Kdenlive — програма для редагування відео із підтримкою багатьох форматів даних відео та звуку. У ній реалізовано широкі можливості з редагування, спектр ефектів та переходів, виправлення кольорів, остаточну обробку звуку та засоби субтитрування. Крім того, програма здатна гнучко обробляти дані практично до будь-якого вибраного вами формату.</p>
+    <p xml:lang="uz">Kdenlive köplab audio va video formatlarni qöllab-quvvatlaydigan video tahrirlaş ilovasidir. U ilğor tahrirlaş funksiyalari, turli effektlar va ötişlar, rang tuzatiş, audioni keyingi qayta işlaş hamda subtitrlaş vositalarini taklif etadi. Bundan taşqari, u tanlovingizga köra deyarli istalgan formatga renderlaş moslaşuvçanligini taʼminlaydi.</p>
     <p xml:lang="zh-CN">Kdenlive 是一款视频编辑应用程序，支持多种音视频格式。它提供了各种高级编辑功能、种类丰富的效果和转场、色彩校正、音频后处理和字幕工具。它还能灵活地将视频输出为您需要的任意格式。</p>
     <p xml:lang="zh-TW">Kdenlive 是支援許多音訊與影片格式的影片編輯軟體。它提供進階的剪輯功能、許多的效果、轉場特效、顏色校正、音效後製與字幕工具等等。它也支援輸出到基本上任何您所想要使用的格式。</p>
     <p>Features:</p>
@@ -159,6 +162,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -192,6 +196,7 @@
       <li xml:lang="sv">Nästlade sekvenser</li>
       <li xml:lang="tr">İç içe geçmiş sekanslar</li>
       <li xml:lang="uk">Вкладені послідовності</li>
+      <li xml:lang="uz">Içma-iç ketma-ketliklar</li>
       <li xml:lang="zh-CN">嵌套序列</li>
       <li xml:lang="zh-TW">巢狀序列</li>
       <li>Configurable interface and shortcuts</li>
@@ -224,6 +229,7 @@
       <li xml:lang="sv">Anpassningsbart gränssnitt och genvägar</li>
       <li xml:lang="tr">Yapılandırılabilir arayüz ve kısayollar</li>
       <li xml:lang="uk">Можливість налаштовування інтерфейсу та клавіатурних скорочень</li>
+      <li xml:lang="uz">Sozlanuvçan interfeys va tezkor tugmalar</li>
       <li xml:lang="zh-CN">可定制的界面和快捷键</li>
       <li xml:lang="zh-TW">可調整的介面與快捷鍵</li>
       <li>Scopes: Histogram, Vectorscope, RGB Parade, Waveform and Audio Meter</li>
@@ -255,6 +261,7 @@
       <li xml:lang="sv">Oscilloskop: Histogram, vektoroscilloskop, RGB-parad, vågform och ljudmätare</li>
       <li xml:lang="tr">Kapsamlar: Histogram, Vektörskop, RGB Geçidi, Dalga Biçimi ve Ses Ölçeri</li>
       <li xml:lang="uk">Області: гістограма, векторскоп, розкладка RGB, форма хвилі та рівень звуку</li>
+      <li xml:lang="uz">Ostsillograflar: Gistogramma, Vektoroskop, RGB Parade, Tölqin şakli va Audio ölçagiç</li>
       <li xml:lang="zh-CN">示波器：直方图、矢量示波器、RGB Parade 直方图、波形图、音量计</li>
       <li xml:lang="zh-TW">示波器：直方圖、向量示波器、RGB 檢視、波形以及音訊音量測量</li>
       <li>Proxy editing</li>
@@ -287,6 +294,7 @@
       <li xml:lang="sv">Ersättningsredigering</li>
       <li xml:lang="tr">Vekilli düzenleme</li>
       <li xml:lang="uk">Редагування із проміжними кліпами</li>
+      <li xml:lang="uz">Proksi tahrirlaş</li>
       <li xml:lang="zh-CN">代理剪辑编辑</li>
       <li xml:lang="zh-TW">代理編輯</li>
       <li>Free online assets and templates</li>
@@ -318,6 +326,7 @@
       <li xml:lang="sv">Fria tillgångar och mallar på nätet</li>
       <li xml:lang="tr">Ücretsiz çevrim içi kaynaklar ve şablonlar</li>
       <li xml:lang="uk">Безкоштовні ресурси та шаблони в інтернеті</li>
+      <li xml:lang="uz">Bepul onlayn resurslar va andozalar</li>
       <li xml:lang="zh-CN">自由免费的在线资源和模板</li>
       <li xml:lang="zh-TW">免費線上資源與範本</li>
       <li>Motion tracking</li>
@@ -350,6 +359,7 @@
       <li xml:lang="sv">Rörelseföljning</li>
       <li xml:lang="tr">Hareket izlemesi</li>
       <li xml:lang="uk">Стеження за рухом</li>
+      <li xml:lang="uz">Harakatni kuzatiş</li>
       <li xml:lang="zh-CN">运动跟踪功能</li>
       <li xml:lang="zh-TW">動態追蹤</li>
       <li>AI powered tools</li>
@@ -382,6 +392,7 @@
       <li xml:lang="sv">AI-drivna verktyg</li>
       <li xml:lang="tr">Yapay Zeka destekli araçlar</li>
       <li xml:lang="uk">Інструменти на основі ШІ</li>
+      <li xml:lang="uz">AI asosidagi vositalar</li>
       <li xml:lang="zh-CN">基于 AI 的工具</li>
       <li xml:lang="zh-TW">利用 AI 的工具</li>
     </ul>
@@ -403,6 +414,7 @@
         <p xml:lang="sk">Vylepšenia a nové funkcie:</p>
         <p xml:lang="tr">İyileştirmeler ve yeni özellikler:</p>
         <p xml:lang="uk">Удосконалення і нові можливості:</p>
+        <p xml:lang="uz">Yaxşilanişlar va yangi funksiyalar:</p>
         <ul>
           <li>Titler: add undo/redo support, copy/paste and image drop</li>
           <li xml:lang="ar">محرر العناوين: أضف دعم التراجع/الإعادة والنسخ/اللصق وإفلات الصور</li>
@@ -418,6 +430,7 @@
           <li xml:lang="sk">Titulkovač: pridaná podpora vrátenia/opakovania, kopírovanie/vkladanie a pustenie obrázkov</li>
           <li xml:lang="tr">Başlıkçı: Geri Al/Yinele desteği, Kopyala/Yapıştır ve görsel sürükleme</li>
           <li xml:lang="uk">Титрування: додано підтримку скасовуванні і повторення дій, копіювання і встановлення, а також скидання зображення</li>
+          <li xml:lang="uz">Sarlavha muharriri: bekor qiliş/qaytariş, nusxalaş/qöşiş va tasvir taşlaş qöllab-quvvatlovi qöşildi</li>
           <li>Titler: allow multiple style in each text block</li>
           <li xml:lang="ar">محرر العناوين: اسمح بأنماط متعددة في كل كتلة نص</li>
           <li xml:lang="ca">Creador de títols: permet diversos estils en cada bloc de text</li>
@@ -432,6 +445,7 @@
           <li xml:lang="sk">Titulkovač: viacero štýlov v každom textovom bloku</li>
           <li xml:lang="tr">Başlıkçı: Her bir metin blokunda birden çok stil</li>
           <li xml:lang="uk">Титрування: уможливлено декілька стилів у кожному текстовому блоці</li>
+          <li xml:lang="uz">Sarlavha muharriri: har bir matn blokida bir neçta uslubga ruxsat berildi</li>
           <li>Titler: relative paths for images</li>
           <li xml:lang="ar">محرر العناوين: مسارات نسبية للصور</li>
           <li xml:lang="ca">Creador de títols: camins relatius de les imatges</li>
@@ -446,6 +460,7 @@
           <li xml:lang="sk">Titulkovač: relatívne cesty k obrázkom</li>
           <li xml:lang="tr">Başlıkçı: Görseller için göreceli yollar</li>
           <li xml:lang="uk">Титрування: відносні шляхи до зображень</li>
+          <li xml:lang="uz">Sarlavha muharriri: tasvirlar uçun nisbiy yöllar</li>
           <li>Project file: improved support for project folder</li>
           <li xml:lang="ar">ملف المشروع: دعم محسّن لمجلد المشروع</li>
           <li xml:lang="ca">Fitxer de projecte: implementació millorada de la carpeta del projecte</li>
@@ -460,6 +475,7 @@
           <li xml:lang="sk">Súbor projektu: vylepšená podpora priečinka projektu</li>
           <li xml:lang="tr">Proje dosyası: Proje klasörü için iyileştirilmiş destek</li>
           <li xml:lang="uk">Файл проєкту: удосконалено підтримку теки проєкту</li>
+          <li xml:lang="uz">Loyiha fayli: loyiha jildi uçun yaxşilangan qöllab-quvvatlaş</li>
           <li>Project file: relative paths for all media</li>
           <li xml:lang="ar">ملف المشروع: مسارات نسبية لكل الوسائط</li>
           <li xml:lang="ca">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
@@ -474,6 +490,7 @@
           <li xml:lang="sk">Súbor projektu: relatívne cesty pre všetky médiá</li>
           <li xml:lang="tr">Proje dosyası: Tüm ortamlar için göreceli yollar</li>
           <li xml:lang="uk">Файл проєкту: відносні шляхи для усіх мультимедійних даних</li>
+          <li xml:lang="uz">Loyiha fayli: barça media uçun nisbiy yöllar</li>
           <li>Project file: relative paths for all media</li>
           <li xml:lang="ar">ملف المشروع: مسارات نسبية لكل الوسائط</li>
           <li xml:lang="ca">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
@@ -488,6 +505,7 @@
           <li xml:lang="sk">Súbor projektu: relatívne cesty pre všetky médiá</li>
           <li xml:lang="tr">Proje dosyası: Tüm ortamlar için göreceli yollar</li>
           <li xml:lang="uk">Файл проєкту: відносні шляхи для усіх мультимедійних даних</li>
+          <li xml:lang="uz">Loyiha fayli: barça media uçun nisbiy yöllar</li>
           <li>Timeline: add auto duck transition</li>
           <li xml:lang="ar">الخط الزمني: أضف انتقال خفض تلقائي</li>
           <li xml:lang="ca">Línia de temps: afegeix la transició automàtica d'ànec</li>
@@ -502,6 +520,7 @@
           <li xml:lang="sk">Časová os: pridaný prechod automatického stlmenia</li>
           <li xml:lang="tr">Zaman akışı: Otomatik ses kısma geçişi</li>
           <li xml:lang="uk">Монтажний стіл: додано перехід автоматичного пірнання</li>
+          <li xml:lang="uz">Vaqt şkalasi: avto pasaytiriş ötişi qöşildi</li>
           <li>Effects: rescale keyframe positions</li>
           <li xml:lang="ar">المؤثرات: أعد قياس مواضع الإطارات الرئيسة</li>
           <li xml:lang="ca">Efectes: torna a escalar les posicions dels fotogrames clau</li>
@@ -516,6 +535,7 @@
           <li xml:lang="sk">Efekty: preškálovanie pozícií kľúčových snímok</li>
           <li xml:lang="tr">Efektler: Anahtar kare konumlarını yeniden ölçekleme</li>
           <li xml:lang="uk">Ефекти: реалізовано перемасштабування позицій ключових кадрів</li>
+          <li xml:lang="uz">Effektlar: kalit kadrlar joylaşuvini qayta masştablaş</li>
           <li>Performance: multiple notable performance improvements on keyframe operations and undo/redo</li>
           <li xml:lang="ar">الأداء: تحسينات أداء ملحوظة متعددة في عمليات الإطارات الرئيسة والتراجع/الإعادة</li>
           <li xml:lang="ca">Rendiment: diverses millores notables de rendiment en les operacions de fotogrames clau i desfer/refer</li>
@@ -530,6 +550,7 @@
           <li xml:lang="sk">Výkon: viacero výrazných zlepšení výkonu pri operáciách s kľúčovými snímkami a vrátení/opakovaní</li>
           <li xml:lang="tr">Başarım: Anahtar kare işlemleri ve Geri Al/Yinele işlemlerinde birden çok kayda değer başarım iyileştirmeleri</li>
           <li xml:lang="uk">Швидкодія: декілька помітних удосконалень швидкодії у діях із ключовими кадрами та скасування і повторення дій</li>
+          <li xml:lang="uz">Samaradorlik: kalit kadr amallari va bekor qiliş/qaytarişda bir neçta sezilarli tezlik yaxşilanişlari</li>
         </ul>
       </description>
     </release>
@@ -555,6 +576,7 @@
         <p xml:lang="sv">I huvudsak en felrättnings- och användbarhetsutgåva, här är några av förbättringarna</p>
         <p xml:lang="tr">Genelde bir hata düzeltmesi ve kullanılabilirlik iyileştirmesi yayımı; iyileştirmelerden bazılarını aşağıda bulabilirsiniz:</p>
         <p xml:lang="uk">Здебільшого випуск з виправленням вад та зручності користування; нижче наведено деякі з удосконалень</p>
+        <p xml:lang="uz">Asosan xatolarni tuzatiş va qulaylikni oşiriş relizi, mana baʼzi yaxşilanişlar</p>
         <ul>
           <li>Timeline: allow moving tracks up and down</li>
           <li xml:lang="ar">الخط الزمني: السماح بتحريك المسارات لأعلى ولأسفل</li>
@@ -572,6 +594,7 @@
           <li xml:lang="sv">Tidslinje: tillåt att flytta spår uppåt och neråt</li>
           <li xml:lang="tr">Zaman akışı: İzleri aşağı ve yukarı taşımaya olanak tanı</li>
           <li xml:lang="uk">Монтажний стіл: уможливлено пересування доріжок вище і нижче</li>
+          <li xml:lang="uz">Vaqt şkalasi: treklarni yuqoriga va pastga siljitiş imkoniyati qöşildi</li>
           <li>Timeline: auto add range markers at gaps</li>
           <li xml:lang="ar">الخط الزمني: إضافة علامات النطاق آليًا عند وجود فجوات</li>
           <li xml:lang="ca">Línia de temps: afegeix automàticament marcadors d'interval a les separacions</li>
@@ -588,6 +611,7 @@
           <li xml:lang="sv">Tidslinje: lägg till intervallmarkörer automatiskt vid mellanrum</li>
           <li xml:lang="tr">Zaman akışı: Boşluklarda erim imleyicilerini kendiliğinden ekle</li>
           <li xml:lang="uk">Монтажний стіл: реалізовано автоматичне додавання позначок діапазону у прогалини</li>
+          <li xml:lang="uz">Vaqt şkalasi: böşliqlarda diapazon markerlarini avtomatik qöşiş</li>
           <li>Timeline: add insert clip using its embeded timecode</li>
           <li xml:lang="ar">الخط الزمني: إضافة مقطع باستخدام الرمز الزمني المضمن فيه</li>
           <li xml:lang="ca">Línia de temps: afegeix la inserció de clip utilitzant el seu codi de temps incrustat</li>
@@ -604,6 +628,7 @@
           <li xml:lang="sv">Tidslinje: lägg till infoga klipp med dess inbäddade tidskod</li>
           <li xml:lang="tr">Zaman akışı: Klibi gömülü zaman kodunu kullanarak ekle/yerleştir</li>
           <li xml:lang="uk">Монтажний стіл: реалізовано додавання вставленого кліпу з використанням його вбудованої часової позначки</li>
+          <li xml:lang="uz">Vaqt şkalasi: ömatilgan taymkoddan foydalanib klip qöşiş imkoniyati qöşildi</li>
           <li>Timeline: add option to return playhead to start position on stop</li>
           <li xml:lang="ar">الخط الزمني: إضافة خيار لإعادة مؤشر التشغيل إلى موضع البداية عند التوقف</li>
           <li xml:lang="ca">Línia de temps: afegeix una opció per retornar el capçal de reproducció a la posició d'inici en aturar-se</li>
@@ -620,6 +645,7 @@
           <li xml:lang="sv">Tidslinje: lägg till alternativ för att flytta tillbaka uppspelningspositionen till startposition vid stopp</li>
           <li xml:lang="tr">Zaman akışı: Durdurunca oynatma kafasını başlangıca döndürme seçeneği</li>
           <li xml:lang="uk">Монтажний стіл: додано можливість повернення позиції відтворення до початкової позиції при зупиненні відтворення</li>
+          <li xml:lang="uz">Vaqt şkalasi: töxtatganda ijro kursorini boşlaniş joyiga qaytariş parametri qöşildi</li>
           <li>Timeline: add option to duplicate clip</li>
           <li xml:lang="ar">الخط الزمني: إضافة خيار لتكرار المقطع</li>
           <li xml:lang="ca">Línia de temps: afegeix l'opció de duplicar un clip</li>
@@ -636,6 +662,7 @@
           <li xml:lang="sv">Tidslinje: lägg till alternativ för att duplicera klipp</li>
           <li xml:lang="tr">Zaman akışı: Klibi çoğaltmaya olanak tanı</li>
           <li xml:lang="uk">Монтажний стіл: додано можливість дублювати кліп</li>
+          <li xml:lang="uz">Vaqt şkalasi: klipni nusxalaş parametri qöşildi</li>
           <li>Timeline: allow moving clip markers with the mouse</li>
           <li xml:lang="ar">الخط الزمني: السماح بتحريك علامات المقاطع باستخدام الفأرة</li>
           <li xml:lang="ca">Línia de temps: permet moure els marcadors de clip amb el ratolí</li>
@@ -652,6 +679,7 @@
           <li xml:lang="sv">Tidslinje: tillåt att klippmarkörer flyttas med musen</li>
           <li xml:lang="tr">Zaman akışı: Klip imleyicilerini fareyle taşımaya olanak tanı</li>
           <li xml:lang="uk">Монтажний стіл: уможливлено пересування позначок кліпу за допомогою миші</li>
+          <li xml:lang="uz">Vaqt şkalasi: klip markerlarini siçqonça bilan siljitiş imkoniyati qöşildi</li>
           <li>Timeline: add option to copy selection to new sequence (without modifying original)</li>
           <li xml:lang="ar">الخط الزمني: إضافة خيار لنسخ التحديد إلى تسلسل جديد (دون تعديل التسلسل الأصلي)</li>
           <li xml:lang="ca">Línia de temps: afegeix una opció per copiar la selecció a una seqüència nova (sense modificar l'original)</li>
@@ -668,6 +696,7 @@
           <li xml:lang="sv">Tidslinje:  lägg till alternativ för att kopiera markering till ny sekvens (utan att ändra originalet)</li>
           <li xml:lang="tr">Zaman akışı: Seçimi yeni sekansa (özgünde değişiklik yapmadan) kopyalamaya olanak tanı</li>
           <li xml:lang="uk">Монтажний стіл: додано можливість копіювати позначене до нової послідовності (без внесення змін до оригіналу)</li>
+          <li xml:lang="uz">Vaqt şkalasi: tanlovni yangi ketma-ketlikka nusxalaş parametri qöşildi (aslni özgartirmasdan)</li>
           <li>Timeline: switch default transition to dissolve now that it correctly handles alpha</li>
           <li xml:lang="ar">الخط الزمني: قم بتغيير الانتقال الافتراضي إلى «التلاشي» الآن بعد أن أصبح يتعامل بشكل صحيح مع شفافية ألفا</li>
           <li xml:lang="ca">Línia de temps: canvia la transició predeterminada a dissoldre ara que gestiona correctament l'alfa</li>
@@ -684,6 +713,7 @@
           <li xml:lang="sv">Tidslinje: byt standardövertoningen till Lös upp nu när det hanterar alfa korrekt</li>
           <li xml:lang="tr">Zaman akışı: Artık alfaları doğru işlediğinden varsayılan geçişi çözme olarak ayarla</li>
           <li xml:lang="uk">Монтажний стіл: реалізовано перехід до типового переходу з розчиненням, де належним чином оброблено дані щодо прозорості</li>
+          <li xml:lang="uz">Vaqt şkalasi: endi alfani töğri qayta işlagani uçun standart ötiş eriş (dissolve) ga ötkazildi</li>
           <li>Audio mixer: shift click to listen to multiple selected tracks in solo mode</li>
           <li xml:lang="ar">مزج الصوت: انقر مع الضغط على مفتاح Shift للاستماع إلى عدة مسارات محددة في وضع الفردي</li>
           <li xml:lang="ca">Mesclador d'àudio: majúscules i clic per escoltar diverses pistes seleccionades en mode individual</li>
@@ -700,6 +730,7 @@
           <li xml:lang="sv">Ljudmixer: skift-klicka för att lyssna på flera markerade spår i sololäge</li>
           <li xml:lang="tr">Ses karıştırıcısı: Solo kipte birden çok seçili izi dinlemek için Üst Karakter düğmesini basılı tut</li>
           <li xml:lang="uk">Звуковий мікшер: реалізовано Shift-клацання для прослуховування декількох позначених доріжок у режимі соло</li>
+          <li xml:lang="uz">Audio mikşer: solo rejimida bir neçta tanlangan treklarni tinglaş uçun Shift + bosiş</li>
           <li>Effects: add avfilter.curves, allowing to adjust all channels in one effect</li>
           <li xml:lang="ar">التأثيرات: إضافة «avfilter.curves»، مما يتيح ضبط جميع القنوات في تأثير واحد</li>
           <li xml:lang="ca">Efectes: afegeix avfilter.curves, que permet ajustar tots els canals en un efecte</li>
@@ -716,6 +747,7 @@
           <li xml:lang="sv">Effekter: lägg till avfilter.curves, vilket tillåter att justera alla kanaler med en effekt</li>
           <li xml:lang="tr">Efektler: Tüm kanalları tek bir efektte ayarlamaya olanak tanıyan avfilter.curves efektini ekle</li>
           <li xml:lang="uk">Ефекти: додано avfilter.curves, що надає можливість коригувати усі канали в одному ефекті</li>
+          <li xml:lang="uz">Effektlar: bitta effektda barça kanallarni sozlaş imkonini beruvçi avfilter.curves qöşildi</li>
           <li>Effects: improve gradientmap filter, allowing up to 32 stops in the gradient</li>
           <li xml:lang="ar">التأثيرات: تحسين مرشح «خريطة التدرج»، مما يتيح ما يصل إلى 32 درجة تدرج</li>
           <li xml:lang="ca">Efectes: millora el filtre de mapa de degradats, que permet fins a 32 aturades en el degradat</li>
@@ -732,6 +764,7 @@
           <li xml:lang="sv">Effekter: förbättra filtret för toningsavbildning, för att tillåta upp till 32 stopp i toningen</li>
           <li xml:lang="tr">Efektler: Gradyan eşlemi süzgecini iyileştir; artık gradyanda 32 adede kadar durağa izin veriyor.</li>
           <li xml:lang="uk">Ефекти: удосконалено фільтр карти градієнта, що уможливлює до 32 опорних точок у градієнті</li>
+          <li xml:lang="uz">Effektlar: gradientda 32 tagaça nuqtaga ruxsat beruvçi gradientmap filtri yaxşilandi</li>
           <li>Titler: add copy/paste of items</li>
           <li xml:lang="ar">برنامج إضافة العناوين: إضافة العناصر عن طريق النسخ واللصق</li>
           <li xml:lang="ca">Creador de títols: afegeix la copia/enganxament d'elements</li>
@@ -748,6 +781,7 @@
           <li xml:lang="sv">Titelverktyg: lägg till kopiera/klistra in objekt</li>
           <li xml:lang="tr">Başlıkçı: Ögelerin kopyalanıp yapıştırılmasına olanak tanı</li>
           <li xml:lang="uk">Титрування: додано копіюванні і вставлення елементів</li>
+          <li xml:lang="uz">Sarlavha muharriri: elementlarni nusxalaş/qöşiş qöşildi</li>
           <li>Titler: add snapping to other objects</li>
           <li xml:lang="ar">برنامج إضافة العناوين: إضافة ميزة ”الالتصاق“ إلى الكائنات الأخرى</li>
           <li xml:lang="ca">Creador de títols: afegeix l'ajust a altres elements</li>
@@ -764,6 +798,7 @@
           <li xml:lang="sv">Titelverktyg: lägg till låsning till andra objekt</li>
           <li xml:lang="tr">Başlıkçı: Diğer ögelere tutturmaya olanak tanı</li>
           <li xml:lang="uk">Титрування: додано прилипання до інших об'єктів</li>
+          <li xml:lang="uz">Sarlavha muharriri: boqsa obyektlarga yopişiş qöşildi</li>
           <li>Titler: add rectangles with rounded corners</li>
           <li xml:lang="ar">برنامج إضافة العناوين: إضافة مستطيلات ذات زوايا مدورة</li>
           <li xml:lang="ca">Creador de títols: afegeix rectangles amb cantonades arrodonides</li>
@@ -780,6 +815,7 @@
           <li xml:lang="sv">Titelverktyg: lägg till rektanglar med rundade hörn</li>
           <li xml:lang="tr">Başlıkçı: Yuvarlatılmış köşeli dörtgenler ekle</li>
           <li xml:lang="uk">Титрування: додано прямокутник з заокругленими кутами</li>
+          <li xml:lang="uz">Sarlavha muharriri: yumaloqlangan burçakli töğri törtburçaklar qöşildi</li>
           <li>Titler: when editing a timeline title, allow saving it as a new bin title to easily modify only this one</li>
           <li xml:lang="ar">برنامج إضافة العناوين: عند تحرير عنوان على الخط الزمني، يجب السماح بحفظه عنوان جديد لحاوية حتى يمكن تعديل هذا العنوان وحده بسهولة</li>
           <li xml:lang="ca">Creador de títols: en editar un títol de la línia de temps, permet desar-lo com un títol nou de la safata per a modificar-lo fàcilment només aquest</li>
@@ -796,6 +832,7 @@
           <li xml:lang="sv">Titelverktyg: vid redigering av titel i en tidslinje, tillåt att spara den som en ny korgtitel för enkel ändring av bara den</li>
           <li xml:lang="tr">Başlıkçı: Bir zaman akışı başlığını düzenlerken, yalnızca bunda değişiklik yapabilmek için onu yeni bir kova başlığı olarak kaydetmeye olanak tanı</li>
           <li xml:lang="uk">Титрування: при редагуванні титрів на монтажному столі уможливлено зберігання титрів як новий титр контейнера для спрощення внесення змін саме до нього</li>
+          <li xml:lang="uz">Sarlavha muharriri: vaqt şkalasi sarlavhasini tahrirlaşda faqat şunisini oson özgartiriş uçun yangi savatça sarlavhasi sifatida saqlaşga ruxsat berildi</li>
         </ul>
       </description>
     </release>
@@ -889,6 +926,7 @@
         <p xml:lang="sv">Den första felrättningsutgåvan för version 24.02. Några av de mest utmärkande korrigeringarna:</p>
         <p xml:lang="tr">Bu, 24.02 sürümü için ilk hata düzeltme yayımıdır. En dikkat çekici düzeltmelerden bazıları şunlardır:</p>
         <p xml:lang="uk">Це перший випуск з виправленнями вад у версії 24.02. Деякі з найбільш вартих уваги виправлень:</p>
+        <p xml:lang="uz">Bu 24.02 versiyasi uçun birinçi xatolarni tuzatiş relizidir. Eng muhim tuzatişlardan baʼzilari:</p>
         <p xml:lang="zh-CN">这是 24.02 版本的首个错误修复版本。部分值得关注的修复包括：</p>
         <ul>
           <li>Fix distorted font in some parts of the UI</li>
@@ -909,6 +947,7 @@
           <li xml:lang="sv">Rätta förvrängt teckensnitt i vissa delar av användargränssnittet</li>
           <li xml:lang="tr">Kullanıcı arayüzünün bazı bölümlerindeki bozuk yazı tipi düzeltildi.</li>
           <li xml:lang="uk">Виправлено викривлення шрифту у певних частинах інтерфейсу</li>
+          <li xml:lang="uz">Interfeysning baʼzi qismlaridagi buzilgan şrift tuzatildi</li>
           <li xml:lang="zh-CN">修复用户界面某些字体显示失真的问题</li>
           <li>Fix crash editing gradients in titler</li>
           <li xml:lang="ar">أُصلح الانهيار عند تحرير التدرجات في أداة العنونة</li>
@@ -927,6 +966,7 @@
           <li xml:lang="sv">Rätta krasch när toningar redigeras i titlar</li>
           <li xml:lang="tr">Başlık düzenleyicisinde gradyanları düzenlerken oluşan çökme sorunu düzeltildi.</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи при редагування градієнтів у засобі титрування</li>
+          <li xml:lang="uz">Sarlavha muharririda gradientlarni tahrirlaşdagi avariya tuzatildi</li>
           <li xml:lang="zh-CN">修复在标题编辑器中编辑渐变时崩溃的问题</li>
           <li>Fix adding a mix to a grouped clip could move existing cut</li>
           <li xml:lang="ar">أُصلح خلل إضافة مزيج إلى مقطع مجمع كان يؤدي لتحريك القص الموجود</li>
@@ -945,6 +985,7 @@
           <li xml:lang="sv">Rätta att lägga till en mixning i ett grupperat klipp kunde flytta befintligt klipp</li>
           <li xml:lang="tr">Gruplandırılmış bir klibe karışım eklemenin, var olan klibin hareket etmesine neden olma sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено проблему, пов'язану із тим, що додавання міксу до згрупованого кліпу могло призвести до пересування наявного розрізу</li>
+          <li xml:lang="uz">Guruhlangan klipga miks qöşiş mavjud kesimni siljitişi mumkin bölgan xato tuzatildi</li>
           <li xml:lang="zh-CN">修复向分组片段添加混合效果时可能导致已有剪辑位置偏移的问题</li>
           <li>Fix moving and deleting a single item in a group</li>
           <li xml:lang="ar">أُصلح تحريك وحذف عنصر واحد في مجموعة</li>
@@ -963,6 +1004,7 @@
           <li xml:lang="sv">Rätta flytta och ta bort ett enstaka objekt i en grupp</li>
           <li xml:lang="tr">Grup içindeki tek bir ögeyi taşıma ve silme sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено пересування і вилучення окремого запису у групі</li>
+          <li xml:lang="uz">Guruhdagi bitta elementni siljitiş va öçiriş tuzatildi</li>
           <li xml:lang="zh-CN">修复在组中移动或删除单个项目时的问题</li>
           <li>Fix crash in spacer tool with grouped subtitles</li>
           <li xml:lang="ar">أُصلح الانهيار في أداة المباعدة مع الترجمات المجمعة</li>
@@ -981,6 +1023,7 @@
           <li xml:lang="sv">Rätta krasch i mellanrumsverktyget med grupperade undertitlar</li>
           <li xml:lang="tr">Gruplandırılmış alt yazılarla ilgili olarak ara parça aracında meydana gelen çökme düzeltildi.</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи у розпірці зі згрупованими субтитрами</li>
+          <li xml:lang="uz">Guruhlangan subtitrlar bilan böşliq vositasidagi avariya tuzatildi</li>
           <li xml:lang="zh-CN">修复在使用间隔工具处理分组字幕时崩溃的问题</li>
           <li>Fix multiple issues on sequence clips (incorrectly saving changes, subtitles not duplicated)</li>
           <li xml:lang="ar">أُصلحت مشكلات متعددة في مقاطع التسلسل (حفظ التغييرات بشكل غير صحيح، عدم تكرار الترجمات)</li>
@@ -999,6 +1042,7 @@
           <li xml:lang="sv">Rätta flera problem för sekvensklipp (sparar felaktigt ändringar, undertexter dupliceras inte)</li>
           <li xml:lang="tr">Sıralı kliplerdeki birden fazla sorunu düzeltildi (değişikliklerin yanlış kaydedilmesi, alt yazıların çoğaltılmaması).</li>
           <li xml:lang="uk">Виправлено декілька вад у кліпах-послідовностях (неправильне збереження змін, не було дублювання субтитрів)</li>
+          <li xml:lang="uz">Ketma-ketlik kliplaridagi bir neçta muammolar tuzatildi (özgarişlarni notöğri saqlaş, subtitrlarning nusxalanmasligi)</li>
           <li xml:lang="zh-CN">修复序列片段中的多个问题 (更改未正确保存、字幕未被复制) </li>
           <li>Fix multiple issues with subtitles (multiple subtitles tracks not correctly saved or displayed)</li>
           <li xml:lang="ar">أُصلحت مشكلات متعددة في الترجمات (عدم حفظ أو عرض مسارات الترجمة المتعددة بشكل صحيح)</li>
@@ -1018,6 +1062,7 @@
           <li xml:lang="sv">Rätta flera problem med textning (flera textspår sparas eller visas inte korrekt)</li>
           <li xml:lang="tr">Alt yazılarla ilgili birden fazla sorun düzeltildi (birden fazla alt yazı parçası doğru kaydedilmiyor veya görüntülenmiyor).</li>
           <li xml:lang="uk">Виправлено кілька проблем із субтитрами (кілька доріжок субтитрів неправильно зберігалися або показувалися)</li>
+          <li xml:lang="uz">Subtitrlar bilan boğliq bir neçta muammolar tuzatildi (bir neçta subtitr treklari töğri saqlanmasligi yoki körsatilmasligi)</li>
           <li xml:lang="zh-CN">修复字幕相关的多个问题 (多条字幕轨道未正确保存或显示) </li>
         </ul>
       </description>
@@ -1072,6 +1117,7 @@
       <caption xml:lang="tr">Koyu tema</caption>
       <caption xml:lang="ug">قاراڭغۇ ئۆرنەك</caption>
       <caption xml:lang="uk">Темна тема</caption>
+      <caption xml:lang="uz">Qoronği mavzu</caption>
       <caption xml:lang="zh-CN">深色主题</caption>
       <caption xml:lang="zh-TW">暗色主題</caption>
       <image type="source">https://cdn.kde.org/screenshots/kdenlive/k2.png</image>
@@ -1108,6 +1154,7 @@
       <caption xml:lang="tr">Varsayılan arayüz</caption>
       <caption xml:lang="ug">كۆڭۈلدىكى ئارايۈز</caption>
       <caption xml:lang="uk">Типовий інтерфейс</caption>
+      <caption xml:lang="uz">Standart interfeys</caption>
       <caption xml:lang="zh-CN">默认界面</caption>
       <caption xml:lang="zh-TW">預設介面</caption>
       <image>https://cdn.kde.org/screenshots/kdenlive/k6.png</image>
@@ -1145,6 +1192,7 @@
       <caption xml:lang="tr">Renk düzeltmesi</caption>
       <caption xml:lang="ug">رەڭ تۈزىتىش</caption>
       <caption xml:lang="uk">Виправлення кольорів</caption>
+      <caption xml:lang="uz">Rang tuzatiş</caption>
       <caption xml:lang="zh-CN">色彩校正</caption>
       <caption xml:lang="zh-TW">顏色校正</caption>
       <image>https://cdn.kde.org/screenshots/kdenlive/k1.png</image>
@@ -1180,6 +1228,7 @@
       <caption xml:lang="sv">Anpassningsbart gränssnitt</caption>
       <caption xml:lang="tr">Yapılandırılabilir arayüz</caption>
       <caption xml:lang="uk">Придатний до налаштовування інтерфейс</caption>
+      <caption xml:lang="uz">Sozlanuvçan interfeys</caption>
       <caption xml:lang="zh-CN">可定制的界面</caption>
       <caption xml:lang="zh-TW">可自訂的介面</caption>
       <image>https://cdn.kde.org/screenshots/kdenlive/k4.png</image>
@@ -1215,6 +1264,7 @@
       <caption xml:lang="sv">Textning</caption>
       <caption xml:lang="tr">Başlıklandırma</caption>
       <caption xml:lang="uk">Титрування</caption>
+      <caption xml:lang="uz">Sarlavha yaratiş</caption>
       <caption xml:lang="zh-CN">字幕功能</caption>
       <caption xml:lang="zh-TW">傾斜</caption>
       <image>https://cdn.kde.org/screenshots/kdenlive/k5.png</image>
@@ -1249,6 +1299,7 @@
       <caption xml:lang="sv">Tidsomvandling och övergångar i samma spår</caption>
       <caption xml:lang="tr">Zaman eşlemlemesi ve aynı izde geçişler</caption>
       <caption xml:lang="uk">Переприв'язка за часом та переходи на одній доріжці</caption>
+      <caption xml:lang="uz">Vaqtni qayta taqsimlaş va bir xil trekdagi ötişlar</caption>
       <caption xml:lang="zh-CN">时间重新映射和同轨转场功能</caption>
       <caption xml:lang="zh-TW">時間重映射與單軌道轉場特效</caption>
       <image>https://cdn.kde.org/screenshots/kdenlive/k3.png</image>
