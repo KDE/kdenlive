@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 03:12+0000\n"
+"POT-Creation-Date: 2026-12-04 03:10+0000\n"
 "PO-Revision-Date: 2026-11-15 09:42+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -1754,7 +1754,7 @@ msgstr "Установить палитры для рисования"
 #: data/effects/frei0r/frei0r_flarefx.xml:20
 #: data/effects/frei0r/frei0r_medians.xml:12
 #: data/effects/frei0r/frei0r_sharpness.xml:11 data/effects/gpstext.xml:66
-#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:167
+#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:325
 #: src/ui/managecache_ui.ui:364
 #, kde-format
 msgid "Size"
@@ -10066,7 +10066,7 @@ msgstr "Конец по Y"
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
 #: data/effects/mask_start_shape.xml:34 data/effects/shape.xml:31
-#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:128
+#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:286
 #, kde-format
 msgid "Offset"
 msgstr "Смещение"
@@ -21953,7 +21953,7 @@ msgstr "Сохранить эффект"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -21961,7 +21961,7 @@ msgstr "Ввод имени предустановки"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "Введите имя текущей предустановки:"
@@ -23075,7 +23075,7 @@ msgstr "Видео без звука"
 #: src/bin/bin.cpp:3380 src/effects/effectlist/model/effecttreemodel.cpp:63
 #: src/lib/audio/audioStreamInfo.cpp:25 src/lib/audio/audioStreamInfo.cpp:31
 #: src/monitor/recmanager.cpp:45 src/onlineresources/resourcewidget.cpp:685
-#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:331
+#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:34
 #: src/ui/cutjobdialog_ui.ui:61 src/ui/editrenderpreset_ui.ui:833
 #: src/ui/projectsettings_ui.ui:205 src/ui/renderwidget_ui.ui:643
 #, kde-format
@@ -23226,7 +23226,7 @@ msgstr "Создать анимацию…"
 msgid "Add Sequence…"
 msgstr "Добавить последовательность…"
 
-#: src/bin/bin.cpp:4757 src/mainwindow.cpp:351
+#: src/bin/bin.cpp:4757 src/mainwindow.cpp:323
 #, kde-format
 msgid "Online Resources"
 msgstr "Онлайн-ресурсы"
@@ -23519,7 +23519,7 @@ msgstr ""
 "Для обработки всех потоков проекту необходимо большее количество звуковых "
 "дорожек. Добавить звуковых дорожек: %1?"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1834
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Не удалось найти клип для добавления маркера"
@@ -23619,7 +23619,7 @@ msgstr "Удалить эффект %1"
 msgid "Project Bin"
 msgstr "Корзина проекта"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3886
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Корзина проекта %1"
@@ -24122,27 +24122,27 @@ msgstr "Недопустимый"
 msgid "File already exists"
 msgstr "Файл уже существует"
 
-#: src/bin/projectclip.cpp:2689 src/bin/projectclip.cpp:2728
+#: src/bin/projectclip.cpp:2687 src/bin/projectclip.cpp:2726
 #, kde-format
 msgid "Adjust timeline clips"
 msgstr "Скорректировать клипы монтажного стола"
 
-#: src/bin/projectclip.cpp:2918
+#: src/bin/projectclip.cpp:2916
 #, kde-format
 msgid "Add stream effect"
 msgstr "Добавить эффект потока"
 
-#: src/bin/projectclip.cpp:2943
+#: src/bin/projectclip.cpp:2941
 #, kde-format
 msgid "Remove stream effect"
 msgstr "Удалить эффект потока"
 
-#: src/bin/projectclip.cpp:3292
+#: src/bin/projectclip.cpp:3290
 #, kde-format
 msgid "Mask added to clip"
 msgstr "К клипу добавлена маска"
 
-#: src/bin/projectclip.cpp:3296
+#: src/bin/projectclip.cpp:3294
 #, kde-format
 msgid "Missing clip for mask"
 msgstr "Отсутствует клип для маски"
@@ -24987,7 +24987,7 @@ msgstr "Автоматически (%1)"
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_lowMemoryThreshold)
 #: src/dialogs/encodingprofilesdialog.cpp:340
 #: src/dialogs/encodingprofilesdialog.cpp:429
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:872
 #: src/project/dialogs/projectsettings.cpp:908
 #: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
 #, kde-format
@@ -25309,7 +25309,7 @@ msgstr "Вверху справа"
 
 #. i18n: ectx: property (text), widget (QRadioButton, default_folder)
 #: src/dialogs/managesubtitles.cpp:531 src/dialogs/renderwidget.cpp:390
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:904
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:897
 #: src/dialogs/subtitlestyleedit.cpp:120 src/ui/configproject_ui.ui:31
 #, kde-format
 msgid "Default"
@@ -26129,7 +26129,7 @@ msgid "Misc"
 msgstr "Разное"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:212
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:971
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:964
 #: src/doc/documentvalidator.cpp:2597
 #: src/transitions/transitionsrepository.cpp:224
 #, kde-format
@@ -26173,8 +26173,8 @@ msgstr "Использовать папку по умолчанию: %1"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:387
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:418
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:419
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1281
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1282
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1274
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1275
 #, kde-format
 msgid "Always use active project folder"
 msgstr "Всегда использовать активную папку проекта"
@@ -26183,8 +26183,8 @@ msgstr "Всегда использовать активную папку про
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:391
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:422
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:423
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1285
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1286
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1279
 #, kde-format
 msgid "Always use project folder: %1"
 msgstr "Всегда использовать папку проекта: %1"
@@ -26194,73 +26194,68 @@ msgstr "Всегда использовать папку проекта: %1"
 msgid "Environment"
 msgstr "Окружение"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:493
-#, kde-format
-msgid "Capture is not yet available on Mac OS X."
-msgstr "Функция захвата пока недоступна для Mac OS X."
-
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:581
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:574
 #, kde-format
 msgid "Mono (1 channel)"
 msgstr "Моно (1 канал)"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:584
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:577
 #, kde-format
 msgid "Stereo (2 channels)"
 msgstr "Стерео (2 канала)"
 
 # BUGME: please add plurals (used for 3+ channels) --ayavorsky 2026-10-07
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:587
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:580
 #, kde-format
 msgid "%1 channels"
 msgstr "Каналов: %1"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:598
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:591
 #, kde-format
 msgid "%1 Hz"
 msgstr "%1 Гц"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:601
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:594
 #, kde-format
 msgid "44100 Hz"
 msgstr "44100 Гц"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:604
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:597
 #, kde-format
 msgid "48000 Hz"
 msgstr "48000 Гц"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:607
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:600
 #, kde-format
 msgid "96000 Hz"
 msgstr "96000 Гц"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:620
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:613
 #, kde-format
 msgid "Unsigned 8 bit"
 msgstr "8-битное без знака"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:623
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:616
 #, kde-format
 msgid "Signed 16 bit"
 msgstr "16-битное со знаком"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:626
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:619
 #, kde-format
 msgid "Signed 32 bit"
 msgstr "32-битное со знаком"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:629
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:622
 #, kde-format
 msgid "Float"
 msgstr "С плавающей запятой"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:676
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:669
 #, kde-format
 msgid "JogShuttle"
 msgstr "Поворотный регулятор"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:678
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:671
 #, kde-format
 msgid ""
 "For device configuration see <a href=\"https://docs.kdenlive.org/"
@@ -26274,7 +26269,7 @@ msgstr ""
 "\">документации</a>."
 
 #. i18n: ectx: Menu (transcoders)
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:700
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:693
 #: src/dialogs/timeremap.cpp:1693 src/kdenliveui.rc:81
 #: src/mltcontroller/clippropertiescontroller.cpp:796
 #: src/project/transcodeseek.cpp:51 src/project/transcodeseek.cpp:64
@@ -26282,93 +26277,93 @@ msgstr ""
 msgid "Transcode"
 msgstr "Перекодирование"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:730
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:723
 #, kde-format
 msgid "GPU processing needs MLT compiled with Movit and Rtaudio modules"
 msgstr ""
 "Для обработки видео графическим процессором, MLT должен быть скомпилирован с "
 "установкой модулей Movit и Rtaudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:886
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
 #, kde-format
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:887
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:880
 #, kde-format
 msgid "PulseAudio"
 msgstr "PulseAudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:888
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:881
 #, kde-format
 msgid "PipeWire"
 msgstr "PipeWire"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:889
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:882
 #, kde-format
 msgid "OSS"
 msgstr "OSS"
 
 #. i18n("OSS with DMA access"), "dma");
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:891
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:884
 #, kde-format
 msgid "Esound Daemon"
 msgstr "Служба Esound"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:892
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:885
 #, kde-format
 msgid "ARTS Daemon"
 msgstr "Служба ARTS"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:939
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:932
 #, kde-format
 msgid "SDL"
 msgstr "SDL"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:951
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:944
 #, kde-format
 msgid "RtAudio"
 msgstr "RtAudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:975 src/mainwindow.cpp:309
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:968
 #, kde-format
 msgid "Monitor %1"
 msgstr "Монитор %1"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1060
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1053
 #, kde-format
 msgid "Enter path to the audio editing application"
 msgstr "Введите путь к приложению для редактирования звука"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1068
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1061
 #, kde-format
 msgid "Enter path to the image editing application"
 msgstr "Введите путь к приложению для редактирования изображений"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1076
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1069
 #: src/glaxnimatelauncher.cpp:30
 #, kde-format
 msgid "Enter path to the Glaxnimate application"
 msgstr "Введите путь к приложению Glaxnimate"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1084
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1077
 #, kde-format
 msgid "Enter path to the video editing application"
 msgstr "Введите путь к приложению для редактирования видео"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1166
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1213
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1159
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1206
 #: src/project/dialogs/projectsettings.cpp:539
 #, kde-format
 msgid "Please select a video profile"
 msgstr "Выберите видеопрофиль"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1564
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1557
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Для изменения этого параметра необходимо перезагрузить Kdenlive"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1692
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1685
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -28712,7 +28707,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Файл с субтитрами уже существует:<br/>%1<br/>. Перезаписать его?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2449
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
 #, kde-format
 msgid "Overwrite"
 msgstr "Заменить"
@@ -29951,7 +29946,7 @@ msgid "Generators"
 msgstr "Генераторы"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2789
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2761
 #, kde-format
 msgid "Extract Audio"
 msgstr "Извлечь звук"
@@ -30710,8 +30705,7 @@ msgstr "MLT"
 msgid "Open source multimedia framework."
 msgstr "Мультимедийная платформа с открытым исходным кодом."
 
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/main.cpp:324 src/ui/configcapture_ui.ui:38
+#: src/main.cpp:324
 #, kde-format
 msgid "FFmpeg"
 msgstr "FFmpeg"
@@ -30842,69 +30836,62 @@ msgstr "Редактор речи"
 msgid "Time Remapping"
 msgstr "Переназначение времени"
 
-#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
-#: src/mainwindow.cpp:322 src/monitor/recmanager.cpp:37
-#: src/monitor/recmanager.cpp:91 src/ui/configcapture_ui.ui:61
-#, kde-format
-msgid "Screen Grab"
-msgstr "Захват экрана"
-
-#: src/mainwindow.cpp:327
+#: src/mainwindow.cpp:299
 #, kde-format
 msgid "Audio Spectrum"
 msgstr "Спектр звуковых частот"
 
-#: src/mainwindow.cpp:332
+#: src/mainwindow.cpp:304
 #, kde-format
 msgid "Clip Monitor"
 msgstr "Монитор клипов"
 
-#: src/mainwindow.cpp:334
+#: src/mainwindow.cpp:306
 #, kde-format
 msgid "Project Monitor"
 msgstr "Монитор проекта"
 
-#: src/mainwindow.cpp:346
+#: src/mainwindow.cpp:318
 #, kde-format
 msgid "Media Browser"
 msgstr "Диспетчер"
 
-#: src/mainwindow.cpp:364
+#: src/mainwindow.cpp:336
 #, kde-format
 msgid "Effect/Composition Stack"
 msgstr "Стек эффектов/композиций"
 
 #. i18n: file: data/layouts/effects.json
 #. i18n: ectx: property (text), widget (QLabel, labelEffects)
-#: src/mainwindow.cpp:456 src/mainwindow.cpp:530 src/ui/editsub_ui.ui:550
+#: src/mainwindow.cpp:428 src/mainwindow.cpp:502 src/ui/editsub_ui.ui:550
 #, kde-format
 msgid "Effects"
 msgstr "Эффекты"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropscompositions)
-#: src/mainwindow.cpp:469
+#: src/mainwindow.cpp:441
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:36
 #: src/ui/configtimeline_ui.ui:258
 #, kde-format
 msgid "Compositions"
 msgstr "Композиции"
 
-#: src/mainwindow.cpp:486
+#: src/mainwindow.cpp:458
 #, kde-format
 msgid "Clean"
 msgstr "Очистить"
 
-#: src/mainwindow.cpp:491
+#: src/mainwindow.cpp:463
 #, kde-format
 msgid "Undo History"
 msgstr "Журнал действий"
 
-#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:124
+#: src/mainwindow.cpp:470 src/mainwindow_actions.cpp:124
 #, kde-format
 msgid "Audio Mixer"
 msgstr "Звуковой микшер"
 
-#: src/mainwindow.cpp:499
+#: src/mainwindow.cpp:471
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the audio mixer panel/widget."
@@ -30912,29 +30899,29 @@ msgstr ""
 "Включает или отключает отображение звукового микшера в виде панели или "
 "виджета."
 
-#: src/mainwindow.cpp:529
+#: src/mainwindow.cpp:501
 #, kde-format
 msgid "Add Effect"
 msgstr "Добавить эффект"
 
-#: src/mainwindow.cpp:533
+#: src/mainwindow.cpp:505
 #, kde-format
 msgid "Add Transition"
 msgstr "Добавить переход"
 
-#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1231
+#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
 #, kde-format
 msgid "Transitions"
 msgstr "Переходы"
 
 #. i18n("Favorite Effects"));
-#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:128
+#: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
 #, kde-format
 msgid "Favorite Effects"
 msgstr "Избранные эффекты"
 
-#: src/mainwindow.cpp:549 src/mainwindow.cpp:562
+#: src/mainwindow.cpp:521 src/mainwindow.cpp:534
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30944,23 +30931,23 @@ msgstr ""
 "Щёлкните для отображения списка избранных эффектов. Щёлкните по эффекту "
 "дважды для добавления в выделенный клип."
 
-#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:631
+#: src/mainwindow.cpp:544 src/mainwindow_actions.cpp:631
 #, kde-format
 msgid "Render…"
 msgstr "Сборка…"
 
-#: src/mainwindow.cpp:580
+#: src/mainwindow.cpp:552
 #, kde-format
 msgid "Rendering preview"
 msgstr "Предпросмотр результата сборки"
 
-#: src/mainwindow.cpp:745
+#: src/mainwindow.cpp:717
 #, kde-format
 msgctxt "@title:window"
 msgid "Loading Project"
 msgstr "Загрузка проекта"
 
-#: src/mainwindow.cpp:892
+#: src/mainwindow.cpp:864
 #, kde-format
 msgid ""
 "You have 1 rendering job running.\n"
@@ -30981,17 +30968,17 @@ msgstr[3] ""
 "Выполняется 1 задание сборки.\n"
 "Что сделать с этим заданием?"
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, kde-format
 msgid "Continue rendering in the background"
 msgstr "Продолжить сборку в фоновом режиме"
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, kde-format
 msgid "Abort rendering"
 msgstr "Прервать сборку"
 
-#: src/mainwindow.cpp:911
+#: src/mainwindow.cpp:883
 #, kde-format
 msgid ""
 "You have 1 rendering job waiting in the queue.\n"
@@ -31012,22 +30999,22 @@ msgstr[3] ""
 "%1 задание сборки поставлено в очередь.\n"
 "Что сделать с этим заданием?"
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, kde-format
 msgid "Start them now"
 msgstr "Запустить сейчас"
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, kde-format
 msgid "Delete them"
 msgstr "Удалить"
 
-#: src/mainwindow.cpp:1013 src/timeline2/view/timelinecontroller.cpp:2553
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2553
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "Выберите клип для сравнения эффектов"
 
-#: src/mainwindow.cpp:1150
+#: src/mainwindow.cpp:1122
 #, kde-format
 msgid ""
 "You have changed the proxy parameters. Do you want to recreate all proxy "
@@ -31036,13 +31023,13 @@ msgstr ""
 "Параметры прокси-клипов были изменены. Пересоздать все прокси-клипы для "
 "этого проекта?"
 
-#: src/mainwindow.cpp:1151
+#: src/mainwindow.cpp:1123
 #, kde-format
 msgctxt "@action:button"
 msgid "Recreate"
 msgstr "Пересоздать"
 
-#: src/mainwindow.cpp:1152 src/onlineresources/resourcewidget.cpp:706
+#: src/mainwindow.cpp:1124 src/onlineresources/resourcewidget.cpp:706
 #: src/scopes/colorscopes/colorplaneexport.cpp:157
 #: src/titler/titlewidget.cpp:2635
 #, kde-format
@@ -31050,7 +31037,7 @@ msgctxt "@action:button"
 msgid "Continue without"
 msgstr "Продолжить без пересоздания"
 
-#: src/mainwindow.cpp:1209 src/mainwindow.cpp:1265
+#: src/mainwindow.cpp:1181 src/mainwindow.cpp:1237
 #, kde-format
 msgid ""
 "This will move all temporary files from<br/><b>%1</b> to <b>%2</b>,<br/>the "
@@ -31059,7 +31046,7 @@ msgstr ""
 "Все временные файлы будут перемещены из<br/><b>%1</b> в <b>%2</b>,<br/>а "
 "затем файл проекта будет перезагружен"
 
-#: src/mainwindow.cpp:1217
+#: src/mainwindow.cpp:1189
 #, kde-format
 msgid ""
 "Project has not been saved.<br/>This will first save the project, then move "
@@ -31070,7 +31057,7 @@ msgstr ""
 "все временные файлы будут перенесены из <br/><b>%1</b> в папку файла "
 "проекта, а затем файл проекта будет перезагружен"
 
-#: src/mainwindow.cpp:1257
+#: src/mainwindow.cpp:1229
 #, kde-format
 msgid ""
 "The current project has not been saved.<br/>This will first save the "
@@ -31081,39 +31068,39 @@ msgstr ""
 "проекта, потом все временные файлы будут перенесены из <br/><b>%1</b> в <b>"
 "%2</b>,<br/>а затем файл проекта будет перезагружен"
 
-#: src/mainwindow.cpp:1275 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr ""
 "Не удалось выполнить операцию, недопустимый идентификатор документа: %1"
 
-#: src/mainwindow.cpp:1280 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "Не удалось выполнить операцию, целевая папка уже существует: %1"
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "This will remove all unused clips from your project."
 msgstr "Из проекта будут удалены все неиспользуемые клипы."
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "Clean up project"
 msgstr "Очистить проект"
 
-#: src/mainwindow.cpp:1558
+#: src/mainwindow.cpp:1530
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr "Загрузить новые новые схемы комбинаций клавиш…"
 
-#: src/mainwindow.cpp:1602
+#: src/mainwindow.cpp:1574
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Общие"
 
-#: src/mainwindow.cpp:1679
+#: src/mainwindow.cpp:1651
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -31122,28 +31109,28 @@ msgstr ""
 "Файл конфигурации Kdenlive будет удалён, а приложение будет перезапущено. "
 "Продолжить?"
 
-#: src/mainwindow.cpp:1680
+#: src/mainwindow.cpp:1652
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Сброс конфигурации"
 
-#: src/mainwindow.cpp:1852 src/mainwindow.cpp:1879
+#: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Не найден клип для удаления маркера"
 
-#: src/mainwindow.cpp:1862 src/mainwindow.cpp:1918
+#: src/mainwindow.cpp:1834 src/mainwindow.cpp:1890
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Не удалось найти маркеры в этом положении курсора"
 
-#: src/mainwindow.cpp:1884 src/mainwindow.cpp:1894
+#: src/mainwindow.cpp:1856 src/mainwindow.cpp:1866
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Во время удаления маркеров произошла ошибка"
 
-#: src/mainwindow.cpp:1911 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1883 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -31153,46 +31140,46 @@ msgstr "Во время удаления маркеров произошла о�
 msgid "Cannot find clip to edit marker"
 msgstr "Не найден клип для изменения маркера"
 
-#: src/mainwindow.cpp:1963
+#: src/mainwindow.cpp:1935
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "Категория маркеров не существует"
 
-#: src/mainwindow.cpp:2098 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2070 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Перезаписать участок"
 
-#: src/mainwindow.cpp:2100 src/mainwindow.cpp:2119
+#: src/mainwindow.cpp:2072 src/mainwindow.cpp:2091
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Не удалось вставить участок"
 
-#: src/mainwindow.cpp:2110
+#: src/mainwindow.cpp:2082
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "В корзине проекта не выбрано ни одного клипа"
 
-#: src/mainwindow.cpp:2117 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2089 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Insert zone"
 msgstr "Вставить участок"
 
-#: src/mainwindow.cpp:2184
+#: src/mainwindow.cpp:2156
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Не удалось добавить эффект к активному элементу"
 
-#: src/mainwindow.cpp:2246
+#: src/mainwindow.cpp:2218
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Уровень масштабирования: %1/%2"
 
-#: src/mainwindow.cpp:2400
+#: src/mainwindow.cpp:2372
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31205,7 +31192,7 @@ msgstr ""
 "<shortcut>Meta + перемещение</shortcut>: перемещение сгруппированного клипа "
 "на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг."
 
-#: src/mainwindow.cpp:2404
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31219,24 +31206,24 @@ msgstr ""
 "<shortcut>Meta + Alt + перемещение</shortcut>: перемещение сгруппированного "
 "клипа на другую дорожку, <shortcut>Ctrl + перемещение</shortcut>: сдвиг."
 
-#: src/mainwindow.cpp:2407
+#: src/mainwindow.cpp:2379
 #, kde-format
 msgid "Select"
 msgstr "Инструмент выбора"
 
-#: src/mainwindow.cpp:2409
+#: src/mainwindow.cpp:2381
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>Shift</shortcut>: предпросмотр разрезаемого кадра."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2410 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2382 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Резак"
 
-#: src/mainwindow.cpp:2414
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31247,12 +31234,12 @@ msgstr ""
 "<shortcut>Shift</shortcut>: сдвиг направляющих вместе с клипами. Обе "
 "комбинации можно использовать одновременно."
 
-#: src/mainwindow.cpp:2415
+#: src/mainwindow.cpp:2387
 #, kde-format
 msgid "Spacer"
 msgstr "Вставка пробелов"
 
-#: src/mainwindow.cpp:2417
+#: src/mainwindow.cpp:2389
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31262,13 +31249,13 @@ msgstr ""
 "<shortcut>Щелчок</shortcut> по элементу: прокрутка со скольжением, "
 "<shortcut> Shift + щелчок</shortcut>: множественное выделение."
 
-#: src/mainwindow.cpp:2418
+#: src/mainwindow.cpp:2390
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Редактирование со скольжением"
 
-#: src/mainwindow.cpp:2423
+#: src/mainwindow.cpp:2395
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31281,13 +31268,13 @@ msgstr ""
 "<shortcut>Alt + щелчок</shortcut>: выбор элемента в группе, <shortcut>Ctrl + "
 "перемещение</shortcut>: сдвиг."
 
-#: src/mainwindow.cpp:2425
+#: src/mainwindow.cpp:2397
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Редактирование со сдвигом"
 
-#: src/mainwindow.cpp:2431
+#: src/mainwindow.cpp:2403
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31297,131 +31284,131 @@ msgstr ""
 "<shortcut>Щелчок</shortcut> по представлению дорожки в мониторе проекта: "
 "удаление всех дорожек за исключением активной."
 
-#: src/mainwindow.cpp:2432 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Многокамерный монтаж"
 
-#: src/mainwindow.cpp:2447
+#: src/mainwindow.cpp:2419
 #, kde-format
 msgid "Insert"
 msgstr "Добавить"
 
-#: src/mainwindow.cpp:2679 src/mainwindow.cpp:2681
+#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
 #, kde-format
 msgid "Scopes"
 msgstr "Приборы"
 
-#: src/mainwindow.cpp:2686
+#: src/mainwindow.cpp:2658
 #, kde-format
 msgid "Project Bins"
 msgstr "Корзины проектов"
 
-#: src/mainwindow.cpp:2763
+#: src/mainwindow.cpp:2735
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Действия с клипом"
 
-#: src/mainwindow.cpp:2782
+#: src/mainwindow.cpp:2754
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Настроить действия с клипами…"
 
-#: src/mainwindow.cpp:2788
+#: src/mainwindow.cpp:2760
 #, kde-format
 msgid "Transcoders"
 msgstr "Транскодеры"
 
-#: src/mainwindow.cpp:2855
+#: src/mainwindow.cpp:2827
 #, kde-format
 msgid "-merged"
 msgstr "-объединено"
 
-#: src/mainwindow.cpp:2858
+#: src/mainwindow.cpp:2830
 #, kde-format
 msgid "-stream-%1"
 msgstr "-поток-%1"
 
-#: src/mainwindow.cpp:2891 src/mainwindow.cpp:3229
+#: src/mainwindow.cpp:2863 src/mainwindow.cpp:3201
 #, kde-format
 msgid "Interface"
 msgstr "Интерфейс"
 
-#: src/mainwindow.cpp:2962
+#: src/mainwindow.cpp:2934
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Файлы для перекодирования"
 
-#: src/mainwindow.cpp:3136
+#: src/mainwindow.cpp:3108
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Файл проекта не удалось сохранить для архивирования."
 
-#: src/mainwindow.cpp:3144
+#: src/mainwindow.cpp:3116
 #, kde-format
 msgid "Archiving project"
 msgstr "Архивирование проекта"
 
-#: src/mainwindow.cpp:3243
+#: src/mainwindow.cpp:3215
 #, kde-format
 msgid "Raise %1"
 msgstr "Поднять %1"
 
-#: src/mainwindow.cpp:3314
+#: src/mainwindow.cpp:3286
 #, kde-format
 msgid "Icon Size"
 msgstr "Размер значков"
 
-#: src/mainwindow.cpp:3318
+#: src/mainwindow.cpp:3290
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "По умолчанию"
 
-#: src/mainwindow.cpp:3339 src/mainwindow.cpp:3367
+#: src/mainwindow.cpp:3311 src/mainwindow.cpp:3339
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Маленькие (%1×%2)"
 
-#: src/mainwindow.cpp:3341 src/mainwindow.cpp:3369
+#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Средние (%1×%2)"
 
-#: src/mainwindow.cpp:3343 src/mainwindow.cpp:3371
+#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Большие (%1×%2)"
 
-#: src/mainwindow.cpp:3345 src/mainwindow.cpp:3373
+#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Огромные (%1×%2)"
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr "Строка меню будет скрыта. Чтобы её вернуть, нажмите Ctrl+M."
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Скрыть строку меню"
 
-#: src/mainwindow.cpp:4063
+#: src/mainwindow.cpp:4035
 #, kde-format
 msgid "Go to download page"
 msgstr "Перейти на страницу загрузки"
 
-#: src/mainwindow.cpp:4069
+#: src/mainwindow.cpp:4041
 #, kde-format
 msgid "Never check again"
 msgstr "Больше никогда не проверять"
 
-#: src/mainwindow.cpp:4072
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31430,7 +31417,7 @@ msgstr ""
 "Эта версия Kdenlive не обновлялась более года, настоятельно рекомендуется "
 "выполнить обновление"
 
-#: src/mainwindow.cpp:4076
+#: src/mainwindow.cpp:4048
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31438,7 +31425,7 @@ msgstr ""
 "Эта версия Kdenlive не обновлялась более шести месяцев, настоятельно "
 "рекомендуется выполнить обновление"
 
-#: src/mainwindow.cpp:4118
+#: src/mainwindow.cpp:4090
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Проверка размера данных кэша"
@@ -32930,7 +32917,7 @@ msgstr "Соотношение сторон пиксела:"
 #: src/mltcontroller/clippropertiescontroller.cpp:686
 #: src/mltcontroller/clippropertiescontroller.cpp:1370
 #: src/mltcontroller/clippropertiescontroller.cpp:1375
-#: src/ui/configcapture_ui.ui:217 src/ui/profiledialog_ui.ui:287
+#: src/ui/configcapture_ui.ui:375 src/ui/profiledialog_ui.ui:287
 #, kde-format
 msgid "Frame rate:"
 msgstr "Кадровая частота:"
@@ -33465,7 +33452,7 @@ msgstr "Сохранение изображения"
 msgid "Export image using source resolution"
 msgstr "Экспорт изображения с разрешением источника"
 
-#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2389
+#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2388
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
@@ -33474,12 +33461,12 @@ msgstr[1] "%1 звуковых потока"
 msgstr[2] "%1 звуковых потоков"
 msgstr[3] "%1 звуковой поток"
 
-#: src/monitor/monitor.cpp:2707
+#: src/monitor/monitor.cpp:2706
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr "Не удалось инициализировать менеджер GLSL Movit, отключите Movit"
 
-#: src/monitor/monitor.cpp:2749 src/monitor/monitor.cpp:2806
+#: src/monitor/monitor.cpp:2748 src/monitor/monitor.cpp:2805
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
@@ -33488,17 +33475,17 @@ msgstr ""
 "Для данной функции требуется фильтр alphagrad. Установите frei0r и "
 "перезапустите Kdenlive"
 
-#: src/monitor/monitor.cpp:2769
+#: src/monitor/monitor.cpp:2768
 #, kde-format
 msgid "Clip has no effects"
 msgstr "В клипе отсутствуют какие-либо эффекты"
 
-#: src/monitor/monitor.cpp:2771
+#: src/monitor/monitor.cpp:2770
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr "Для сравнения эффектов выберите клип в корзине проекта"
 
-#: src/monitor/monitor.cpp:2813
+#: src/monitor/monitor.cpp:2812
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
@@ -33507,39 +33494,39 @@ msgstr ""
 "Для данной функции требуется переход cairoblend. Установите frei0r и "
 "перезапустите Kdenlive"
 
-#: src/monitor/monitor.cpp:2893
+#: src/monitor/monitor.cpp:2892
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr "Для изменения эффекта включите в мониторе режим редактирования"
 
-#: src/monitor/monitor.cpp:3396
+#: src/monitor/monitor.cpp:3398
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr "В мониторе клипов не выбран клип"
 
-#: src/monitor/monitor.cpp:3417
+#: src/monitor/monitor.cpp:3419
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr "Не удалось получить средство создания для монитора клипов"
 
-#: src/monitor/monitor.cpp:3499 src/monitor/monitor.cpp:3530
+#: src/monitor/monitor.cpp:3501 src/monitor/monitor.cpp:3532
 #: src/timeline2/view/timelinecontroller.cpp:6519
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "Не задан корректный участок. Сначала укажите входную и выходную точки."
 
-#: src/monitor/monitor.cpp:3509
+#: src/monitor/monitor.cpp:3511
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr "Создать маркер диапазона из участка"
 
-#: src/monitor/monitor.cpp:3515 src/monitor/monitor.cpp:3536
+#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
 #: src/timeline2/view/timelinecontroller.cpp:6534
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Маркер диапазона, созданный из участка"
 
-#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
+#: src/monitor/monitor.cpp:3519 src/monitor/monitor.cpp:3540
 #: src/timeline2/view/timelinecontroller.cpp:6537
 #, kde-format
 msgid "Failed to create range marker from zone"
@@ -33704,6 +33691,13 @@ msgstr "Маркер участка"
 msgid "Preview"
 msgstr "Предпросмотр"
 
+#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
+#: src/monitor/recmanager.cpp:37 src/monitor/recmanager.cpp:91
+#: src/ui/configcapture_ui.ui:219
+#, kde-format
+msgid "Screen Grab"
+msgstr "Захват экрана"
+
 #. i18n: ectx: property (title), widget (QGroupBox, video_box)
 #. i18n: ectx: property (text), widget (QCheckBox, video_thumbs)
 #. i18n: ectx: property (text), widget (QCheckBox, enable_video)
@@ -33759,17 +33753,17 @@ msgstr ""
 msgid "Enable Audio Spectrum"
 msgstr "Включить спектр звуковых частот"
 
-#: src/monitor/videowidget.cpp:1225
+#: src/monitor/videowidget.cpp:1237
 #, kde-format
 msgid "Select a zone to play"
 msgstr "Выберите участок для воспроизведения"
 
-#: src/monitor/videowidget.cpp:1234
+#: src/monitor/videowidget.cpp:1246
 #, kde-format
 msgid "Select a clip to play"
 msgstr "Выберите клип для воспроизведения"
 
-#: src/monitor/videowidget.cpp:1340
+#: src/monitor/videowidget.cpp:1352
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -38056,7 +38050,7 @@ msgid "Stop"
 msgstr "Остановить"
 
 #: src/timeline2/view/qml/AudioRecordButton.qml:264
-#: src/timeline2/view/qml/Timeline.qml:2351
+#: src/timeline2/view/qml/Timeline.qml:2359
 #, kde-format
 msgid "Paused"
 msgstr "Приостановлено"
@@ -38214,7 +38208,7 @@ msgstr "Показать"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_mouse)
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:203
+#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
 #, kde-format
 msgid "Hide"
 msgstr "Скрыть"
@@ -38234,23 +38228,23 @@ msgstr[3] "Звук: %1 дорожка для %2 потоков"
 msgid "Show sequence effects"
 msgstr "Показать эффекты последовательности"
 
-#: src/timeline2/view/qml/Timeline.qml:1976
+#: src/timeline2/view/qml/Timeline.qml:1984
 #, kde-format
 msgid "<b>Double click</b> to add a subtitle"
 msgstr "<b>Двойной щелчок</b>: добавление субтитра"
 
-#: src/timeline2/view/qml/Timeline.qml:2170
+#: src/timeline2/view/qml/Timeline.qml:2178
 #, kde-format
 msgid "Offset: %1, Position: %2"
 msgstr "Смещение: %1, Позиция: %2"
 
-#: src/timeline2/view/qml/Timeline.qml:2340
-#: src/timeline2/view/qml/Timeline.qml:2349
+#: src/timeline2/view/qml/Timeline.qml:2348
+#: src/timeline2/view/qml/Timeline.qml:2357
 #, kde-format
 msgid "Recording"
 msgstr "Запись"
 
-#: src/timeline2/view/qml/Timeline.qml:2443
+#: src/timeline2/view/qml/Timeline.qml:2451
 #, kde-format
 msgid "Multicam In"
 msgstr "Вход многокамерного монтажа"
@@ -38749,7 +38743,7 @@ msgstr ""
 "монтажный стол для внесения изменений. Каждый монтажный стол соответствует "
 "клипу последовательности в корзине проекта."
 
-#: src/timeline2/view/timelinetabs.cpp:183
+#: src/timeline2/view/timelinetabs.cpp:184
 #, kde-format
 msgid ""
 "The timeline sequence <b>%1</b> was shortened.<br/>Resize all instances in "
@@ -38761,29 +38755,29 @@ msgstr ""
 "размер, текущая длительность временно сохранится во всех других "
 "последовательностях."
 
-#: src/timeline2/view/timelinetabs.cpp:186
+#: src/timeline2/view/timelinetabs.cpp:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Resize"
 msgstr "Изменить размер"
 
-#: src/timeline2/view/timelinetabs.cpp:187
+#: src/timeline2/view/timelinetabs.cpp:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Don't Resize"
 msgstr "Не изменять размер"
 
-#: src/timeline2/view/timelinetabs.cpp:278
+#: src/timeline2/view/timelinetabs.cpp:280
 #, kde-format
 msgid "Close %1"
 msgstr "Закрыть %1"
 
-#: src/timeline2/view/timelinetabs.cpp:434
+#: src/timeline2/view/timelinetabs.cpp:436
 #, kde-format
 msgid "Enable audio monitoring from the Mixer to record"
 msgstr "Включите слежение за звуком от микшера для записи"
 
-#: src/timeline2/view/timelinetabs.cpp:596
+#: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
 msgid "Rename Sequence"
 msgstr "Переименовать последовательность"
@@ -40389,133 +40383,121 @@ msgstr "Насколько сильно приблизить"
 msgid "Filename"
 msgstr "Имя файла"
 
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configcapture_ui.ui:24
-#, kde-format
-msgid "Default capture device"
-msgstr "Устройство захвата по умолчанию"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/ui/configcapture_ui.ui:43
-#, kde-format
-msgid "Screen grab"
-msgstr "Захват экрана"
-
-#. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configcapture_ui.ui:67
-#, kde-format
-msgid "Region to capture:"
-msgstr "Область захвата:"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:75
-#, kde-format
-msgid "Full Screen"
-msgstr "Весь экран"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:80
-#, kde-format
-msgid "Rectangular Region"
-msgstr "Прямоугольная область"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
-#: src/ui/configcapture_ui.ui:99
-#, kde-format
-msgid "Follow mouse"
-msgstr "Следовать за мышью"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
-#: src/ui/configcapture_ui.ui:106
-#, kde-format
-msgid "Hide frame"
-msgstr "Скрыть кадр"
-
-#. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configcapture_ui.ui:210
-#, kde-format
-msgid "Mouse cursor:"
-msgstr "Курсор мыши:"
-
-#. i18n: ectx: property (text), widget (QLabel, label_24)
-#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
-#. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configcapture_ui.ui:240 src/ui/configcapture_ui.ui:293
-#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
-#, kde-format
-msgid "Encoding profile:"
-msgstr "Профиль кодирования:"
-
-#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
-#: src/ui/configcapture_ui.ui:264
-#, kde-format
-msgid "Blackmagic"
-msgstr "Blackmagic"
-
-#. i18n: ectx: property (text), widget (QLabel, label_27)
-#: src/ui/configcapture_ui.ui:270
-#, kde-format
-msgid "Detected devices:"
-msgstr "Обнаруженные устройства:"
-
-#. i18n: ectx: property (text), widget (QLabel, label_29)
-#: src/ui/configcapture_ui.ui:307
-#, kde-format
-msgid "Capture file name:"
-msgstr "Имя захваченного файла:"
-
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_33)
-#: src/ui/configcapture_ui.ui:337 src/ui/configjogshuttle_ui.ui:106
+#: src/ui/configcapture_ui.ui:40 src/ui/configjogshuttle_ui.ui:106
 #: src/ui/configspeech_ui.ui:502 src/ui/configspeech_ui.ui:813
 #, kde-format
 msgid "Device:"
 msgstr "Устройство:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configcapture_ui.ui:347
+#: src/ui/configcapture_ui.ui:50
 #, kde-format
 msgid "Capture volume:"
 msgstr "Громкость захвата:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QCheckBox, cChannels)
-#: src/ui/configcapture_ui.ui:379 src/ui/editrenderpreset_ui.ui:973
+#: src/ui/configcapture_ui.ui:82 src/ui/editrenderpreset_ui.ui:973
 #, kde-format
 msgid "Channels:"
 msgstr "Каналы:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configcapture_ui.ui:389
+#: src/ui/configcapture_ui.ui:92
 #, kde-format
 msgid "Sample rate:"
 msgstr "Частота дискретизации:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelNoAudioDevices)
-#: src/ui/configcapture_ui.ui:417
+#: src/ui/configcapture_ui.ui:120
 #, kde-format
 msgid "Make sure you have audio plugins installed on your system"
 msgstr "Убедитесь, что в системе установлены звуковые модули расширения"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_disablereccountdown)
-#: src/ui/configcapture_ui.ui:424
+#: src/ui/configcapture_ui.ui:127
 #, kde-format
 msgid "Disable countdown before recording"
 msgstr "Отключить обратный отсчёт перед записью"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configcapture_ui.ui:434
+#: src/ui/configcapture_ui.ui:137
 #, kde-format
 msgid "Sample format:"
 msgstr "Формат дискретизации:"
 
 #. i18n: ectx: property (text), widget (QPushButton, audiocapturedefaults)
-#: src/ui/configcapture_ui.ui:441
+#: src/ui/configcapture_ui.ui:144
 #, kde-format
 msgid "Use Device Default Settings"
 msgstr "Использовать параметры устройства по умолчанию"
+
+#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
+#: src/ui/configcapture_ui.ui:152
+#, kde-format
+msgid "Blackmagic"
+msgstr "Blackmagic"
+
+#. i18n: ectx: property (text), widget (QLabel, label_27)
+#: src/ui/configcapture_ui.ui:158
+#, kde-format
+msgid "Detected devices:"
+msgstr "Обнаруженные устройства:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
+#: src/ui/configcapture_ui.ui:181 src/ui/configcapture_ui.ui:398
+#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
+#, kde-format
+msgid "Encoding profile:"
+msgstr "Профиль кодирования:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_29)
+#: src/ui/configcapture_ui.ui:195
+#, kde-format
+msgid "Capture file name:"
+msgstr "Имя захваченного файла:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: src/ui/configcapture_ui.ui:225
+#, kde-format
+msgid "Region to capture:"
+msgstr "Область захвата:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:233
+#, kde-format
+msgid "Full Screen"
+msgstr "Весь экран"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:238
+#, kde-format
+msgid "Rectangular Region"
+msgstr "Прямоугольная область"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
+#: src/ui/configcapture_ui.ui:257
+#, kde-format
+msgid "Follow mouse"
+msgstr "Следовать за мышью"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
+#: src/ui/configcapture_ui.ui:264
+#, kde-format
+msgid "Hide frame"
+msgstr "Скрыть кадр"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/ui/configcapture_ui.ui:368
+#, kde-format
+msgid "Mouse cursor:"
+msgstr "Курсор мыши:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_audio_thumbs)
 #: src/ui/configcolors_ui.ui:21
@@ -44530,6 +44512,15 @@ msgstr "%1м"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ч"
+
+#~ msgid "Capture is not yet available on Mac OS X."
+#~ msgstr "Функция захвата пока недоступна для Mac OS X."
+
+#~ msgid "Default capture device"
+#~ msgstr "Устройство захвата по умолчанию"
+
+#~ msgid "Screen grab"
+#~ msgstr "Захват экрана"
 
 #~ msgid ":data/kdenlive_renderprofiles.knsrc"
 #~ msgstr ":data/kdenlive_renderprofiles.knsrc"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 03:12+0000\n"
+"POT-Creation-Date: 2026-12-04 03:10+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -1698,7 +1698,7 @@ msgstr "设置要绘制的色域"
 #: data/effects/frei0r/frei0r_flarefx.xml:20
 #: data/effects/frei0r/frei0r_medians.xml:12
 #: data/effects/frei0r/frei0r_sharpness.xml:11 data/effects/gpstext.xml:66
-#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:167
+#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:325
 #: src/ui/managecache_ui.ui:364
 #, kde-format
 msgid "Size"
@@ -9666,7 +9666,7 @@ msgstr "终点 Y"
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
 #: data/effects/mask_start_shape.xml:34 data/effects/shape.xml:31
-#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:128
+#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:286
 #, kde-format
 msgid "Offset"
 msgstr "偏移"
@@ -20867,7 +20867,7 @@ msgstr "保存效果"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -20875,7 +20875,7 @@ msgstr "输入预设名称"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "输入此预设的名称："
@@ -21938,7 +21938,7 @@ msgstr "无声视频"
 #: src/bin/bin.cpp:3380 src/effects/effectlist/model/effecttreemodel.cpp:63
 #: src/lib/audio/audioStreamInfo.cpp:25 src/lib/audio/audioStreamInfo.cpp:31
 #: src/monitor/recmanager.cpp:45 src/onlineresources/resourcewidget.cpp:685
-#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:331
+#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:34
 #: src/ui/cutjobdialog_ui.ui:61 src/ui/editrenderpreset_ui.ui:833
 #: src/ui/projectsettings_ui.ui:205 src/ui/renderwidget_ui.ui:643
 #, kde-format
@@ -22087,7 +22087,7 @@ msgstr "创建动画…"
 msgid "Add Sequence…"
 msgstr "添加序列…"
 
-#: src/bin/bin.cpp:4757 src/mainwindow.cpp:351
+#: src/bin/bin.cpp:4757 src/mainwindow.cpp:323
 #, kde-format
 msgid "Online Resources"
 msgstr "在线资源"
@@ -22369,7 +22369,7 @@ msgid ""
 "tracks ?"
 msgstr "此项目需要更多音频轨道来处理所有流。添加 %1 条音频轨道吗？"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1834
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "无法找到要添加标记的片段"
@@ -22466,7 +22466,7 @@ msgstr "删除效果 %1"
 msgid "Project Bin"
 msgstr "项目素材箱"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3886
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
 #, kde-format
 msgid "Project Bin %1"
 msgstr "项目素材箱 %1"
@@ -22960,27 +22960,27 @@ msgstr "无效"
 msgid "File already exists"
 msgstr "文件已存在"
 
-#: src/bin/projectclip.cpp:2689 src/bin/projectclip.cpp:2728
+#: src/bin/projectclip.cpp:2687 src/bin/projectclip.cpp:2726
 #, kde-format
 msgid "Adjust timeline clips"
 msgstr "调整时间轴片段"
 
-#: src/bin/projectclip.cpp:2918
+#: src/bin/projectclip.cpp:2916
 #, kde-format
 msgid "Add stream effect"
 msgstr "添加流效果"
 
-#: src/bin/projectclip.cpp:2943
+#: src/bin/projectclip.cpp:2941
 #, kde-format
 msgid "Remove stream effect"
 msgstr "移除流效果"
 
-#: src/bin/projectclip.cpp:3292
+#: src/bin/projectclip.cpp:3290
 #, kde-format
 msgid "Mask added to clip"
 msgstr "蒙版已添加到片段"
 
-#: src/bin/projectclip.cpp:3296
+#: src/bin/projectclip.cpp:3294
 #, kde-format
 msgid "Missing clip for mask"
 msgstr "缺少蒙版的片段"
@@ -23799,7 +23799,7 @@ msgstr "自动 (%1)"
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_lowMemoryThreshold)
 #: src/dialogs/encodingprofilesdialog.cpp:340
 #: src/dialogs/encodingprofilesdialog.cpp:429
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:872
 #: src/project/dialogs/projectsettings.cpp:908
 #: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
 #, kde-format
@@ -24118,7 +24118,7 @@ msgstr "右上"
 
 #. i18n: ectx: property (text), widget (QRadioButton, default_folder)
 #: src/dialogs/managesubtitles.cpp:531 src/dialogs/renderwidget.cpp:390
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:904
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:897
 #: src/dialogs/subtitlestyleedit.cpp:120 src/ui/configproject_ui.ui:31
 #, kde-format
 msgid "Default"
@@ -24893,7 +24893,7 @@ msgid "Misc"
 msgstr "常规"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:212
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:971
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:964
 #: src/doc/documentvalidator.cpp:2597
 #: src/transitions/transitionsrepository.cpp:224
 #, kde-format
@@ -24936,8 +24936,8 @@ msgstr "使用默认文件夹：%1"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:387
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:418
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:419
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1281
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1282
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1274
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1275
 #, kde-format
 msgid "Always use active project folder"
 msgstr "总是使用活动项目文件夹"
@@ -24946,8 +24946,8 @@ msgstr "总是使用活动项目文件夹"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:391
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:422
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:423
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1285
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1286
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1279
 #, kde-format
 msgid "Always use project folder: %1"
 msgstr "总是使用项目文件夹：%1"
@@ -24957,72 +24957,67 @@ msgstr "总是使用项目文件夹：%1"
 msgid "Environment"
 msgstr "系统环境"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:493
-#, kde-format
-msgid "Capture is not yet available on Mac OS X."
-msgstr "捕获功能暂不支持 macOS。"
-
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:581
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:574
 #, kde-format
 msgid "Mono (1 channel)"
 msgstr "单声道 (1 声道)"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:584
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:577
 #, kde-format
 msgid "Stereo (2 channels)"
 msgstr "立体声 (2 声道)"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:587
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:580
 #, kde-format
 msgid "%1 channels"
 msgstr "%1 个声道"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:598
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:591
 #, kde-format
 msgid "%1 Hz"
 msgstr "%1 Hz"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:601
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:594
 #, kde-format
 msgid "44100 Hz"
 msgstr "44100 赫兹"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:604
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:597
 #, kde-format
 msgid "48000 Hz"
 msgstr "48000 赫兹"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:607
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:600
 #, kde-format
 msgid "96000 Hz"
 msgstr "96000 Hz"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:620
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:613
 #, kde-format
 msgid "Unsigned 8 bit"
 msgstr "Unsigned 8 bit"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:623
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:616
 #, kde-format
 msgid "Signed 16 bit"
 msgstr "Signed 16 bit"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:626
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:619
 #, kde-format
 msgid "Signed 32 bit"
 msgstr "Signed 32 bit"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:629
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:622
 #, kde-format
 msgid "Float"
 msgstr "Float"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:676
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:669
 #, kde-format
 msgid "JogShuttle"
 msgstr "飞梭旋钮"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:678
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:671
 #, kde-format
 msgid ""
 "For device configuration see <a href=\"https://docs.kdenlive.org/"
@@ -25032,7 +25027,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: Menu (transcoders)
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:700
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:693
 #: src/dialogs/timeremap.cpp:1693 src/kdenliveui.rc:81
 #: src/mltcontroller/clippropertiescontroller.cpp:796
 #: src/project/transcodeseek.cpp:51 src/project/transcodeseek.cpp:64
@@ -25040,91 +25035,91 @@ msgstr ""
 msgid "Transcode"
 msgstr "转码"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:730
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:723
 #, kde-format
 msgid "GPU processing needs MLT compiled with Movit and Rtaudio modules"
 msgstr "GPU 处理功能要求 MLT 在构建时带有 Movit 和 Rtaudio 模块。"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:886
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
 #, kde-format
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:887
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:880
 #, kde-format
 msgid "PulseAudio"
 msgstr "PulseAudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:888
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:881
 #, kde-format
 msgid "PipeWire"
 msgstr "PipeWire"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:889
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:882
 #, kde-format
 msgid "OSS"
 msgstr "OSS"
 
 #. i18n("OSS with DMA access"), "dma");
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:891
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:884
 #, kde-format
 msgid "Esound Daemon"
 msgstr "Esound 守护进程"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:892
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:885
 #, kde-format
 msgid "ARTS Daemon"
 msgstr "ARTS 守护进程"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:939
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:932
 #, kde-format
 msgid "SDL"
 msgstr "SDL"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:951
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:944
 #, kde-format
 msgid "RtAudio"
 msgstr "RtAudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:975 src/mainwindow.cpp:309
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:968
 #, kde-format
 msgid "Monitor %1"
 msgstr "监视器 %1"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1060
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1053
 #, kde-format
 msgid "Enter path to the audio editing application"
 msgstr "输入音频编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1068
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1061
 #, kde-format
 msgid "Enter path to the image editing application"
 msgstr "输入图像编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1076
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1069
 #: src/glaxnimatelauncher.cpp:30
 #, kde-format
 msgid "Enter path to the Glaxnimate application"
 msgstr "输入 Glaxnimate 应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1084
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1077
 #, kde-format
 msgid "Enter path to the video editing application"
 msgstr "输入视频编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1166
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1213
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1159
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1206
 #: src/project/dialogs/projectsettings.cpp:539
 #, kde-format
 msgid "Please select a video profile"
 msgstr "请选择视频编码方案"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1564
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1557
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Kdenlive 必须重启才能更改此设置"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1692
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1685
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -27375,7 +27370,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "字幕文件：<br/>%1<br/>已存在。您想要覆盖它吗？"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2449
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
 #, kde-format
 msgid "Overwrite"
 msgstr "覆盖"
@@ -28552,7 +28547,7 @@ msgid "Generators"
 msgstr "生成器"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2789
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2761
 #, kde-format
 msgid "Extract Audio"
 msgstr "提取音频"
@@ -29291,8 +29286,7 @@ msgstr "MLT"
 msgid "Open source multimedia framework."
 msgstr "自由开源的多媒体程序框架。"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/main.cpp:324 src/ui/configcapture_ui.ui:38
+#: src/main.cpp:324
 #, kde-format
 msgid "FFmpeg"
 msgstr "FFmpeg"
@@ -29409,97 +29403,90 @@ msgstr "语音编辑器"
 msgid "Time Remapping"
 msgstr "时间重新映射"
 
-#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
-#: src/mainwindow.cpp:322 src/monitor/recmanager.cpp:37
-#: src/monitor/recmanager.cpp:91 src/ui/configcapture_ui.ui:61
-#, kde-format
-msgid "Screen Grab"
-msgstr "屏幕捕获"
-
-#: src/mainwindow.cpp:327
+#: src/mainwindow.cpp:299
 #, kde-format
 msgid "Audio Spectrum"
 msgstr "音频频谱图"
 
-#: src/mainwindow.cpp:332
+#: src/mainwindow.cpp:304
 #, kde-format
 msgid "Clip Monitor"
 msgstr "片段监视器"
 
-#: src/mainwindow.cpp:334
+#: src/mainwindow.cpp:306
 #, kde-format
 msgid "Project Monitor"
 msgstr "项目监视器"
 
-#: src/mainwindow.cpp:346
+#: src/mainwindow.cpp:318
 #, kde-format
 msgid "Media Browser"
 msgstr "媒体浏览器"
 
-#: src/mainwindow.cpp:364
+#: src/mainwindow.cpp:336
 #, kde-format
 msgid "Effect/Composition Stack"
 msgstr "效果/转场堆栈"
 
 #. i18n: file: data/layouts/effects.json
 #. i18n: ectx: property (text), widget (QLabel, labelEffects)
-#: src/mainwindow.cpp:456 src/mainwindow.cpp:530 src/ui/editsub_ui.ui:550
+#: src/mainwindow.cpp:428 src/mainwindow.cpp:502 src/ui/editsub_ui.ui:550
 #, kde-format
 msgid "Effects"
 msgstr "效果"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropscompositions)
-#: src/mainwindow.cpp:469
+#: src/mainwindow.cpp:441
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:36
 #: src/ui/configtimeline_ui.ui:258
 #, kde-format
 msgid "Compositions"
 msgstr "合成"
 
-#: src/mainwindow.cpp:486
+#: src/mainwindow.cpp:458
 #, kde-format
 msgid "Clean"
 msgstr "清除"
 
-#: src/mainwindow.cpp:491
+#: src/mainwindow.cpp:463
 #, kde-format
 msgid "Undo History"
 msgstr "历史记录"
 
-#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:124
+#: src/mainwindow.cpp:470 src/mainwindow_actions.cpp:124
 #, kde-format
 msgid "Audio Mixer"
 msgstr "混音器"
 
-#: src/mainwindow.cpp:499
+#: src/mainwindow.cpp:471
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the audio mixer panel/widget."
 msgstr "显示/隐藏混音器面板/控件。"
 
-#: src/mainwindow.cpp:529
+#: src/mainwindow.cpp:501
 #, kde-format
 msgid "Add Effect"
 msgstr "添加效果"
 
-#: src/mainwindow.cpp:533
+#: src/mainwindow.cpp:505
 #, kde-format
 msgid "Add Transition"
 msgstr "添加转场"
 
-#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1231
+#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
 #, kde-format
 msgid "Transitions"
 msgstr "转场"
 
 #. i18n("Favorite Effects"));
-#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:128
+#: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
 #, kde-format
 msgid "Favorite Effects"
 msgstr "常用效果"
 
-#: src/mainwindow.cpp:549 src/mainwindow.cpp:562
+#: src/mainwindow.cpp:521 src/mainwindow.cpp:534
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29507,23 +29494,23 @@ msgid ""
 "it to the selected clip."
 msgstr "点击显示常用效果列表。双击某个效果即可将它添加到选中的片段。"
 
-#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:631
+#: src/mainwindow.cpp:544 src/mainwindow_actions.cpp:631
 #, kde-format
 msgid "Render…"
 msgstr "导出…"
 
-#: src/mainwindow.cpp:580
+#: src/mainwindow.cpp:552
 #, kde-format
 msgid "Rendering preview"
 msgstr "导出预览"
 
-#: src/mainwindow.cpp:745
+#: src/mainwindow.cpp:717
 #, kde-format
 msgctxt "@title:window"
 msgid "Loading Project"
 msgstr "正在加载项目"
 
-#: src/mainwindow.cpp:892
+#: src/mainwindow.cpp:864
 #, kde-format
 msgid ""
 "You have 1 rendering job running.\n"
@@ -29535,17 +29522,17 @@ msgstr[0] ""
 "您有 %1 个导出任务正在运行。\n"
 "您想要如何处理这些任务？"
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, kde-format
 msgid "Continue rendering in the background"
 msgstr "在后台继续渲染"
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, kde-format
 msgid "Abort rendering"
 msgstr "中止渲染"
 
-#: src/mainwindow.cpp:911
+#: src/mainwindow.cpp:883
 #, kde-format
 msgid ""
 "You have 1 rendering job waiting in the queue.\n"
@@ -29557,35 +29544,35 @@ msgstr[0] ""
 "您有 %1 个导出任务在队列中等待。\n"
 "您想要如何处理这些任务？"
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, kde-format
 msgid "Start them now"
 msgstr "立刻处理它们"
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, kde-format
 msgid "Delete them"
 msgstr "删除它们"
 
-#: src/mainwindow.cpp:1013 src/timeline2/view/timelinecontroller.cpp:2553
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2553
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "选择一段片段以比较效果"
 
-#: src/mainwindow.cpp:1150
+#: src/mainwindow.cpp:1122
 #, kde-format
 msgid ""
 "You have changed the proxy parameters. Do you want to recreate all proxy "
 "clips for this project?"
 msgstr "您更改了代理片段参数。您想要为此项目重建所有代理片段吗？"
 
-#: src/mainwindow.cpp:1151
+#: src/mainwindow.cpp:1123
 #, kde-format
 msgctxt "@action:button"
 msgid "Recreate"
 msgstr "重建"
 
-#: src/mainwindow.cpp:1152 src/onlineresources/resourcewidget.cpp:706
+#: src/mainwindow.cpp:1124 src/onlineresources/resourcewidget.cpp:706
 #: src/scopes/colorscopes/colorplaneexport.cpp:157
 #: src/titler/titlewidget.cpp:2635
 #, kde-format
@@ -29593,7 +29580,7 @@ msgctxt "@action:button"
 msgid "Continue without"
 msgstr "继续，不重建"
 
-#: src/mainwindow.cpp:1209 src/mainwindow.cpp:1265
+#: src/mainwindow.cpp:1181 src/mainwindow.cpp:1237
 #, kde-format
 msgid ""
 "This will move all temporary files from<br/><b>%1</b> to <b>%2</b>,<br/>the "
@@ -29602,7 +29589,7 @@ msgstr ""
 "此操作会将所有临时文件从 <br/><b>%1</b> 移动到 <b>%2</b>，<br/>然后重新加载项"
 "目文件。"
 
-#: src/mainwindow.cpp:1217
+#: src/mainwindow.cpp:1189
 #, kde-format
 msgid ""
 "Project has not been saved.<br/>This will first save the project, then move "
@@ -29610,7 +29597,7 @@ msgid ""
 "reload"
 msgstr ""
 
-#: src/mainwindow.cpp:1257
+#: src/mainwindow.cpp:1229
 #, kde-format
 msgid ""
 "The current project has not been saved.<br/>This will first save the "
@@ -29620,66 +29607,66 @@ msgstr ""
 "当前项目尚未保存。<br/>此操作将首先保存项目，然后将所有临时文件从 <br/><b>"
 "%1</b> 移动到 <b>%2</b>，<br>最后重新加载项目文件。"
 
-#: src/mainwindow.cpp:1275 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "无法执行操作，无效文档 ID：%1"
 
-#: src/mainwindow.cpp:1280 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "无法执行操作，目标目录已经存在：%1"
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "This will remove all unused clips from your project."
 msgstr "此操作将移除项目中所有未使用片段。"
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "Clean up project"
 msgstr "清理项目"
 
-#: src/mainwindow.cpp:1558
+#: src/mainwindow.cpp:1530
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr "下载新的快捷键方案…"
 
-#: src/mainwindow.cpp:1602
+#: src/mainwindow.cpp:1574
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "常规"
 
-#: src/mainwindow.cpp:1679
+#: src/mainwindow.cpp:1651
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
 "Do you want to proceed?"
 msgstr "此操作将删除 Kdenlive 的配置文件并重新启动应用程序。您想要继续吗？"
 
-#: src/mainwindow.cpp:1680
+#: src/mainwindow.cpp:1652
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "重置配置"
 
-#: src/mainwindow.cpp:1852 src/mainwindow.cpp:1879
+#: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "无法找到要移除标记的片段"
 
-#: src/mainwindow.cpp:1862 src/mainwindow.cpp:1918
+#: src/mainwindow.cpp:1834 src/mainwindow.cpp:1890
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "光标时间上找不到标记"
 
-#: src/mainwindow.cpp:1884 src/mainwindow.cpp:1894
+#: src/mainwindow.cpp:1856 src/mainwindow.cpp:1866
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "删除标记时出错"
 
-#: src/mainwindow.cpp:1911 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1883 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -29689,46 +29676,46 @@ msgstr "删除标记时出错"
 msgid "Cannot find clip to edit marker"
 msgstr "无法找到要编辑标记的片段"
 
-#: src/mainwindow.cpp:1963
+#: src/mainwindow.cpp:1935
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "标记类别不存在"
 
-#: src/mainwindow.cpp:2098 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2070 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Overwrite zone"
 msgstr "覆盖区段"
 
-#: src/mainwindow.cpp:2100 src/mainwindow.cpp:2119
+#: src/mainwindow.cpp:2072 src/mainwindow.cpp:2091
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, kde-format
 msgid "Could not insert zone"
 msgstr "无法插入区段"
 
-#: src/mainwindow.cpp:2110
+#: src/mainwindow.cpp:2082
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "项目素材箱中没有选中片段"
 
-#: src/mainwindow.cpp:2117 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2089 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Insert zone"
 msgstr "插入区段"
 
-#: src/mainwindow.cpp:2184
+#: src/mainwindow.cpp:2156
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "无法添加特效到活动项目"
 
-#: src/mainwindow.cpp:2246
+#: src/mainwindow.cpp:2218
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "缩放级别：%1/%2"
 
-#: src/mainwindow.cpp:2400
+#: src/mainwindow.cpp:2372
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29740,7 +29727,7 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Meta + 拖动</shortcut>移动分组片段到另一条轨道，"
 "<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2404
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29753,24 +29740,24 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Meta + Alt + 拖动</shortcut>移动分组片段到另一条"
 "轨道，<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2407
+#: src/mainwindow.cpp:2379
 #, kde-format
 msgid "Select"
 msgstr "选择"
 
-#: src/mainwindow.cpp:2409
+#: src/mainwindow.cpp:2381
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>按住 Shift</shortcut> 预览剪切帧"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2410 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2382 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "分割"
 
-#: src/mainwindow.cpp:2414
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29780,12 +29767,12 @@ msgstr ""
 "<shortcut>按住 Ctrl</shortcut> 仅应用到当前轨道，<shortcut>按住 Shift</"
 "shortcut> 同时移动辅助线。两个修饰键可以同时使用。"
 
-#: src/mainwindow.cpp:2415
+#: src/mainwindow.cpp:2387
 #, kde-format
 msgid "Spacer"
 msgstr "间隙"
 
-#: src/mainwindow.cpp:2417
+#: src/mainwindow.cpp:2389
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29795,13 +29782,13 @@ msgstr ""
 "<shortcut>点击</shortcut>项目进行滑动，<shortcut>Shift + 点击</shortcut>进行"
 "多选"
 
-#: src/mainwindow.cpp:2418
+#: src/mainwindow.cpp:2390
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "滑移"
 
-#: src/mainwindow.cpp:2423
+#: src/mainwindow.cpp:2395
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29813,13 +29800,13 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Alt + 点击</shortcut>选择分组中的项目，"
 "<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2425
+#: src/mainwindow.cpp:2397
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "波纹编辑"
 
-#: src/mainwindow.cpp:2431
+#: src/mainwindow.cpp:2403
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29829,144 +29816,144 @@ msgstr ""
 "<shortcut>点击</shortcut>项目监视器中的一个轨道视图即可对活动轨道以外的轨道执"
 "行提升操作。"
 
-#: src/mainwindow.cpp:2432 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "多机位"
 
-#: src/mainwindow.cpp:2447
+#: src/mainwindow.cpp:2419
 #, kde-format
 msgid "Insert"
 msgstr "插入"
 
-#: src/mainwindow.cpp:2679 src/mainwindow.cpp:2681
+#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
 #, kde-format
 msgid "Scopes"
 msgstr "范围"
 
-#: src/mainwindow.cpp:2686
+#: src/mainwindow.cpp:2658
 #, kde-format
 msgid "Project Bins"
 msgstr "项目素材箱"
 
-#: src/mainwindow.cpp:2763
+#: src/mainwindow.cpp:2735
 #, kde-format
 msgid "Clip Jobs"
 msgstr "片段任务"
 
-#: src/mainwindow.cpp:2782
+#: src/mainwindow.cpp:2754
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "配置片段任务…"
 
-#: src/mainwindow.cpp:2788
+#: src/mainwindow.cpp:2760
 #, kde-format
 msgid "Transcoders"
 msgstr "转码器"
 
-#: src/mainwindow.cpp:2855
+#: src/mainwindow.cpp:2827
 #, kde-format
 msgid "-merged"
 msgstr "-merged"
 
-#: src/mainwindow.cpp:2858
+#: src/mainwindow.cpp:2830
 #, kde-format
 msgid "-stream-%1"
 msgstr "-stream-%1"
 
-#: src/mainwindow.cpp:2891 src/mainwindow.cpp:3229
+#: src/mainwindow.cpp:2863 src/mainwindow.cpp:3201
 #, kde-format
 msgid "Interface"
 msgstr "接口"
 
-#: src/mainwindow.cpp:2962
+#: src/mainwindow.cpp:2934
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "要转码的文件"
 
-#: src/mainwindow.cpp:3136
+#: src/mainwindow.cpp:3108
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "无法为压缩任务保存项目文件。"
 
-#: src/mainwindow.cpp:3144
+#: src/mainwindow.cpp:3116
 #, kde-format
 msgid "Archiving project"
 msgstr "正在压缩项目"
 
-#: src/mainwindow.cpp:3243
+#: src/mainwindow.cpp:3215
 #, kde-format
 msgid "Raise %1"
 msgstr "提升 %1"
 
-#: src/mainwindow.cpp:3314
+#: src/mainwindow.cpp:3286
 #, kde-format
 msgid "Icon Size"
 msgstr "图标大小"
 
-#: src/mainwindow.cpp:3318
+#: src/mainwindow.cpp:3290
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "默认"
 
-#: src/mainwindow.cpp:3339 src/mainwindow.cpp:3367
+#: src/mainwindow.cpp:3311 src/mainwindow.cpp:3339
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "小 (%1x%2)"
 
-#: src/mainwindow.cpp:3341 src/mainwindow.cpp:3369
+#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "中 (%1x%2)"
 
-#: src/mainwindow.cpp:3343 src/mainwindow.cpp:3371
+#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "大 (%1x%2)"
 
-#: src/mainwindow.cpp:3345 src/mainwindow.cpp:3373
+#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "特大 (%1x%2)"
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr "这将完全隐藏菜单栏。按 Ctrl+M 可以重新显示。"
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, kde-format
 msgid "Hide menu bar"
 msgstr "隐藏菜单栏"
 
-#: src/mainwindow.cpp:4063
+#: src/mainwindow.cpp:4035
 #, kde-format
 msgid "Go to download page"
 msgstr "访问下载页面"
 
-#: src/mainwindow.cpp:4069
+#: src/mainwindow.cpp:4041
 #, kde-format
 msgid "Never check again"
 msgstr "不再检查"
 
-#: src/mainwindow.cpp:4072
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
 "upgrade"
 msgstr "此 Kdenlive 已经是 1 年前的版本了，我们强烈建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4076
+#: src/mainwindow.cpp:4048
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr "此 Kdenlive 已经是 6 个月前的版本了，我们建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4118
+#: src/mainwindow.cpp:4090
 #, kde-format
 msgid "Checking cached data size"
 msgstr "检查缓存的数据大小"
@@ -31423,7 +31410,7 @@ msgstr "像素宽高比："
 #: src/mltcontroller/clippropertiescontroller.cpp:686
 #: src/mltcontroller/clippropertiescontroller.cpp:1370
 #: src/mltcontroller/clippropertiescontroller.cpp:1375
-#: src/ui/configcapture_ui.ui:217 src/ui/profiledialog_ui.ui:287
+#: src/ui/configcapture_ui.ui:375 src/ui/profiledialog_ui.ui:287
 #, kde-format
 msgid "Frame rate:"
 msgstr "帧速率："
@@ -31954,18 +31941,18 @@ msgstr "保存图像"
 msgid "Export image using source resolution"
 msgstr "按来源分辨率导出图像"
 
-#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2389
+#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2388
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
 msgstr[0] "%1 个音频流"
 
-#: src/monitor/monitor.cpp:2707
+#: src/monitor/monitor.cpp:2706
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr "无法初始化Movit 的 GLSL 管理器，请禁用 Movit"
 
-#: src/monitor/monitor.cpp:2749 src/monitor/monitor.cpp:2806
+#: src/monitor/monitor.cpp:2748 src/monitor/monitor.cpp:2805
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
@@ -31973,17 +31960,17 @@ msgid ""
 msgstr ""
 "该功能需要透明度渐变 (alphagrad) 滤镜，请安装 frei0r 并重新启动 Kdenlive"
 
-#: src/monitor/monitor.cpp:2769
+#: src/monitor/monitor.cpp:2768
 #, kde-format
 msgid "Clip has no effects"
 msgstr "片段没有使用效果"
 
-#: src/monitor/monitor.cpp:2771
+#: src/monitor/monitor.cpp:2770
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr "选择项目素材箱中的一段片段来比较效果"
 
-#: src/monitor/monitor.cpp:2813
+#: src/monitor/monitor.cpp:2812
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
@@ -31991,39 +31978,39 @@ msgid ""
 msgstr ""
 "该功能需要 Cairo 混合 (cairoblend) 滤镜，请安装 frei0r 并重新启动 Kdenlive"
 
-#: src/monitor/monitor.cpp:2893
+#: src/monitor/monitor.cpp:2892
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr "启用监视器编辑模式以编辑效果"
 
-#: src/monitor/monitor.cpp:3396
+#: src/monitor/monitor.cpp:3398
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr "片段监视器中没有选中片段"
 
-#: src/monitor/monitor.cpp:3417
+#: src/monitor/monitor.cpp:3419
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr "无法获取片段监视器的生产来源"
 
-#: src/monitor/monitor.cpp:3499 src/monitor/monitor.cpp:3530
+#: src/monitor/monitor.cpp:3501 src/monitor/monitor.cpp:3532
 #: src/timeline2/view/timelinecontroller.cpp:6519
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "未定义有效的区段。请先设置输入/输出点。"
 
-#: src/monitor/monitor.cpp:3509
+#: src/monitor/monitor.cpp:3511
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr "从区段创建范围标记"
 
-#: src/monitor/monitor.cpp:3515 src/monitor/monitor.cpp:3536
+#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
 #: src/timeline2/view/timelinecontroller.cpp:6534
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "从区段创建的范围标记"
 
-#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
+#: src/monitor/monitor.cpp:3519 src/monitor/monitor.cpp:3540
 #: src/timeline2/view/timelinecontroller.cpp:6537
 #, kde-format
 msgid "Failed to create range marker from zone"
@@ -32182,6 +32169,13 @@ msgstr "区域标记"
 msgid "Preview"
 msgstr "预览"
 
+#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
+#: src/monitor/recmanager.cpp:37 src/monitor/recmanager.cpp:91
+#: src/ui/configcapture_ui.ui:219
+#, kde-format
+msgid "Screen Grab"
+msgstr "屏幕捕获"
+
 #. i18n: ectx: property (title), widget (QGroupBox, video_box)
 #. i18n: ectx: property (text), widget (QCheckBox, video_thumbs)
 #. i18n: ectx: property (text), widget (QCheckBox, enable_video)
@@ -32235,17 +32229,17 @@ msgstr "MLT 必须使用 libfftw3 构建才能启用音频频谱图"
 msgid "Enable Audio Spectrum"
 msgstr "启用音频频谱图"
 
-#: src/monitor/videowidget.cpp:1225
+#: src/monitor/videowidget.cpp:1237
 #, kde-format
 msgid "Select a zone to play"
 msgstr "选择要播放的区段"
 
-#: src/monitor/videowidget.cpp:1234
+#: src/monitor/videowidget.cpp:1246
 #, kde-format
 msgid "Select a clip to play"
 msgstr "选择要播放的片段"
 
-#: src/monitor/videowidget.cpp:1340
+#: src/monitor/videowidget.cpp:1352
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -36369,7 +36363,7 @@ msgid "Stop"
 msgstr "停止"
 
 #: src/timeline2/view/qml/AudioRecordButton.qml:264
-#: src/timeline2/view/qml/Timeline.qml:2351
+#: src/timeline2/view/qml/Timeline.qml:2359
 #, kde-format
 msgid "Paused"
 msgstr "已暂停"
@@ -36522,7 +36516,7 @@ msgstr "显示"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_mouse)
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:203
+#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
 #, kde-format
 msgid "Hide"
 msgstr "隐藏"
@@ -36539,23 +36533,23 @@ msgstr[0] "音频：%2 个流，使用 %1 条轨道"
 msgid "Show sequence effects"
 msgstr "显示序列效果"
 
-#: src/timeline2/view/qml/Timeline.qml:1976
+#: src/timeline2/view/qml/Timeline.qml:1984
 #, kde-format
 msgid "<b>Double click</b> to add a subtitle"
 msgstr "<b>双击</b> 以添加字幕"
 
-#: src/timeline2/view/qml/Timeline.qml:2170
+#: src/timeline2/view/qml/Timeline.qml:2178
 #, kde-format
 msgid "Offset: %1, Position: %2"
 msgstr "偏移：%1，位置：%2"
 
-#: src/timeline2/view/qml/Timeline.qml:2340
-#: src/timeline2/view/qml/Timeline.qml:2349
+#: src/timeline2/view/qml/Timeline.qml:2348
+#: src/timeline2/view/qml/Timeline.qml:2357
 #, kde-format
 msgid "Recording"
 msgstr "正在录制"
 
-#: src/timeline2/view/qml/Timeline.qml:2443
+#: src/timeline2/view/qml/Timeline.qml:2451
 #, kde-format
 msgid "Multicam In"
 msgstr "多机位入点"
@@ -37033,7 +37027,7 @@ msgstr ""
 "添加时间轴序列。这将新建一条用于编辑的时间轴。每条时间轴对应项目素材箱中的一"
 "条序列片段"
 
-#: src/timeline2/view/timelinetabs.cpp:183
+#: src/timeline2/view/timelinetabs.cpp:184
 #, kde-format
 msgid ""
 "The timeline sequence <b>%1</b> was shortened.<br/>Resize all instances in "
@@ -37043,29 +37037,29 @@ msgstr ""
 "时间线序列 <b>%1</b> 已缩短。<br/>调整其他时间线中的所有实例？<br>若不调整其"
 "他时间线将会暂时保留所有其他序列的当前持续时间。"
 
-#: src/timeline2/view/timelinetabs.cpp:186
+#: src/timeline2/view/timelinetabs.cpp:187
 #, kde-format
 msgctxt "@action:button"
 msgid "Resize"
 msgstr "调整大小"
 
-#: src/timeline2/view/timelinetabs.cpp:187
+#: src/timeline2/view/timelinetabs.cpp:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Don't Resize"
 msgstr "不改变大小"
 
-#: src/timeline2/view/timelinetabs.cpp:278
+#: src/timeline2/view/timelinetabs.cpp:280
 #, kde-format
 msgid "Close %1"
 msgstr "关闭 %1"
 
-#: src/timeline2/view/timelinetabs.cpp:434
+#: src/timeline2/view/timelinetabs.cpp:436
 #, kde-format
 msgid "Enable audio monitoring from the Mixer to record"
 msgstr "启用从混音器到录音的音频监视"
 
-#: src/timeline2/view/timelinetabs.cpp:596
+#: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
 msgid "Rename Sequence"
 msgstr "重命名序列"
@@ -38621,133 +38615,121 @@ msgstr "画面放大程度。"
 msgid "Filename"
 msgstr "文件名"
 
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configcapture_ui.ui:24
-#, kde-format
-msgid "Default capture device"
-msgstr "默认捕获设备"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/ui/configcapture_ui.ui:43
-#, kde-format
-msgid "Screen grab"
-msgstr "屏幕捕获"
-
-#. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configcapture_ui.ui:67
-#, kde-format
-msgid "Region to capture:"
-msgstr "捕获区域："
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:75
-#, kde-format
-msgid "Full Screen"
-msgstr "全屏"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:80
-#, kde-format
-msgid "Rectangular Region"
-msgstr "矩形区域"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
-#: src/ui/configcapture_ui.ui:99
-#, kde-format
-msgid "Follow mouse"
-msgstr "鼠标跟踪"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
-#: src/ui/configcapture_ui.ui:106
-#, kde-format
-msgid "Hide frame"
-msgstr "隐藏边框"
-
-#. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configcapture_ui.ui:210
-#, kde-format
-msgid "Mouse cursor:"
-msgstr "鼠标光标："
-
-#. i18n: ectx: property (text), widget (QLabel, label_24)
-#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
-#. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configcapture_ui.ui:240 src/ui/configcapture_ui.ui:293
-#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
-#, kde-format
-msgid "Encoding profile:"
-msgstr "编码方案："
-
-#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
-#: src/ui/configcapture_ui.ui:264
-#, kde-format
-msgid "Blackmagic"
-msgstr "Blackmagic"
-
-#. i18n: ectx: property (text), widget (QLabel, label_27)
-#: src/ui/configcapture_ui.ui:270
-#, kde-format
-msgid "Detected devices:"
-msgstr "检测到的设备："
-
-#. i18n: ectx: property (text), widget (QLabel, label_29)
-#: src/ui/configcapture_ui.ui:307
-#, kde-format
-msgid "Capture file name:"
-msgstr "捕获文件名称："
-
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_33)
-#: src/ui/configcapture_ui.ui:337 src/ui/configjogshuttle_ui.ui:106
+#: src/ui/configcapture_ui.ui:40 src/ui/configjogshuttle_ui.ui:106
 #: src/ui/configspeech_ui.ui:502 src/ui/configspeech_ui.ui:813
 #, kde-format
 msgid "Device:"
 msgstr "设备："
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configcapture_ui.ui:347
+#: src/ui/configcapture_ui.ui:50
 #, kde-format
 msgid "Capture volume:"
 msgstr "捕获音量："
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QCheckBox, cChannels)
-#: src/ui/configcapture_ui.ui:379 src/ui/editrenderpreset_ui.ui:973
+#: src/ui/configcapture_ui.ui:82 src/ui/editrenderpreset_ui.ui:973
 #, kde-format
 msgid "Channels:"
 msgstr "声道："
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configcapture_ui.ui:389
+#: src/ui/configcapture_ui.ui:92
 #, kde-format
 msgid "Sample rate:"
 msgstr "采样率："
 
 #. i18n: ectx: property (text), widget (QLabel, labelNoAudioDevices)
-#: src/ui/configcapture_ui.ui:417
+#: src/ui/configcapture_ui.ui:120
 #, kde-format
 msgid "Make sure you have audio plugins installed on your system"
 msgstr "请确保您的系统中安装了音频插件"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_disablereccountdown)
-#: src/ui/configcapture_ui.ui:424
+#: src/ui/configcapture_ui.ui:127
 #, kde-format
 msgid "Disable countdown before recording"
 msgstr "录制前禁用倒计时"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configcapture_ui.ui:434
+#: src/ui/configcapture_ui.ui:137
 #, kde-format
 msgid "Sample format:"
 msgstr "采样格式："
 
 #. i18n: ectx: property (text), widget (QPushButton, audiocapturedefaults)
-#: src/ui/configcapture_ui.ui:441
+#: src/ui/configcapture_ui.ui:144
 #, kde-format
 msgid "Use Device Default Settings"
 msgstr "使用设备默认设置"
+
+#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
+#: src/ui/configcapture_ui.ui:152
+#, kde-format
+msgid "Blackmagic"
+msgstr "Blackmagic"
+
+#. i18n: ectx: property (text), widget (QLabel, label_27)
+#: src/ui/configcapture_ui.ui:158
+#, kde-format
+msgid "Detected devices:"
+msgstr "检测到的设备："
+
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
+#: src/ui/configcapture_ui.ui:181 src/ui/configcapture_ui.ui:398
+#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
+#, kde-format
+msgid "Encoding profile:"
+msgstr "编码方案："
+
+#. i18n: ectx: property (text), widget (QLabel, label_29)
+#: src/ui/configcapture_ui.ui:195
+#, kde-format
+msgid "Capture file name:"
+msgstr "捕获文件名称："
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: src/ui/configcapture_ui.ui:225
+#, kde-format
+msgid "Region to capture:"
+msgstr "捕获区域："
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:233
+#, kde-format
+msgid "Full Screen"
+msgstr "全屏"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:238
+#, kde-format
+msgid "Rectangular Region"
+msgstr "矩形区域"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
+#: src/ui/configcapture_ui.ui:257
+#, kde-format
+msgid "Follow mouse"
+msgstr "鼠标跟踪"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
+#: src/ui/configcapture_ui.ui:264
+#, kde-format
+msgid "Hide frame"
+msgstr "隐藏边框"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/ui/configcapture_ui.ui:368
+#, kde-format
+msgid "Mouse cursor:"
+msgstr "鼠标光标："
 
 #. i18n: ectx: property (text), widget (QLabel, label_audio_thumbs)
 #: src/ui/configcolors_ui.ui:21
@@ -42719,3 +42701,12 @@ msgstr "%1 分"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 小时"
+
+#~ msgid "Capture is not yet available on Mac OS X."
+#~ msgstr "捕获功能暂不支持 macOS。"
+
+#~ msgid "Default capture device"
+#~ msgstr "默认捕获设备"
+
+#~ msgid "Screen grab"
+#~ msgstr "屏幕捕获"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 03:12+0000\n"
+"POT-Creation-Date: 2026-12-04 03:10+0000\n"
 "PO-Revision-Date: 2011-11-16 15:57+0100\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -1775,7 +1775,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_flarefx.xml:20
 #: data/effects/frei0r/frei0r_medians.xml:12
 #: data/effects/frei0r/frei0r_sharpness.xml:11 data/effects/gpstext.xml:66
-#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:167
+#: data/effects/timer.xml:14 src/ui/configcapture_ui.ui:325
 #: src/ui/managecache_ui.ui:364
 #, kde-format
 msgid "Size"
@@ -9911,7 +9911,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
 #: data/effects/mask_start_shape.xml:34 data/effects/shape.xml:31
-#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:128
+#: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:286
 #, kde-format
 msgid "Offset"
 msgstr ""
@@ -21503,7 +21503,7 @@ msgstr "Effekten"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, fuzzy, kde-format
 #| msgid "Insert Unicode character"
 msgctxt "@title:window"
@@ -21512,7 +21512,7 @@ msgstr "Unikode-Teken infögen"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1682
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr ""
@@ -22655,7 +22655,7 @@ msgstr "Bülghööchde"
 #: src/bin/bin.cpp:3380 src/effects/effectlist/model/effecttreemodel.cpp:63
 #: src/lib/audio/audioStreamInfo.cpp:25 src/lib/audio/audioStreamInfo.cpp:31
 #: src/monitor/recmanager.cpp:45 src/onlineresources/resourcewidget.cpp:685
-#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:331
+#: src/ui/clipjobmanager_ui.ui:388 src/ui/configcapture_ui.ui:34
 #: src/ui/cutjobdialog_ui.ui:61 src/ui/editrenderpreset_ui.ui:833
 #: src/ui/projectsettings_ui.ui:205 src/ui/renderwidget_ui.ui:643
 #, kde-format
@@ -22816,7 +22816,7 @@ msgstr "Nieg Profil opstellen"
 msgid "Add Sequence…"
 msgstr "Bildfolg importeren"
 
-#: src/bin/bin.cpp:4757 src/mainwindow.cpp:351
+#: src/bin/bin.cpp:4757 src/mainwindow.cpp:323
 #, kde-format
 msgid "Online Resources"
 msgstr ""
@@ -23120,7 +23120,7 @@ msgid ""
 "tracks ?"
 msgstr ""
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1834
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr ""
@@ -23224,7 +23224,7 @@ msgstr "Keen Effekt"
 msgid "Project Bin"
 msgstr "Projekt"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3886
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
 #, fuzzy, kde-format
 #| msgid "Project"
 msgid "Project Bin %1"
@@ -23766,31 +23766,31 @@ msgstr "Profil sekern"
 msgid "File already exists"
 msgstr "Dateiverwiedern:"
 
-#: src/bin/projectclip.cpp:2689 src/bin/projectclip.cpp:2728
+#: src/bin/projectclip.cpp:2687 src/bin/projectclip.cpp:2726
 #, fuzzy, kde-format
 #| msgid "Edit profile"
 msgid "Adjust timeline clips"
 msgstr "Profil bewerken"
 
-#: src/bin/projectclip.cpp:2918
+#: src/bin/projectclip.cpp:2916
 #, fuzzy, kde-format
 #| msgid "Enable Stretch"
 msgid "Add stream effect"
 msgstr "Utwiedern anmaken"
 
-#: src/bin/projectclip.cpp:2943
+#: src/bin/projectclip.cpp:2941
 #, fuzzy, kde-format
 #| msgid "No Effect"
 msgid "Remove stream effect"
 msgstr "Keen Effekt"
 
-#: src/bin/projectclip.cpp:3292
+#: src/bin/projectclip.cpp:3290
 #, fuzzy, kde-format
 #| msgid "Edit profile"
 msgid "Mask added to clip"
 msgstr "Profil bewerken"
 
-#: src/bin/projectclip.cpp:3296
+#: src/bin/projectclip.cpp:3294
 #, fuzzy, kde-format
 #| msgid "Transcode"
 msgid "Missing clip for mask"
@@ -24656,7 +24656,7 @@ msgstr "Automaatsch"
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_lowMemoryThreshold)
 #: src/dialogs/encodingprofilesdialog.cpp:340
 #: src/dialogs/encodingprofilesdialog.cpp:429
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:872
 #: src/project/dialogs/projectsettings.cpp:908
 #: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
 #, kde-format
@@ -24996,7 +24996,7 @@ msgstr "Rechterhand utrichten"
 
 #. i18n: ectx: property (text), widget (QRadioButton, default_folder)
 #: src/dialogs/managesubtitles.cpp:531 src/dialogs/renderwidget.cpp:390
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:904
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:897
 #: src/dialogs/subtitlestyleedit.cpp:120 src/ui/configproject_ui.ui:31
 #, kde-format
 msgid "Default"
@@ -25800,7 +25800,7 @@ msgid "Misc"
 msgstr ""
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:212
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:971
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:964
 #: src/doc/documentvalidator.cpp:2597
 #: src/transitions/transitionsrepository.cpp:224
 #, kde-format
@@ -25844,8 +25844,8 @@ msgstr "Orner wegdoon"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:387
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:418
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:419
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1281
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1282
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1274
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1275
 #, fuzzy, kde-format
 #| msgid "Project Tree"
 msgid "Always use active project folder"
@@ -25855,8 +25855,8 @@ msgstr "Projektboom"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:391
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:422
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:423
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1285
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1286
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1279
 #, fuzzy, kde-format
 #| msgid "Project Tree"
 msgid "Always use project folder: %1"
@@ -25867,75 +25867,70 @@ msgstr "Projektboom"
 msgid "Environment"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:493
-#, kde-format
-msgid "Capture is not yet available on Mac OS X."
-msgstr ""
-
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:581
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:574
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "Mono (1 channel)"
 msgstr "Klangkanaals"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:584
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:577
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "Stereo (2 channels)"
 msgstr "Klangkanaals"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:587
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:580
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "%1 channels"
 msgstr "Klangkanaals"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:598
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:591
 #, kde-format
 msgid "%1 Hz"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:601
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:594
 #, kde-format
 msgid "44100 Hz"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:604
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:597
 #, kde-format
 msgid "48000 Hz"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:607
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:600
 #, kde-format
 msgid "96000 Hz"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:620
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:613
 #, kde-format
 msgid "Unsigned 8 bit"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:623
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:616
 #, kde-format
 msgid "Signed 16 bit"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:626
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:619
 #, kde-format
 msgid "Signed 32 bit"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:629
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:622
 #, kde-format
 msgid "Float"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:676
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:669
 #, kde-format
 msgid "JogShuttle"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:678
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:671
 #, kde-format
 msgid ""
 "For device configuration see <a href=\"https://docs.kdenlive.org/"
@@ -25945,7 +25940,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: Menu (transcoders)
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:700
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:693
 #: src/dialogs/timeremap.cpp:1693 src/kdenliveui.rc:81
 #: src/mltcontroller/clippropertiescontroller.cpp:796
 #: src/project/transcodeseek.cpp:51 src/project/transcodeseek.cpp:64
@@ -25953,94 +25948,94 @@ msgstr ""
 msgid "Transcode"
 msgstr "Ümkoderen"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:730
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:723
 #, kde-format
 msgid "GPU processing needs MLT compiled with Movit and Rtaudio modules"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:886
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:879
 #, kde-format
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:887
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:880
 #, kde-format
 msgid "PulseAudio"
 msgstr "PulseAudio"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:888
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:881
 #, kde-format
 msgid "PipeWire"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:889
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:882
 #, kde-format
 msgid "OSS"
 msgstr "OSS"
 
 #. i18n("OSS with DMA access"), "dma");
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:891
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:884
 #, fuzzy, kde-format
 #| msgid "Esound daemon"
 msgid "Esound Daemon"
 msgstr "Esound-Dämoon"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:892
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:885
 #, fuzzy, kde-format
 #| msgid "ARTS daemon"
 msgid "ARTS Daemon"
 msgstr "ARTS-Dämoon"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:939
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:932
 #, kde-format
 msgid "SDL"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:951
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:944
 #, kde-format
 msgid "RtAudio"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:975 src/mainwindow.cpp:309
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:968
 #, kde-format
 msgid "Monitor %1"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1060
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1053
 #, kde-format
 msgid "Enter path to the audio editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1068
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1061
 #, kde-format
 msgid "Enter path to the image editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1076
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1069
 #: src/glaxnimatelauncher.cpp:30
 #, kde-format
 msgid "Enter path to the Glaxnimate application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1084
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1077
 #, kde-format
 msgid "Enter path to the video editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1166
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1213
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1159
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1206
 #: src/project/dialogs/projectsettings.cpp:539
 #, fuzzy, kde-format
 #| msgid "Delete profile"
 msgid "Please select a video profile"
 msgstr "Profil wegmaken"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1564
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1557
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1692
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1685
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -28378,7 +28373,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr ""
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2449
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
 #, fuzzy, kde-format
 #| msgid "Overwrite mode"
 msgid "Overwrite"
@@ -29628,7 +29623,7 @@ msgid "Generators"
 msgstr "Allmeen"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2789
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2761
 #, kde-format
 msgid "Extract Audio"
 msgstr ""
@@ -30402,8 +30397,7 @@ msgstr ""
 msgid "Open source multimedia framework."
 msgstr ""
 
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/main.cpp:324 src/ui/configcapture_ui.ui:38
+#: src/main.cpp:324
 #, kde-format
 msgid "FFmpeg"
 msgstr ""
@@ -30525,35 +30519,28 @@ msgstr "Utsöök-Warktüüch"
 msgid "Time Remapping"
 msgstr ""
 
-#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
-#: src/mainwindow.cpp:322 src/monitor/recmanager.cpp:37
-#: src/monitor/recmanager.cpp:91 src/ui/configcapture_ui.ui:61
-#, kde-format
-msgid "Screen Grab"
-msgstr ""
-
-#: src/mainwindow.cpp:327
+#: src/mainwindow.cpp:299
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "Audio Spectrum"
 msgstr "Klangkanaals"
 
-#: src/mainwindow.cpp:332
+#: src/mainwindow.cpp:304
 #, kde-format
 msgid "Clip Monitor"
 msgstr ""
 
-#: src/mainwindow.cpp:334
+#: src/mainwindow.cpp:306
 #, kde-format
 msgid "Project Monitor"
 msgstr ""
 
-#: src/mainwindow.cpp:346
+#: src/mainwindow.cpp:318
 #, kde-format
 msgid "Media Browser"
 msgstr ""
 
-#: src/mainwindow.cpp:364
+#: src/mainwindow.cpp:336
 #, fuzzy, kde-format
 #| msgid "Position"
 msgid "Effect/Composition Stack"
@@ -30561,13 +30548,13 @@ msgstr "Positschoon"
 
 #. i18n: file: data/layouts/effects.json
 #. i18n: ectx: property (text), widget (QLabel, labelEffects)
-#: src/mainwindow.cpp:456 src/mainwindow.cpp:530 src/ui/editsub_ui.ui:550
+#: src/mainwindow.cpp:428 src/mainwindow.cpp:502 src/ui/editsub_ui.ui:550
 #, kde-format
 msgid "Effects"
 msgstr "Effekten"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropscompositions)
-#: src/mainwindow.cpp:469
+#: src/mainwindow.cpp:441
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:36
 #: src/ui/configtimeline_ui.ui:258
 #, fuzzy, kde-format
@@ -30575,52 +30562,52 @@ msgstr "Effekten"
 msgid "Compositions"
 msgstr "Positschoon"
 
-#: src/mainwindow.cpp:486
+#: src/mainwindow.cpp:458
 #, kde-format
 msgid "Clean"
 msgstr ""
 
-#: src/mainwindow.cpp:491
+#: src/mainwindow.cpp:463
 #, kde-format
 msgid "Undo History"
 msgstr ""
 
-#: src/mainwindow.cpp:498 src/mainwindow_actions.cpp:124
+#: src/mainwindow.cpp:470 src/mainwindow_actions.cpp:124
 #, fuzzy, kde-format
 #| msgid "Audio only"
 msgid "Audio Mixer"
 msgstr "Bloots Klang"
 
-#: src/mainwindow.cpp:499
+#: src/mainwindow.cpp:471
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Toggles the audio mixer panel/widget."
 msgstr ""
 
-#: src/mainwindow.cpp:529
+#: src/mainwindow.cpp:501
 #, kde-format
 msgid "Add Effect"
 msgstr ""
 
-#: src/mainwindow.cpp:533
+#: src/mainwindow.cpp:505
 #, kde-format
 msgid "Add Transition"
 msgstr ""
 
-#: src/mainwindow.cpp:534 src/mainwindow_actions.cpp:1231
+#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
 #: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
 #, kde-format
 msgid "Transitions"
 msgstr "Övergäng"
 
 #. i18n("Favorite Effects"));
-#: src/mainwindow.cpp:548 src/mainwindow.cpp:560 src/mainwindow_actions.cpp:128
+#: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
 #, fuzzy, kde-format
 #| msgid "Enable Stretch"
 msgid "Favorite Effects"
 msgstr "Utwiedern anmaken"
 
-#: src/mainwindow.cpp:549 src/mainwindow.cpp:562
+#: src/mainwindow.cpp:521 src/mainwindow.cpp:534
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30628,26 +30615,26 @@ msgid ""
 "it to the selected clip."
 msgstr ""
 
-#: src/mainwindow.cpp:572 src/mainwindow_actions.cpp:631
+#: src/mainwindow.cpp:544 src/mainwindow_actions.cpp:631
 #, fuzzy, kde-format
 #| msgid "Import image sequence"
 msgid "Render…"
 msgstr "Bildfolg importeren"
 
-#: src/mainwindow.cpp:580
+#: src/mainwindow.cpp:552
 #, fuzzy, kde-format
 #| msgid "Edit profile"
 msgid "Rendering preview"
 msgstr "Profil bewerken"
 
-#: src/mainwindow.cpp:745
+#: src/mainwindow.cpp:717
 #, fuzzy, kde-format
 #| msgid "Loading project"
 msgctxt "@title:window"
 msgid "Loading Project"
 msgstr "Projekt warrt laadt"
 
-#: src/mainwindow.cpp:892
+#: src/mainwindow.cpp:864
 #, kde-format
 msgid ""
 "You have 1 rendering job running.\n"
@@ -30658,19 +30645,19 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, fuzzy, kde-format
 #| msgid "Transparent Background"
 msgid "Continue rendering in the background"
 msgstr "Dörsichtig Achtergrund"
 
-#: src/mainwindow.cpp:894
+#: src/mainwindow.cpp:866
 #, fuzzy, kde-format
 #| msgid "Source Color"
 msgid "Abort rendering"
 msgstr "Bornklöör"
 
-#: src/mainwindow.cpp:911
+#: src/mainwindow.cpp:883
 #, kde-format
 msgid ""
 "You have 1 rendering job waiting in the queue.\n"
@@ -30681,38 +30668,38 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, fuzzy, kde-format
 #| msgid "Start at"
 msgid "Start them now"
 msgstr "Start bi"
 
-#: src/mainwindow.cpp:914
+#: src/mainwindow.cpp:886
 #, fuzzy, kde-format
 #| msgid "Delete profile"
 msgid "Delete them"
 msgstr "Profil wegmaken"
 
-#: src/mainwindow.cpp:1013 src/timeline2/view/timelinecontroller.cpp:2553
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2553
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr ""
 
-#: src/mainwindow.cpp:1150
+#: src/mainwindow.cpp:1122
 #, kde-format
 msgid ""
 "You have changed the proxy parameters. Do you want to recreate all proxy "
 "clips for this project?"
 msgstr ""
 
-#: src/mainwindow.cpp:1151
+#: src/mainwindow.cpp:1123
 #, fuzzy, kde-format
 #| msgid "Create new profile"
 msgctxt "@action:button"
 msgid "Recreate"
 msgstr "Nieg Profil opstellen"
 
-#: src/mainwindow.cpp:1152 src/onlineresources/resourcewidget.cpp:706
+#: src/mainwindow.cpp:1124 src/onlineresources/resourcewidget.cpp:706
 #: src/scopes/colorscopes/colorplaneexport.cpp:157
 #: src/titler/titlewidget.cpp:2635
 #, kde-format
@@ -30720,14 +30707,14 @@ msgctxt "@action:button"
 msgid "Continue without"
 msgstr ""
 
-#: src/mainwindow.cpp:1209 src/mainwindow.cpp:1265
+#: src/mainwindow.cpp:1181 src/mainwindow.cpp:1237
 #, kde-format
 msgid ""
 "This will move all temporary files from<br/><b>%1</b> to <b>%2</b>,<br/>the "
 "project file will then be reloaded"
 msgstr ""
 
-#: src/mainwindow.cpp:1217
+#: src/mainwindow.cpp:1189
 #, kde-format
 msgid ""
 "Project has not been saved.<br/>This will first save the project, then move "
@@ -30735,7 +30722,7 @@ msgid ""
 "reload"
 msgstr ""
 
-#: src/mainwindow.cpp:1257
+#: src/mainwindow.cpp:1229
 #, kde-format
 msgid ""
 "The current project has not been saved.<br/>This will first save the "
@@ -30743,67 +30730,67 @@ msgid ""
 "<br>and the project file will be reloaded"
 msgstr ""
 
-#: src/mainwindow.cpp:1275 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr ""
 
-#: src/mainwindow.cpp:1280 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr ""
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "This will remove all unused clips from your project."
 msgstr ""
 
-#: src/mainwindow.cpp:1430
+#: src/mainwindow.cpp:1402
 #, kde-format
 msgid "Clean up project"
 msgstr "Projekt oprümen"
 
-#: src/mainwindow.cpp:1558
+#: src/mainwindow.cpp:1530
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr ""
 
-#: src/mainwindow.cpp:1602
+#: src/mainwindow.cpp:1574
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Allmeen"
 
-#: src/mainwindow.cpp:1679
+#: src/mainwindow.cpp:1651
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1680
+#: src/mainwindow.cpp:1652
 #, fuzzy, kde-format
 #| msgid "Configure"
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Instellen"
 
-#: src/mainwindow.cpp:1852 src/mainwindow.cpp:1879
+#: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr ""
 
-#: src/mainwindow.cpp:1862 src/mainwindow.cpp:1918
+#: src/mainwindow.cpp:1834 src/mainwindow.cpp:1890
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr ""
 
-#: src/mainwindow.cpp:1884 src/mainwindow.cpp:1894
+#: src/mainwindow.cpp:1856 src/mainwindow.cpp:1866
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr ""
 
-#: src/mainwindow.cpp:1911 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1883 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -30814,19 +30801,19 @@ msgstr ""
 msgid "Cannot find clip to edit marker"
 msgstr "Ümkoderen"
 
-#: src/mainwindow.cpp:1963
+#: src/mainwindow.cpp:1935
 #, kde-format
 msgid "Marker category does not exist"
 msgstr ""
 
-#: src/mainwindow.cpp:2098 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2070 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, fuzzy, kde-format
 #| msgid "Overwrite mode"
 msgid "Overwrite zone"
 msgstr "Överschrievbedrief"
 
-#: src/mainwindow.cpp:2100 src/mainwindow.cpp:2119
+#: src/mainwindow.cpp:2072 src/mainwindow.cpp:2091
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, fuzzy, kde-format
@@ -30834,31 +30821,31 @@ msgstr "Överschrievbedrief"
 msgid "Could not insert zone"
 msgstr "Inföögbedrief"
 
-#: src/mainwindow.cpp:2110
+#: src/mainwindow.cpp:2082
 #, fuzzy, kde-format
 #| msgid "Loading project"
 msgid "No clip selected in project bin"
 msgstr "Projekt warrt laadt"
 
-#: src/mainwindow.cpp:2117 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2089 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, fuzzy, kde-format
 #| msgid "Insert mode"
 msgid "Insert zone"
 msgstr "Inföögbedrief"
 
-#: src/mainwindow.cpp:2184
+#: src/mainwindow.cpp:2156
 #, fuzzy, kde-format
 #| msgid "Transcode"
 msgid "Cannot add effect to active item"
 msgstr "Ümkoderen"
 
-#: src/mainwindow.cpp:2246
+#: src/mainwindow.cpp:2218
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr ""
 
-#: src/mainwindow.cpp:2400
+#: src/mainwindow.cpp:2372
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30867,7 +30854,7 @@ msgid ""
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
 
-#: src/mainwindow.cpp:2404
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30877,25 +30864,25 @@ msgid ""
 "shortcut> to pan"
 msgstr ""
 
-#: src/mainwindow.cpp:2407
+#: src/mainwindow.cpp:2379
 #, fuzzy, kde-format
 #| msgid "Selection tool"
 msgid "Select"
 msgstr "Utsöök-Warktüüch"
 
-#: src/mainwindow.cpp:2409
+#: src/mainwindow.cpp:2381
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2410 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2382 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr ""
 
-#: src/mainwindow.cpp:2414
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30903,12 +30890,12 @@ msgid ""
 "shortcut> to also move guides. You can combine both modifiers."
 msgstr ""
 
-#: src/mainwindow.cpp:2415
+#: src/mainwindow.cpp:2387
 #, kde-format
 msgid "Spacer"
 msgstr ""
 
-#: src/mainwindow.cpp:2417
+#: src/mainwindow.cpp:2389
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30916,14 +30903,14 @@ msgid ""
 "shortcut> for multiple selection"
 msgstr ""
 
-#: src/mainwindow.cpp:2418
+#: src/mainwindow.cpp:2390
 #, fuzzy, kde-format
 #| msgid "Selection tool"
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Utsöök-Warktüüch"
 
-#: src/mainwindow.cpp:2423
+#: src/mainwindow.cpp:2395
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30932,14 +30919,14 @@ msgid ""
 "select an item in a group, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
 
-#: src/mainwindow.cpp:2425
+#: src/mainwindow.cpp:2397
 #, fuzzy, kde-format
 #| msgid "File extension:"
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Dateiverwiedern:"
 
-#: src/mainwindow.cpp:2431
+#: src/mainwindow.cpp:2403
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30947,157 +30934,157 @@ msgid ""
 "a lift of all tracks except active one"
 msgstr ""
 
-#: src/mainwindow.cpp:2432 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr ""
 
-#: src/mainwindow.cpp:2447
+#: src/mainwindow.cpp:2419
 #, fuzzy, kde-format
 #| msgid "Insert mode"
 msgid "Insert"
 msgstr "Inföögbedrief"
 
-#: src/mainwindow.cpp:2679 src/mainwindow.cpp:2681
+#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
 #, kde-format
 msgid "Scopes"
 msgstr ""
 
-#: src/mainwindow.cpp:2686
+#: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
 #| msgid "Project"
 msgid "Project Bins"
 msgstr "Projekt"
 
-#: src/mainwindow.cpp:2763
+#: src/mainwindow.cpp:2735
 #, fuzzy, kde-format
 #| msgid "Align top"
 msgid "Clip Jobs"
 msgstr "Baven utrichten"
 
-#: src/mainwindow.cpp:2782
+#: src/mainwindow.cpp:2754
 #, fuzzy, kde-format
 #| msgid "Configure"
 msgid "Configure Clip Jobs…"
 msgstr "Instellen"
 
-#: src/mainwindow.cpp:2788
+#: src/mainwindow.cpp:2760
 #, fuzzy, kde-format
 #| msgid "Transcode"
 msgid "Transcoders"
 msgstr "Ümkoderen"
 
-#: src/mainwindow.cpp:2855
+#: src/mainwindow.cpp:2827
 #, kde-format
 msgid "-merged"
 msgstr ""
 
-#: src/mainwindow.cpp:2858
+#: src/mainwindow.cpp:2830
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "-stream-%1"
 msgstr "Klangkanaals"
 
-#: src/mainwindow.cpp:2891 src/mainwindow.cpp:3229
+#: src/mainwindow.cpp:2863 src/mainwindow.cpp:3201
 #, kde-format
 msgid "Interface"
 msgstr ""
 
-#: src/mainwindow.cpp:2962
+#: src/mainwindow.cpp:2934
 #, fuzzy, kde-format
 #| msgid "Transcode"
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Ümkoderen"
 
-#: src/mainwindow.cpp:3136
+#: src/mainwindow.cpp:3108
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr ""
 
-#: src/mainwindow.cpp:3144
+#: src/mainwindow.cpp:3116
 #, fuzzy, kde-format
 #| msgid "Loading project"
 msgid "Archiving project"
 msgstr "Projekt warrt laadt"
 
-#: src/mainwindow.cpp:3243
+#: src/mainwindow.cpp:3215
 #, fuzzy, kde-format
 #| msgid "No Effect"
 msgid "Raise %1"
 msgstr "Keen Effekt"
 
-#: src/mainwindow.cpp:3314
+#: src/mainwindow.cpp:3286
 #, fuzzy, kde-format
 #| msgid "Font"
 msgid "Icon Size"
 msgstr "Schriftoort"
 
-#: src/mainwindow.cpp:3318
+#: src/mainwindow.cpp:3290
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "Standard"
 
-#: src/mainwindow.cpp:3339 src/mainwindow.cpp:3367
+#: src/mainwindow.cpp:3311 src/mainwindow.cpp:3339
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3341 src/mainwindow.cpp:3369
+#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3343 src/mainwindow.cpp:3371
+#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3345 src/mainwindow.cpp:3373
+#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr ""
 
-#: src/mainwindow.cpp:3429
+#: src/mainwindow.cpp:3401
 #, fuzzy, kde-format
 #| msgid " frames"
 msgid "Hide menu bar"
 msgstr " Biller"
 
-#: src/mainwindow.cpp:4063
+#: src/mainwindow.cpp:4035
 #, kde-format
 msgid "Go to download page"
 msgstr ""
 
-#: src/mainwindow.cpp:4069
+#: src/mainwindow.cpp:4041
 #, fuzzy, kde-format
 #| msgid "Configure"
 msgid "Never check again"
 msgstr "Instellen"
 
-#: src/mainwindow.cpp:4072
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
 "upgrade"
 msgstr ""
 
-#: src/mainwindow.cpp:4076
+#: src/mainwindow.cpp:4048
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr ""
 
-#: src/mainwindow.cpp:4118
+#: src/mainwindow.cpp:4090
 #, fuzzy, kde-format
 #| msgid "Delete profile"
 msgid "Checking cached data size"
@@ -32666,7 +32653,7 @@ msgstr ""
 #: src/mltcontroller/clippropertiescontroller.cpp:686
 #: src/mltcontroller/clippropertiescontroller.cpp:1370
 #: src/mltcontroller/clippropertiescontroller.cpp:1375
-#: src/ui/configcapture_ui.ui:217 src/ui/profiledialog_ui.ui:287
+#: src/ui/configcapture_ui.ui:375 src/ui/profiledialog_ui.ui:287
 #, kde-format
 msgid "Frame rate:"
 msgstr ""
@@ -33245,7 +33232,7 @@ msgstr "Titelbild"
 msgid "Export image using source resolution"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2389
+#: src/monitor/monitor.cpp:2258 src/monitor/monitor.cpp:2388
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "%1 audio stream"
@@ -33253,71 +33240,71 @@ msgid_plural "%1 audio streams"
 msgstr[0] "Klangkanaals"
 msgstr[1] "Klangkanaals"
 
-#: src/monitor/monitor.cpp:2707
+#: src/monitor/monitor.cpp:2706
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2749 src/monitor/monitor.cpp:2806
+#: src/monitor/monitor.cpp:2748 src/monitor/monitor.cpp:2805
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
 "restart Kdenlive"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2769
+#: src/monitor/monitor.cpp:2768
 #, fuzzy, kde-format
 #| msgid "Enable Stretch"
 msgid "Clip has no effects"
 msgstr "Utwiedern anmaken"
 
-#: src/monitor/monitor.cpp:2771
+#: src/monitor/monitor.cpp:2770
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2813
+#: src/monitor/monitor.cpp:2812
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
 "frei0r and restart Kdenlive"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2893
+#: src/monitor/monitor.cpp:2892
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3396
+#: src/monitor/monitor.cpp:3398
 #, fuzzy, kde-format
 #| msgid "Loading project"
 msgid "No clip selected in Clip Monitor"
 msgstr "Projekt warrt laadt"
 
-#: src/monitor/monitor.cpp:3417
+#: src/monitor/monitor.cpp:3419
 #, fuzzy, kde-format
 #| msgid "Opening file %1"
 msgid "Cannot get producer for Clip Monitor"
 msgstr "Datei \"%1\" warrt opmaakt"
 
-#: src/monitor/monitor.cpp:3499 src/monitor/monitor.cpp:3530
+#: src/monitor/monitor.cpp:3501 src/monitor/monitor.cpp:3532
 #: src/timeline2/view/timelinecontroller.cpp:6519
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
 
-#: src/monitor/monitor.cpp:3509
+#: src/monitor/monitor.cpp:3511
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3515 src/monitor/monitor.cpp:3536
+#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
 #: src/timeline2/view/timelinecontroller.cpp:6534
 #, kde-format
 msgid "Range marker created from zone"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
+#: src/monitor/monitor.cpp:3519 src/monitor/monitor.cpp:3540
 #: src/timeline2/view/timelinecontroller.cpp:6537
 #, fuzzy, kde-format
 #| msgid "Opening file %1"
@@ -33486,6 +33473,13 @@ msgstr "Orner wegdoon"
 msgid "Preview"
 msgstr ""
 
+#. i18n: ectx: attribute (title), widget (QWidget, screen_grab_tab)
+#: src/monitor/recmanager.cpp:37 src/monitor/recmanager.cpp:91
+#: src/ui/configcapture_ui.ui:219
+#, kde-format
+msgid "Screen Grab"
+msgstr ""
+
 #. i18n: ectx: property (title), widget (QGroupBox, video_box)
 #. i18n: ectx: property (text), widget (QCheckBox, video_thumbs)
 #. i18n: ectx: property (text), widget (QCheckBox, enable_video)
@@ -33538,19 +33532,19 @@ msgstr ""
 msgid "Enable Audio Spectrum"
 msgstr ""
 
-#: src/monitor/videowidget.cpp:1225
+#: src/monitor/videowidget.cpp:1237
 #, fuzzy, kde-format
 #| msgid "Selection tool"
 msgid "Select a zone to play"
 msgstr "Utsöök-Warktüüch"
 
-#: src/monitor/videowidget.cpp:1234
+#: src/monitor/videowidget.cpp:1246
 #, fuzzy, kde-format
 #| msgid "Selection tool"
 msgid "Select a clip to play"
 msgstr "Utsöök-Warktüüch"
 
-#: src/monitor/videowidget.cpp:1340
+#: src/monitor/videowidget.cpp:1352
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -37813,7 +37807,7 @@ msgid "Stop"
 msgstr "Anhollen"
 
 #: src/timeline2/view/qml/AudioRecordButton.qml:264
-#: src/timeline2/view/qml/Timeline.qml:2351
+#: src/timeline2/view/qml/Timeline.qml:2359
 #, fuzzy, kde-format
 #| msgid "Pause"
 msgid "Paused"
@@ -37980,7 +37974,7 @@ msgstr "Histogramm wiesen"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_mouse)
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:203
+#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
 #, kde-format
 msgid "Hide"
 msgstr ""
@@ -38000,26 +37994,26 @@ msgstr[1] "Klangkanaals"
 msgid "Show sequence effects"
 msgstr "Profil sekern"
 
-#: src/timeline2/view/qml/Timeline.qml:1976
+#: src/timeline2/view/qml/Timeline.qml:1984
 #, fuzzy, kde-format
 #| msgid "Position"
 msgid "<b>Double click</b> to add a subtitle"
 msgstr "Positschoon"
 
-#: src/timeline2/view/qml/Timeline.qml:2170
+#: src/timeline2/view/qml/Timeline.qml:2178
 #, fuzzy, kde-format
 #| msgid "Position"
 msgid "Offset: %1, Position: %2"
 msgstr "Positschoon"
 
-#: src/timeline2/view/qml/Timeline.qml:2340
-#: src/timeline2/view/qml/Timeline.qml:2349
+#: src/timeline2/view/qml/Timeline.qml:2348
+#: src/timeline2/view/qml/Timeline.qml:2357
 #, fuzzy, kde-format
 #| msgid "Record"
 msgid "Recording"
 msgstr "Opnehmen"
 
-#: src/timeline2/view/qml/Timeline.qml:2443
+#: src/timeline2/view/qml/Timeline.qml:2451
 #, kde-format
 msgid "Multicam In"
 msgstr ""
@@ -38535,7 +38529,7 @@ msgid ""
 "timeline corresponds to a Sequence Clip in the Project Bin"
 msgstr ""
 
-#: src/timeline2/view/timelinetabs.cpp:183
+#: src/timeline2/view/timelinetabs.cpp:184
 #, kde-format
 msgid ""
 "The timeline sequence <b>%1</b> was shortened.<br/>Resize all instances in "
@@ -38543,32 +38537,32 @@ msgid ""
 "in all other sequences."
 msgstr ""
 
-#: src/timeline2/view/timelinetabs.cpp:186
+#: src/timeline2/view/timelinetabs.cpp:187
 #, fuzzy, kde-format
 #| msgid "Resize"
 msgctxt "@action:button"
 msgid "Resize"
 msgstr "Grött ännern"
 
-#: src/timeline2/view/timelinetabs.cpp:187
+#: src/timeline2/view/timelinetabs.cpp:188
 #, fuzzy, kde-format
 #| msgid "Resize"
 msgctxt "@action:button"
 msgid "Don't Resize"
 msgstr "Grött ännern"
 
-#: src/timeline2/view/timelinetabs.cpp:278
+#: src/timeline2/view/timelinetabs.cpp:280
 #, fuzzy, kde-format
 #| msgid "Zoom Out"
 msgid "Close %1"
 msgstr "Lütter maken"
 
-#: src/timeline2/view/timelinetabs.cpp:434
+#: src/timeline2/view/timelinetabs.cpp:436
 #, kde-format
 msgid "Enable audio monitoring from the Mixer to record"
 msgstr ""
 
-#: src/timeline2/view/timelinetabs.cpp:596
+#: src/timeline2/view/timelinetabs.cpp:598
 #, fuzzy, kde-format
 #| msgid "Import image sequence"
 msgid "Rename Sequence"
@@ -40158,94 +40152,11 @@ msgstr ""
 msgid "Filename"
 msgstr "Profilnaam"
 
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configcapture_ui.ui:24
-#, kde-format
-msgid "Default capture device"
-msgstr ""
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_defaultcapture)
-#: src/ui/configcapture_ui.ui:43
-#, kde-format
-msgid "Screen grab"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configcapture_ui.ui:67
-#, fuzzy, kde-format
-#| msgctxt "Font style"
-#| msgid "Normal"
-msgid "Region to capture:"
-msgstr "Normaal"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:75
-#, kde-format
-msgid "Full Screen"
-msgstr ""
-
-#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
-#: src/ui/configcapture_ui.ui:80
-#, kde-format
-msgid "Rectangular Region"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
-#: src/ui/configcapture_ui.ui:99
-#, kde-format
-msgid "Follow mouse"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
-#: src/ui/configcapture_ui.ui:106
-#, fuzzy, kde-format
-#| msgid " frames"
-msgid "Hide frame"
-msgstr " Biller"
-
-#. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configcapture_ui.ui:210
-#, kde-format
-msgid "Mouse cursor:"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QLabel, label_24)
-#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
-#. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configcapture_ui.ui:240 src/ui/configcapture_ui.ui:293
-#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
-#, fuzzy, kde-format
-#| msgid "Edit profile"
-msgid "Encoding profile:"
-msgstr "Profil bewerken"
-
-#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
-#: src/ui/configcapture_ui.ui:264
-#, fuzzy, kde-format
-#| msgctxt "Font style"
-#| msgid "Black"
-msgid "Blackmagic"
-msgstr "Swatt"
-
-#. i18n: ectx: property (text), widget (QLabel, label_27)
-#: src/ui/configcapture_ui.ui:270
-#, fuzzy, kde-format
-#| msgid "Edit profile"
-msgid "Detected devices:"
-msgstr "Profil bewerken"
-
-#. i18n: ectx: property (text), widget (QLabel, label_29)
-#: src/ui/configcapture_ui.ui:307
-#, fuzzy, kde-format
-#| msgid "Profile name"
-msgid "Capture file name:"
-msgstr "Profilnaam"
-
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_33)
-#: src/ui/configcapture_ui.ui:337 src/ui/configjogshuttle_ui.ui:106
+#: src/ui/configcapture_ui.ui:40 src/ui/configjogshuttle_ui.ui:106
 #: src/ui/configspeech_ui.ui:502 src/ui/configspeech_ui.ui:813
 #, fuzzy, kde-format
 #| msgid "Profile name"
@@ -40253,7 +40164,7 @@ msgid "Device:"
 msgstr "Profilnaam"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configcapture_ui.ui:347
+#: src/ui/configcapture_ui.ui:50
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "Capture volume:"
@@ -40261,42 +40172,113 @@ msgstr "Klangkanaals"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QCheckBox, cChannels)
-#: src/ui/configcapture_ui.ui:379 src/ui/editrenderpreset_ui.ui:973
+#: src/ui/configcapture_ui.ui:82 src/ui/editrenderpreset_ui.ui:973
 #, fuzzy, kde-format
 #| msgid "Audio channels"
 msgid "Channels:"
 msgstr "Klangkanaals"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configcapture_ui.ui:389
+#: src/ui/configcapture_ui.ui:92
 #, fuzzy, kde-format
 #| msgid "Keep aspect ratio"
 msgid "Sample rate:"
 msgstr "Bildproportschoon wohren"
 
 #. i18n: ectx: property (text), widget (QLabel, labelNoAudioDevices)
-#: src/ui/configcapture_ui.ui:417
+#: src/ui/configcapture_ui.ui:120
 #, kde-format
 msgid "Make sure you have audio plugins installed on your system"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_disablereccountdown)
-#: src/ui/configcapture_ui.ui:424
+#: src/ui/configcapture_ui.ui:127
 #, kde-format
 msgid "Disable countdown before recording"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configcapture_ui.ui:434
+#: src/ui/configcapture_ui.ui:137
 #, fuzzy, kde-format
 #| msgid "Keep aspect ratio"
 msgid "Sample format:"
 msgstr "Bildproportschoon wohren"
 
 #. i18n: ectx: property (text), widget (QPushButton, audiocapturedefaults)
-#: src/ui/configcapture_ui.ui:441
+#: src/ui/configcapture_ui.ui:144
 #, kde-format
 msgid "Use Device Default Settings"
+msgstr ""
+
+#. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
+#: src/ui/configcapture_ui.ui:152
+#, fuzzy, kde-format
+#| msgctxt "Font style"
+#| msgid "Black"
+msgid "Blackmagic"
+msgstr "Swatt"
+
+#. i18n: ectx: property (text), widget (QLabel, label_27)
+#: src/ui/configcapture_ui.ui:158
+#, fuzzy, kde-format
+#| msgid "Edit profile"
+msgid "Detected devices:"
+msgstr "Profil bewerken"
+
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#. i18n: ectx: property (text), widget (QLabel, label_screengrab)
+#: src/ui/configcapture_ui.ui:181 src/ui/configcapture_ui.ui:398
+#: src/ui/configproxy_ui.ui:89 src/ui/projectsettings_ui.ui:331
+#, fuzzy, kde-format
+#| msgid "Edit profile"
+msgid "Encoding profile:"
+msgstr "Profil bewerken"
+
+#. i18n: ectx: property (text), widget (QLabel, label_29)
+#: src/ui/configcapture_ui.ui:195
+#, fuzzy, kde-format
+#| msgid "Profile name"
+msgid "Capture file name:"
+msgstr "Profilnaam"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: src/ui/configcapture_ui.ui:225
+#, fuzzy, kde-format
+#| msgctxt "Font style"
+#| msgid "Normal"
+msgid "Region to capture:"
+msgstr "Normaal"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:233
+#, kde-format
+msgid "Full Screen"
+msgstr ""
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_grab_capture_type)
+#: src/ui/configcapture_ui.ui:238
+#, kde-format
+msgid "Rectangular Region"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_follow_mouse)
+#: src/ui/configcapture_ui.ui:257
+#, kde-format
+msgid "Follow mouse"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_frame)
+#: src/ui/configcapture_ui.ui:264
+#, fuzzy, kde-format
+#| msgid " frames"
+msgid "Hide frame"
+msgstr " Biller"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/ui/configcapture_ui.ui:368
+#, kde-format
+msgid "Mouse cursor:"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_audio_thumbs)
