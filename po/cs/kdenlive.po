@@ -42279,12 +42279,18 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+#, fuzzy
+#~| msgid "Capture is not yet available on Mac OS X."
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "Funkce Nahrávání zatím není k dispozici v systému Mac OS X."
 
+#, fuzzy
+#~| msgid "Default capture device"
 #~ msgid "Default capture device"
 #~ msgstr "Výchozí zařízení pro nahrávání"
 
+#, fuzzy
+#~| msgid "Screen grab"
 #~ msgid "Screen grab"
 #~ msgstr "Zachycení obrazovky"
 
