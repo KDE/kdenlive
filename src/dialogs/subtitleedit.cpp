@@ -646,22 +646,25 @@ void SubtitleEdit::setActiveSubtitle(int id)
                 editEffects->setEnabled(false);
 
                 if (effectParts[0] == "Banner") {
-                    scrollSpeed->setValue(effectParts[1].toInt());
+                    if (effectParts.size() > 1) {
+                        scrollSpeed->setValue(effectParts[1].toInt());
+                    }
                     if (effectParts.size() > 2) {
                         scrollDirection->setCurrentIndex(effectParts[2].toInt());
                     }
                     scrollUpper->setEnabled(false);
                     scrollLower->setEnabled(false);
-                } else if (effectParts[0] == "Scroll up") {
-                    scrollDirection->setCurrentIndex(3);
-                    scrollUpper->setValue(effectParts[1].toInt());
-                    scrollLower->setValue(effectParts[2].toInt());
-                    scrollSpeed->setValue(effectParts[3].toInt());
-                } else if (effectParts[0] == "Scroll down") {
-                    scrollDirection->setCurrentIndex(2);
-                    scrollUpper->setValue(effectParts[1].toInt());
-                    scrollLower->setValue(effectParts[2].toInt());
-                    scrollSpeed->setValue(effectParts[3].toInt());
+                } else if (effectParts[0] == "Scroll up" || effectParts[0] == "Scroll down") {
+                    scrollDirection->setCurrentIndex(effectParts[0] == "Scroll up" ? 3 : 2);
+                    if (effectParts.size() > 1) {
+                        scrollUpper->setValue(effectParts[1].toInt());
+                    }
+                    if (effectParts.size() > 2) {
+                        scrollLower->setValue(effectParts[2].toInt());
+                    }
+                    if (effectParts.size() > 3) {
+                        scrollSpeed->setValue(effectParts[3].toInt());
+                    }
                 }
             } else {
                 checkScroll->setChecked(false);
