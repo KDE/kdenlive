@@ -3215,6 +3215,9 @@ bool TimelineFunctions::addMarkersAtGaps(const std::shared_ptr<TimelineItemModel
 
 bool TimelineFunctions::addMarkersAtGapsOnTrack(const std::shared_ptr<TimelineItemModel> &timeline, int trackId)
 {
+    if (!timeline->isTrack(trackId)) {
+        return false;
+    }
     auto track = timeline->getTrackById_const(trackId);
     if (!track || timeline->isAudioTrack(trackId)) {
         return false;
