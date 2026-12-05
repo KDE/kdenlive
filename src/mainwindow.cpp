@@ -3579,6 +3579,9 @@ void MainWindow::slotActivateVideoTrackSequence()
 {
     auto *action = qobject_cast<QAction *>(sender());
     const QList<int> trackIds = getCurrentTimeline()->model()->getTracksIds(false);
+    if (trackIds.isEmpty()) {
+        return;
+    }
     int trackPos = qBound(0, action->data().toInt(), trackIds.count() - 1);
     int tid = trackIds.at(trackIds.count() - 1 - trackPos);
     getCurrentTimeline()->controller()->setActiveTrack(tid);
