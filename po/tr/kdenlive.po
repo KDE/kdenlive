@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 03:10+0000\n"
-"PO-Revision-Date: 2026-12-03 21:05+0300\n"
+"PO-Revision-Date: 2026-12-05 20:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24390,7 +24390,7 @@ msgstr "Klibi Hız Değiştir ile Çoğalt…"
 #: src/dialogs/clipjobmanager.cpp:245
 #, kde-format
 msgid "Check your parameters syntax (incorrect number of quotes)"
-msgstr "Parametrelerin sözdizimini denetle (yanlış tırnak sayısı)"
+msgstr "Parametrelerin söz dizimini denetle (yanlış tırnak sayısı)"
 
 #: src/dialogs/clipjobmanager.cpp:256
 #, kde-format
@@ -28485,7 +28485,7 @@ msgid ""
 msgstr ""
 "<b>%1</b> proje dosyası, bilinmeyen bir vekil profil içeriyor ve silinecek. "
 "Bu yalnızca yeni oluşturulan vekil klipleri etkileyecektir. Bu profili "
-"gerçekten korumanız ve ffmpeg sözdizimini ve olası güvenlik risklerini "
+"gerçekten korumanız ve FFmpeg söz dizimini ve olası güvenlik risklerini "
 "anlamanız gerekiyorsa proje ayarlarında şu parametrelerle yeni bir vekil "
 "profil oluşturun:<br><code>%2<br>Uzantı: %3</code>"
 
