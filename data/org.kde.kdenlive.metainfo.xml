@@ -3,7 +3,9 @@
   <id>org.kde.kdenlive.desktop</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-only</project_license>
-  <developer_name translate="no">KDE</developer_name>
+  <developer id="kde.org">
+    <name translate="no">KDE</name>
+  </developer>
   <branding>
     <color type="primary" scheme_preference="light">#CAE3FC</color>
     <color type="primary" scheme_preference="dark">#315C7F</color>

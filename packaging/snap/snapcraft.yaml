@@ -74,7 +74,7 @@ parts:
     after:
       - python-deps
     parse-info:
-      - usr/share/metainfo/org.kde.kdenlive.appdata.xml
+      - usr/share/metainfo/org.kde.kdenlive.metainfo.xml
     plugin: cmake
     source: .
     source-type: local
