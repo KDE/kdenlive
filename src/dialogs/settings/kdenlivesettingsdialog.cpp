@@ -1524,6 +1524,11 @@ void KdenliveSettingsDialog::updateSettings()
         KdenliveSettings::setDisplayallchannels(m_configTimeline.kcfg_displayallchannels->isChecked());
     }
 
+    if (m_configTranscode.button_update->isEnabled()) {
+        // The current transcoding profile has edits that were not applied with the Update button yet.
+        slotUpdateTranscodingProfile();
+    }
+
     if (m_modified) {
         // The transcoding profiles were modified, save.
         m_modified = false;
@@ -1740,6 +1745,7 @@ void KdenliveSettingsDialog::slotEnableTranscodeUpdate()
         allow = false;
     }
     m_configTranscode.button_update->setEnabled(allow);
+    KConfigDialog::updateButtons();
 }
 
 void KdenliveSettingsDialog::slotSetTranscodeProfile()
@@ -1790,7 +1796,7 @@ void KdenliveSettingsDialog::slotDialogModified()
 // virtual
 bool KdenliveSettingsDialog::hasChanged()
 {
-    if (m_modified || m_shuttleModified) {
+    if (m_modified || m_shuttleModified || m_configTranscode.button_update->isEnabled()) {
         return true;
     }
 
