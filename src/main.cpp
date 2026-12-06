@@ -65,11 +65,14 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #ifdef Q_OS_WIN
 #include <windows.h>
-extern "C" {
-// Inform the driver we could make use of the discrete gpu
-// __declspec(dllexport) DWORD NvOptimusEnablement = 0x00000001;
-// __declspec(dllexport) int AmdPowerXpressRequestHighPerformance = 1;
-}
+#if !defined(USE_DRMINGW)
+#include <appmodel.h>
+#endif
+ extern "C" {
+ // Inform the driver we could make use of the discrete gpu
+ // __declspec(dllexport) DWORD NvOptimusEnablement = 0x00000001;
+ // __declspec(dllexport) int AmdPowerXpressRequestHighPerformance = 1;
+ }
 static QString getShortPath(const QString &longPath)
 {
     std::wstring longPathStd = QDir::toNativeSeparators(longPath).toStdWString();
@@ -84,39 +87,49 @@ static QString getShortPath(const QString &longPath)
 }
 #endif
 
-static LinuxPackageType getPackageType()
+static KdenlivePackageType getPackageType()
 {
-    QString packageType;
-    if (qEnvironmentVariableIsSet("PACKAGE_TYPE")) {
-        packageType = qgetenv("PACKAGE_TYPE").toLower();
-    }
+#if defined(Q_OS_WIN) && !defined(USE_DRMINGW)
+    UINT32 length = 0;
+    const LONG result = GetCurrentPackageFullName(&length, nullptr);
 
-    if (packageType == QStringLiteral("appimage")) {
-        return LinuxPackageType::AppImage;
+    if (result == ERROR_INSUFFICIENT_BUFFER) {
+        return KdenlivePackageType::WindowsAppStore;
     }
+    return KdenlivePackageType::Unknown;
+#else
+     QString packageType;
+     if (qEnvironmentVariableIsSet("PACKAGE_TYPE")) {
+         packageType = qgetenv("PACKAGE_TYPE").toLower();
+     }
 
-    if (packageType == QStringLiteral("flatpak")) {
-        return LinuxPackageType::Flatpak;
-    }
+     if (packageType == QStringLiteral("appimage")) {
+         return KdenlivePackageType::AppImage;
+     }
 
-    if (packageType == QStringLiteral("snap")) {
-        return LinuxPackageType::Snap;
-    }
+     if (packageType == QStringLiteral("flatpak")) {
+         return KdenlivePackageType::Flatpak;
+     }
 
-    if (KSandbox::isFlatpak()) {
-        return LinuxPackageType::Flatpak;
-    }
+     if (packageType == QStringLiteral("snap")) {
+         return KdenlivePackageType::Snap;
+     }
 
-    if (KSandbox::isSnap()) {
-        return LinuxPackageType::Snap;
-    }
+     if (KSandbox::isFlatpak()) {
+         return KdenlivePackageType::Flatpak;
+     }
 
-    QString appPath = qApp->applicationDirPath();
-    if (appPath.contains(QStringLiteral("/tmp/.mount_"))) {
-        return LinuxPackageType::AppImage;
-    }
+     if (KSandbox::isSnap()) {
+         return KdenlivePackageType::Snap;
+     }
 
-    return LinuxPackageType::Unknown;
+     QString appPath = qApp->applicationDirPath();
+     if (appPath.contains(QStringLiteral("/tmp/.mount_"))) {
+         return KdenlivePackageType::AppImage;
+     }
+
+     return KdenlivePackageType::Unknown;
+#endif
 }
 
 static void resetConfig()
@@ -262,20 +275,23 @@ int main(int argc, char *argv[])
     KStyleManager::initStyle();
 
     // Try to detect package type
-    LinuxPackageType packageType = getPackageType();
+    KdenlivePackageType packageType = getPackageType();
 
     // use a dedicated config file for sandbox packages,
     // however the next lines have no effect if the --config cmd option is used
     QString packageName;
     switch (packageType) {
-    case LinuxPackageType::AppImage:
+    case KdenlivePackageType::AppImage:
         packageName = QStringLiteral("appimage");
         break;
-    case LinuxPackageType::Flatpak:
+    case KdenlivePackageType::Flatpak:
         packageName = QStringLiteral("flatpak");
         break;
-    case LinuxPackageType::Snap:
+    case KdenlivePackageType::Snap:
         packageName = QStringLiteral("snap");
+        break;
+    case KdenlivePackageType::WindowsAppStore:
+        packageName = QStringLiteral("windows-appstore");
         break;
     default:
         break;

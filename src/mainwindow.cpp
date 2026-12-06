@@ -3707,14 +3707,17 @@ void MainWindow::slotCopyDebugInfo()
     QString debuginfo;
     QString packageType;
     switch (pCore->packageType()) {
-    case LinuxPackageType::AppImage:
+    case KdenlivePackageType::AppImage:
         packageType = QStringLiteral("AppImage");
         break;
-    case LinuxPackageType::Flatpak:
+    case KdenlivePackageType::Flatpak:
         packageType = QStringLiteral("Flatpak");
         break;
-    case LinuxPackageType::Snap:
+    case KdenlivePackageType::Snap:
         packageType = QStringLiteral("Snap");
+        break;
+    case KdenlivePackageType::WindowsAppStore:
+        packageType = QStringLiteral("WindowsAppStore");
         break;
     default:
         packageType = QStringLiteral("Unknown/Default");
@@ -4325,7 +4328,7 @@ void MainWindow::appHelpActivated()
     // QDesktopServices::openUrl(QUrl(QStringLiteral("help:kdenlive")));
     const QString helpUrl = QStringLiteral("https://docs.kdenlive.org?utm_campaign=kdenlive_inapp&utm_term=help_action&utm_content=%1")
                                 .arg(KAboutData::applicationData().version());
-    if (pCore->packageType() == LinuxPackageType::AppImage) {
+    if (pCore->packageType() == KdenlivePackageType::AppImage) {
         qDebug() << "::::: LAUNCHING APPIMAGE BROWSER.........";
         QProcessEnvironment env = getCleanEnvironement();
         QProcess process;

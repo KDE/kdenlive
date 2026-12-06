@@ -33,7 +33,7 @@ SubtitleStyleEdit::SubtitleStyleEdit(QWidget *parent)
         oldFont.setStrikeOut(checkStrikeOut->isChecked());
 
         QFontDialog::FontDialogOptions dialogOptions;
-        if (pCore->packageType() == LinuxPackageType::AppImage || pCore->packageType() == LinuxPackageType::Flatpak) {
+        if (pCore->packageType() == KdenlivePackageType::AppImage || pCore->packageType() == KdenlivePackageType::Flatpak) {
             dialogOptions = {QFontDialog::DontUseNativeDialog};
         }
 #ifdef Q_OS_MAC

@@ -2211,9 +2211,9 @@ void RenderWidget::slotCopyScriptCommand()
         if (playlistPath.isEmpty()) {
             continue;
         }
-        if (pCore->packageType() == LinuxPackageType::Flatpak) {
+        if (pCore->packageType() == KdenlivePackageType::Flatpak) {
             commands << QStringLiteral("flatpak run --command=melt org.kde.kdenlive \"%2\"").arg(appImagePath, playlistPath);
-        } else if (pCore->packageType() == LinuxPackageType::AppImage && !appImagePath.isEmpty()) {
+        } else if (pCore->packageType() == KdenlivePackageType::AppImage && !appImagePath.isEmpty()) {
             commands << QStringLiteral("\"%1\" --render \"%2\"").arg(appImagePath, playlistPath);
         } else if (!meltPath.isEmpty()) {
             commands << QStringLiteral("\"%1\" \"%2\"").arg(meltPath, playlistPath);

@@ -568,7 +568,7 @@ void MediaBrowser::slotLocationChanged(const QString &text)
 
 void MediaBrowser::openExternalFile(const QUrl &url)
 {
-    if (pCore->packageType() == LinuxPackageType::AppImage) {
+    if (pCore->packageType() == KdenlivePackageType::AppImage) {
         qDebug() << "::::: LAUNCHING APPIMAGE BROWSER.........";
         QProcess process;
         QProcessEnvironment env = QProcessEnvironment::systemEnvironment();

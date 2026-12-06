@@ -99,7 +99,7 @@ public:
      * with Mlt
      * @param MltPath (optional) path to MLT environment
      */
-    static bool build(LinuxPackageType packageType, bool testMode = false, bool debugMode = false, bool showWelcome = true);
+    static bool build(KdenlivePackageType packageType, bool testMode = false, bool debugMode = false, bool showWelcome = true);
 
     void initHeadless(const QUrl &url);
 
@@ -333,7 +333,7 @@ public:
     void loadTimelinePreview(const QUuid uuid, const QString &chunks, const QString &dirty, bool enablePreview, Mlt::Playlist &playlist);
     /** @brief Returns true if the audio mixer widget is visible */
     bool audioMixerVisible{false};
-    LinuxPackageType packageType() { return m_packageType; };
+    KdenlivePackageType packageType() { return m_packageType; };
     /** @brief Start / stop audio capture */
     void switchCapture();
     /** @brief Get the uuid of currently active timeline */
@@ -397,7 +397,7 @@ public:
     bool projectCloseRequested();
 
 private:
-    explicit Core(LinuxPackageType packageType, bool debugMode = false);
+    explicit Core(KdenlivePackageType packageType, bool debugMode = false);
     static std::unique_ptr<Core> m_self;
 
     /** @brief Makes sure Qt's locale and system locale settings match. */
@@ -422,7 +422,7 @@ private:
     QString m_currentProfile;
 
     QString m_profile;
-    LinuxPackageType m_packageType;
+    KdenlivePackageType m_packageType;
     Timecode m_timecode;
     Mlt::Profile m_thumbProfile;
     /** @brief Mlt profile used in the consumer 's monitors */

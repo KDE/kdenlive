@@ -634,7 +634,7 @@ int main(int argc, char **argv)
     QLoggingCategory::setFilterRules(QStringLiteral("*.debug=false"));
     std::unique_ptr<Mlt::Repository> repository(Mlt::Factory::init());
     require(repository != nullptr, "Cannot initialize MLT");
-    require(Core::build(LinuxPackageType::Unknown, true), "Cannot initialize Kdenlive");
+    require(Core::build(KdenlivePackageType::Unknown, true), "Cannot initialize Kdenlive");
     MltConnection::construct(QString());
     pCore->setCurrentProfile(QStringLiteral("atsc_1080p_25"));
     pCore->projectItemModel()->buildPlaylist(QUuid());

@@ -60,7 +60,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 static bool m_inhibitHideBarTimer{false};
 
 std::unique_ptr<Core> Core::m_self;
-Core::Core(LinuxPackageType packageType, bool debugMode)
+Core::Core(KdenlivePackageType packageType, bool debugMode)
     : debugMode(debugMode)
     , audioThumbCache(QStringLiteral("audioCache"), 2000000)
     , taskManager(this)
@@ -119,7 +119,7 @@ void Core::finishShutdown()
 
 Core::~Core() {}
 
-bool Core::build(LinuxPackageType packageType, bool testMode, bool debugMode, bool showWelcome)
+bool Core::build(KdenlivePackageType packageType, bool testMode, bool debugMode, bool showWelcome)
 {
     if (m_self) {
         return true;
@@ -401,7 +401,8 @@ void Core::initGUI(const QString &MltPath, const QUrl &Url, const QStringList &c
     m_mainWindow = new MainWindow();
 
     // The MLT Factory will be initiated there, all MLT classes will be usable only after this
-    bool inSandbox = m_packageType == LinuxPackageType::AppImage || m_packageType == LinuxPackageType::Flatpak || m_packageType == LinuxPackageType::Snap;
+    bool inSandbox =
+        m_packageType == KdenlivePackageType::AppImage || m_packageType == KdenlivePackageType::Flatpak || m_packageType == KdenlivePackageType::Snap;
     if (inSandbox) {
         // In a sandbox environment we need to search some paths recursively
         QString appPath = qApp->applicationDirPath();
@@ -635,14 +636,17 @@ bool Core::writeJSONSetupReport(const QString &outputFilename)
 {
     QString packageName;
     switch (packageType()) {
-    case LinuxPackageType::AppImage:
+    case KdenlivePackageType::AppImage:
         packageName = QStringLiteral("appimage");
         break;
-    case LinuxPackageType::Flatpak:
+    case KdenlivePackageType::Flatpak:
         packageName = QStringLiteral("flatpak");
         break;
-    case LinuxPackageType::Snap:
+    case KdenlivePackageType::Snap:
         packageName = QStringLiteral("snap");
+        break;
+    case KdenlivePackageType::WindowsAppStore:
+        packageName = QStringLiteral("windows-appstore");
         break;
     default:
         break;
@@ -706,7 +710,7 @@ void Core::buildLumaThumbs(const QStringList &values)
 QString Core::openExternalApp(QString appPath, QStringList args, ClipType::ProducerType clipType)
 {
     QProcess process;
-    if (pCore->packageType() == LinuxPackageType::Flatpak) {
+    if (pCore->packageType() == KdenlivePackageType::Flatpak) {
         const QString appName = QStringLiteral("flatpak-spawn");
         if (QStandardPaths::findExecutable(appName).isEmpty()) {
             return i18n("Cannot open file %1", appName);
@@ -750,7 +754,7 @@ QString Core::openExternalApp(QString appPath, QStringList args, ClipType::Produ
     process.setProgram(appPath);
 #endif
     process.setArguments(args);
-    if (pCore->packageType() == LinuxPackageType::AppImage) {
+    if (pCore->packageType() == KdenlivePackageType::AppImage) {
         // Strip appimage custom LD_LIBRARY_PATH...
         QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
         QStringList libPath = env.value(QStringLiteral("LD_LIBRARY_PATH")).split(QLatin1Char(':'), Qt::SkipEmptyParts);
@@ -2290,7 +2294,7 @@ void Core::highlightFileInExplorer(QList<QUrl> urls)
     if (urls.isEmpty()) {
         return;
     }
-    if (m_packageType == LinuxPackageType::Flatpak) {
+    if (m_packageType == KdenlivePackageType::Flatpak) {
         QDesktopServices::openUrl(QUrl::fromLocalFile(QFileInfo(urls.first().toLocalFile()).absolutePath()));
     } else {
         KIO::highlightInFileManager(urls);
