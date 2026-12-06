@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:04+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -22466,7 +22466,7 @@ msgstr "删除效果 %1"
 msgid "Project Bin"
 msgstr "项目素材箱"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
 #, kde-format
 msgid "Project Bin %1"
 msgstr "项目素材箱 %1"
@@ -24422,9 +24422,9 @@ msgstr "YADIF (较高画质)"
 msgid "BWDIF (best)"
 msgstr "BWDIF (最高画质)"
 
-#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1561
-#: src/dialogs/subtitleedit.cpp:1578 src/dialogs/subtitleedit.cpp:1592
-#: src/dialogs/subtitleedit.cpp:1632 src/project/dialogs/slideshowclip.cpp:59
+#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1564
+#: src/dialogs/subtitleedit.cpp:1581 src/dialogs/subtitleedit.cpp:1595
+#: src/dialogs/subtitleedit.cpp:1635 src/project/dialogs/slideshowclip.cpp:59
 #, kde-format
 msgid "None"
 msgstr "无"
@@ -26494,31 +26494,31 @@ msgstr "简易编辑器"
 msgid "Manage Styles…"
 msgstr "管理样式…"
 
-#: src/dialogs/subtitleedit.cpp:770 src/dialogs/subtitleedit.cpp:793
-#: src/dialogs/subtitleedit.cpp:795
+#: src/dialogs/subtitleedit.cpp:773 src/dialogs/subtitleedit.cpp:796
+#: src/dialogs/subtitleedit.cpp:798
 #, kde-format
 msgid "Cursor: %1, total: <b>%2</b>"
 msgstr "光标：%1，总计：<b>%2</b>"
 
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
 #, kde-format
 msgid "Set Position X"
 msgstr "设置位置 X"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
 #: src/ui/titlewidget_ui.ui:535
 #, kde-format
 msgid "X:"
 msgstr "X："
 
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
 #, kde-format
 msgid "Set Position Y"
 msgstr "设置位置 Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
 #: src/ui/titlewidget_ui.ui:558
 #, kde-format
 msgid "Y:"
@@ -29925,30 +29925,30 @@ msgstr "这将完全隐藏菜单栏。按 Ctrl+M 可以重新显示。"
 msgid "Hide menu bar"
 msgstr "隐藏菜单栏"
 
-#: src/mainwindow.cpp:4035
+#: src/mainwindow.cpp:4038
 #, kde-format
 msgid "Go to download page"
 msgstr "访问下载页面"
 
-#: src/mainwindow.cpp:4041
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid "Never check again"
 msgstr "不再检查"
 
-#: src/mainwindow.cpp:4044
+#: src/mainwindow.cpp:4047
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
 "upgrade"
 msgstr "此 Kdenlive 已经是 1 年前的版本了，我们强烈建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4048
+#: src/mainwindow.cpp:4051
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr "此 Kdenlive 已经是 6 个月前的版本了，我们建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4090
+#: src/mainwindow.cpp:4093
 #, kde-format
 msgid "Checking cached data size"
 msgstr "检查缓存的数据大小"
@@ -35820,12 +35820,12 @@ msgid "No gaps found in timeline"
 msgstr "时间轴中未发现间隙"
 
 #: src/timeline2/model/timelinefunctions.cpp:3211
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3246
 #, kde-format
 msgid "Gap"
 msgstr "间隙"
 
-#: src/timeline2/model/timelinefunctions.cpp:3236
+#: src/timeline2/model/timelinefunctions.cpp:3239
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "所选轨道中未发现间隙"

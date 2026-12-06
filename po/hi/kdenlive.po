@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:04+0000\n"
 "PO-Revision-Date: 2024-12-15 19:32+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -23591,7 +23591,7 @@ msgstr "प्रभाव %1 मिटाएँ"
 msgid "Project Bin"
 msgstr "प्रोजेक्ट बिन"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
 #, kde-format
 msgid "Project Bin %1"
 msgstr "प्रोजेक्ट बिन %1"
@@ -25608,9 +25608,9 @@ msgstr "यादिफ़ (बेहतर)"
 msgid "BWDIF (best)"
 msgstr "BWDIF (सर्वोत्तम)"
 
-#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1561
-#: src/dialogs/subtitleedit.cpp:1578 src/dialogs/subtitleedit.cpp:1592
-#: src/dialogs/subtitleedit.cpp:1632 src/project/dialogs/slideshowclip.cpp:59
+#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1564
+#: src/dialogs/subtitleedit.cpp:1581 src/dialogs/subtitleedit.cpp:1595
+#: src/dialogs/subtitleedit.cpp:1635 src/project/dialogs/slideshowclip.cpp:59
 #, kde-format
 msgid "None"
 msgstr "कोई नहीं"
@@ -27750,31 +27750,31 @@ msgstr "सरल संपादक"
 msgid "Manage Styles…"
 msgstr "शैलियाँ प्रबंधित करें…"
 
-#: src/dialogs/subtitleedit.cpp:770 src/dialogs/subtitleedit.cpp:793
-#: src/dialogs/subtitleedit.cpp:795
+#: src/dialogs/subtitleedit.cpp:773 src/dialogs/subtitleedit.cpp:796
+#: src/dialogs/subtitleedit.cpp:798
 #, kde-format
 msgid "Cursor: %1, total: <b>%2</b>"
 msgstr "कर्सर:%1, कुल: <b>%2</b>"
 
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
 #, kde-format
 msgid "Set Position X"
 msgstr "स्थिति X सेट करें"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
 #: src/ui/titlewidget_ui.ui:535
 #, kde-format
 msgid "X:"
 msgstr "एक्स:"
 
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
 #, kde-format
 msgid "Set Position Y"
 msgstr "स्थिति Y सेट करें"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
 #: src/ui/titlewidget_ui.ui:558
 #, kde-format
 msgid "Y:"
@@ -31342,17 +31342,17 @@ msgstr "इससे मेनू बार पूरी तरह छिप ज
 msgid "Hide menu bar"
 msgstr "मेनू बार छुपाएं"
 
-#: src/mainwindow.cpp:4035
+#: src/mainwindow.cpp:4038
 #, kde-format
 msgid "Go to download page"
 msgstr "डाउनलोड पृष्ठ पर जाएं"
 
-#: src/mainwindow.cpp:4041
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid "Never check again"
 msgstr "दोबारा कभी जाँच न करें"
 
-#: src/mainwindow.cpp:4044
+#: src/mainwindow.cpp:4047
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31361,7 +31361,7 @@ msgstr ""
 "आपका Kdenlive संस्करण 1 वर्ष से अधिक पुराना है, हम आपको अपग्रेड करने के लिए दृढ़ता से "
 "प्रोत्साहित करते हैं"
 
-#: src/mainwindow.cpp:4048
+#: src/mainwindow.cpp:4051
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31369,7 +31369,7 @@ msgstr ""
 "आपका Kdenlive संस्करण 6 महीने से अधिक पुराना है, हम आपको अपग्रेड करने के लिए प्रोत्साहित "
 "करते हैं"
 
-#: src/mainwindow.cpp:4090
+#: src/mainwindow.cpp:4093
 #, kde-format
 msgid "Checking cached data size"
 msgstr "कैश्ड डेटा आकार की जाँच करना"
@@ -37494,12 +37494,12 @@ msgid "No gaps found in timeline"
 msgstr "टाइमलाइन में कोई आइटम चयनित नहीं है"
 
 #: src/timeline2/model/timelinefunctions.cpp:3211
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3246
 #, kde-format
 msgid "Gap"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:3236
+#: src/timeline2/model/timelinefunctions.cpp:3239
 #, fuzzy, kde-format
 #| msgid "Cannot paste effect to selected track"
 msgid "No gaps found on selected track"
