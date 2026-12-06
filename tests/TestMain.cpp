@@ -65,7 +65,7 @@ int main(int argc, char *argv[])
 
     std::unique_ptr<Mlt::Repository> repo(Mlt::Factory::init(repoPath.isEmpty() ? NULL : repoPath.toUtf8().constData()));
     qputenv("MLT_TESTS", QByteArray("1"));
-    Core::build(LinuxPackageType::Unknown, true);
+    Core::build(KdenlivePackageType::Unknown, true);
     MltConnection::construct(QString());
     // Create and decode a video to init MLT cache
     // Related to MLT issue https://github.com/mltframework/mlt/issues/1317

@@ -43,7 +43,7 @@ enum ConfigPage {
 const int DefaultThumbHeight = 100;
 } // namespace Kdenlive
 
-enum LinuxPackageType { AppImage, Flatpak, Snap, Unknown };
+enum KdenlivePackageType { AppImage, Flatpak, Snap, WindowsAppStore, Unknown };
 
 enum class GroupType {
     Normal,
