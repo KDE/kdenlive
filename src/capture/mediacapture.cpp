@@ -33,6 +33,32 @@ qint64 AudioDevInfo::readData(char *data, qint64 maxSize)
     return 0;
 }
 
+bool AudioDevInfo::startRecording(const QString &path)
+{
+    QMutexLocker lk(&m_writerMutex);
+    m_recordingPaused = false;
+    return m_writer.open(path, m_format);
+}
+
+void AudioDevInfo::setRecordingPaused(bool paused)
+{
+    QMutexLocker lk(&m_writerMutex);
+    m_recordingPaused = paused;
+}
+
+qint64 AudioDevInfo::stopRecording()
+{
+    QMutexLocker lk(&m_writerMutex);
+    m_recordingPaused = false;
+    return m_writer.close();
+}
+
+QString AudioDevInfo::recordingError() const
+{
+    QMutexLocker lk(&m_writerMutex);
+    return m_writer.errorString();
+}
+
 qint64 AudioDevInfo::writeData(const char *data, qint64 len)
 {
     Q_ASSERT(m_format.bytesPerSample() * 8 % 8 == 0);
@@ -40,6 +66,15 @@ qint64 AudioDevInfo::writeData(const char *data, qint64 len)
     const int sampleBytes = m_format.channelCount() * channelBytes;
     Q_ASSERT(len % sampleBytes == 0);
     const int numSamples = len / sampleBytes;
+    {
+        QMutexLocker lk(&m_writerMutex);
+        if (m_writer.isOpen() && !m_recordingPaused && !m_writer.isFull()) {
+            m_writer.write(data, len);
+            if (m_writer.isFull()) {
+                qWarning() << "Audio recording reached the maximum WAV file size, the rest is not recorded";
+            }
+        }
+    }
 
     const unsigned char *ptr = reinterpret_cast<const unsigned char *>(data);
     QVector<double> levels;
@@ -76,9 +111,6 @@ MediaCapture::MediaCapture(QObject *parent)
     , m_tid(-1)
     , m_readyForRecord(false)
 {
-    m_resetTimer.setInterval(5000);
-    m_resetTimer.setSingleShot(true);
-    connect(&m_resetTimer, &QTimer::timeout, this, &MediaCapture::resetIfUnused);
 }
 
 void MediaCapture::switchMonitorState(int tid, bool run)
@@ -120,7 +152,7 @@ void MediaCapture::initializeAudioSetup()
         pCore->displayMessage(i18n("Recording format adjusted to %1 channels, %2Hz.", format.channelCount(), format.sampleRate()), InformationMessage, 8000);
     }
     m_audioInfo.reset(new AudioDevInfo(format));
-    m_audioInput.reset(new QAudioInput(deviceInfo, this));
+    m_audioDeviceInfo = deviceInfo;
     QObject::connect(m_audioInfo.data(), &AudioDevInfo::levelChanged, this, [&](const QVector<qreal> &level) {
         m_levels = level;
         if (m_recordState == QMediaRecorder::RecordingState) {
@@ -179,7 +211,7 @@ bool MediaCapture::changeMonitorState(int tid, bool run)
         }
 #endif
         initializeAudioSetup();
-        if (m_audioInfo.isNull() || m_audioSource == nullptr || m_audioInput == nullptr) {
+        if (m_audioInfo.isNull() || m_audioSource == nullptr) {
             m_recordStatus = RecordReady;
             return false;
         }
@@ -189,7 +221,7 @@ bool MediaCapture::changeMonitorState(int tid, bool run)
         m_audioInfo->open(QIODevice::WriteOnly);
         m_audioSource->start(m_audioInfo.data());
         if (tid > -1 && m_audioSource->error()) {
-            Q_EMIT displayMessage(i18n("Error accessing %1", m_audioInput->device().description()), KMessageWidget::Warning);
+            Q_EMIT displayMessage(i18n("Error accessing %1", m_audioDeviceInfo.description()), KMessageWidget::Warning);
             m_audioInfo->close();
             m_audioInfo.reset();
             m_audioSource->reset();
@@ -198,7 +230,7 @@ bool MediaCapture::changeMonitorState(int tid, bool run)
             Q_EMIT monitorFailed(tid);
             return false;
         }
-        Q_EMIT displayMessage(i18n("Monitoring through %1", m_audioInput->device().description()), KMessageWidget::Information);
+        Q_EMIT displayMessage(i18n("Monitoring through %1", m_audioDeviceInfo.description()), KMessageWidget::Information);
         m_recordStatus = RecordMonitoring;
     } else {
         m_recordStatus = RecordReady;
@@ -206,7 +238,7 @@ bool MediaCapture::changeMonitorState(int tid, bool run)
             m_audioInfo->close();
             m_audioInfo.reset();
         }
-        m_audioInput.reset();
+        m_audioDeviceInfo = QAudioDevice();
         if (m_audioSource) {
             m_audioSource->reset();
             m_audioSource.reset(nullptr);
@@ -232,20 +264,49 @@ MediaCapture::~MediaCapture()
     }
 }
 
-void MediaCapture::displayErrorMessage()
+void MediaCapture::setRecordState(QMediaRecorder::RecorderState state)
 {
-    qDebug() << " !!!!!!!!!!!!!!!! ERROR : QMediarecorder - Capture failed";
-    if (m_mediaRecorder) {
-        pCore->displayMessage(m_mediaRecorder->errorString(), ErrorMessage);
+    m_recordState = state;
+    if (m_recordState == QMediaRecorder::StoppedState) {
+        m_recLevels.clear();
+        m_lastPos = -1;
+        m_recOffset = 0;
+        Q_EMIT audioLevels(QVector<qreal>());
+        // m_readyForRecord is true if we were only displaying the countdown but real recording didn't start yet
+        if (!m_readyForRecord) {
+            Q_EMIT pCore->finalizeRecording(m_recordingSequence, getCaptureOutputLocation().toLocalFile());
+        }
+        m_readyForRecord = false;
+        m_recordStatus = RecordMonitoring;
+    } else {
+        m_recordStatus = RecordRecording;
+    }
+    if (m_recordingTid > -1) {
+        Q_EMIT recordStateChanged(m_recordingTid, m_recordState == QMediaRecorder::RecordingState);
+    }
+    if (m_recordState == QMediaRecorder::StoppedState) {
+        m_recordingTid = -1;
     }
 }
 
-void MediaCapture::resetIfUnused()
+void MediaCapture::recordOrResume()
 {
-    QMutexLocker lk(&m_recMutex);
-    qDebug() << "// CLEARING REC MANAGER";
-    if (m_mediaCapture && m_mediaRecorder->recorderState() == QMediaRecorder::StoppedState) {
-        m_mediaCapture.reset();
+    if (m_audioInfo.isNull()) {
+        return;
+    }
+    if (m_recordState == QMediaRecorder::StoppedState) {
+        // The file is written from the monitoring source (AudioDevInfo::writeData()): it has the monitoring device
+        // and format, and starts with the audio that arrives after this call
+        const QString path = m_path.toLocalFile();
+        if (!m_audioInfo->startRecording(path)) {
+            pCore->displayMessage(i18n("Cannot record to %1: %2", path, m_audioInfo->recordingError()), ErrorMessage);
+            return;
+        }
+        m_recordingTid = m_tid;
+        setRecordState(QMediaRecorder::RecordingState);
+    } else if (m_recordState == QMediaRecorder::PausedState) {
+        m_audioInfo->setRecordingPaused(false);
+        setRecordState(QMediaRecorder::RecordingState);
     }
 }
 
@@ -261,93 +322,37 @@ void MediaCapture::recordAudio(const QUuid &uuid, int tid, bool record)
         m_recordingSequence = uuid;
         pCore->displayMessage(i18n("Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to end."), InformationMessage, 8000);
     }
-    if (!m_mediaRecorder) {
-#ifdef Q_OS_MAC
-        QMicrophonePermission microphonePermission;
-        switch (qApp->checkPermission(microphonePermission)) {
-        case Qt::PermissionStatus::Undetermined:
-            qDebug() << ":::: REQUESTING MIC PERMISSION";
-            m_recordStatus = RecordReady;
-            qApp->requestPermission(microphonePermission, [this, uuid, tid, record](const QPermission &permission) {
-                if (permission.status() == Qt::PermissionStatus::Granted) {
-                    recordAudio(uuid, tid, record);
-                }
-            });
-            return;
-        case Qt::PermissionStatus::Denied:
-            qDebug() << ":::: REQUESTING MIC PERMISSION... DENIED";
-            m_recordStatus = RecordReady;
-            return;
-        case Qt::PermissionStatus::Granted:
-            qDebug() << ":::: REQUESTING MIC PERMISSION... GRANTED";
-            break;
-        }
-#endif
-        m_mediaRecorder = std::make_unique<QMediaRecorder>(this);
-        connect(m_mediaRecorder.get(), &QMediaRecorder::recorderStateChanged, this, [&, tid](QMediaRecorder::RecorderState state) {
-            m_recordState = state;
-            if (m_recordState == QMediaRecorder::StoppedState) {
-                m_resetTimer.start();
-                m_recLevels.clear();
-                m_lastPos = -1;
-                m_recOffset = 0;
-                Q_EMIT audioLevels(QVector<qreal>());
-                // m_readyForRecord is true if we were only displaying the countdown but real recording didn't start yet
-                if (!m_readyForRecord) {
-                    Q_EMIT pCore->finalizeRecording(m_recordingSequence, getCaptureOutputLocation().toLocalFile());
-                }
-                m_readyForRecord = false;
-                m_recordStatus = RecordMonitoring;
-            } else {
-                m_recordStatus = RecordRecording;
-            }
-            Q_EMIT recordStateChanged(tid, m_recordState == QMediaRecorder::RecordingState);
-        });
-    }
 
-    if (!m_mediaCapture) {
-        m_mediaCapture = std::make_unique<QMediaCaptureSession>(this);
-    }
-
-    if (record && m_mediaRecorder->recorderState() == QMediaRecorder::StoppedState) {
-        initializeAudioSetup();
-        if (m_audioInfo.isNull() || m_audioSource == nullptr || m_audioInput == nullptr) {
-            // No audio device found
-            pCore->displayMessage(i18n("No audio device found"), MessageType::ErrorMessage);
+    if (record && m_recordState == QMediaRecorder::StoppedState) {
+        // The recording is written from the monitoring source, so monitoring must be running
+        if (m_audioInfo.isNull() || m_audioSource == nullptr) {
+            pCore->displayMessage(i18n("Enable audio monitoring from the Mixer to record"), MessageType::ErrorMessage);
             m_recordStatus = RecordReady;
             return;
         }
         m_recTimer.invalidate();
-        m_resetTimer.stop();
         m_readyForRecord = true;
-        m_mediaCapture->setAudioInput(m_audioInput.get());
-        m_mediaCapture->setRecorder(m_mediaRecorder.get());
         setCaptureOutputLocation();
         qreal linearVolume =
             QtAudio::convertVolume(KdenliveSettings::audiocapturevolume() / 100.0, QtAudio::LogarithmicVolumeScale, QtAudio::LinearVolumeScale);
         m_audioSource->setVolume(linearVolume);
-        connect(m_mediaRecorder.get(), &QMediaRecorder::errorChanged, this, &MediaCapture::displayErrorMessage);
-
-        int captureChannels = m_audioSource->format().channelCount();
-        if (captureChannels <= 2) {
-            m_mediaRecorder->setAudioChannelCount(captureChannels);
-        } else {
-            // Non standard channels count, try to do our best
-            m_mediaRecorder->setAudioChannelCount(-1);
-        }
-
-        m_mediaRecorder->setOutputLocation(m_path);
-        m_mediaRecorder->setMediaFormat(QMediaFormat::Wave);
         m_recLevels.clear();
         m_recordStatus = RecordRecording;
     } else if (!record) {
-        m_mediaRecorder->stop();
+        if (m_recordState != QMediaRecorder::StoppedState) {
+            if (m_audioInfo && m_audioInfo->stopRecording() < 0) {
+                pCore->displayMessage(i18n("Cannot record to %1: %2", m_path.toLocalFile(), m_audioInfo->recordingError()), ErrorMessage);
+            }
+            // Report the stop from the event loop, after the caller's stop sequence (switchRecording() still emits
+            // stopAudioRecord and pauses the monitor)
+            QMetaObject::invokeMethod(this, [this]() { setRecordState(QMediaRecorder::StoppedState); }, Qt::QueuedConnection);
+        }
         m_recTimer.invalidate();
     } else {
         qDebug() << "::: RESTARTING RECORD\n\nBBBBBB";
         m_lastPos = -1;
         m_recTimer.start();
-        m_mediaRecorder->record();
+        recordOrResume();
         m_recordStatus = RecordRecording;
     }
 }
@@ -359,14 +364,14 @@ int MediaCapture::startCapture(bool allowCountDown)
         m_recordStatus = RecordShowingCountDown;
         return -1;
     }
-    if (!m_mediaRecorder) {
-        qDebug() << "=== MEDIA RECORDER NOT INITIALIZED";
+    if (m_audioInfo.isNull()) {
+        qDebug() << "=== AUDIO MONITORING NOT RUNNING";
         return -1;
     }
     m_lastPos = -1;
     m_recOffset = 0;
     m_recTimer.start();
-    m_mediaRecorder->record();
+    recordOrResume();
     m_readyForRecord = false;
     return m_tid;
 }
@@ -418,7 +423,7 @@ void MediaCapture::setCaptureOutputLocation()
     QString extension;
     if (m_videoRecorder.get() != nullptr) {
         extension = QStringLiteral(".mpeg");
-    } else if (m_mediaRecorder != nullptr) {
+    } else {
         // extension = QStringLiteral(".flac");
         extension = QStringLiteral(".wav");
     }
@@ -466,9 +471,8 @@ void MediaCapture::setAudioVolume()
 
 int MediaCapture::getState()
 {
-    if (m_mediaCapture != nullptr) {
-        currentState = m_mediaRecorder->recorderState();
-    } /*} else if (m_videoRecorder != nullptr) {
+    currentState = m_recordState;
+    /*} else if (m_videoRecorder != nullptr) {
         currentState = m_videoRecorder->state();
     }*/
     return currentState;
@@ -491,22 +495,20 @@ MediaCapture::RECORDSTATUS MediaCapture::recordStatus() const
 
 void MediaCapture::pauseRecording()
 {
-    m_mediaRecorder->pause();
-    if (m_mediaRecorder->recorderState() == QMediaRecorder::RecordingState) {
-        // Pause is not supported on this platform
-        qDebug() << ":::: PAUSING FAILED!!!!";
-        m_mediaRecorder->stop();
-    } else {
-        qDebug() << ":::: MEDIA CAPTURE PAUSED!!!!";
+    if (m_recordState != QMediaRecorder::RecordingState || m_audioInfo.isNull()) {
+        return;
     }
+    m_audioInfo->setRecordingPaused(true);
+    setRecordState(QMediaRecorder::PausedState);
+    qDebug() << ":::: MEDIA CAPTURE PAUSED!!!!";
 }
 
 void MediaCapture::resumeRecording()
 {
-    if (m_mediaRecorder && m_mediaRecorder->recorderState() == QMediaRecorder::PausedState) {
+    if (m_recordState == QMediaRecorder::PausedState) {
         m_recOffset += m_lastPos;
         m_lastPos = -1;
         m_recTimer.start();
-        m_mediaRecorder->record();
+        recordOrResume();
     }
 }
