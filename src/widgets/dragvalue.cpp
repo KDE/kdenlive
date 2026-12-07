@@ -335,6 +335,9 @@ bool MySpinBox::eventFilter(QObject *watched, QEvent *event)
         }
         if (type == QEvent::MouseButtonPress) {
             auto *me = static_cast<QMouseEvent *>(event);
+            if (m_dragging) {
+                QGuiApplication::restoreOverrideCursor();
+            }
             m_dragging = false;
             if (!lineEdit()->hasFocus()) {
                 m_editing = false;
@@ -500,6 +503,9 @@ bool MyDoubleSpinBox::eventFilter(QObject *watched, QEvent *event)
         }
         if (type == QEvent::MouseButtonPress) {
             auto *me = static_cast<QMouseEvent *>(event);
+            if (m_dragging) {
+                QGuiApplication::restoreOverrideCursor();
+            }
             m_dragging = false;
             if (!lineEdit()->hasFocus()) {
                 m_editing = false;
