@@ -44282,12 +44282,3 @@ msgstr "%1мин"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ч"
-
-#~ msgid "Capture is not yet available on Mac OS X."
-#~ msgstr "Записът на екран и звук все още не е наличен за Mac OS X."
-
-#~ msgid "Default capture device"
-#~ msgstr "Устройство за запис по подразбиране"
-
-#~ msgid "Screen grab"
-#~ msgstr "Заснемане на екрана"
