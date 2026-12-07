@@ -47,6 +47,7 @@ set(KdenliveTest_SOURCES
     treetest.cpp
     trimmingtest.cpp
     utilstest.cpp
+    wavwritertest.cpp
 )
 
 include(ECMAddTests)

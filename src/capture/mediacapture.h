@@ -7,15 +7,15 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #pragma once
 
+#include "wavfilewriter.h"
+
 #include <KMessageWidget>
 #include <QAudioBuffer>
 #include <QAudioDevice>
-#include <QAudioInput>
 #include <QAudioSource>
 #include <QCamera>
 #include <QElapsedTimer>
 #include <QIODevice>
-#include <QMediaCaptureSession>
 #include <QMediaFormat>
 #include <QMediaRecorder>
 #include <QMutex>
@@ -31,6 +31,13 @@ class AudioDevInfo: public QIODevice
     Q_OBJECT
 public:
     AudioDevInfo(const QAudioFormat &format, QObject *parent = nullptr);
+    /** @brief Starts writing the incoming audio to a WAV file at path (see WavFileWriter) */
+    bool startRecording(const QString &path);
+    /** @brief While paused, the incoming audio is only used for the levels */
+    void setRecordingPaused(bool paused);
+    /** @brief Completes the WAV file. Returns the number of frames, or -1 on error */
+    qint64 stopRecording();
+    QString recordingError() const;
 
 Q_SIGNALS:
     void levelChanged(const QVector<qreal> &dbLevels);
@@ -41,6 +48,10 @@ protected:
     qint64 writeData(const char *data, qint64 maxSize) override;
 private:
     const QAudioFormat m_format;
+    /** @brief Protects the writer: writeData() may be called from the audio source's thread */
+    mutable QMutex m_writerMutex;
+    WavFileWriter m_writer;
+    bool m_recordingPaused{false};
 };
 
 class MediaCapture : public QObject
@@ -88,15 +99,13 @@ public:
     void initializeAudioSetup();
 
 public Q_SLOTS:
-    void displayErrorMessage();
     /** @brief Sets m_volume to selected audio capture volume **/
     void setAudioVolume();
 
 private:
-    std::unique_ptr<QMediaCaptureSession> m_mediaCapture;
-    std::unique_ptr<QMediaRecorder> m_mediaRecorder;
+    /** @brief The monitoring source; the recording is written from its audio (AudioDevInfo) */
     std::unique_ptr<QAudioSource> m_audioSource{nullptr};
-    std::unique_ptr<QAudioInput> m_audioInput{nullptr};
+    QAudioDevice m_audioDeviceInfo;
     QScopedPointer<AudioDevInfo> m_audioInfo{nullptr};
     QUuid m_recordingSequence;
     std::unique_ptr<QMediaRecorder> m_videoRecorder;
@@ -107,19 +116,22 @@ private:
     QVector<qreal> m_levels;
     QVector<double> m_recLevels;
     RECORDSTATUS m_recordStatus{RecordReady};
+    /** @brief QMediaRecorder::RecorderState value of the recording (monitor.cpp and recmanager.cpp use these values) */
     int m_recordState;
     /** @brief Last recorded frame */
     int m_lastPos;
     /** @brief Duration of pre-pause recording */
     int m_recOffset;
     int m_tid;
+    /** @brief Track of the running recording, used for recordStateChanged; -1 when no recording runs */
+    int m_recordingTid{-1};
     /** @brief true if we started the record countdown */
     bool m_readyForRecord;
-    QTimer m_resetTimer;
     QMutex m_recMutex;
-
-private Q_SLOTS:
-    void resetIfUnused();
+    /** @brief Starts writing the file, or resumes a paused recording */
+    void recordOrResume();
+    /** @brief Sets the recording state and status; on stop, clears the levels and finalizes the recording */
+    void setRecordState(QMediaRecorder::RecorderState state);
 
 Q_SIGNALS:
     void levelsChanged();
