@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bosnianuniversetranslation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:04+0000\n"
+"POT-Creation-Date: 2026-12-07 01:02+0000\n"
 "PO-Revision-Date: 2015-01-09 12:00+0100\n"
 "Last-Translator: Samir Ribic <samir.ribic@etf.unsa.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -41699,7 +41699,7 @@ msgstr "kadrovi"
 msgid "Minimum frame interval for automatic keyframes:"
 msgstr ""
 
-#. i18n: ectx: property (text), widget (KContextualHelpButton, kcontextualhelpbutton)
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
 #: src/ui/configtools_ui.ui:103
 #, kde-format
 msgid ""

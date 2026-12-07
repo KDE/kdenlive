@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:04+0000\n"
-"PO-Revision-Date: 2026-03-05 17:41+0200\n"
+"POT-Creation-Date: 2026-12-07 01:02+0000\n"
+"PO-Revision-Date: 2026-11-20 15:17+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -509,16 +509,14 @@ msgid "Merge,All,1,2,3,4,5,6,7,8,9,10"
 msgstr "Yhdistä,Kaikki,1,2,3,4,5,6,7,8,9,10"
 
 #: data/effects/avfilter/acompressor.xml:4
-#, fuzzy, kde-format
-#| msgid "Compressed archive:"
+#, kde-format
 msgid "Compressor (avfilter)"
-msgstr "Pakattu arkisto:"
+msgstr "Pakkain (avfilter)"
 
 #: data/effects/avfilter/acompressor.xml:5
-#, fuzzy, kde-format
-#| msgid "Audio Codecs"
+#, kde-format
 msgid "Audio Compressor"
-msgstr "Äänikoodekit"
+msgstr "Äänipakkain"
 
 #: data/effects/avfilter/acompressor.xml:8 data/effects/avfilter/aecho.xml:8
 #: data/effects/avfilter/agate.xml:8 data/effects/ladspa/ladspa_1402.xml:13
@@ -547,10 +545,9 @@ msgid "Threshold"
 msgstr "Kynnys"
 
 #: data/effects/avfilter/acompressor.xml:14 data/effects/avfilter/agate.xml:17
-#, fuzzy, kde-format
-#| msgid "Rotation"
+#, kde-format
 msgid "Ratio"
-msgstr "Kääntö"
+msgstr "Suhde"
 
 #: data/effects/avfilter/acompressor.xml:17 data/effects/avfilter/agate.xml:20
 #: data/effects/avfilter/avfilter_alimiter.xml:17
@@ -582,10 +579,9 @@ msgid "Knee"
 msgstr ""
 
 #: data/effects/avfilter/acompressor.xml:29 data/effects/avfilter/agate.xml:36
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgid "Link Type"
-msgstr "Tyyppi"
+msgstr "Linkin tyyppi"
 
 #: data/effects/avfilter/acompressor.xml:30 data/effects/avfilter/agate.xml:37
 #, kde-format
@@ -593,10 +589,9 @@ msgid "Average,Maximum"
 msgstr ""
 
 #: data/effects/avfilter/acompressor.xml:33 data/effects/avfilter/agate.xml:32
-#, fuzzy, kde-format
-#| msgid "Direction"
+#, kde-format
 msgid "Detection"
-msgstr "Suunta"
+msgstr "Tunnistus"
 
 #: data/effects/avfilter/acompressor.xml:34 data/effects/avfilter/agate.xml:33
 #, kde-format
@@ -627,16 +622,14 @@ msgid "Mix"
 msgstr "Sekoitus"
 
 #: data/effects/avfilter/aecho.xml:4
-#, fuzzy, kde-format
-#| msgid "EQ and filters"
+#, kde-format
 msgid "Echo (avfilter)"
-msgstr "Taajuuskorjain ja suodattimet"
+msgstr "Kaiku (avfilter)"
 
 #: data/effects/avfilter/aecho.xml:5
-#, fuzzy, kde-format
-#| msgid "Add Effect"
+#, kde-format
 msgid "Add Echo"
-msgstr "Lisää tehoste"
+msgstr "Lisää kaiku"
 
 #: data/effects/avfilter/aecho.xml:11
 #, fuzzy, kde-format
@@ -771,10 +764,9 @@ msgstr "Tila"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:24
 #: data/effects/avfilter/avfilter_histogram.xml:19
-#, fuzzy, kde-format
-#| msgid "Logarithmic"
+#, kde-format
 msgid "Linear,Logarithmic"
-msgstr "Logaritminen"
+msgstr "Lineaarinen,Logaritminen"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:27
 #, fuzzy, kde-format
@@ -876,10 +868,9 @@ msgstr "Keskitaajuus"
 #: data/effects/avfilter/avfilter_bass.xml:14
 #: data/effects/avfilter/avfilter_fftdnoiz.xml:26
 #: data/effects/avfilter/avfilter_vaguedenoiser.xml:9
-#, fuzzy, kde-format
-#| msgid "Wipe Method"
+#, kde-format
 msgid "Method"
-msgstr "Pyyhkäisy"
+msgstr "Menetelmä"
 
 #: data/effects/avfilter/avfilter_allpass.xml:12
 #: data/effects/avfilter/avfilter_bandpass.xml:15
@@ -946,10 +937,9 @@ msgstr "1,2"
 #: data/effects/avfilter/avfilter_highshelf.xml:31
 #: data/effects/avfilter/avfilter_lowpass.xml:28
 #: data/effects/avfilter/avfilter_lowshelf.xml:31
-#, fuzzy, kde-format
-#| msgid "Transform"
+#, kde-format
 msgid "Transform Type"
-msgstr "Muunna"
+msgstr "Muunnostyyppi"
 
 #: data/effects/avfilter/avfilter_allpass.xml:29
 #: data/effects/avfilter/avfilter_bandpass.xml:28
@@ -973,10 +963,9 @@ msgstr ""
 #: data/effects/avfilter/avfilter_highshelf.xml:35
 #: data/effects/avfilter/avfilter_lowpass.xml:32
 #: data/effects/avfilter/avfilter_lowshelf.xml:35
-#, fuzzy, kde-format
-#| msgid "File Extension"
+#, kde-format
 msgid "Filter Precision"
-msgstr "Tiedostopääte"
+msgstr "Suodatustarkkuus"
 
 #: data/effects/avfilter/avfilter_allpass.xml:33
 #: data/effects/avfilter/avfilter_bandpass.xml:32
@@ -995,29 +984,25 @@ msgstr ""
 
 #: data/effects/avfilter/avfilter_aphaser.xml:4
 #: data/effects/ladspa/ladspa_phaser.xml:4
-#, fuzzy, kde-format
-#| msgid "Phase"
+#, kde-format
 msgid "Phaser"
-msgstr "Vaihe"
+msgstr "Vaiheinen"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:14
-#, fuzzy, kde-format
-#| msgid "Duration (seconds)"
+#, kde-format
 msgid "Delay in milliseconds"
-msgstr "Kesto (sekunteina)"
+msgstr "Viive millisekunteina"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:23
-#, fuzzy, kde-format
-#| msgid "Modulators"
+#, kde-format
 msgid "Modulation type"
-msgstr "Modulaattorit"
+msgstr "Modulaatiotyyppi"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:24
 #: data/effects/avfilter/avfilter_flanger.xml:30
-#, fuzzy, kde-format
-#| msgid "Triangular window"
+#, kde-format
 msgid "Triangular,Sinusoidal"
-msgstr "Kolmiomainen ikkuna"
+msgstr "Kolmiomainen,Sinimuotoinen"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:4
 #, fuzzy, kde-format
@@ -1037,22 +1022,19 @@ msgid "sine,triangle,square,sawup,sawdown"
 msgstr "sini,kolmio,neliö,saha ylös,saha alas"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:18
-#, fuzzy, kde-format
-#| msgid "Modulators"
+#, kde-format
 msgid "Modulation"
-msgstr "Modulaattorit"
+msgstr "Modulaatio"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:21
-#, fuzzy, kde-format
-#| msgid "Offset X"
+#, kde-format
 msgid "Offset L"
-msgstr "X-siirtymä"
+msgstr "Vasen siirtymä"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:24
-#, fuzzy, kde-format
-#| msgid "Offset X"
+#, kde-format
 msgid "Offset R"
-msgstr "X-siirtymä"
+msgstr "Oikea siirtymä"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:27
 #, fuzzy, kde-format
@@ -1081,15 +1063,14 @@ msgid "Milliseconds"
 msgstr "millisekunnit"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:40
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency in Hz"
-msgstr "Taajuus"
+msgstr "Taajuus hertseinä"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:41
 #, kde-format
 msgid "Only used if timing is set to hz."
-msgstr ""
+msgstr "Käytetään vain, jos ajoitus on asetettu hertseiksi."
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:4
 #, kde-format
@@ -1138,10 +1119,9 @@ msgid "Number of frames for averaging"
 msgstr "Suodatettujen ruutujen kehysten määrä"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Average Bitrate"
+#, kde-format
 msgid "Average Blur"
-msgstr "Keskimääräinen bittinopeus"
+msgstr "Keskimääräinen sumennus"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:5
 #, kde-format
@@ -1149,14 +1129,12 @@ msgid "Apply average blur filter. "
 msgstr ""
 
 #: data/effects/avfilter/avfilter_avgblur.xml:8
-#, fuzzy, kde-format
-#| msgid "X size"
+#, kde-format
 msgid "X size"
 msgstr "X-koko"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:11
-#, fuzzy, kde-format
-#| msgid "Y size"
+#, kde-format
 msgid "Y size"
 msgstr "Y-koko"
 
@@ -1213,10 +1191,9 @@ msgid "Similarity"
 msgstr "Samankaltaisuus"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:13
-#, fuzzy, kde-format
-#| msgid "Similarity"
+#, kde-format
 msgid "Set the similarity"
-msgstr "Samankaltaisuus"
+msgstr "Aseta samankaltaisuus"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:16
 #: data/effects/avfilter/avfilter_chromahold.xml:17
@@ -1268,10 +1245,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/avfilter/avfilter_bass.xml:4
-#, fuzzy, kde-format
-#| msgid "Sox Bass"
+#, kde-format
 msgid "Bass"
-msgstr "Sox-basso"
+msgstr "Basso"
 
 #: data/effects/avfilter/avfilter_bass.xml:5
 #, kde-format
@@ -1345,12 +1321,12 @@ msgstr ""
 #: data/effects/avfilter/avfilter_bilateral.xml:12
 #, kde-format
 msgid "Range sigma"
-msgstr ""
+msgstr "Alan sigma"
 
 #: data/effects/avfilter/avfilter_bilateral.xml:13
 #, kde-format
 msgid "Set sigma of gaussian function to calculate range weight."
-msgstr ""
+msgstr "Aseta Gaussin funktion sigma alan painon laskemiseksi."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:17
 #, kde-format
@@ -1417,10 +1393,9 @@ msgid "How many times should the boxblur be applied to chroma"
 msgstr ""
 
 #: data/effects/avfilter/avfilter_boxblur.xml:24
-#, fuzzy, kde-format
-#| msgid "Blur Radius"
+#, kde-format
 msgid "Alpha Radius"
-msgstr "Sumennussäde"
+msgstr "Alfasäde"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:25
 #, kde-format
@@ -1428,10 +1403,9 @@ msgid "Radius of the alpha blurring box"
 msgstr ""
 
 #: data/effects/avfilter/avfilter_boxblur.xml:28
-#, fuzzy, kde-format
-#| msgid "Alpha operation"
+#, kde-format
 msgid "Alpha Power"
-msgstr "Alfatoiminto"
+msgstr "Alfateho"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:29
 #, kde-format
@@ -1468,10 +1442,9 @@ msgid "Lowpass Cut frequency"
 msgstr "Matala taajuus"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:15
-#, fuzzy, kde-format
-#| msgid "Audio levels"
+#, kde-format
 msgid "Feed level"
-msgstr "Äänitasot"
+msgstr "Syötetaso"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:4
 #, fuzzy, kde-format
@@ -1505,8 +1478,7 @@ msgstr "Alakenttä ensin"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:16
 #: data/effects/avfilter/avfilter_yadif.xml:16
-#, fuzzy, kde-format
-#| msgid "Deinterlacer"
+#, kde-format
 msgid "Deinterlace"
 msgstr "Lomituksen poisto"
 
@@ -1539,15 +1511,14 @@ msgstr ""
 #: data/effects/avfilter/avfilter_normalize.xml:24
 #: data/effects/frei0r/frei0r_normaliz0r.xml:24
 #: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
-#| msgid "Stretch"
+#, kde-format
 msgid "Strength"
-msgstr "Venytä"
+msgstr "Voimakkuus"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
 msgid "Set the sharpening strength."
-msgstr ""
+msgstr "Aseta terävöitysvoimakkuus."
 
 #: data/effects/avfilter/avfilter_chromahold.xml:4
 #, fuzzy, kde-format
@@ -1558,7 +1529,7 @@ msgstr "Chroma-pysäytys"
 #: data/effects/avfilter/avfilter_chromahold.xml:5
 #, kde-format
 msgid "Remove all color information for all colors except for certain one. "
-msgstr ""
+msgstr "Poista kaikilta paitsi tietyltä väristä kaikki väritieto. "
 
 #: data/effects/avfilter/avfilter_chromahold.xml:8
 #: data/effects/avfilter/avfilter_colorhold.xml:8 data/effects/chroma.xml:8
@@ -1588,10 +1559,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/avfilter/avfilter_chromahold.xml:22
-#, fuzzy, kde-format
-#| msgid "Key color"
+#, kde-format
 msgid "YUV color"
-msgstr "Avainväri"
+msgstr "YUV-väri"
 
 #: data/effects/avfilter/avfilter_chromahold.xml:23
 #, kde-format
@@ -1609,52 +1579,44 @@ msgid "Reduce chrominance noise."
 msgstr ""
 
 #: data/effects/avfilter/avfilter_chromanr.xml:8
-#, fuzzy, kde-format
-#| msgid "Use Threshold"
+#, kde-format
 msgid "Y+U+V Threshold"
-msgstr "Käytä kynnystä"
+msgstr "Y+U+V-kynnys"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:11
-#, fuzzy, kde-format
-#| msgid "Horizontal Flip"
+#, kde-format
 msgid "Horizontal size"
-msgstr "Vaakakääntö"
+msgstr "Vaakakoko"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:14
-#, fuzzy, kde-format
-#| msgid "Vertical Flip"
+#, kde-format
 msgid "Vertical size"
-msgstr "Pystykääntö"
+msgstr "Pystykoko"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:17
-#, fuzzy, kde-format
-#| msgid "Horizontal scatter"
+#, kde-format
 msgid "Horizontal step"
-msgstr "Vaakahajonta"
+msgstr "Vaaka-askel"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:20
-#, fuzzy, kde-format
-#| msgid "Threshold"
+#, kde-format
 msgid "Y threshold"
-msgstr "Kynnys"
+msgstr "Y-kynnys"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:23
-#, fuzzy, kde-format
-#| msgid "Use Threshold"
+#, kde-format
 msgid "U threshold"
-msgstr "Käytä kynnystä"
+msgstr "U-kynnys"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:26
-#, fuzzy, kde-format
-#| msgid "Threshold"
+#, kde-format
 msgid "V threshold"
-msgstr "Kynnys"
+msgstr "V-kynnys"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:29
-#, fuzzy, kde-format
-#| msgid "Dance"
+#, kde-format
 msgid "Distance"
-msgstr "Tanssi"
+msgstr "Etäisyys"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:30
 #, kde-format
@@ -1674,30 +1636,24 @@ msgid "Shift chroma pixels horizontally and/or vertically. "
 msgstr "Laatikkosumennus (erottaa vaaka- ja pystysumennuksen)"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:8
-#, fuzzy, kde-format
-#| msgctxt "Luma transition name"
-#| msgid "Bar Horizontal"
+#, kde-format
 msgid "Blue horizontal shift"
-msgstr "Vaakapalkki"
+msgstr "Sinisen vaakasiirtymä"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:11
-#, fuzzy, kde-format
-#| msgctxt "Luma transition name"
-#| msgid "Bar Vertical"
+#, kde-format
 msgid "Blue vertical shift"
-msgstr "Pystypalkki"
+msgstr "Sinisen pystysiirtymä"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:14
-#, fuzzy, kde-format
-#| msgid "Horizontal Flip"
+#, kde-format
 msgid "Red horizontal shift"
-msgstr "Vaakakääntö"
+msgstr "Punaisen vaakasiirtymä"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:17
-#, fuzzy, kde-format
-#| msgid "Vertical scatter"
+#, kde-format
 msgid "Red vertical shift"
-msgstr "Pystyhajonta"
+msgstr "Punaisen pystysiirtymä"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:20
 #: data/effects/frei0r/frei0r_select0r.xml:32
@@ -1725,16 +1681,14 @@ msgid "Display CIE color diagram with pixels overlaid onto it"
 msgstr ""
 
 #: data/effects/avfilter/avfilter_ciescope.xml:8
-#, fuzzy, kde-format
-#| msgid "Color Space"
+#, kde-format
 msgid "Color System"
-msgstr "Väriavaruus"
+msgstr "Värijärjestelmä"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:9
-#, fuzzy, kde-format
-#| msgid "Background opacity"
+#, kde-format
 msgid "Select the color system"
-msgstr "Taustan peittävyys"
+msgstr "Valitse värijärjestelmä"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:10
 #: data/effects/avfilter/avfilter_ciescope.xml:20
@@ -1752,10 +1706,9 @@ msgid "CIE System"
 msgstr "CIE-järjestelmä"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:14
-#, fuzzy, kde-format
-#| msgid "Background opacity"
+#, kde-format
 msgid "Select the CIE color space"
-msgstr "Taustan peittävyys"
+msgstr "Valitse CIE-väriavaruus"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:15
 #, kde-format
@@ -1835,15 +1788,14 @@ msgid "Correct gamma displayed on scope, by default enabled"
 msgstr ""
 
 #: data/effects/avfilter/avfilter_ciescope.xml:41
-#, fuzzy, kde-format
-#| msgid "White Noise"
+#, kde-format
 msgid "Show White Point"
-msgstr "Valkoinen kohina"
+msgstr "Näytä valkopiste"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:42
 #, kde-format
 msgid "Show white point on CIE diagram, by default disabled"
-msgstr ""
+msgstr "Näytä CIE-diagrammissa valkopiste. On oletuksena poissa käytöstä"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:45
 #, kde-format
@@ -1853,24 +1805,22 @@ msgstr "Syötegamma"
 #: data/effects/avfilter/avfilter_ciescope.xml:46
 #, kde-format
 msgid "Set input gamma. Used only with XYZ input color space."
-msgstr ""
+msgstr "Aseta syötegamma. Käytetään vain XYZ-syöteväriavaruudessa."
 
 #: data/effects/avfilter/avfilter_ciescope.xml:49
-#, fuzzy, kde-format
-#| msgid "Fill color"
+#, kde-format
 msgid "Fill with CIE Colors"
-msgstr "Täyteväri"
+msgstr "Täytä CIE-väreillä"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:50
 #, kde-format
 msgid "Fill with CIE colors. By default is enabled."
-msgstr ""
+msgstr "Täytä VIE-väreillä. On oletuksena käytössä."
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:4
-#, fuzzy, kde-format
-#| msgid "Color Space"
+#, kde-format
 msgid "Color balance"
-msgstr "Väriavaruus"
+msgstr "Väritasapaino"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:5
 #, kde-format
@@ -1881,22 +1831,19 @@ msgstr ""
 "intensiteettiä. "
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:8
-#, fuzzy, kde-format
-#| msgid "Shadow"
+#, kde-format
 msgid "Red Shadow"
-msgstr "Varjo"
+msgstr "Punainen varjo"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:11
-#, fuzzy, kde-format
-#| msgid "Drop Shadow"
+#, kde-format
 msgid "Green Shadow"
-msgstr "Taustavarjo"
+msgstr "Vihreä varjo"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:14
-#, fuzzy, kde-format
-#| msgid "Shadow"
+#, kde-format
 msgid "Blue Shadow"
-msgstr "Varjo"
+msgstr "Sininen varjo"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:17
 #, kde-format
@@ -1914,36 +1861,31 @@ msgid "Blue Midtones"
 msgstr "Siniset keskisävyt"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:26
-#, fuzzy, kde-format
-#| msgid "Highlight peaks"
+#, kde-format
 msgid "Red Highlights"
-msgstr "Korosta piikit"
+msgstr "Punainen korostus"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:29
-#, fuzzy, kde-format
-#| msgid "Highlight peaks"
+#, kde-format
 msgid "Green Highlights"
-msgstr "Korosta piikit"
+msgstr "Vihreä korostus"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:32
-#, fuzzy, kde-format
-#| msgid "Highlight peaks"
+#, kde-format
 msgid "Blue Highlights"
-msgstr "Korosta piikit"
+msgstr "Sininen korostus"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:35
 #: data/effects/avfilter/avfilter_colortemperature.xml:17
 #: data/effects/avfilter/avfilter_huesaturation.xml:31
-#, fuzzy, kde-format
-#| msgid "Preserve alpha"
+#, kde-format
 msgid "Preserve lightness"
-msgstr "Säilytä alfa"
+msgstr "Säilytä valoisuus"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:4
-#, fuzzy, kde-format
-#| msgid "Color Clip"
+#, kde-format
 msgid "Color Channel Mixer"
-msgstr "Värileike"
+msgstr "Värikanavamikseri"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:5
 #, kde-format
@@ -1960,58 +1902,49 @@ msgid "Red-Red"
 msgstr "Punainen-punainen"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:11
-#, fuzzy, kde-format
-#| msgid "Green"
+#, kde-format
 msgid "Red-Green"
-msgstr "Vihreä"
+msgstr "Punainen-vihreä"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:14
-#, fuzzy, kde-format
-#| msgid "Blue"
+#, kde-format
 msgid "Red-Blue"
-msgstr "Sininen"
+msgstr "Punainen-sininen"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:17
-#, fuzzy, kde-format
-#| msgid "Green"
+#, kde-format
 msgid "Green-Red"
-msgstr "Vihreä"
+msgstr "Vihreä-punainen"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:20
-#, fuzzy, kde-format
-#| msgid "Gain: Green"
+#, kde-format
 msgid "Green-Green"
-msgstr "Vahvistus: vihreä"
+msgstr "Vihreä-vihreä"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:23
-#, fuzzy, kde-format
-#| msgid "Green"
+#, kde-format
 msgid "Green-Blue"
-msgstr "Vihreä"
+msgstr "Vihreä-sininen"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:26
-#, fuzzy, kde-format
-#| msgid "Blue"
+#, kde-format
 msgid "Blue-Red"
-msgstr "Sininen"
+msgstr "Sininen-punainen"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:29
-#, fuzzy, kde-format
-#| msgid "Blue Screen"
+#, kde-format
 msgid "Blue-Green"
-msgstr "Sininen tausta"
+msgstr "Sininen-vihreä"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:32
-#, fuzzy, kde-format
-#| msgid "Blue"
+#, kde-format
 msgid "Blue-Blue"
-msgstr "Sininen"
+msgstr "Sininen-sininen"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:4
-#, fuzzy, kde-format
-#| msgid "Contrast"
+#, kde-format
 msgid "Color Contrast"
-msgstr "Kontrasti"
+msgstr "Värikontrasti"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:5
 #, kde-format
@@ -2130,7 +2063,7 @@ msgstr "Väri malli"
 #, kde-format
 msgid ""
 "Remove all color information for all RGB colors except for certain one. "
-msgstr ""
+msgstr "Poista kaikilta paitsi tietyltä RGB-väriltä kaikki väritieto. "
 
 #: data/effects/avfilter/avfilter_colorize.xml:4
 #, fuzzy, kde-format
@@ -2155,16 +2088,14 @@ msgstr "Sävy"
 
 #: data/effects/avfilter/avfilter_colorize.xml:14
 #: data/effects/frei0r/frei0r_colorize.xml:16
-#, fuzzy, kde-format
-#| msgid "Brightness"
+#, kde-format
 msgid "Lightness"
-msgstr "Kirkkaus"
+msgstr "Valoisuus"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:4
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color levels"
-msgstr "Väri malli"
+msgstr "Väritasot"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:5
 #, kde-format
@@ -2340,6 +2271,8 @@ msgid ""
 "BT.709,BT.470M,BT.470BG,SMPTE 170M,SMPTE 240M,Film,SMPTE 431,SMPTE 432,"
 "BT.2020,JEDEC P22"
 msgstr ""
+"BT.709,BT.470M,BT.470BG,SMPTE 170M,SMPTE 240M,Film,SMPTE 431,SMPTE 432,"
+"BT.2020,JEDEC P22"
 
 #: data/effects/avfilter/avfilter_colorspace.xml:24
 #, fuzzy, kde-format
@@ -2353,7 +2286,7 @@ msgstr "Väriavaruus"
 msgid ""
 "TV (restricted range),MPEG (restricted range),PC (full range),JPEG (full "
 "range)"
-msgstr ""
+msgstr "TV (rajattu ala),MPEG (rajattu ala),PC (täysi ala),JPEG (täysi ala)"
 
 #: data/effects/avfilter/avfilter_colorspace.xml:28
 #, fuzzy, kde-format
@@ -2389,7 +2322,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_colorspace.xml:39
 #, kde-format
 msgid "Whitepoint adaptation mode"
-msgstr ""
+msgstr "Valkopisteen mukautustila"
 
 #: data/effects/avfilter/avfilter_colorspace.xml:40
 #, kde-format
@@ -2722,7 +2655,7 @@ msgstr "Lasketaan datan analyysiä"
 #: data/effects/avfilter/avfilter_datascope.xml:9
 #, kde-format
 msgid "128p,360p,PAL SD,NTSC SD,480p,720 HD,1080 Full HD,2K,4K"
-msgstr ""
+msgstr "128p,360p,PAL SD,NTSC SD,480p,720 HD,1080 Full HD,2K,4K"
 
 #: data/effects/avfilter/avfilter_datascope.xml:12
 #, fuzzy, kde-format
@@ -3449,7 +3382,7 @@ msgstr "Piirrä akseli"
 #: data/effects/avfilter/avfilter_drawbox.xml:5
 #, kde-format
 msgid "Draw a colored box on the input video"
-msgstr ""
+msgstr "Piirrä syötevideoon värillinen laatikko"
 
 #. i18n: file: data/layouts/color.json
 #: data/effects/avfilter/avfilter_drawbox.xml:15
@@ -3470,6 +3403,8 @@ msgid ""
 "Select a color for the line.<br>\n"
 "    \tUse the <em>Alpha</em> value to make the line semi-transparent."
 msgstr ""
+"Aseta viivalle väri.<br>\n"
+"    \tViivasta saa puoliksi läpinäkyvän asettamalla <em>alfa</em>-arvon."
 
 #: data/effects/avfilter/avfilter_drawbox.xml:20
 #: data/effects/avfilter/avfilter_drawgrid.xml:29
@@ -3500,6 +3435,11 @@ msgid ""
 "    \tBy default, the box will be composited onto the input, leaving the "
 "video's alpha intact."
 msgstr ""
+"Jos syötteellä on alfa, tämän valitseminen<br>\n"
+"    \tkorvaa videon värin ja alfakuvapisteet maalatun laatikon kuvapisteillä."
+"<br>\n"
+"    \tOletuksena laatikko koostetaan syötteeseen ja jätetään videon alfa "
+"sikseen."
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:4
 #, fuzzy, kde-format
@@ -3510,7 +3450,7 @@ msgstr "Piirrä ruudukko"
 #: data/effects/avfilter/avfilter_drawgrid.xml:5
 #, kde-format
 msgid "Draw a colored grid on the input video"
-msgstr ""
+msgstr "Piirrä syötevideoon värillinen ruudukko"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:8 data/effects/dropshadow.xml:12
 #: data/effects/frei0r/frei0r_mirr0r.xml:8
@@ -3519,10 +3459,9 @@ msgid "X Offset"
 msgstr "X-siirtymä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:9
-#, fuzzy, kde-format
-#| msgid "Sets the thickness of the line graph in pixels."
+#, kde-format
 msgid "Distance from the left edge in pixel"
-msgstr "Asettaa viivakaavion paksuuden kuvapisteinä."
+msgstr "Etäisyys vasemmasta reunasta kuvapisteinä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:12
 #: data/effects/dropshadow.xml:16 data/effects/frei0r/frei0r_mirr0r.xml:11
@@ -3531,10 +3470,9 @@ msgid "Y Offset"
 msgstr "Y-siirtymä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:13
-#, fuzzy, kde-format
-#| msgid "Sets the thickness of the line graph in pixels."
+#, kde-format
 msgid "Distance from the top edge in pixel"
-msgstr "Asettaa viivakaavion paksuuden kuvapisteinä."
+msgstr "Etäisyys yläreunasta kuvapisteinä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:16
 #: data/effects/avfilter/avfilter_flanger.xml:20
@@ -3552,10 +3490,9 @@ msgid "Width"
 msgstr "Leveys"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:17
-#, fuzzy, kde-format
-#| msgid "Sets the thickness of the line graph in pixels."
+#, kde-format
 msgid "Distance between vertical lines in pixel"
-msgstr "Asettaa viivakaavion paksuuden kuvapisteinä."
+msgstr "Pystyviivojen etäisyys kuvapisteinä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:20
 #: data/effects/frei0r/frei0r_bigsh0t_rect_to_eq.xml:11
@@ -3570,10 +3507,9 @@ msgid "Height"
 msgstr "Korkeus"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:21
-#, fuzzy, kde-format
-#| msgid "Sets the thickness of the line graph in pixels."
+#, kde-format
 msgid "Distance between horizontal lines in pixel"
-msgstr "Asettaa viivakaavion paksuuden kuvapisteinä."
+msgstr "Vaakaviivojen etäisyys kuvapisteinä"
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:26
 #, kde-format
@@ -3581,6 +3517,8 @@ msgid ""
 "Select a color for the grid lines.<br>\n"
 "    \tUse the <em>Alpha</em> value to make the grid semi-transparent."
 msgstr ""
+"Valitse ruudukkoviivojen väri.<br>\n"
+"    \tRuudukosta saa puoliksi läpinäkyvän asettamalla <em>alfa</em>-arvon."
 
 #: data/effects/avfilter/avfilter_drawgrid.xml:30
 #, fuzzy, kde-format
@@ -3597,6 +3535,11 @@ msgid ""
 "    \tBy default, the grid lines will be composited onto the input, leaving "
 "the video's alpha intact."
 msgstr ""
+"Jos syötteellä on alfa, tämän valitseminen<br>\n"
+"    \tkorvaa videon värin ja alfakuvapisteet ruudukkoviivojen kuvapisteillä."
+"<br>\n"
+"    \tOletuksena ruudukkoviivat koostetaan syötteeseen ja jätetään videon "
+"alfa sikseen."
 
 #: data/effects/avfilter/avfilter_edgedetect.xml:4
 #, fuzzy, kde-format
@@ -3643,17 +3586,17 @@ msgstr ""
 #: data/effects/avfilter/avfilter_elbg.xml:4
 #, kde-format
 msgid "Posterize (ELBG)"
-msgstr ""
+msgstr "Posterisoi (ELBG)"
 
 #: data/effects/avfilter/avfilter_elbg.xml:5
 #, kde-format
 msgid "Apply posterize effect using the ELBG algorithm"
-msgstr ""
+msgstr "Käytä posterisointitehostetta ELGB-algoritmilla"
 
 #: data/effects/avfilter/avfilter_elbg.xml:8
 #, kde-format
 msgid "Codebook Length"
-msgstr ""
+msgstr "Koodikirjan pituus"
 
 #: data/effects/avfilter/avfilter_elbg.xml:11
 #: data/effects/avfilter/avfilter_gblur.xml:8
@@ -3706,7 +3649,7 @@ msgstr "Ekvalisoija"
 #: data/effects/avfilter/avfilter_eq.xml:5
 #, kde-format
 msgid "Adjust Brightness, contrast, gamma, saturation"
-msgstr ""
+msgstr "Säädä kirkkautta, kontrastia gammaa, kylläisyyttä"
 
 #: data/effects/avfilter/avfilter_eq.xml:17
 #: data/effects/frei0r/frei0r_levels.xml:19
@@ -5464,24 +5407,25 @@ msgstr ""
 #: data/effects/avfilter/avfilter_normalize.xml:8
 #, kde-format
 msgid "Output darkest input color"
-msgstr ""
+msgstr "Syötteen tummin väri tuloksessa"
 
 #: data/effects/avfilter/avfilter_normalize.xml:9
 #: data/effects/frei0r/frei0r_normaliz0r.xml:9
 #, kde-format
 msgid "Output color to which darkest input color is mapped (default black)"
-msgstr ""
+msgstr "Tulosväri, johon syötteen tummin väri kytketään (oletuksena musta)"
 
 #: data/effects/avfilter/avfilter_normalize.xml:12
 #, kde-format
 msgid "Output brightest input color"
-msgstr ""
+msgstr "Syötteen kirkkain väri tuloksessa"
 
 #: data/effects/avfilter/avfilter_normalize.xml:13
 #: data/effects/frei0r/frei0r_normaliz0r.xml:13
 #, kde-format
 msgid "Output color to which brightest input color is mapped (default white)"
 msgstr ""
+"Tulosväri, johon syötteen kirkkain väri kytketään (oletuksena valkoinen)"
 
 #: data/effects/avfilter/avfilter_normalize.xml:16
 #: data/effects/frei0r/frei0r_normaliz0r.xml:16
@@ -5497,6 +5441,8 @@ msgid ""
 "Amount of temporal smoothing of the input range, to reduce flicker (default "
 "0)"
 msgstr ""
+"Ajallisen tasoituksen määrä syötealueella välkkymisen vähentämiseksi (oletus "
+"0)"
 
 #: data/effects/avfilter/avfilter_normalize.xml:20
 #: data/effects/frei0r/frei0r_normaliz0r.xml:20
@@ -5515,19 +5461,19 @@ msgstr ""
 msgid ""
 "Strength of filter, from no effect (0) to full normalization (default 1)"
 msgstr ""
+"Suodattimen voimakkuus asteikolla 0 (ei tehostetta)–1 (täysi normalisaatio, "
+"oletus)"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:4
-#, fuzzy, kde-format
-#| msgid "Oscilloscope"
+#, kde-format
 msgid "Oscilloscope (simple)"
-msgstr "Oskilloskooppi"
+msgstr "Oskilloskooppi (yksinkertainen)"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:5
 #: data/effects/frei0r/frei0r_measure_pr0file.xml:5
-#, fuzzy, kde-format
-#| msgid "2D video oscilloscope"
+#, kde-format
 msgid "2D video oscilloscope"
-msgstr "Kaksiulotteinen video-oskilloskooppi"
+msgstr "2D-video-oskilloskooppi"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:8
 #, fuzzy, kde-format
@@ -5649,16 +5595,14 @@ msgid "Switch grid on or off"
 msgstr "Vaihda näyttöä"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:53
-#, fuzzy, kde-format
-#| msgid "Show brightness statistics"
+#, kde-format
 msgid "Print Statistics"
-msgstr "Näytä kirkkaustilastot"
+msgstr "Tulosta tilastot"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:54
-#, fuzzy, kde-format
-#| msgid "Rotation around the X axis"
+#, kde-format
 msgid "switch statistics on or off"
-msgstr "Kierrä (X-akseli)"
+msgstr "näytä tai piilota tilastot"
 
 #: data/effects/avfilter/avfilter_oscilloscope.xml:57
 #, kde-format
@@ -5734,7 +5678,7 @@ msgstr "Kaksivaiheinen"
 #: data/effects/avfilter/avfilter_photosensitivity.xml:21
 #, kde-format
 msgid "Leave frames unchanged"
-msgstr ""
+msgstr "Jätä kuvat muutoksitta"
 
 #: data/effects/avfilter/avfilter_pixelize.xml:4
 #, fuzzy, kde-format
@@ -5775,7 +5719,7 @@ msgstr "Pikselöinti"
 #: data/effects/avfilter/avfilter_pixelize.xml:15
 #, kde-format
 msgid "Average,Minimum,Maximum"
-msgstr ""
+msgstr "keskiarvo,minimi,maksimi"
 
 #: data/effects/avfilter/avfilter_prewitt.xml:4
 #, kde-format
@@ -6177,7 +6121,7 @@ msgstr "Lähin,Bilineaarinen"
 #: data/effects/avfilter/avfilter_shufflepixels.xml:4
 #, kde-format
 msgid "Shuffle Pixels"
-msgstr ""
+msgstr "Sekoita kuvapisteet"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:5
 #, fuzzy, kde-format
@@ -6192,6 +6136,9 @@ msgid ""
 "        A forward shuffle can be reversed by using <b>inverse</b>, setting "
 "the same parameters, and the exact same seed value."
 msgstr ""
+"Aseta sekoitussuunta.<br>\n"
+"        Sekoituksen eteenpäin voi asettaa <b>käänteiseksi</b> samoin "
+"parametrein ja samoin siemenarvoin."
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:11
 #, fuzzy, kde-format
@@ -6273,15 +6220,14 @@ msgid "4th Output Plane"
 msgstr "Tuloskieli"
 
 #: data/effects/avfilter/avfilter_smartblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Square blur"
+#, kde-format
 msgid "Smartblur"
-msgstr "Neliöpehmennys"
+msgstr "Älysumennus"
 
 #: data/effects/avfilter/avfilter_smartblur.xml:5
 #, kde-format
 msgid "Blur the input video without impacting the outlines. "
-msgstr ""
+msgstr "Sumenna syötevideo vaikuttamatta ääriviivoihin. "
 
 #: data/effects/avfilter/avfilter_smartblur.xml:8
 #, fuzzy, kde-format
@@ -7650,12 +7596,12 @@ msgstr "Muuta kuvan kirkkautta"
 #: data/effects/burningtv.xml:4
 #, kde-format
 msgid "Burning TV"
-msgstr ""
+msgstr "TV-poltto"
 
 #: data/effects/burningtv.xml:5
 #, kde-format
 msgid "Simulate burning TV pixels"
-msgstr ""
+msgstr "Simuloi palaneita TV-kuvapisteitä"
 
 #: data/effects/burningtv.xml:8
 #, fuzzy, kde-format
@@ -8268,20 +8214,17 @@ msgid "Z axis rotation"
 msgstr "Z-akselin kierto"
 
 #: data/effects/frei0r/frei0r_3dflippo.xml:17
-#, fuzzy, kde-format
-#| msgid "X axis rotation rate"
+#, kde-format
 msgid "X axis rotation rate"
 msgstr "X-akselin kiertonopeus"
 
 #: data/effects/frei0r/frei0r_3dflippo.xml:20
-#, fuzzy, kde-format
-#| msgid "Y axis rotation rate"
+#, kde-format
 msgid "Y axis rotation rate"
 msgstr "Y-akselin kiertonopeus"
 
 #: data/effects/frei0r/frei0r_3dflippo.xml:23
-#, fuzzy, kde-format
-#| msgid "Z axis rotation rate"
+#, kde-format
 msgid "Z axis rotation rate"
 msgstr "Z-akselin kiertonopeus"
 
@@ -8301,7 +8244,7 @@ msgstr "Keskustan sijainti (Y)"
 #: data/effects/frei0r/frei0r_3dflippo.xml:32
 #, kde-format
 msgid "Invert rotation assignment"
-msgstr ""
+msgstr "Käännä kierto"
 
 #: data/effects/frei0r/frei0r_3dflippo.xml:35
 #, fuzzy, kde-format
@@ -8310,8 +8253,7 @@ msgid "Don't blank mask"
 msgstr "Älä kysy uudelleen"
 
 #: data/effects/frei0r/frei0r_3dflippo.xml:38
-#, fuzzy, kde-format
-#| msgid "Fill with image or black"
+#, kde-format
 msgid "Fill with image or black"
 msgstr "Täytä kuvalla tai mustalla"
 
@@ -8417,10 +8359,9 @@ msgid "Analog Video Echo"
 msgstr "Kuvaesitysleike"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:5
-#, fuzzy, kde-format
-#| msgid "Slideshow clip"
+#, kde-format
 msgid "Create an analog video echo"
-msgstr "Kuvaesitysleike"
+msgstr "Luo analoginen videokaiku"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:8
 #, fuzzy, kde-format
@@ -8431,40 +8372,37 @@ msgstr "Kerroin"
 #: data/effects/frei0r/frei0r_aech0r.xml:9
 #, kde-format
 msgid "Disappearance Rate of the echo"
-msgstr ""
+msgstr "Kaiun häipymisnopeus"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:13
-#, fuzzy, kde-format
-#| msgid "Preserve alpha"
+#, kde-format
 msgid "Darker or Brighter echo"
-msgstr "Säilytä alfa"
+msgstr "Tummempi tai vaaleampi kaiku"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:16
 #, kde-format
 msgid "Keep RED"
-msgstr ""
+msgstr "Pidä PUNAINEN"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:17
-#, fuzzy, kde-format
-#| msgid "number of output channels"
+#, kde-format
 msgid "Influence on Red channel"
-msgstr "kanavien ulostulon lukumäärä"
+msgstr "Punaisen kanavan vaikutus"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:20
 #, kde-format
 msgid "Keep GREEN"
-msgstr ""
+msgstr "Pidä VIHREÄ"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:21
-#, fuzzy, kde-format
-#| msgid "number of output channels"
+#, kde-format
 msgid "Influence on Green channel"
-msgstr "kanavien ulostulon lukumäärä"
+msgstr "Vihreän kanavan vaikutus"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:24
 #, kde-format
 msgid "Keep BLUE"
-msgstr ""
+msgstr "Pidä SININEN"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:25
 #, fuzzy, kde-format
@@ -8588,10 +8526,9 @@ msgid "Alpha Gradient"
 msgstr "Alfa-jälki"
 
 #: data/effects/frei0r/frei0r_alpha0ps_alphagrad.xml:5
-#, fuzzy, kde-format
-#| msgid "Fill the alpha channel with a specified gradient"
+#, kde-format
 msgid "Fill the alpha channel with a specified gradient"
-msgstr "Täytä alfakanava valitulla liu’ulla"
+msgstr "Täytä alfakanava annetulla liukuvärillä"
 
 #. i18n: ectx: property (text), widget (QLabel, clip_filesize_2)
 #: data/effects/frei0r/frei0r_alpha0ps_alphagrad.xml:8
@@ -8607,7 +8544,7 @@ msgstr "Sijainti"
 #: data/effects/frei0r/frei0r_alphagrad.xml:10
 #, kde-format
 msgid "Define where the gradient starts."
-msgstr ""
+msgstr "Määritä, mistä liuku alkaa."
 
 #: data/effects/frei0r/frei0r_alpha0ps_alphagrad.xml:12
 #: data/effects/frei0r/frei0r_alphagrad.xml:13
@@ -8776,8 +8713,7 @@ msgstr ""
 
 #: data/effects/frei0r/frei0r_autothresh0ld.xml:8
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:21 data/effects/lumakey.xml:14
-#, fuzzy, kde-format
-#| msgid "Slope"
+#, kde-format
 msgid "Slope"
 msgstr "Kaltevuus"
 
@@ -9587,7 +9523,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:125
 #, kde-format
 msgid "EMoR h(1)"
-msgstr ""
+msgstr "EMoR h(1)"
 
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:127
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:132
@@ -9606,22 +9542,22 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:130
 #, kde-format
 msgid "EMoR h(2)"
-msgstr ""
+msgstr "EMoR h(2)"
 
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:135
 #, kde-format
 msgid "EMoR h(3)"
-msgstr ""
+msgstr "EMoR h(3)"
 
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:140
 #, kde-format
 msgid "EMoR h(4)"
-msgstr ""
+msgstr "EMoR h(4)"
 
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:145
 #, kde-format
 msgid "EMoR h(5)"
-msgstr ""
+msgstr "EMoR h(5)"
 
 #: data/effects/frei0r/frei0r_bigsh0t_rect_to_eq.xml:4
 #, fuzzy, kde-format
@@ -9883,7 +9819,7 @@ msgstr "Säädä lähdekuvan kirkkautta"
 #: data/effects/frei0r/frei0r_bw0r.xml:4
 #, kde-format
 msgid "BW0r"
-msgstr ""
+msgstr "BW0r"
 
 #: data/effects/frei0r/frei0r_bw0r.xml:5
 #, kde-format
@@ -11990,8 +11926,7 @@ msgid "Transparency"
 msgstr "Läpikuultavuus:"
 
 #: data/effects/frei0r/frei0r_levels.xml:5
-#, fuzzy, kde-format
-#| msgid "Levels"
+#, kde-format
 msgctxt "Levels Effect Name"
 msgid "Levels"
 msgstr "Tasot"
@@ -12025,10 +11960,9 @@ msgstr "Syötteen valkoisen taso"
 #: data/effects/frei0r/frei0r_levels.xml:53
 #: data/effects/frei0r/frei0r_levels.xml:97
 #: data/effects/frei0r/frei0r_levels.xml:136
-#, fuzzy, kde-format
-#| msgid "Black output"
+#, kde-format
 msgid "Black output"
-msgstr "Musta ulostulo"
+msgstr "Musta tuloste"
 
 #: data/effects/frei0r/frei0r_levels.xml:25
 #: data/effects/frei0r/frei0r_levels.xml:56
@@ -12048,12 +11982,12 @@ msgstr "Valkoinen ulostulo"
 msgid "Show histogram"
 msgstr "Näytä histogrammi"
 
+# Jälkituotanto valittu kun se oli eräässä muussa ohjelmassa. Voisi olla myös koostaminen, sommittelu, yhdistäminen. Composition on  "laitetaan yhteen" videota, ääntä, kuvaa, tekstiä. Jälkituotannon efektit laitoin "laajennuksiksi" koska niitä voi ladata lisää ja ohjelmassa on muutenkin lisäksi efektejä "tehosteita" erikseen.
 #: data/effects/frei0r/frei0r_levels.xml:31
 #: data/effects/frei0r/frei0r_levels.xml:62
 #: data/effects/frei0r/frei0r_levels.xml:78
 #: data/effects/frei0r/frei0r_levels.xml:117
-#, fuzzy, kde-format
-#| msgid "Histogram position"
+#, kde-format
 msgid "Histogram position"
 msgstr "Histogrammin sijainti"
 
@@ -13020,6 +12954,8 @@ msgstr ""
 msgid ""
 "Strength of filter, from no effect (0) to full normalization (default 1000)"
 msgstr ""
+"Suodattimen voimakkuus asteikolla 0 (ei tehostetta)–1000 (täysi "
+"normalisaatio, oletus)"
 
 #: data/effects/frei0r/frei0r_nosync0r.xml:4
 #, fuzzy, kde-format
@@ -13033,16 +12969,14 @@ msgid "Broken TV"
 msgstr "Viallinen TV"
 
 #: data/effects/frei0r/frei0r_nosync0r.xml:8
-#, fuzzy, kde-format
-#| msgid "HSync"
+#, kde-format
 msgid "HSync"
-msgstr "HSync"
+msgstr "Vaakatahdistus"
 
 #: data/effects/frei0r/frei0r_nosync0r.xml:11
-#, fuzzy, kde-format
-#| msgid "HSync"
+#, kde-format
 msgid "VSync"
-msgstr "HSync"
+msgstr "Pystytahdistus"
 
 #: data/effects/frei0r/frei0r_ntsc.xml:4
 #, kde-format
@@ -13105,7 +13039,7 @@ msgstr "Kuvion leveys"
 #: data/effects/frei0r/frei0r_pixeliz0r.xml:17
 #, kde-format
 msgid "Do not average the alpha channel over each block"
-msgstr ""
+msgstr "Älä keskiarvoista alfakanavaa kullekin lohkolle"
 
 #: data/effects/frei0r/frei0r_pixels0rt.xml:4
 #, fuzzy, kde-format
@@ -13286,8 +13220,7 @@ msgstr "Vähennä kuva pääväreihin"
 
 #: data/effects/frei0r/frei0r_primaries.xml:8
 #: data/effects/sox/sox_stretch.xml:8
-#, fuzzy, kde-format
-#| msgid "Factor"
+#, kde-format
 msgid "Factor"
 msgstr "Kerroin"
 
@@ -13517,7 +13450,7 @@ msgstr "Sininen / Intensiteetin delta"
 #: data/effects/mask_start_frei0r_select0r.xml:17
 #, kde-format
 msgid "Color Model"
-msgstr "Väri malli"
+msgstr "Värimalli"
 
 #: data/effects/frei0r/frei0r_select0r.xml:25
 #: data/effects/frei0r/frei0r_select0r.xml:52
@@ -13549,7 +13482,7 @@ msgstr "Kova,Lihava,Normaali,Laiha,Kalteva"
 #: data/effects/mask_start_frei0r_select0r.xml:38
 #, kde-format
 msgid "Soften"
-msgstr "Pehmeys"
+msgstr "Pehmennä"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:4
 #, kde-format
@@ -14058,10 +13991,9 @@ msgstr ""
 
 #: data/effects/frei0r/frei0r_sopsat.xml:9
 #: data/effects/frei0r/frei0r_sopsat.xml:59
-#, fuzzy, kde-format
-#| msgid "Slope"
+#, kde-format
 msgid "Slope Red"
-msgstr "Kaltevuus"
+msgstr "Punaisen kaltevuus"
 
 #: data/effects/frei0r/frei0r_sopsat.xml:11
 #: data/effects/frei0r/frei0r_sopsat.xml:61
@@ -14082,10 +14014,9 @@ msgstr "Sininen tausta"
 
 #: data/effects/frei0r/frei0r_sopsat.xml:17
 #: data/effects/frei0r/frei0r_sopsat.xml:67
-#, fuzzy, kde-format
-#| msgid "Slope"
+#, kde-format
 msgid "Slope Blue"
-msgstr "Kaltevuus"
+msgstr "Sinisen kaltevuus"
 
 #: data/effects/frei0r/frei0r_sopsat.xml:20
 #: data/effects/frei0r/frei0r_sopsat.xml:70
@@ -14240,7 +14171,7 @@ msgstr "Sävytyksen määrä"
 #: src/bin/projectitemmodel.cpp:359
 #, kde-format
 msgid "FPS"
-msgstr ""
+msgstr "FPS"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:13
 #, fuzzy, kde-format
@@ -14351,8 +14282,7 @@ msgid "Time"
 msgstr "Ajastin"
 
 #: data/effects/frei0r/frei0r_tint0r.xml:4
-#, fuzzy, kde-format
-#| msgid "Tint"
+#, kde-format
 msgctxt "Tint Effect Name"
 msgid "Tint"
 msgstr "Sävytys"
@@ -14363,8 +14293,7 @@ msgid "Maps source image luminance between two colors specified"
 msgstr ""
 
 #: data/effects/frei0r/frei0r_tint0r.xml:14
-#, fuzzy, kde-format
-#| msgid "Tint amount"
+#, kde-format
 msgid "Tint amount"
 msgstr "Sävytyksen määrä"
 
@@ -14710,7 +14639,7 @@ msgstr ""
 #: data/effects/gpsgraphic.xml:44
 #, no-c-format, kde-format
 msgid "Trim start (%)"
-msgstr "Rajaa alku (%)"
+msgstr "Rajauksen alku (%)"
 
 #: data/effects/gpsgraphic.xml:46
 #, no-c-format, kde-format
@@ -14724,7 +14653,7 @@ msgstr ""
 #: data/effects/gpsgraphic.xml:49
 #, no-c-format, kde-format
 msgid "Trim end (%)"
-msgstr "Rajaa loppu (%)"
+msgstr "Rajauksen loppu (%)"
 
 #: data/effects/gpsgraphic.xml:51
 #, no-c-format, kde-format
@@ -15546,7 +15475,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_2159.xml:44
 #, kde-format
 msgid "Dry/Wet"
-msgstr ""
+msgstr "Kuiva/märkä"
 
 #: data/effects/ladspa/ladspa_1190.xml:4
 #, fuzzy, kde-format
@@ -15936,7 +15865,7 @@ msgstr "Modulaattorit"
 #: data/effects/ladspa/ladspa_1219.xml:20
 #, kde-format
 msgid "Spread (octaves)"
-msgstr ""
+msgstr "Levitys (oktaaveina)"
 
 #: data/effects/ladspa/ladspa_1402.xml:4
 #, fuzzy, kde-format
@@ -16368,10 +16297,9 @@ msgstr "Kaikuefektin aika"
 #: data/effects/ladspa/ladspa_1423.xml:12
 #: data/effects/ladspa/ladspa_reverb.xml:11
 #: data/effects/ladspa/ladspa_room_reverb.xml:14
-#, fuzzy, kde-format
-#| msgid "Damping"
+#, kde-format
 msgid "Damping"
-msgstr "Kosteutus"
+msgstr "Vaimennus"
 
 #: data/effects/ladspa/ladspa_1423.xml:15
 #, fuzzy, kde-format
@@ -16548,10 +16476,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1438.xml:14
-#, fuzzy, kde-format
-#| msgid "Stroke width"
+#, kde-format
 msgid "LFO period"
-msgstr "Viivan paksuus"
+msgstr "LFO-jakso"
 
 #: data/effects/ladspa/ladspa_1438.xml:15
 #, kde-format
@@ -16944,7 +16871,7 @@ msgstr "Aaltomuotoon sovellettava kiertokulma."
 #: data/effects/ladspa/ladspa_1905.xml:16
 #, kde-format
 msgid "33 1/3,45,78"
-msgstr ""
+msgstr "33 1/3,45,78"
 
 #: data/effects/ladspa/ladspa_1905.xml:19
 #, kde-format
@@ -18627,7 +18554,7 @@ msgstr "Siirtää kuvaa ylös ja alas - satunnainen kirkkaus muuttuu"
 #: data/effects/oldfilm.xml:8
 #, kde-format
 msgid "Maximum Up/Down Move"
-msgstr ""
+msgstr "Enimmäissiirto ylös/alas"
 
 #: data/effects/oldfilm.xml:9
 #, fuzzy, kde-format
@@ -19583,17 +19510,17 @@ msgstr ""
 "<![CDATA[Aika, jolloin ajastin laskee ylös tai alas.\n"
 "Teksti jäädytetään klo 00:00:00.000 alkamisaikaan päättymisaikaan asti.]]>"
 
+# Voisikohan tässä ja seuraavissa olla myös oikeat erottimet? (TT.MM.SS,SS)
 #: data/effects/timer.xml:63 data/effects/timer.xml:69
 #: data/effects/timer.xml:76
 #, kde-format
 msgid "HH:MM:SS.SSS"
-msgstr ""
+msgstr "TT:MM:SS.SSS"
 
 #: data/effects/timer.xml:66
-#, fuzzy, kde-format
-#| msgid "Duration (s)"
+#, kde-format
 msgid "Duration (HH:MM:SS.SSS)"
-msgstr "Kesto (s)"
+msgstr "Kesto (TT:MM:SS.SSS)"
 
 #: data/effects/timer.xml:68
 #, fuzzy, kde-format
@@ -19613,7 +19540,7 @@ msgstr ""
 #: data/effects/timer.xml:72
 #, kde-format
 msgid "Offset (HH:MM:SS.SSS)"
-msgstr ""
+msgstr "Siirtymä (TT:MM:SS.SSS)"
 
 #: data/effects/timer.xml:75
 #, fuzzy, kde-format
@@ -26235,22 +26162,22 @@ msgstr "5000 Hz"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:612
 #, kde-format
 msgid "Unsigned 8 bit"
-msgstr ""
+msgstr "Etumerkitön 8-bittinen"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:615
 #, kde-format
 msgid "Signed 16 bit"
-msgstr ""
+msgstr "Etumerkillinen 16-bittinen"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:618
 #, kde-format
 msgid "Signed 32 bit"
-msgstr ""
+msgstr "Etumerkillinen 32-bittinen"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:621
 #, kde-format
 msgid "Float"
-msgstr ""
+msgstr "Liukuluku"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:668
 #, kde-format
@@ -26435,6 +26362,8 @@ msgid ""
 "<b>Using system packages. Only use this if you know what that means</b>. You "
 "need to install all required packages by yourself on your system:<br>%1"
 msgstr ""
+"<b>Käytetään järjestelmäpaketteja. Tee näin vain, jos tiedät, mitä se "
+"tarkoittaa</b>. Asenna kaikki seuraavat vaaditut paketit järjestelmään:<br>%1"
 
 #: src/dialogs/settings/pluginssettings.cpp:305
 #, kde-format
@@ -26443,6 +26372,9 @@ msgid ""
 "the plugin fails. If this does not work, try deleting and reinstalling the "
 "plugin."
 msgstr ""
+"Tämä yrittää koostaa uudelleen liitännäisen virtuaaliympäristön. Käytä vain, "
+"jos liitännäinen ei toimi. Ellei tämä toimi, kokeile poistaa liitännäinen ja "
+"asentaa uudelleen."
 
 #: src/dialogs/settings/pluginssettings.cpp:481
 #, kde-format
@@ -26575,6 +26507,8 @@ msgid ""
 "Nvidia GPU support for %1\n"
 "Select the CUDA version to install."
 msgstr ""
+"%1 – Nvidian näytönohjaintuki\n"
+"Valitse asennettava CUDA-versio."
 
 #: src/dialogs/settings/pluginssettings.cpp:1029
 #, kde-format
@@ -26602,6 +26536,8 @@ msgid ""
 "Only use this install option if your GPU\n"
 "is not correctly detected or not working with this plugin."
 msgstr ""
+"Käytä tätä asennusvalintaa vain, jos näytönohjainta\n"
+"ei tunnistettu oikein tai se ei toimi tällä liitännäisellä."
 
 #: src/dialogs/Simplesplash.qml:123 src/dialogs/Splash.qml:241
 #, kde-format
@@ -26618,7 +26554,7 @@ msgstr "Kdenlive"
 #: src/dialogs/Simplesplash.qml:201
 #, kde-format
 msgid "Kdenlive crashed on last start."
-msgstr ""
+msgstr "Kdenlive kaatui viime käynnistyksessä."
 
 #: src/dialogs/Simplesplash.qml:210
 #, kde-format
@@ -26636,6 +26572,8 @@ msgid ""
 "Kdenlive was upgraded. If you like it, consider <a href=\"%1\">getting "
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
+"Kdenlive on päivitetty. Jos pidät siitä, harkitse <a href="
+"\"%1\">osallistumista</a> tai auta <a href=\"%2\">rahoittamisessa</a>."
 
 #: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
 #, kde-format
@@ -28438,6 +28376,8 @@ msgid ""
 "Project's temporary folder was missing and now recreated at:\n"
 "%1"
 msgstr ""
+"Projektin tilapäiskansio puuttuu ja luotiin uudelleen:\n"
+"%1"
 
 #: src/doc/documentchecker.cpp:263
 #, kde-format
@@ -28458,6 +28398,11 @@ msgid ""
 "location:\n"
 "%2"
 msgstr ""
+"Kansiota ei voi käyttää:\n"
+"%1\n"
+"Poistetaan tilapäistiedostojen talletus mukautettuun kansioon ja käytetään "
+"oletussijaintia:\n"
+"%2"
 
 #: src/doc/documentchecker.cpp:2006
 #, kde-format
@@ -30535,7 +30480,7 @@ msgstr "Logo, mainonta, testaus"
 #: src/main.cpp:307
 #, kde-format
 msgid "balooii"
-msgstr ""
+msgstr "balooii"
 
 #: src/main.cpp:307
 #, kde-format
@@ -30565,7 +30510,7 @@ msgstr "MLT-ylläpitäjä, virheenkorjaus jne."
 #: src/main.cpp:310
 #, kde-format
 msgid "Darby Johnston"
-msgstr ""
+msgstr "Darby Johnston"
 
 #: src/main.cpp:310
 #, fuzzy, kde-format
@@ -30576,7 +30521,7 @@ msgstr "Korvaa"
 #: src/main.cpp:311
 #, kde-format
 msgid "Bernd Jordan"
-msgstr ""
+msgstr "Bernd Jordan"
 
 #: src/main.cpp:311
 #, kde-format
@@ -30714,13 +30659,15 @@ msgstr ""
 #: src/main.cpp:369
 #, kde-format
 msgid "Save a json report about components in the given path."
-msgstr ""
+msgstr "Tallenna JSON-raportti annetun sijainnin osista."
 
 #: src/main.cpp:372
 #, kde-format
 msgid ""
 "Verify whether a Kdenlive project file is valid, print details, and exit."
 msgstr ""
+"Tarkista, onko Kdenlive projektitiedosto kelvollinen, tulosta tiedot ja "
+"lopeta."
 
 #: src/main.cpp:375
 #, kde-format
@@ -30807,7 +30754,7 @@ msgstr "Tehosteet"
 #: src/ui/configtimeline_ui.ui:258
 #, kde-format
 msgid "Compositions"
-msgstr "Koostaminen"
+msgstr "Kompositiot"
 
 #: src/mainwindow.cpp:458
 #, kde-format
@@ -31722,7 +31669,7 @@ msgstr "Palauta ääniaaltolähennys napsauttamalla"
 #: src/mainwindow_actions.cpp:449
 #, kde-format
 msgid "Current Audio Waveform Zoom Level"
-msgstr ""
+msgstr "Ääniaaltomuodon nykyinen lähennystaso"
 
 #: src/mainwindow_actions.cpp:476
 #, kde-format
@@ -31955,7 +31902,7 @@ msgstr "Täysi tarkkuus (1:1)"
 #: src/mainwindow_actions.cpp:730 src/monitor/monitor.cpp:233
 #, kde-format
 msgid "1080p"
-msgstr ""
+msgstr "1080p"
 
 #: src/mainwindow_actions.cpp:734 src/monitor/monitor.cpp:233
 #, kde-format
@@ -32400,10 +32347,9 @@ msgid "Paste Effects"
 msgstr "Liitä tehosteet"
 
 #: src/mainwindow_actions.cpp:984
-#, fuzzy, kde-format
-#| msgid "Reset Effect"
+#, kde-format
 msgid "Remove Effects"
-msgstr "Alusta tehoste oletuksiin"
+msgstr "Poista tehosteet"
 
 #: src/mainwindow_actions.cpp:988
 #, kde-format
@@ -32574,7 +32520,7 @@ msgstr "Haku keskeytetty"
 #: src/timeline2/view/timelinewidget.cpp:218
 #, kde-format
 msgid "Identify Gaps"
-msgstr ""
+msgstr "Tunnista aukot"
 
 #: src/mainwindow_actions.cpp:1107
 #, fuzzy, kde-format
@@ -34381,41 +34327,35 @@ msgid "Exporting OpenTimelineIO"
 msgstr "Virhe avattaessa tiedostoa"
 
 #: src/otio/otioexport.cpp:60
-#, fuzzy, kde-format
-#| msgid "OpenTimelineIO E&xport…"
+#, kde-format
 msgid "OpenTimelineIO Export"
-msgstr "OpenTimelineIO-&vienti…"
+msgstr "OpenTimelineIO-vienti"
 
 #: src/otio/otioexport.cpp:61 src/otio/otioimport.cpp:238
-#, fuzzy, kde-format
-#| msgid "OpenTimelineIO E&xport…"
+#, kde-format
 msgid "OpenTimelineIO Project"
-msgstr "OpenTimelineIO-&vienti…"
+msgstr "OpenTimelineIO-projekti"
 
 #: src/otio/otioexport.cpp:110
-#, fuzzy, kde-format
-#| msgid "Error opening file"
+#, kde-format
 msgid "Error exporting OpenTimelineIO file"
-msgstr "Virhe avattaessa tiedostoa"
+msgstr "Virhe vietäessä OpenTimelineIO-tiedostoa"
 
 #: src/otio/otioimport.cpp:47
-#, fuzzy, kde-format
-#| msgid "Error opening file"
+#, kde-format
 msgctxt "@title:window"
 msgid "Importing OpenTimelineIO"
-msgstr "Virhe avattaessa tiedostoa"
+msgstr "Tuodaan OpenTimelineIO:sta"
 
 #: src/otio/otioimport.cpp:75
-#, fuzzy, kde-format
-#| msgid "Error opening file"
+#, kde-format
 msgid "Error importing OpenTimelineIO file"
-msgstr "Virhe avattaessa tiedostoa"
+msgstr "Virhe tuotaessa OpenTimelineIO-tiedostoa"
 
 #: src/otio/otioimport.cpp:237
-#, fuzzy, kde-format
-#| msgid "OpenTimelineIO &Import…"
+#, kde-format
 msgid "OpenTimelineIO Import"
-msgstr "OpenTimelineIO-t&uonti"
+msgstr "OpenTimelineIO-tuonti"
 
 #: src/powermanagementinterface.cpp:273
 #, kde-format
@@ -34479,7 +34419,7 @@ msgstr "Full HD 1080"
 #: src/profiles/tree/profiletreemodel.cpp:51
 #, kde-format
 msgid "HD Ready 768p"
-msgstr ""
+msgstr "HD Ready 768p"
 
 #: src/profiles/tree/profiletreemodel.cpp:52
 #, kde-format
@@ -35171,13 +35111,12 @@ msgstr "Minkä tahansa"
 #: src/project/dialogs/profilewidget.cpp:362
 #, kde-format
 msgid "Landscape"
-msgstr ""
+msgstr "Vaaka"
 
 #: src/project/dialogs/profilewidget.cpp:362
-#, fuzzy, kde-format
-#| msgid "Brighten"
+#, kde-format
 msgid "Portrait"
-msgstr "Kirkasta"
+msgstr "Pysty"
 
 #: src/project/dialogs/profilewidget.cpp:362
 #, fuzzy, kde-format
@@ -36023,16 +35962,14 @@ msgid "Abort installation"
 msgstr "Keskeytä asennus"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:52
-#, fuzzy, kde-format
-#| msgid "Installing modules… this can take a while"
+#, kde-format
 msgid "Installing… please be patient, this can take several minutes"
-msgstr "Moduuleja asennetaan… tämä voi kestää hetken"
+msgstr "Asennetaan… Ole kärsivällinen, tämä voi kestää minuutteja"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:59
-#, fuzzy, kde-format
-#| msgid "Uninstall plugin"
+#, kde-format
 msgid "Install plugin to use"
-msgstr "Poista laajennuksen asennus"
+msgstr "Asenna käytettävä liitännäinen"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:75
 #, kde-format
@@ -36067,40 +36004,34 @@ msgstr "Tarkistetaan asetuksia…"
 #: src/pythoninterfaces/abstractpythoninterface.cpp:218
 #, kde-format
 msgid "Successfully rebuilt environment"
-msgstr ""
+msgstr "Ympäristön uudelleenkoostaminen onnistui"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:271
 #, kde-format
 msgid "Corrupted plugin, trying to reinstall…"
-msgstr ""
+msgstr "Vioittunut liitännäinen, yritetään asentaa uudelleen…"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:315
-#, fuzzy, kde-format
-#| msgid ""
-#| "Cannot find python virtualenv, please install it on your system. "
-#| "Defaulting to system python."
+#, kde-format
 msgid ""
 "Cannot find a compatible python version:\n"
 "%1\n"
 "Please install it on your system.\n"
 msgstr ""
-"Python virtualenv ei löydy, asenna se järjestelmääsi. Oletuksena "
-"järjestelmässä oleva python."
+"Ei löydy yhteensopivaa Python-versiota:\n"
+"%1\n"
+"Asenna se järjestelmään.\n"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:327
-#, fuzzy, kde-format
-#| msgid ""
-#| "Cannot find pip3, please install it on your system.\n"
-#| "If already installed, check it is installed in a directory listed in PATH "
-#| "environment variable"
+#, kde-format
 msgid ""
 "Cannot find %1, please install it on your system.\n"
 "If already installed, check it is installed in a directory listed in PATH "
 "environment variable"
 msgstr ""
-"Pip3 ei löydy: asenna se järjestelmään.\n"
-"Jos se on jo asennettu, tarkista, että se löytyy POLKUNA ympäristömuuttujan "
-"hakupolusta"
+"Ei löydy: %1. Asenna se järjestelmään.\n"
+"Jos se on jo asennettu, tarkista, että se on PATH-ympäristömuuttujaan "
+"sisältyvässä kansiossa"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:361
 #, kde-format
@@ -36108,6 +36039,8 @@ msgid ""
 "Cannot find python3 in the kdenlive venv.\n"
 "Try to uninstall and then reinstall the plugin."
 msgstr ""
+"Python3:a ei löydy Kdenliven virtuaaliympäristöstä.\n"
+"Kokeile poistaa liitännäisen asennus ja asenna se uudelleen."
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:369
 #, kde-format
@@ -36115,12 +36048,13 @@ msgid ""
 "Cannot find pip3 in the kdenlive venv.\n"
 "Try to uninstall and then reinstall the plugin."
 msgstr ""
+"Pip3:a ei löydy Kdenliven virtuaaliympäristöstä.\n"
+"Kokeile poistaa liitännäisen asennus ja asenna se uudelleen."
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:460
-#, fuzzy, kde-format
-#| msgid "Cannot find layout %1"
+#, kde-format
 msgid "Cannot find system python"
-msgstr "Asettelua %1 ei löydy"
+msgstr "Järjestelmän Pythonia ei löydy"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:490
 #, kde-format
@@ -36159,10 +36093,9 @@ msgstr ""
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:640
 #: src/pythoninterfaces/abstractpythoninterface.cpp:762
-#, fuzzy, kde-format
-#| msgid "Internal Error: Cannot find dependency list"
+#, kde-format
 msgid "Installation Issue: Cannot find dependency list for %1"
-msgstr "Sisäinen virhe: Riippuvuusluetteloa ei löytynyt"
+msgstr "Asennusongelma: kohteelle %1 ei löydy riippuvuusluetteloa"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:666
 #, kde-format
@@ -37332,22 +37265,19 @@ msgid "Cannot move selected group"
 msgstr "Valittua ryhmää ei voi siirtää"
 
 #: src/timeline2/model/timelinefunctions.cpp:1243
-#, fuzzy, kde-format
-#| msgid "Enable clip"
+#, kde-format
 msgid "Enable clips"
-msgstr "Käytä leikettä"
+msgstr "Käytä leikkeitä"
 
 #: src/timeline2/model/timelinefunctions.cpp:1243
-#, fuzzy, kde-format
-#| msgid "Disable clip"
+#, kde-format
 msgid "Disable clips"
-msgstr "Poista leike käytöstä"
+msgstr "Poista leikkeet käytöstä"
 
 #: src/timeline2/model/timelinefunctions.cpp:1259
-#, fuzzy, kde-format
-#| msgid "Cannot create clip"
+#, kde-format
 msgid "Cannot change clip state"
-msgstr "Leikettä ei voi luoda"
+msgstr "Leikkeen tilaa ei voi muuttaa"
 
 #: src/timeline2/model/timelinefunctions.cpp:1288
 #, kde-format
@@ -37465,10 +37395,9 @@ msgid "Could not add bin clip"
 msgstr "Leikettä ei voitu lisätä"
 
 #: src/timeline2/model/timelinefunctions.cpp:2633
-#, fuzzy, kde-format
-#| msgid "All clips were not successfully copied"
+#, kde-format
 msgid "Not all clips were copied successfully"
-msgstr "Kaikki leikkeitä ei onnistuttu kopioimaan"
+msgstr "Kaikkia leikkeitä ei onnistuttu kopioimaan"
 
 #: src/timeline2/model/timelinefunctions.cpp:2689
 #: src/timeline2/model/timelinefunctions.cpp:2870
@@ -37492,28 +37421,25 @@ msgid "Delete clips on track"
 msgstr "Poista leikkeet raidalta"
 
 #: src/timeline2/model/timelinefunctions.cpp:3173
-#, fuzzy, kde-format
-#| msgid "No item selected in timeline"
+#, kde-format
 msgid "No clips found in timeline"
-msgstr "Aikajanalla ei ole valittua kohdetta"
+msgstr "Aikajanalta ei löytynyt leikkeitä"
 
 #: src/timeline2/model/timelinefunctions.cpp:3202
-#, fuzzy, kde-format
-#| msgid "No item selected in timeline"
+#, kde-format
 msgid "No gaps found in timeline"
-msgstr "Aikajanalla ei ole valittua kohdetta"
+msgstr "Aikajanalta ei löytynyt aukkoja"
 
 #: src/timeline2/model/timelinefunctions.cpp:3211
 #: src/timeline2/model/timelinefunctions.cpp:3246
 #, kde-format
 msgid "Gap"
-msgstr ""
+msgstr "Aukko"
 
 #: src/timeline2/model/timelinefunctions.cpp:3239
-#, fuzzy, kde-format
-#| msgid "Cannot paste effect to selected track"
+#, kde-format
 msgid "No gaps found on selected track"
-msgstr "Tehostetta ei voi liittää valittuun raitaan"
+msgstr "Valitulta raidalta ei löytynyt aukkoja"
 
 #: src/timeline2/model/timelineitemmodel.cpp:157
 #: src/timeline2/model/timelinemodel.cpp:4891
@@ -37626,10 +37552,9 @@ msgid "No available track for insert operation"
 msgstr "Lisäämistä varten ei ole käytettävissä olevaa raitaa"
 
 #: src/timeline2/model/timelinemodel.cpp:2026
-#, fuzzy, kde-format
-#| msgid "Fade out audio track"
+#, kde-format
 msgid "Failed to create audio tracks"
-msgstr "Häivytä ääniraita ulos"
+msgstr "Ääniraitoja ei voitu luoda"
 
 #: src/timeline2/model/timelinemodel.cpp:2065
 #, kde-format
@@ -37690,10 +37615,9 @@ msgid "Resize group"
 msgstr "Muuta ryhmän kokoa"
 
 #: src/timeline2/model/timelinemodel.cpp:3950
-#, fuzzy, kde-format
-#| msgid "Cannot resize mix"
+#, kde-format
 msgid "Cannot resize this clip"
-msgstr "Käsittelyn kokoa ei voi muuttaa"
+msgstr "Leikkeen kokoa ei voi muuttaa"
 
 #: src/timeline2/model/timelinemodel.cpp:3953
 #, kde-format
@@ -37782,10 +37706,9 @@ msgid "Cannot delete last track in timeline"
 msgstr "Aikajanan viimeistä raitaa ei voi poistaa"
 
 #: src/timeline2/model/timelinemodel.cpp:5112
-#, fuzzy, kde-format
-#| msgid "Move Track upwards"
+#, kde-format
 msgid "Move Track"
-msgstr "Siirrä raitaa ylemmäs"
+msgstr "Siirrä raita"
 
 #: src/timeline2/model/timelinemodel.cpp:5437
 #, kde-format
@@ -37895,16 +37818,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: src/timeline2/view/dialogs/autotrackcreationdialog.cpp:25
-#, fuzzy, kde-format
-#| msgid ""
-#| "The selected clips %1 and %2 don't match, cannot replace audio nor video"
+#, kde-format
 msgid "The selected clip needs %1 additional audio track for %2 audio stream."
 msgid_plural ""
 "The selected clip needs %1 additional audio tracks for %2 audio streams."
-msgstr[0] ""
-"Valitut leikkeet %1 ja %2 eivät täsmää, ei voi korvata ääntä tai videota"
-msgstr[1] ""
-"Valitut leikkeet %1 ja %2 eivät täsmää, ei voi korvata ääntä tai videota"
+msgstr[0] "Valittu leike tarvitsee %1 lisä-ääniraidan %2 äänivirtaan."
+msgstr[1] "Valittu leike tarvitsee %1 lisä-ääniraitaa %2 äänivirtaan."
 
 #: src/timeline2/view/dialogs/autotrackcreationdialog.cpp:27
 #, kde-format
@@ -37928,12 +37847,12 @@ msgstr "Kokoa muutetaan venytystilassa."
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:296
 #, kde-format
 msgid "Resize All to Same Duration"
-msgstr ""
+msgstr "Muuta kaikki samankestoisiksi"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:297
 #, kde-format
 msgid "Resize Each Clip Using Available Space"
-msgstr ""
+msgstr "Muuta kukin leike käytettävissä olevaan tilaan"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:302
 #, kde-format
@@ -37950,7 +37869,7 @@ msgstr ""
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:306
 #, kde-format
 msgid "Not Enough Space"
-msgstr ""
+msgstr "Tila ei riitä"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:432
 #, kde-format
@@ -38012,8 +37931,8 @@ msgstr[1] " raitaa"
 #, kde-format
 msgid "Warning: %1 clip will be deleted."
 msgid_plural "Warning: %1 clips will be deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Varoitus: %1 leike poistetaan."
+msgstr[1] "Varoitus: %1 leikettä poistetaan."
 
 #: src/timeline2/view/previewmanager.cpp:81
 #, kde-format
@@ -38056,7 +37975,7 @@ msgstr "Äänitystaso"
 #: src/timeline2/view/qml/AudioRecordButton.qml:268
 #, kde-format
 msgid "Track is locked. Cannot start Recording."
-msgstr ""
+msgstr "Raita on lukittu. Nauhoitusta ei voi aloittaa."
 
 #: src/timeline2/view/qml/AudioRecordButton.qml:260
 #, kde-format
@@ -38229,12 +38148,11 @@ msgstr "Piilota"
 
 #: src/timeline2/view/qml/Timeline.qml:920
 #: src/timeline2/view/qml/Timeline.qml:930
-#, fuzzy, kde-format
-#| msgid "Not enough audio tracks for all streams (%1)"
+#, kde-format
 msgid "Audio: %1 track for %2 streams"
 msgid_plural "Audio: %1 tracks for %2 streams"
-msgstr[0] "Ääniraitoja ei ole tarpeeksi kaikille kanaville (%1)"
-msgstr[1] "Ääniraitoja ei ole tarpeeksi kaikille kanaville (%1)"
+msgstr[0] "Ääni: %1 raita %2 virtaan"
+msgstr[1] "Ääni: %1 raitaa %2 virtaan"
 
 #: src/timeline2/view/qml/Timeline.qml:1204
 #, fuzzy, kde-format
@@ -38488,16 +38406,14 @@ msgid "Clip not found in project bin"
 msgstr "Leike projektikansiossa"
 
 #: src/timeline2/view/timelinecontroller.cpp:3812
-#, fuzzy, kde-format
-#| msgid "No keyframe data found in clip"
+#, kde-format
 msgid "No timecode metadata found in clip"
-msgstr "Avainruudun dataa ei löytynyt leikkeestä "
+msgstr "Leikkeestä ei löydy aikakoodimetatietoa"
 
 #: src/timeline2/view/timelinecontroller.cpp:3818
-#, fuzzy, kde-format
-#| msgid "Please select a video profile"
+#, kde-format
 msgid "Please select a target track"
-msgstr "Valitse videoprofiili"
+msgstr "Valitse kohderaita"
 
 #: src/timeline2/view/timelinecontroller.cpp:3824
 #, fuzzy, kde-format
@@ -38529,16 +38445,14 @@ msgstr "Aseta ääniviite ennen tasausta"
 
 #: src/timeline2/view/timelinecontroller.cpp:4069
 #: src/timeline2/view/timelinecontroller.cpp:4091
-#, fuzzy, kde-format
-#| msgid "No timecode found in selection"
+#, kde-format
 msgid "No timecode for clip"
-msgstr "Aikakoodi ei löydy valinnasta"
+msgstr "Leikkeelle ei ole aikakoodia"
 
 #: src/timeline2/view/timelinecontroller.cpp:4086
-#, fuzzy, kde-format
-#| msgid "Set audio reference before attempting to align"
+#, kde-format
 msgid "Set timecode reference before attempting to align"
-msgstr "Aseta ääniviite ennen tasausta"
+msgstr "Aseta äänikoodiviite ennen tasausyritystä"
 
 #: src/timeline2/view/timelinecontroller.cpp:4207
 #, kde-format
@@ -38592,17 +38506,15 @@ msgstr ""
 
 #: src/timeline2/view/timelinecontroller.cpp:4714
 #: src/timeline2/view/timelinecontroller.cpp:4770
-#, fuzzy, kde-format
-#| msgid "Replace clip"
+#, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "Korvaa leike"
 
 #: src/timeline2/view/timelinecontroller.cpp:4714
-#, fuzzy, kde-format
-#| msgid "Import selected clips"
+#, kde-format
 msgid "Import New Clip"
-msgstr "Tuo valitut leikkeet"
+msgstr "Tuo uusi leike"
 
 #: src/timeline2/view/timelinecontroller.cpp:4757
 #, kde-format
@@ -39108,12 +39020,12 @@ msgstr "Lisää kuva…"
 #: src/titler/titlewidget.cpp:475
 #, kde-format
 msgid "Undo"
-msgstr ""
+msgstr "Kumoa"
 
 #: src/titler/titlewidget.cpp:483
 #, kde-format
 msgid "Redo"
-msgstr ""
+msgstr "Tee uudelleen"
 
 #: src/titler/titlewidget.cpp:492
 #, kde-format
@@ -39126,16 +39038,14 @@ msgid "Save Title As…"
 msgstr "Tallenna otsikko nimellä…"
 
 #: src/titler/titlewidget.cpp:502
-#, fuzzy, kde-format
-#| msgid "Download New Title Templates..."
+#, kde-format
 msgid "Download New Title Templates…"
-msgstr "Lataa uudet tekstimallit..."
+msgstr "Lataa uudet otsikkomalleja…"
 
 #: src/titler/titlewidget.cpp:577
-#, fuzzy, kde-format
-#| msgid "Free Resize"
+#, kde-format
 msgid "Move / Resize"
-msgstr "Vapaa koko"
+msgstr "Siirrä tai muuta kokoa"
 
 #: src/titler/titlewidget.cpp:622
 #, kde-format
@@ -39148,8 +39058,7 @@ msgid "Create Title"
 msgstr "Luo otsikko"
 
 #: src/titler/titlewidget.cpp:740
-#, fuzzy, kde-format
-#| msgid "Keep aspect ratio"
+#, kde-format
 msgid "Keep Aspect Ratio"
 msgstr "Säilytä kuvasuhde"
 
@@ -39179,16 +39088,14 @@ msgstr "Lisää kuva"
 #: src/titler/titlewidget.cpp:1399 src/titler/titlewidget.cpp:3296
 #: src/titler/titlewidget.cpp:3314 src/titler/titlewidget.cpp:3327
 #: src/titler/titlewidget.cpp:3345
-#, fuzzy, kde-format
-#| msgid "Z-Index:"
+#, kde-format
 msgid "Z-Index"
-msgstr "Z-indeksi:"
+msgstr "Z-indeksi"
 
 #: src/titler/titlewidget.cpp:1638
-#, fuzzy, kde-format
-#| msgid "Change Speed"
+#, kde-format
 msgid "Change Value"
-msgstr "Muuta nopeutta"
+msgstr "Muuta arvoa"
 
 #: src/titler/titlewidget.cpp:1903
 #, kde-format
@@ -39213,10 +39120,9 @@ msgid "+Y"
 msgstr "+Y"
 
 #: src/titler/titlewidget.cpp:1975
-#, fuzzy, kde-format
-#| msgid "Image background"
+#, kde-format
 msgid "Change Background"
-msgstr "Kuvan tausta"
+msgstr "Muuta taustaa"
 
 #: src/titler/titlewidget.cpp:2150
 #, kde-format
@@ -39273,16 +39179,14 @@ msgid ""
 msgstr ""
 
 #: src/titler/titlewidget.cpp:2295
-#, fuzzy, kde-format
-#| msgid "Update Text Clips"
+#, kde-format
 msgid "Update Text"
-msgstr "Päivitä tekstileikkeet"
+msgstr "Päivitä teksti"
 
 #: src/titler/titlewidget.cpp:2348
-#, fuzzy, kde-format
-#| msgid "Update profile"
+#, kde-format
 msgid "Update Shape"
-msgstr "Päivitä profiili"
+msgstr "Päivitä kuvio"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotate)
 #: src/titler/titlewidget.cpp:2416 src/ui/titlewidget_ui.ui:526
@@ -39325,10 +39229,9 @@ msgstr[0] "Tästä otsikosta puuttuu 1 elementti"
 msgstr[1] "Tästä otsikosta puuttuu %1 elementtiä"
 
 #: src/titler/titlewidget.cpp:2702
-#, fuzzy, kde-format
-#| msgid "Delete missing elements"
+#, kde-format
 msgid "Remove missing elements"
-msgstr "Poista puuttuvat elementit"
+msgstr "Poista puuttuvat alkiot"
 
 #: src/titler/titlewidget.cpp:2762
 #, kde-format
@@ -39341,10 +39244,9 @@ msgid "Add as new Title"
 msgstr "Lisää uutena otsikkona"
 
 #: src/titler/titlewidget.cpp:2810
-#, fuzzy, kde-format
-#| msgid "All Missing Items:"
+#, kde-format
 msgid "Delete Missing Items"
-msgstr "Kaikki puuttuvat kohteet:"
+msgstr "Poista puuttuvat kohteet"
 
 #: src/titler/titlewidget.cpp:2828
 #, kde-format
@@ -39381,22 +39283,19 @@ msgid "End Viewport"
 msgstr "Lopeta näkymä"
 
 #: src/titler/titlewidget.cpp:3889
-#, fuzzy, kde-format
-#| msgid "Shadow"
+#, kde-format
 msgid "Update Shadow"
-msgstr "Varjo"
+msgstr "Päivitä varjostus"
 
 #: src/titler/titlewidget.cpp:3914
-#, fuzzy, kde-format
-#| msgid "&Typewriter effect"
+#, kde-format
 msgid "Typewriter Effect"
-msgstr "Kirjoituskoneefekti"
+msgstr "Kirjoituskonetehoste"
 
 #: src/titler/titlewidget.cpp:4040
-#, fuzzy, kde-format
-#| msgid "Insert Order"
+#, kde-format
 msgid "Insert Pattern"
-msgstr "Lisätty"
+msgstr "Lisää kuvio"
 
 #: src/titler/unicodedialog.cpp:42
 #, kde-format
@@ -40446,7 +40345,7 @@ msgstr "Näytteenottotaajuus:"
 #: src/ui/configcapture_ui.ui:144
 #, kde-format
 msgid "Use Device Default Settings"
-msgstr ""
+msgstr "Käytä laitteen oletusasetuksia"
 
 #. i18n: ectx: attribute (title), widget (QWidget, decklink_tab)
 #: src/ui/configcapture_ui.ui:152
@@ -40636,7 +40535,7 @@ msgstr "Varoita, jos välimuistitietoa on yli:"
 #: src/ui/configenv_ui.ui:105
 #, kde-format
 msgid "Show Welcome screen at startup"
-msgstr ""
+msgstr "Näytä käynnistettäessä tervetuloikkuna"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_checkForUpdate)
 #: src/ui/configenv_ui.ui:112
@@ -40674,13 +40573,14 @@ msgstr ""
 #: src/ui/configenv_ui.ui:190
 #, kde-format
 msgid "Drag window from titlebar only"
-msgstr ""
+msgstr "Vedä ikkunaa vain otsikkopalkista"
 
 #. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
 #: src/ui/configenv_ui.ui:197
 #, kde-format
 msgid "This will apply to all KDE applications using the Breeze style."
 msgstr ""
+"Tämä tulee käyttöön kaikissa Breeze-tyyliä käyttävissä KDE-sovelluksissa."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: src/ui/configenv_ui.ui:223
@@ -41718,10 +41618,9 @@ msgstr "Tarkista, sisältääkö projekti tarpeeksi raitoja"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configtimeline_ui.ui:225
-#, fuzzy, kde-format
-#| msgid "Slope"
+#, kde-format
 msgid "Developer:"
-msgstr "Kaltevuus"
+msgstr "Kehittäjä:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_uiDebugMode)
 #: src/ui/configtimeline_ui.ui:232
@@ -41779,7 +41678,7 @@ msgstr "Leikekehykset"
 msgid "Minimum frame interval for automatic keyframes:"
 msgstr ""
 
-#. i18n: ectx: property (text), widget (KContextualHelpButton, kcontextualhelpbutton)
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
 #: src/ui/configtools_ui.ui:103
 #, kde-format
 msgid ""
@@ -42729,10 +42628,9 @@ msgstr "Tyylit"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonEditStyle)
 #: src/ui/managesubtitles_ui.ui:323
-#, fuzzy, kde-format
-#| msgid "Edit Info…"
+#, kde-format
 msgid "Edit…"
-msgstr "Muokkaa tiedot…"
+msgstr "Muokkaa…"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
 #: src/ui/managesubtitles_ui.ui:354
@@ -43244,7 +43142,7 @@ msgstr "Poista parametrit käytöstä, kun tehostetta ei käytetä"
 #: src/ui/proxywarn_ui.ui:88
 #, kde-format
 msgid "Always allow these parameters"
-msgstr ""
+msgstr "Salli aina nämä parametrit"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, allowWarning)
 #: src/ui/proxywarn_ui.ui:95
@@ -43621,10 +43519,9 @@ msgstr "Virheloki"
 
 #. i18n: ectx: property (text), widget (QLabel, postRenderLabel)
 #: src/ui/renderwidget_ui.ui:1065
-#, fuzzy, kde-format
-#| msgid "Abort rendering"
+#, kde-format
 msgid "After rendering:"
-msgstr "Keskeytä hahmonnus"
+msgstr "Hahmonnuksen jälkeen:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, scriptsTab)
 #: src/ui/renderwidget_ui.ui:1098
@@ -44137,7 +44034,7 @@ msgstr "&Tasainen väri:"
 #: src/ui/titlewidget_ui.ui:1034
 #, kde-format
 msgid "&Typewriter effect"
-msgstr "Kirjoituskoneefekti"
+msgstr "&Kirjoituskonetehoste"
 
 #. i18n: ectx: property (text), widget (QLabel, label_variation)
 #: src/ui/titlewidget_ui.ui:1046
@@ -44225,10 +44122,9 @@ msgstr "Reunus "
 
 #. i18n: ectx: property (text), widget (QLabel, label_cornerRadius)
 #: src/ui/titlewidget_ui.ui:1433
-#, fuzzy, kde-format
-#| msgid "Inner radius"
+#, kde-format
 msgid "Corner radius"
-msgstr "Sisäsäde"
+msgstr "Kulman säde"
 
 #. i18n: ectx: property (text), widget (QCheckBox, preserveAspectRatio)
 #: src/ui/titlewidget_ui.ui:1481
@@ -44360,7 +44256,7 @@ msgstr "Lähennystaso:"
 #: src/ui/vectorscope_ui.ui:106
 #, kde-format
 msgid "1.0×"
-msgstr ""
+msgstr "1.0×"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_2)
@@ -44393,7 +44289,7 @@ msgstr "Kierrä 90° askelin"
 #: src/widgets/dragvalue.cpp:269
 #, kde-format
 msgid "Support basic math expression"
-msgstr ""
+msgstr "Matemaattinen peruslauseketuki"
 
 #: src/widgets/dragvalue.cpp:277
 #, kde-format

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 16.08.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:04+0000\n"
+"POT-Creation-Date: 2026-12-07 01:02+0000\n"
 "PO-Revision-Date: 2026-11-14 23:40+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -40442,7 +40442,7 @@ msgstr "關鍵幀"
 msgid "Minimum frame interval for automatic keyframes:"
 msgstr "自動關鍵幀的最小影格間隔："
 
-#. i18n: ectx: property (text), widget (KContextualHelpButton, kcontextualhelpbutton)
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
 #: src/ui/configtools_ui.ui:103
 #, kde-format
 msgid ""

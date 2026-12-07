@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:04+0000\n"
+"POT-Creation-Date: 2026-12-07 01:02+0000\n"
 "PO-Revision-Date: 2012-01-01 20:29+0100\n"
 "Last-Translator: Kjetil Kilhavn <kjetil@kilhavn.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -38813,7 +38813,7 @@ msgstr ""
 msgid "Minimum frame interval for automatic keyframes:"
 msgstr ""
 
-#. i18n: ectx: property (text), widget (KContextualHelpButton, kcontextualhelpbutton)
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
 #: src/ui/configtools_ui.ui:103
 #, kde-format
 msgid ""
