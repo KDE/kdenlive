@@ -42,6 +42,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "timeline2/view/timelinecontroller.h"
 #include "timeline2/view/timelinewidget.h"
 #include "transitions/transitionsrepository.hpp"
+#include "utils/filedesc.h"
 #include <mlt++/MltRepository.h>
 
 #include <KAboutData>
@@ -484,6 +485,95 @@ void Core::initGUI(const QString &MltPath, const QUrl &Url, const QStringList &c
     setCurrentProfile(m_profile);
     profileChanged();
     resetThumbProfile();
+
+    // Setup the file descriptor check
+    int max = 0;
+    int available = FileDesc::checkAvailableFileDescriptors(&max);
+    if (available > 0) {
+        QTimer *timer = new QTimer(this);
+        timer->setInterval(10000);
+        timer->setSingleShot(true);
+        if (KdenliveSettings::checkdescriptors() < 0) {
+            // Auto detect warning level
+            if (max < 120) {
+                KdenliveSettings::setCheckdescriptors(20);
+            } else if (max < 600) {
+                KdenliveSettings::setCheckdescriptors(50);
+            } else {
+                KdenliveSettings::setCheckdescriptors(80);
+            }
+        }
+        connect(this, &Core::doCheckFileDescriptors, this, [timer](bool enable) {
+            if (enable) {
+                timer->start();
+            } else {
+                timer->stop();
+            }
+        });
+        connect(timer, &QTimer::timeout, this, [timer, this] {
+            if (KdenliveSettings::checkdescriptors() == 0) {
+                return;
+            }
+            int max = 0;
+            int available = FileDesc::checkAvailableFileDescriptors(&max);
+            qDebug() << "---------------------\nGOT AVAILABLE DESC: " << available << " / " << max << "\n------------------------------";
+            if (max == 0) {
+                // no valid data, disable descriptors check
+                timer->stop();
+                KdenliveSettings::setCheckdescriptors(0);
+                return;
+            }
+            if (available < KdenliveSettings::checkdescriptors()) {
+                // Increase polling interval and warn user
+                if (!m_fileWatcherStopped) {
+                    m_fileWatcherStopped = true;
+                    timer->setInterval(5000);
+                    QAction *ac = new QAction(QIcon::fromTheme(QStringLiteral("dialog-warning")), i18n("Details"), this);
+                    connect(ac, &QAction::triggered, this, [available]() {
+                        KMessageBox::information(
+                            QApplication::activeWindow(),
+                            i18n("Your system is running out of file descriptors (%1 available). This can lead to crashes. All file monitoring has been "
+                                 "stopped to spare some resources. Check if you can increase the limit on your system, or close other applications. You can "
+                                 "disable the file descriptors check from Kdenlive's settings, in the environment page.",
+                                 available));
+                    });
+                    QList<QAction *> list = {ac};
+                    // Disable file watchers to save resources
+                    Q_EMIT pCore->disableFileWatchers(true);
+                    Q_EMIT pCore->displayBinMessage(i18n("System resources low, disabling file monitoring (%1).", available), KMessageWidget::Warning, list);
+                } else {
+                    // Update available descriptors count
+                    QAction *ac = new QAction(QIcon::fromTheme(QStringLiteral("dialog-warning")), i18n("Details"), this);
+                    connect(ac, &QAction::triggered, this, [available]() {
+                        KMessageBox::information(
+                            QApplication::activeWindow(),
+                            i18n("Your system is running out of file descriptors (%1 available). This can lead to crashes. All file monitoring has been "
+                                 "stopped to spare some resources. Check if you can increase the limit on your system, or close other applications. You can "
+                                 "disable the file descriptors check from Kdenlive's settings, in the environment page.",
+                                 available));
+                    });
+                    QList<QAction *> list = {ac};
+                    // Disable file watchers to save resources
+                    Q_EMIT pCore->disableFileWatchers(true);
+                    Q_EMIT pCore->displayBinMessage(i18n("System resources low, disabling file monitoring (%1).", available), KMessageWidget::Warning, list);
+                }
+            } else if (available < KdenliveSettings::checkdescriptors() * 2) {
+                // Increase polling interval
+                if (m_fileWatcherStopped) {
+                    Q_EMIT pCore->displayBinMessage(i18n("Resources ok, restarting file monitoring", available), KMessageWidget::Positive);
+                    m_fileWatcherStopped = false;
+                }
+                timer->setInterval(8000);
+            } else {
+                if (m_fileWatcherStopped) {
+                    Q_EMIT pCore->displayBinMessage(i18n("Resources ok, restarting file monitoring", available), KMessageWidget::Positive);
+                    m_fileWatcherStopped = false;
+                }
+                timer->setInterval(12000);
+            }
+            timer->start();
+        });
+    }
 
     if (qApp->isSessionRestored()) {
         // NOTE: we are restoring only one window, because Kdenlive only uses one MainWindow
@@ -2493,4 +2583,9 @@ bool Core::isParentBinClip(const ObjectId clipId, const ObjectId binId) const
 bool Core::projectCloseRequested()
 {
     return closing || (currentDoc() && currentDoc()->closing);
+}
+
+bool Core::fileWatcherStopped() const
+{
+    return m_fileWatcherStopped;
 }

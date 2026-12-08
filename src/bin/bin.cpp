@@ -4917,7 +4917,9 @@ void Bin::doDisplayMessage(const QString &text, KMessageWidget::MessageType type
     }
     m_infoMessage->setCloseButtonVisible(showCloseButton || actions.isEmpty());
     m_infoMessage->setMessageType(type);
-    m_infoMessage->animatedShow();
+    if (!m_infoMessage->isVisible()) {
+        m_infoMessage->animatedShow();
+    }
 }
 
 void Bin::doDisplayMessage(const QString &text, KMessageWidget::MessageType type, const QString logInfo)

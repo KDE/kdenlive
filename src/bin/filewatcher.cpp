@@ -4,6 +4,7 @@
 */
 
 #include "filewatcher.hpp"
+#include "core.h"
 
 #include <QFileInfo>
 
@@ -20,6 +21,13 @@ FileWatcher::FileWatcher(QObject *parent)
     m_queueTimer.setInterval(300);
     m_queueTimer.setSingleShot(true);
     connect(&m_queueTimer, &QTimer::timeout, this, &FileWatcher::slotProcessQueue);
+    connect(pCore.get(), &Core::disableFileWatchers, this, [this](bool disable) {
+        if (disable) {
+            m_fileWatcher->stopScan();
+        } else {
+            m_fileWatcher->startScan();
+        }
+    });
 }
 
 void FileWatcher::slotProcessQueue()

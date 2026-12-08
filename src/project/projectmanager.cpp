@@ -453,6 +453,7 @@ bool ProjectManager::closeCurrentDocument(bool saveChanges, bool quit)
             break;
         }
     }
+    Q_EMIT pCore->doCheckFileDescriptors(false);
     if (quit) {
         if (guiConstructed && m_project == nullptr) {
             return false;
@@ -916,6 +917,7 @@ void ProjectManager::finalizeDocumentOpening(KdenliveDoc *document)
 {
     m_notesPlugin->setProject(document);
     Q_EMIT pCore->closeSplash();
+    Q_EMIT pCore->doCheckFileDescriptors(true);
 }
 
 void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBackup)

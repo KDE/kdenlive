@@ -395,6 +395,8 @@ public:
     bool isParentBinClip(const ObjectId clipId, const ObjectId binId) const;
     /** @brief Returns true if the current doc or application is being closed */
     bool projectCloseRequested();
+    /** @brief If the file watchers should be disable because of low file descriptors */
+    bool fileWatcherStopped() const;
 
 private:
     explicit Core(LinuxPackageType packageType, bool debugMode = false);
@@ -438,6 +440,8 @@ private:
     std::shared_ptr<MediaCapture> m_capture;
     QUrl m_mediaCaptureFile;
     QTimer m_hideTimer;
+    /** @brief Used to detect when file watchers are paused in case of low available file descriptors. */
+    bool m_fileWatcherStopped{false};
     void resetThumbProfile();
     /** @brief Build the Splash Screen.
      *  @param firstRun if true, we display the First start Quick Config dialog
@@ -590,9 +594,12 @@ Q_SIGNALS:
     void switchTitleBars();
     void loadLayoutById(QString layoutId, bool onlyIfNoPrevious = false);
     void mainWindowReady();
+    /** @brief disable or re-enable file watchers (used to monitor filesystem changes) to save resources on low available file descriptors */
+    void disableFileWatchers(bool disable);
     void loadLayoutFromData(const QString layout, bool onlyIfNoPrevious = false);
     /** The project profile changed, check if we have a more appropriate layout (horizontal/vertical) */
     void adjustLayoutToDar();
     /** Should be called when the mainwindow has been constructed and before any dialog is shown to hide the splash screen */
     void GUISetupDone();
+    void doCheckFileDescriptors(bool enable);
 };

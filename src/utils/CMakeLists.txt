@@ -6,6 +6,7 @@ set(kdenlive_SRCS
   utils/clipboardproxy.cpp
   utils/colortools.cpp
   utils/devices.cpp
+  utils/filedesc.cpp
   utils/flowlayout.cpp
   utils/gentime.cpp
   utils/qcolorutils.cpp

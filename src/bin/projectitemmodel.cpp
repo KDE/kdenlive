@@ -92,7 +92,6 @@ void ProjectItemModel::buildPlaylist(const QUuid uuid)
     pix.fill(Qt::lightGray);
     m_blankThumb = QIcon();
     m_blankThumb.addPixmap(pix);
-    m_fileWatcher->clear();
     m_extraPlaylists.clear();
     Q_ASSERT(m_projectTractor.use_count() <= 1);
     m_projectTractor.reset();
@@ -686,6 +685,7 @@ void ProjectItemModel::clean(bool quit)
 {
     QWriteLocker locker(&m_lock);
     closing = true;
+    m_fileWatcher->clear();
     m_extraPlaylists.clear();
     std::vector<std::shared_ptr<AbstractProjectItem>> toDelete;
     toDelete.reserve(size_t(rootItem->childCount()));

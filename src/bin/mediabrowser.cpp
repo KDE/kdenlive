@@ -145,6 +145,21 @@ void MediaBrowser::initializeView()
     m_filenameEdit = new KUrlComboBox(KUrlComboBox::Files, true, this);
     m_locationEdit = new KUrlNavigator(places, QUrl(), this);
     connect(m_locationEdit, &KUrlNavigator::urlChanged, this, [this](const QUrl url) { m_op->setUrl(url, true); });
+    connect(pCore.get(), &Core::disableFileWatchers, this, [this](bool disable) {
+        if (!m_op || !isVisible()) {
+            return;
+        }
+        if (disable) {
+            if (m_op->dirLister()->autoUpdate()) {
+                m_op->dirLister()->setAutoUpdate(false);
+            }
+            m_op->dirLister()->stop();
+        } else {
+            if (!m_op->dirLister()->autoUpdate()) {
+                m_op->dirLister()->setAutoUpdate(true);
+            }
+        }
+    });
 
     connect(m_op, &KDirOperator::urlEntered, this, &MediaBrowser::slotUrlEntered);
     connect(m_op, &KDirOperator::viewChanged, this, &MediaBrowser::connectView);
@@ -429,7 +444,7 @@ void MediaBrowser::showEvent(QShowEvent *event)
     if (KdenliveSettings::mediaBrowserInlinePreview()) {
         m_inlinePreview->setChecked(true);
     }
-    if (!m_op->dirLister()->autoUpdate()) {
+    if (!pCore->fileWatcherStopped() && !m_op->dirLister()->autoUpdate()) {
         m_op->dirLister()->setAutoUpdate(true);
     }
     QWidget::showEvent(event);

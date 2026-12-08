@@ -215,9 +215,26 @@ void LibraryWidget::showEvent(QShowEvent *event)
         connect(m_coreLister, &KCoreDirLister::itemsAdded, this, &LibraryWidget::slotItemsAdded);
         connect(m_coreLister, &KCoreDirLister::itemsDeleted, this, &LibraryWidget::slotItemsDeleted);
         connect(m_coreLister, SIGNAL(clear()), this, SLOT(slotClearAll()));
+        connect(pCore.get(), &Core::disableFileWatchers, this, [this](bool disable) {
+            if (!isVisible()) {
+                return;
+            }
+            if (disable) {
+                if (m_coreLister->autoUpdate()) {
+                    m_coreLister->setAutoUpdate(false);
+                }
+                m_coreLister->stop();
+            } else {
+                if (!m_coreLister->autoUpdate()) {
+                    m_coreLister->setAutoUpdate(true);
+                }
+            }
+        });
         m_coreLister->openUrl(QUrl::fromLocalFile(m_directory.absolutePath()));
     }
-    m_coreLister->setAutoUpdate(true);
+    if (!pCore->fileWatcherStopped()) {
+        m_coreLister->setAutoUpdate(true);
+    }
     QWidget::showEvent(event);
 }
 
