@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 03:10+0000\n"
-"PO-Revision-Date: 2026-12-05 20:50+0300\n"
+"PO-Revision-Date: 2026-12-07 17:22+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21476,8 +21476,8 @@ msgid ""
 "<b>Shift Drag</b> for rubberband selection, <b>Alt Drag</b> to scale "
 "multiple keyframes"
 msgstr ""
-"Elastik seçim için <b>Üst Karakter</b> ile sürükleyin; birden çok anahtar "
-"kareyi ölçeklemek için <b>Seçenek</b> ile sürükleyin."
+"Lastik bant seçimi için <b>Üst Karakter</b> ile sürükleyin; birden çok "
+"anahtar kareyi ölçeklemek için <b>Seçenek</b> ile sürükleyin."
 
 #: src/assets/keyframes/view/keyframeview.cpp:153
 #, kde-format
@@ -30729,7 +30729,7 @@ msgid ""
 "<shortcut>Ctrl</shortcut> to apply on current track only, <shortcut>Shift</"
 "shortcut> to also move guides. You can combine both modifiers."
 msgstr ""
-"<shortcut>Kontrol</shortcut>, yalnızca geçerli ize uygulanır, <shortcut>Üst "
+"<shortcut>Kontrol</shortcut>, yalnızca geçerli ize uygulanır; <shortcut>Üst "
 "Karakter</shortcut>, ayrıca kılavuzları da taşır. İki niteleyiciyi aynı anda "
 "kullanabilirsiniz."
 
@@ -30745,8 +30745,8 @@ msgid ""
 "<shortcut>Click</shortcut> on an item to slip, <shortcut>Shift click</"
 "shortcut> for multiple selection"
 msgstr ""
-"Taşımak için bir ögenin üzerine <shortcut>Tıkla</shortcut>, çoklu seçim için "
-"<shortcut>Üst Karakter+Tıkla</shortcut>"
+"Taşımak için bir ögenin üzerine <shortcut>tıklayın</shortcut>; çoklu seçim "
+"için <shortcut>Üst Karakter</shortcut> düğmesini basılı tutup tıklayın."
 
 #: src/mainwindow.cpp:2390
 #, kde-format
@@ -30762,10 +30762,10 @@ msgid ""
 "click</shortcut> for multiple selection, <shortcut>Alt click</shortcut> to "
 "select an item in a group, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
-"Lastik seçimi için <shortcut>Üst Karakter+Sürükle</shortcut>, çoklu seçim "
-"için <shortcut>Üst Karakter+Tıkla</shortcut>, bir gruptaki bir ögeyi seçmek "
-"için <shortcut>Seçenek+Tıkla</shortcut>, kaydırma için <shortcut>Kontrol"
-"+Sürükle</shortcut>"
+"Lastik bant seçimi için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"çoklu seçim için <shortcut>Üst Karakter</shortcut> ile tıklayın; bir "
+"gruptaki bir ögeyi seçmek için <shortcut>Seçenek</shortcut> ile tıklayın; "
+"kaydırma için <shortcut>Kontrol</shortcut> ile sürükleyin."
 
 #: src/mainwindow.cpp:2397
 #, kde-format
@@ -30781,7 +30781,7 @@ msgid ""
 "a lift of all tracks except active one"
 msgstr ""
 "Etkin iz dışındaki tüm izleri yukarı kaldırmayı gerçekleştirmek için bir "
-"proje izleyicisinde bir iz görünümüne <shortcut>tıklayın</shortcut>"
+"proje izleyicisinde bir iz görünümüne <shortcut>tıklayın</shortcut>."
 
 #: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
 #, kde-format
@@ -33310,10 +33310,10 @@ msgid ""
 "shortcut> or <shortcut>arrows</shortcut> to seek, <shortcut>Ctrl wheel</"
 "shortcut> to zoom"
 msgstr ""
-"Oynatmak için <shortcut> tıklayın </shortcut>, tam ekran için <shortcut> "
-"çift tıklayın </shortcut>, araç çubuğu için <shortcut>sağa gelin</shortcut>, "
+"Oynatmak için <shortcut> tıklayın </shortcut>; tam ekran için <shortcut> "
+"çift tıklayın </shortcut>; araç çubuğu için <shortcut>sağa gelin</shortcut>; "
 "gezinmek/aramak için <shortcut>tekerleği</shortcut> veya <shortcut>okları</"
-"shortcut> kullanın, yakınlaştırmak için <shortcut>Kontrol düğmesini ve "
+"shortcut> kullanın; yakınlaştırmak için <shortcut>Kontrol düğmesini ve "
 "tekerleği</shortcut> aynı anda kullanın."
 
 #: src/monitor/view/EffectToolBar.qml:68 src/monitor/view/MaskToolBar.qml:58
@@ -33400,8 +33400,8 @@ msgid ""
 msgstr ""
 "Bir maske başlatmak için <shortcut>tıklayın</shortcut> veya <shortcut>bir "
 "kutuyu sürükleyin</shortcut>; başka bir bölgeyi içermek için <shortcut>Üst "
-"Karakter+Tık</shortcut> yapın; bir bölgeyi dışlamak için <shortcut>Kontrol"
-"+Tık</shortcut> yapın."
+"Karakter</shortcut> ile tıklayın; bir bölgeyi dışlamak için "
+"<shortcut>Kontrol</shortcut> ile tıklayın."
 
 #: src/monitor/view/MonitorAutomask.qml:350
 #, kde-format
@@ -33466,11 +33466,11 @@ msgid ""
 "center-based rescale, <shortcut>Hover right</shortcut> for toolbar, "
 "<shortcut>Click</shortcut> on a center to seek to its keyframe"
 msgstr ""
-"Bir anahtar kare eklemek için <shortcut>çift tıklayın</shortcut>, oranı "
-"koruyan ölçeklendirme için <shortcut>Üst Karakter sürükle</shortcut>, merkez "
-"tabanlı ölçeklendirme için<shortcut>Kontrol sürükle</shortcut>, araç çubuğu "
-"için <shortcut>sağa gelin</shortcut>, bir merkezin anahtar karesine gitmek "
-"için <shortcut>tıklayın</shortcut>"
+"Bir anahtar kare eklemek için <shortcut>çift tıklayın</shortcut>; oranı "
+"koruyan ölçeklendirme için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"merkez tabanlı ölçeklendirme için<shortcut>Kontrol</shortcut> ile "
+"sürükleyin; araç çubuğu için <shortcut>sağa gelin</shortcut>; bir merkezin "
+"anahtar karesine gitmek için <shortcut>tıklayın</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:61
 #, kde-kuit-format
@@ -33479,7 +33479,7 @@ msgid ""
 "<shortcut>Click</shortcut> to add points, <shortcut>Right click</shortcut> "
 "to close shape."
 msgstr ""
-"Puan eklemek için <shortcut>tıklayın</shortcut>, şekli kapatmak için "
+"Puan eklemek için <shortcut>tıklayın</shortcut>; şekli kapatmak için "
 "<shortcut>sağ tıklayın</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:62
@@ -33491,19 +33491,19 @@ msgid ""
 "shortcut> point to delete it, <shortcut>Double click</shortcut> background "
 "to create new keyframe, <shortcut>Hover right</shortcut> for toolbar"
 msgstr ""
-"Yeniden boyutlandırmak için merkeze <shortcut>çift tıklayın</shortcut>, yeni "
-"nokta eklemek için çizgi bölütüne <shortcut>çift tıklayın</shortcut>,  bir "
-"noktayı silmek için üzerine <shortcut>çift tıklayın</shortcut>, yeni bir "
-"anahtar kare oluşturmak için arka plana <shortcut>çift tıklayın</shortcut>, "
-"araç çubuğu için <shortcut>fareyi sağa getirin</shortcut>"
+"Yeniden boyutlandırmak için merkeze <shortcut>çift tıklayın</shortcut>; yeni "
+"nokta eklemek için çizgi bölütüne <shortcut>çift tıklayın</shortcut>; bir "
+"noktayı silmek için üzerine <shortcut>çift tıklayın</shortcut>; yeni bir "
+"anahtar kare oluşturmak için arka plana <shortcut>çift tıklayın</shortcut>; "
+"araç çubuğu için <shortcut>fareyi sağa getirin</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:63
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift drag handle</shortcut> for center-based resize"
 msgstr ""
-"Merkez tabanlı yeniden boyutlandırma için tutacı <shortcut>Üst Karakter ile "
-"sürükle</shortcut>"
+"Merkez tabanlı yeniden boyutlandırma için <shortcut>Üst Karakter</shortcut> "
+"ile tutacı sürükleyin."
 
 #: src/monitor/view/MonitorRotoScene.qml:405
 #, kde-format
@@ -33526,7 +33526,7 @@ msgstr ""
 "1 kare atlamak için <shortcut>tekerlek</shortcut> veya <shortcut>oklar</"
 "shortcut>, 1 saniye atlamak için <shortcut>Üst Karakter</shortcut>, "
 "imleyiciye gitmek için <shortcut>Seçenek</shortcut>, ilk/son kareye gitmek "
-"için <shortcut>Baş</shortcut>/<shortcut>Son</shortcut>"
+"için <shortcut>Baş</shortcut>/<shortcut>Son</shortcut> düğmelerini kullanın."
 
 #: src/monitor/view/MonitorRuler.qml:311
 #, kde-kuit-format
@@ -33535,8 +33535,9 @@ msgid ""
 "<shortcut>Drag</shortcut> to set zone in point, <shortcut>Shift+Drag</"
 "shortcut> to seek while adjusting zone in"
 msgstr ""
-"Bölgeye giriş noktası ayarlamak için <shortcut>sürükle</shortcut>, bölgeye "
-"girerken gezinmek içinse <shortcut>Üst Karakter+sürükle</shortcut>"
+"Bölgeye giriş noktası ayarlamak için <shortcut>sürükleyin</shortcut>; "
+"bölgeye girerken gezinmek için <shortcut>Üst Karakter</shortcut> ile "
+"sürükleyin."
 
 #: src/monitor/view/MonitorRuler.qml:358
 #, kde-kuit-format
@@ -33545,8 +33546,9 @@ msgid ""
 "<shortcut>Drag</shortcut> to set zone out point, <shortcut>Shift+Drag</"
 "shortcut> to seek while adjusting zone out"
 msgstr ""
-"Bölgeden çıkış noktası ayarlamak için <shortcut>sürükle</shortcut>, bölgeden "
-"çıkarken gezinmek içinse <shortcut>Üst Karakter+sürükle</shortcut>"
+"Bölgeden çıkış noktası ayarlamak için <shortcut>sürükleyin</shortcut>; "
+"bölgeden çıkarken gezinmek için <shortcut>Üst Karakter</shortcut> ile "
+"sürükleyin."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, gainButton)
 #: src/monitor/view/MonitorZoomButton.qml:61 src/ui/vectorscope_ui.ui:68
@@ -37381,7 +37383,7 @@ msgstr "Klip Hızı"
 #, kde-format
 msgid "MLT must be compiled with rubberband library to enable pitch correction"
 msgstr ""
-"Perde gamı düzeltmesini etkinleştirmek için MLT, rubberband kitaplığı ile "
+"Perde gamı düzeltmesini etkinleştirmek için MLT, Rubberband kitaplığı ile "
 "birlikte derlenmelidir"
 
 #: src/timeline2/view/dialogs/speeddialog.cpp:52
