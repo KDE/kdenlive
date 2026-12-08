@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:02+0000\n"
+"POT-Creation-Date: 2026-12-08 00:59+0000\n"
 "PO-Revision-Date: 2026-11-28 12:36+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -10542,7 +10542,7 @@ msgstr "рівновіддаленість,пряма проєкція,збер�
 #. i18n: ectx: property (text), widget (QLabel, lblScaling)
 #: data/effects/frei0r/frei0r_defish0r.xml:18
 #: src/scopes/colorscopes/colorplaneexport.cpp:198
-#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:724
+#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
 msgstr "Масштабування"
@@ -21841,7 +21841,7 @@ msgstr "Зберегти ефект"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -21849,7 +21849,7 @@ msgstr "Введіть назву шаблона"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "Введіть назву нового шаблона:"
@@ -26246,12 +26246,12 @@ msgstr "Введіть шлях до програми для редагуван�
 msgid "Please select a video profile"
 msgstr "Будь ласка, виберіть профіль відео"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1556
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Для набуття чинності цим параметром Kdenlive слід перезапустити"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1684
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -30569,14 +30569,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "Учасник основної команди, експертні поради, тестування"
 
 #: src/main.cpp:317
-#, kde-format
-msgid "NAME OF TRANSLATORS"
-msgstr "Юрій Чорноіван"
-
-#: src/main.cpp:317
-#, kde-format
-msgid "EMAIL OF TRANSLATORS"
-msgstr "yurchor@ukr.net"
+#, fuzzy, kde-format
+#| msgid "Save animation as"
+msgctxt "NAME OF TRANSLATORS"
+msgid "Kde Translation Teams"
+msgstr "Зберегти анімацію як"
 
 #: src/main.cpp:322
 #, kde-format
@@ -44305,37 +44302,37 @@ msgstr ""
 "Підтримка базових формул\n"
 "Скористайтеся «%1», щоб отримати довідку щодо значення іншого поля лічильника"
 
-#: src/widgets/dragvalue.cpp:725
+#: src/widgets/dragvalue.cpp:731
 #, kde-format
 msgid "Normal scale"
 msgstr "Звичайне масштабування"
 
-#: src/widgets/dragvalue.cpp:726
+#: src/widgets/dragvalue.cpp:732
 #, kde-format
 msgid "Pixel scale"
 msgstr "Визначення розмірів у пікселях"
 
-#: src/widgets/dragvalue.cpp:727
+#: src/widgets/dragvalue.cpp:733
 #, kde-format
 msgid "Nonlinear scale"
 msgstr "Нелінійне масштабування"
 
-#: src/widgets/dragvalue.cpp:731
+#: src/widgets/dragvalue.cpp:737
 #, kde-format
 msgid "Direct update"
 msgstr "Безпосереднє оновлення"
 
-#: src/widgets/dragvalue.cpp:736
+#: src/widgets/dragvalue.cpp:742
 #, kde-format
 msgid "Reset value"
 msgstr "Відновити типове значення"
 
-#: src/widgets/dragvalue.cpp:741
+#: src/widgets/dragvalue.cpp:747
 #, kde-format
 msgid "Show %1 in timeline"
 msgstr "Показувати %1 на монтажному столі"
 
-#: src/widgets/dragvalue.cpp:1084
+#: src/widgets/dragvalue.cpp:1090
 #, kde-kuit-format
 msgid "Shift + Drag to adjust value one by one."
 msgstr ""
@@ -44439,6 +44436,12 @@ msgstr "%1 хв."
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 год."
+
+#~ msgid "NAME OF TRANSLATORS"
+#~ msgstr "Юрій Чорноіван"
+
+#~ msgid "EMAIL OF TRANSLATORS"
+#~ msgstr "yurchor@ukr.net"
 
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "У Mac OS X режим захоплення ще не реалізовано."

@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:02+0000\n"
-"PO-Revision-Date: 2026-12-05 20:50+0300\n"
+"POT-Creation-Date: 2026-12-08 00:59+0000\n"
+"PO-Revision-Date: 2026-12-07 17:44+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -10494,7 +10494,7 @@ msgstr "Eşit uzaklıklı,Ortografik,Eşit alanlı,Stereografik"
 #. i18n: ectx: property (text), widget (QLabel, lblScaling)
 #: data/effects/frei0r/frei0r_defish0r.xml:18
 #: src/scopes/colorscopes/colorplaneexport.cpp:198
-#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:724
+#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
 msgstr "Ölçeklendirme"
@@ -21477,8 +21477,8 @@ msgid ""
 "<b>Shift Drag</b> for rubberband selection, <b>Alt Drag</b> to scale "
 "multiple keyframes"
 msgstr ""
-"Elastik seçim için <b>Üst Karakter</b> ile sürükleyin; birden çok anahtar "
-"kareyi ölçeklemek için <b>Seçenek</b> ile sürükleyin."
+"Lastik bant seçimi için <b>Üst Karakter</b> ile sürükleyin; birden çok "
+"anahtar kareyi ölçeklemek için <b>Seçenek</b> ile sürükleyin."
 
 #: src/assets/keyframes/view/keyframeview.cpp:153
 #, kde-format
@@ -21592,7 +21592,7 @@ msgstr "Efekti kaydet"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -21600,7 +21600,7 @@ msgstr "Önayar Adı Gir"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "Bu önayarın adını girin:"
@@ -24366,7 +24366,8 @@ msgstr ""
 msgid ""
 "A newline separated list of possible values that will be offered on execution"
 msgstr ""
-"Yürütme sırasında sunulacak olası listelerin yenisatırla ayrılmış bir listesi"
+"Yürütme sırasında sunulacak olası listelerin yeni satırla ayrılmış bir "
+"listesi"
 
 #: src/dialogs/clipjobmanager.cpp:59 src/dialogs/clipjobmanager.cpp:65
 #, kde-kuit-format
@@ -25939,12 +25940,12 @@ msgstr "Video düzenleme uygulaması yolunu girin"
 msgid "Please select a video profile"
 msgstr "Lütfen bir video profili seçin"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1556
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Bu ayarı değiştirmek için Kdenlive yeniden başlatılmalıdır"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1684
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -30205,16 +30206,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "Çekirdek takım üyesi, uzman görüşü, sınama"
 
 #: src/main.cpp:317
-#, kde-format
-msgid "NAME OF TRANSLATORS"
-msgstr "Anıl Özbek, Serdar SOYTETİR, Volkan GEZER, Emir SARI"
-
-#: src/main.cpp:317
-#, kde-format
-msgid "EMAIL OF TRANSLATORS"
-msgstr ""
-"ozbekanil@gmail.com, tulliana@gmail.com, volkangezer@gmail.com, "
-"emir_sari@icloud.com"
+#, fuzzy, kde-format
+#| msgid "Save animation as"
+msgctxt "NAME OF TRANSLATORS"
+msgid "Kde Translation Teams"
+msgstr "Canlandırmayı farklı kaydet"
 
 #: src/main.cpp:322
 #, kde-format
@@ -30680,13 +30676,7 @@ msgid "Zoom Level: %1/%2"
 msgstr "Yakınlaştırma düzeyi: %1/%2"
 
 #: src/mainwindow.cpp:2371
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta "
-#| "drag</shortcut> to move a grouped clip to another track, <shortcut>Ctrl "
-#| "drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -30694,19 +30684,14 @@ msgid ""
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan, "
 "<shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"Lastik seçimi için <shortcut>Üst Karakter+Sürükle</shortcut>, çoklu seçim "
-"için <shortcut>Üst Karakter+Tıkla</shortcut>, gruplanmış bir klibi başka bir "
-"ize taşımak için <shortcut>Meta+Sürükle</shortcut>, kaydırma için "
-"<shortcut>Kontrol+Sürükle</shortcut>"
+"Lastik bant seçimi için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"çoklu seçim için <shortcut>Üst Karakter</shortcut> ile tıklayın; gruplanmış "
+"bir klibi başka bir ize taşımak için <shortcut>Meta</shortcut> ile "
+"sürükleyin; kaydırma için <shortcut>Kontrol</shortcut> ile sürükleyin; "
+"taramak için <shortcut>Üst Karakter</shortcut> ile üzerine gelin."
 
 #: src/mainwindow.cpp:2375
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta + "
-#| "Alt drag</shortcut> to move a grouped clip to another track, "
-#| "<shortcut>Ctrl drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -30714,10 +30699,11 @@ msgid ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan, <shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"Lastik seçimi için <shortcut>Üst Karakter+Sürükle</shortcut>, çoklu seçim "
-"için <shortcut>Üst Karakter+Tıkla</shortcut>, gruplanmış bir klibi başka bir "
-"ize taşımak için <shortcut>Meta+Alt+Sürükle</shortcut>, kaydırma için "
-"<shortcut>Kontrol+Sürükle</shortcut>"
+"Lastik bant seçimi için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"çoklu seçim için <shortcut>Üst Karakter</shortcut> ile tıklayın; gruplanmış "
+"bir klibi başka bir ize taşımak için <shortcut>Meta+Alt</shortcut> ile "
+"sürükleyin; kaydırma için <shortcut>Kontrol</shortcut> ile sürükleyin; "
+"taramak için <shortcut>Üst Karakter</shortcut> ile üzerine gelin."
 
 #: src/mainwindow.cpp:2379
 #, kde-format
@@ -30743,7 +30729,7 @@ msgid ""
 "<shortcut>Ctrl</shortcut> to apply on current track only, <shortcut>Shift</"
 "shortcut> to also move guides. You can combine both modifiers."
 msgstr ""
-"<shortcut>Kontrol</shortcut>, yalnızca geçerli ize uygulanır, <shortcut>Üst "
+"<shortcut>Kontrol</shortcut>, yalnızca geçerli ize uygulanır; <shortcut>Üst "
 "Karakter</shortcut>, ayrıca kılavuzları da taşır. İki niteleyiciyi aynı anda "
 "kullanabilirsiniz."
 
@@ -30759,8 +30745,8 @@ msgid ""
 "<shortcut>Click</shortcut> on an item to slip, <shortcut>Shift click</"
 "shortcut> for multiple selection"
 msgstr ""
-"Taşımak için bir ögenin üzerine <shortcut>Tıkla</shortcut>, çoklu seçim için "
-"<shortcut>Üst Karakter+Tıkla</shortcut>"
+"Taşımak için bir ögenin üzerine <shortcut>tıklayın</shortcut>; çoklu seçim "
+"için <shortcut>Üst Karakter</shortcut> düğmesini basılı tutup tıklayın."
 
 #: src/mainwindow.cpp:2390
 #, kde-format
@@ -30776,10 +30762,10 @@ msgid ""
 "click</shortcut> for multiple selection, <shortcut>Alt click</shortcut> to "
 "select an item in a group, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
-"Lastik seçimi için <shortcut>Üst Karakter+Sürükle</shortcut>, çoklu seçim "
-"için <shortcut>Üst Karakter+Tıkla</shortcut>, bir gruptaki bir ögeyi seçmek "
-"için <shortcut>Seçenek+Tıkla</shortcut>, kaydırma için <shortcut>Kontrol"
-"+Sürükle</shortcut>"
+"Lastik bant seçimi için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"çoklu seçim için <shortcut>Üst Karakter</shortcut> ile tıklayın; bir "
+"gruptaki bir ögeyi seçmek için <shortcut>Seçenek</shortcut> ile tıklayın; "
+"kaydırma için <shortcut>Kontrol</shortcut> ile sürükleyin."
 
 #: src/mainwindow.cpp:2397
 #, kde-format
@@ -30795,7 +30781,7 @@ msgid ""
 "a lift of all tracks except active one"
 msgstr ""
 "Etkin iz dışındaki tüm izleri yukarı kaldırmayı gerçekleştirmek için bir "
-"proje izleyicisinde bir iz görünümüne <shortcut>tıklayın</shortcut>"
+"proje izleyicisinde bir iz görünümüne <shortcut>tıklayın</shortcut>."
 
 #: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
 #, kde-format
@@ -33324,10 +33310,10 @@ msgid ""
 "shortcut> or <shortcut>arrows</shortcut> to seek, <shortcut>Ctrl wheel</"
 "shortcut> to zoom"
 msgstr ""
-"Oynatmak için <shortcut> tıklayın </shortcut>, tam ekran için <shortcut> "
-"çift tıklayın </shortcut>, araç çubuğu için <shortcut>sağa gelin</shortcut>, "
+"Oynatmak için <shortcut> tıklayın </shortcut>; tam ekran için <shortcut> "
+"çift tıklayın </shortcut>; araç çubuğu için <shortcut>sağa gelin</shortcut>; "
 "gezinmek/aramak için <shortcut>tekerleği</shortcut> veya <shortcut>okları</"
-"shortcut> kullanın, yakınlaştırmak için <shortcut>Kontrol düğmesini ve "
+"shortcut> kullanın; yakınlaştırmak için <shortcut>Kontrol düğmesini ve "
 "tekerleği</shortcut> aynı anda kullanın."
 
 #: src/monitor/view/EffectToolBar.qml:68 src/monitor/view/MaskToolBar.qml:58
@@ -33414,8 +33400,8 @@ msgid ""
 msgstr ""
 "Bir maske başlatmak için <shortcut>tıklayın</shortcut> veya <shortcut>bir "
 "kutuyu sürükleyin</shortcut>; başka bir bölgeyi içermek için <shortcut>Üst "
-"Karakter+Tık</shortcut> yapın; bir bölgeyi dışlamak için <shortcut>Kontrol"
-"+Tık</shortcut> yapın."
+"Karakter</shortcut> ile tıklayın; bir bölgeyi dışlamak için "
+"<shortcut>Kontrol</shortcut> ile tıklayın."
 
 #: src/monitor/view/MonitorAutomask.qml:350
 #, kde-format
@@ -33480,11 +33466,11 @@ msgid ""
 "center-based rescale, <shortcut>Hover right</shortcut> for toolbar, "
 "<shortcut>Click</shortcut> on a center to seek to its keyframe"
 msgstr ""
-"Bir anahtar kare eklemek için <shortcut>çift tıklayın</shortcut>, oranı "
-"koruyan ölçeklendirme için <shortcut>Üst Karakter sürükle</shortcut>, merkez "
-"tabanlı ölçeklendirme için<shortcut>Kontrol sürükle</shortcut>, araç çubuğu "
-"için <shortcut>sağa gelin</shortcut>, bir merkezin anahtar karesine gitmek "
-"için <shortcut>tıklayın</shortcut>"
+"Bir anahtar kare eklemek için <shortcut>çift tıklayın</shortcut>; oranı "
+"koruyan ölçeklendirme için <shortcut>Üst Karakter</shortcut> ile sürükleyin; "
+"merkez tabanlı ölçeklendirme için<shortcut>Kontrol</shortcut> ile "
+"sürükleyin; araç çubuğu için <shortcut>sağa gelin</shortcut>; bir merkezin "
+"anahtar karesine gitmek için <shortcut>tıklayın</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:61
 #, kde-kuit-format
@@ -33493,7 +33479,7 @@ msgid ""
 "<shortcut>Click</shortcut> to add points, <shortcut>Right click</shortcut> "
 "to close shape."
 msgstr ""
-"Puan eklemek için <shortcut>tıklayın</shortcut>, şekli kapatmak için "
+"Puan eklemek için <shortcut>tıklayın</shortcut>; şekli kapatmak için "
 "<shortcut>sağ tıklayın</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:62
@@ -33505,19 +33491,19 @@ msgid ""
 "shortcut> point to delete it, <shortcut>Double click</shortcut> background "
 "to create new keyframe, <shortcut>Hover right</shortcut> for toolbar"
 msgstr ""
-"Yeniden boyutlandırmak için merkeze <shortcut>çift tıklayın</shortcut>, yeni "
-"nokta eklemek için çizgi bölütüne <shortcut>çift tıklayın</shortcut>,  bir "
-"noktayı silmek için üzerine <shortcut>çift tıklayın</shortcut>, yeni bir "
-"anahtar kare oluşturmak için arka plana <shortcut>çift tıklayın</shortcut>, "
-"araç çubuğu için <shortcut>fareyi sağa getirin</shortcut>"
+"Yeniden boyutlandırmak için merkeze <shortcut>çift tıklayın</shortcut>; yeni "
+"nokta eklemek için çizgi bölütüne <shortcut>çift tıklayın</shortcut>; bir "
+"noktayı silmek için üzerine <shortcut>çift tıklayın</shortcut>; yeni bir "
+"anahtar kare oluşturmak için arka plana <shortcut>çift tıklayın</shortcut>; "
+"araç çubuğu için <shortcut>fareyi sağa getirin</shortcut>."
 
 #: src/monitor/view/MonitorRotoScene.qml:63
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift drag handle</shortcut> for center-based resize"
 msgstr ""
-"Merkez tabanlı yeniden boyutlandırma için tutacı <shortcut>Üst Karakter ile "
-"sürükle</shortcut>"
+"Merkez tabanlı yeniden boyutlandırma için <shortcut>Üst Karakter</shortcut> "
+"ile tutacı sürükleyin."
 
 #: src/monitor/view/MonitorRotoScene.qml:405
 #, kde-format
@@ -33540,7 +33526,7 @@ msgstr ""
 "1 kare atlamak için <shortcut>tekerlek</shortcut> veya <shortcut>oklar</"
 "shortcut>, 1 saniye atlamak için <shortcut>Üst Karakter</shortcut>, "
 "imleyiciye gitmek için <shortcut>Seçenek</shortcut>, ilk/son kareye gitmek "
-"için <shortcut>Baş</shortcut>/<shortcut>Son</shortcut>"
+"için <shortcut>Baş</shortcut>/<shortcut>Son</shortcut> düğmelerini kullanın."
 
 #: src/monitor/view/MonitorRuler.qml:311
 #, kde-kuit-format
@@ -33549,8 +33535,9 @@ msgid ""
 "<shortcut>Drag</shortcut> to set zone in point, <shortcut>Shift+Drag</"
 "shortcut> to seek while adjusting zone in"
 msgstr ""
-"Bölgeye giriş noktası ayarlamak için <shortcut>sürükle</shortcut>, bölgeye "
-"girerken gezinmek içinse <shortcut>Üst Karakter+sürükle</shortcut>"
+"Bölgeye giriş noktası ayarlamak için <shortcut>sürükleyin</shortcut>; "
+"bölgeye girerken gezinmek için <shortcut>Üst Karakter</shortcut> ile "
+"sürükleyin."
 
 #: src/monitor/view/MonitorRuler.qml:358
 #, kde-kuit-format
@@ -33559,8 +33546,9 @@ msgid ""
 "<shortcut>Drag</shortcut> to set zone out point, <shortcut>Shift+Drag</"
 "shortcut> to seek while adjusting zone out"
 msgstr ""
-"Bölgeden çıkış noktası ayarlamak için <shortcut>sürükle</shortcut>, bölgeden "
-"çıkarken gezinmek içinse <shortcut>Üst Karakter+sürükle</shortcut>"
+"Bölgeden çıkış noktası ayarlamak için <shortcut>sürükleyin</shortcut>; "
+"bölgeden çıkarken gezinmek için <shortcut>Üst Karakter</shortcut> ile "
+"sürükleyin."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, gainButton)
 #: src/monitor/view/MonitorZoomButton.qml:61 src/ui/vectorscope_ui.ui:68
@@ -37396,7 +37384,7 @@ msgstr "Klip Hızı"
 #, kde-format
 msgid "MLT must be compiled with rubberband library to enable pitch correction"
 msgstr ""
-"Perde gamı düzeltmesini etkinleştirmek için MLT, rubberband kitaplığı ile "
+"Perde gamı düzeltmesini etkinleştirmek için MLT, Rubberband kitaplığı ile "
 "birlikte derlenmelidir"
 
 #: src/timeline2/view/dialogs/speeddialog.cpp:52
@@ -38869,7 +38857,7 @@ msgstr ""
 #: src/titler/unicodedialog.cpp:161
 #, kde-format
 msgid "Line Feed (newline character, \\\\n)"
-msgstr "Satır Beslemesi (yenisatır karakteri, \\\\n)"
+msgstr "Satır Beslemesi (yeni satır karakteri, \\\\n)"
 
 #: src/titler/unicodedialog.cpp:163
 #, kde-format
@@ -43801,37 +43789,37 @@ msgstr ""
 "Temel matematik ifadeleri desteği\n"
 "Diğer döndürme kutusunun değerine başvurmak için “%1” kullanın"
 
-#: src/widgets/dragvalue.cpp:725
+#: src/widgets/dragvalue.cpp:731
 #, kde-format
 msgid "Normal scale"
 msgstr "Normal ölçek"
 
-#: src/widgets/dragvalue.cpp:726
+#: src/widgets/dragvalue.cpp:732
 #, kde-format
 msgid "Pixel scale"
 msgstr "Piksel ölçeği"
 
-#: src/widgets/dragvalue.cpp:727
+#: src/widgets/dragvalue.cpp:733
 #, kde-format
 msgid "Nonlinear scale"
 msgstr "Doğrusal olmayan ölçek"
 
-#: src/widgets/dragvalue.cpp:731
+#: src/widgets/dragvalue.cpp:737
 #, kde-format
 msgid "Direct update"
 msgstr "Doğrudan güncelleme"
 
-#: src/widgets/dragvalue.cpp:736
+#: src/widgets/dragvalue.cpp:742
 #, kde-format
 msgid "Reset value"
 msgstr "Değeri sıfırla"
 
-#: src/widgets/dragvalue.cpp:741
+#: src/widgets/dragvalue.cpp:747
 #, kde-format
 msgid "Show %1 in timeline"
 msgstr "%1 ögesini zaman akışında göster"
 
-#: src/widgets/dragvalue.cpp:1084
+#: src/widgets/dragvalue.cpp:1090
 #, kde-kuit-format
 msgid "Shift + Drag to adjust value one by one."
 msgstr ""
@@ -43936,6 +43924,14 @@ msgstr "%1 dk"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 sa"
+
+#~ msgid "NAME OF TRANSLATORS"
+#~ msgstr "Anıl Özbek, Serdar SOYTETİR, Volkan GEZER, Emir SARI"
+
+#~ msgid "EMAIL OF TRANSLATORS"
+#~ msgstr ""
+#~ "ozbekanil@gmail.com, tulliana@gmail.com, volkangezer@gmail.com, "
+#~ "emir_sari@icloud.com"
 
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "Yakalama, macOS üzerinde henüz kullanılamıyor."

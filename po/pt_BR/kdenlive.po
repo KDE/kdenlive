@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:02+0000\n"
+"POT-Creation-Date: 2026-12-08 00:59+0000\n"
 "PO-Revision-Date: 2026-11-28 07:24-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -10531,7 +10531,7 @@ msgstr "Equidistante,Ortográfico,Área igual,Estereográfico"
 #. i18n: ectx: property (text), widget (QLabel, lblScaling)
 #: data/effects/frei0r/frei0r_defish0r.xml:18
 #: src/scopes/colorscopes/colorplaneexport.cpp:198
-#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:724
+#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
 msgstr "Dimensionar"
@@ -21811,7 +21811,7 @@ msgstr "Salvar efeito"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -21819,7 +21819,7 @@ msgstr "Insira o nome da predefinição"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "Insira o nome desta predefinição:"
@@ -26179,12 +26179,12 @@ msgstr "Digite o caminho para o aplicativo de edição de vídeo"
 msgid "Please select a video profile"
 msgstr "Favor selecionar um perfil de vídeo"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1556
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "O Kdenlive deve ser reiniciado para alterar esta definição"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1684
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -30473,18 +30473,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "Membro da equipe principal, consultoria especializada, testes"
 
 #: src/main.cpp:317
-#, kde-format
-msgid "NAME OF TRANSLATORS"
-msgstr ""
-"Marcelo Soares Souza, Wille Marcel, Thiago Lima de Sousa, André Marcelo "
-"Alvarenga"
-
-#: src/main.cpp:317
-#, kde-format
-msgid "EMAIL OF TRANSLATORS"
-msgstr ""
-"marcelo@juntadados.org, wille@riseup.net, filhosdaweb@gmail.com, "
-"alvarenga@kde.org"
+#, fuzzy, kde-format
+#| msgid "Save animation as"
+msgctxt "NAME OF TRANSLATORS"
+msgid "Kde Translation Teams"
+msgstr "Salvar animação como"
 
 #: src/main.cpp:322
 #, kde-format
@@ -44117,37 +44110,37 @@ msgstr ""
 "Suporte a expressões matemáticas básicas\n"
 "Use \"%1\" para referenciar o valor de outra caixa de seleção."
 
-#: src/widgets/dragvalue.cpp:725
+#: src/widgets/dragvalue.cpp:731
 #, kde-format
 msgid "Normal scale"
 msgstr "Escala normal"
 
-#: src/widgets/dragvalue.cpp:726
+#: src/widgets/dragvalue.cpp:732
 #, kde-format
 msgid "Pixel scale"
 msgstr "Escala em Pixel"
 
-#: src/widgets/dragvalue.cpp:727
+#: src/widgets/dragvalue.cpp:733
 #, kde-format
 msgid "Nonlinear scale"
 msgstr "Escala não-linear"
 
-#: src/widgets/dragvalue.cpp:731
+#: src/widgets/dragvalue.cpp:737
 #, kde-format
 msgid "Direct update"
 msgstr "Atualização direta"
 
-#: src/widgets/dragvalue.cpp:736
+#: src/widgets/dragvalue.cpp:742
 #, kde-format
 msgid "Reset value"
 msgstr "Restaurar Valor"
 
-#: src/widgets/dragvalue.cpp:741
+#: src/widgets/dragvalue.cpp:747
 #, kde-format
 msgid "Show %1 in timeline"
 msgstr "Mostrar %1 na linha do tempo"
 
-#: src/widgets/dragvalue.cpp:1084
+#: src/widgets/dragvalue.cpp:1090
 #, kde-kuit-format
 msgid "Shift + Drag to adjust value one by one."
 msgstr "Shift + arraste para ajustar o valor um por um."
@@ -44250,6 +44243,16 @@ msgstr "%1min"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
+
+#~ msgid "NAME OF TRANSLATORS"
+#~ msgstr ""
+#~ "Marcelo Soares Souza, Wille Marcel, Thiago Lima de Sousa, André Marcelo "
+#~ "Alvarenga"
+
+#~ msgid "EMAIL OF TRANSLATORS"
+#~ msgstr ""
+#~ "marcelo@juntadados.org, wille@riseup.net, filhosdaweb@gmail.com, "
+#~ "alvarenga@kde.org"
 
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "Captura ainda não está disponível no Mac OS X."

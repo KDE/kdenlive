@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:02+0000\n"
+"POT-Creation-Date: 2026-12-08 00:59+0000\n"
 "PO-Revision-Date: 2025-03-22 22:36+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -10818,7 +10818,7 @@ msgstr "Ekvidista, ortografia, egalea, stereografia"
 #. i18n: ectx: property (text), widget (QLabel, lblScaling)
 #: data/effects/frei0r/frei0r_defish0r.xml:18
 #: src/scopes/colorscopes/colorplaneexport.cpp:198
-#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:724
+#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
 msgstr "Skalado"
@@ -22335,7 +22335,7 @@ msgstr "Konservi efekton"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -22343,7 +22343,7 @@ msgstr "Enigi Antaŭdifinitan Nomon"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "Enigu la nomon de ĉi tiu antaŭmeto:"
@@ -26753,12 +26753,12 @@ msgstr "Enigu vojon al la aŭda redakta aplikaĵo"
 msgid "Please select a video profile"
 msgstr "Bonvolu elekti videoprofilon"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1556
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Kdenlive devas esti rekomencita por ŝanĝi ĉi tiun agordon"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1684
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -31075,14 +31075,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "Spertaj konsiloj, testado"
 
 #: src/main.cpp:317
-#, kde-format
-msgid "NAME OF TRANSLATORS"
-msgstr "NAME OF TRANSLATORS"
-
-#: src/main.cpp:317
-#, kde-format
-msgid "EMAIL OF TRANSLATORS"
-msgstr "RETRESTESO DE TRADUKTOJ"
+#, fuzzy, kde-format
+#| msgid "Save animation as"
+msgctxt "NAME OF TRANSLATORS"
+msgid "Kde Translation Teams"
+msgstr "Konservi animacion kiel"
 
 #: src/main.cpp:322
 #, kde-format
@@ -44894,37 +44891,37 @@ msgid ""
 "use \"%1\" to reference other spinbox's value"
 msgstr ""
 
-#: src/widgets/dragvalue.cpp:725
+#: src/widgets/dragvalue.cpp:731
 #, kde-format
 msgid "Normal scale"
 msgstr "Normala skalo"
 
-#: src/widgets/dragvalue.cpp:726
+#: src/widgets/dragvalue.cpp:732
 #, kde-format
 msgid "Pixel scale"
 msgstr "Rastrumera skalo"
 
-#: src/widgets/dragvalue.cpp:727
+#: src/widgets/dragvalue.cpp:733
 #, kde-format
 msgid "Nonlinear scale"
 msgstr "Nelinia skalo"
 
-#: src/widgets/dragvalue.cpp:731
+#: src/widgets/dragvalue.cpp:737
 #, kde-format
 msgid "Direct update"
 msgstr "Rekta ĝisdatigo"
 
-#: src/widgets/dragvalue.cpp:736
+#: src/widgets/dragvalue.cpp:742
 #, kde-format
 msgid "Reset value"
 msgstr "Restarigi valoron"
 
-#: src/widgets/dragvalue.cpp:741
+#: src/widgets/dragvalue.cpp:747
 #, kde-format
 msgid "Show %1 in timeline"
 msgstr "Montri %1 en templinio"
 
-#: src/widgets/dragvalue.cpp:1084
+#: src/widgets/dragvalue.cpp:1090
 #, kde-kuit-format
 msgid "Shift + Drag to adjust value one by one."
 msgstr "Shift + Trenu por ĝustigi valoron unu post alia."
@@ -45027,6 +45024,12 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
+
+#~ msgid "NAME OF TRANSLATORS"
+#~ msgstr "NAME OF TRANSLATORS"
+
+#~ msgid "EMAIL OF TRANSLATORS"
+#~ msgstr "RETRESTESO DE TRADUKTOJ"
 
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "Kaptado ankoraŭ ne haveblas ĉe Mac OS X."

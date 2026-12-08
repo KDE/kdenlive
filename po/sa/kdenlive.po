@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:02+0000\n"
+"POT-Creation-Date: 2026-12-08 00:59+0000\n"
 "PO-Revision-Date: 2024-12-29 22:43+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -10545,7 +10545,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, lblScaling)
 #: data/effects/frei0r/frei0r_defish0r.xml:18
 #: src/scopes/colorscopes/colorplaneexport.cpp:198
-#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:724
+#: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
 msgstr "स्केलिंग्"
@@ -21923,7 +21923,7 @@ msgstr "प्रभावं रक्षतु"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -21931,7 +21931,7 @@ msgstr "पूर्वनिर्धारितनाम प्रविष�
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1681
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "अस्य पूर्वनिर्धारितस्य नाम प्रविशतु :"
@@ -26326,12 +26326,12 @@ msgstr "श्रव्यसम्पादनअनुप्रयोगस्
 msgid "Please select a video profile"
 msgstr "कृपया एकं विडियो प्रोफाइलं चिनोतु"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1556
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "एतत् सेटिङ्ग् परिवर्तयितुं Kdenlive पुनः आरभणीयम्"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1684
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -30613,14 +30613,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "विशेषज्ञ सल्लाहः, परीक्षणम्"
 
 #: src/main.cpp:317
-#, kde-format
-msgid "NAME OF TRANSLATORS"
-msgstr "अनुवादकानां नाम"
-
-#: src/main.cpp:317
-#, kde-format
-msgid "EMAIL OF TRANSLATORS"
-msgstr "अनुवादकानां ईमेल"
+#, fuzzy, kde-format
+#| msgid "Save animation as"
+msgctxt "NAME OF TRANSLATORS"
+msgid "Kde Translation Teams"
+msgstr "एनिमेशनं यथा रक्षन्तु"
 
 #: src/main.cpp:322
 #, kde-format
@@ -44349,37 +44346,37 @@ msgid ""
 "use \"%1\" to reference other spinbox's value"
 msgstr ""
 
-#: src/widgets/dragvalue.cpp:725
+#: src/widgets/dragvalue.cpp:731
 #, kde-format
 msgid "Normal scale"
 msgstr "सामान्य स्केल"
 
-#: src/widgets/dragvalue.cpp:726
+#: src/widgets/dragvalue.cpp:732
 #, kde-format
 msgid "Pixel scale"
 msgstr "पिक्सेल स्केल"
 
-#: src/widgets/dragvalue.cpp:727
+#: src/widgets/dragvalue.cpp:733
 #, kde-format
 msgid "Nonlinear scale"
 msgstr "अरैखिक स्केल"
 
-#: src/widgets/dragvalue.cpp:731
+#: src/widgets/dragvalue.cpp:737
 #, kde-format
 msgid "Direct update"
 msgstr "प्रत्यक्षं अद्यतनम्"
 
-#: src/widgets/dragvalue.cpp:736
+#: src/widgets/dragvalue.cpp:742
 #, kde-format
 msgid "Reset value"
 msgstr "मूल्यं पुनः सेट् कुर्वन्तु"
 
-#: src/widgets/dragvalue.cpp:741
+#: src/widgets/dragvalue.cpp:747
 #, kde-format
 msgid "Show %1 in timeline"
 msgstr "समयरेखायां %1 दर्शयतु"
 
-#: src/widgets/dragvalue.cpp:1084
+#: src/widgets/dragvalue.cpp:1090
 #, kde-kuit-format
 msgid "Shift + Drag to adjust value one by one."
 msgstr "एकैकं मूल्यं समायोजयितुं Shift + Drag ।"
@@ -44482,6 +44479,12 @@ msgstr "%1म्"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ह"
+
+#~ msgid "NAME OF TRANSLATORS"
+#~ msgstr "अनुवादकानां नाम"
+
+#~ msgid "EMAIL OF TRANSLATORS"
+#~ msgstr "अनुवादकानां ईमेल"
 
 #~ msgid "Capture is not yet available on Mac OS X."
 #~ msgstr "Mac OS X इत्यत्र अद्यापि Capture उपलब्धं नास्ति ।"
