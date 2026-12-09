@@ -431,7 +431,7 @@ void TimelineTabs::populateActions(KActionCollection *actions)
     };
     bind(QStringLiteral("delete_timeline_selection"), [](TimelineController *controller) { controller->deleteSelectedClips(); });
     bind(QStringLiteral("audio_record"), [](TimelineController *controller) {
-        if (pCore->isMediaMonitoring() || pCore->isMediaCapturing()) {
+        if (pCore->isMediaMonitoring() || pCore->isMediaCapturing() || pCore->captureShowsCountDown()) {
             controller->switchRecording();
         } else {
             pCore->displayMessage(i18n("Enable audio monitoring from the Mixer to record"), ErrorMessage);

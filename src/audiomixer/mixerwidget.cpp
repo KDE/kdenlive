@@ -403,8 +403,8 @@ void MixerWidget::setupConnections()
 
     if (m_monitor) {
         connect(m_monitor, &QToolButton::toggled, this, [&](bool toggled) {
-            if (!toggled && (m_recording || pCore->isMediaCapturing())) {
-                // Abort recording if in progress
+            if (!toggled && (m_recording || pCore->isMediaCapturing() || pCore->captureShowsCountDown())) {
+                // Abort the recording or the countdown if in progress
                 Q_EMIT pCore->recordAudio(m_tid, false);
             }
             m_manager->monitorAudio(m_tid, toggled);

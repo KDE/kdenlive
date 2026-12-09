@@ -3753,7 +3753,7 @@ bool MainWindow::eventFilter(QObject *object, QEvent *event)
     switch (event->type()) {
     case QEvent::ShortcutOverride:
         if (static_cast<QKeyEvent *>(event)->key() == Qt::Key_Escape) {
-            if (pCore->isMediaCapturing()) {
+            if (pCore->isMediaCapturing() || pCore->captureShowsCountDown()) {
                 pCore->switchCapture();
                 return true;
             }

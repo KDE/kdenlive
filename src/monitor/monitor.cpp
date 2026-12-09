@@ -1978,20 +1978,19 @@ void Monitor::slotSwitchPlay()
     m_speedIndex = 0;
     bool play = m_playAction->isActive();
     switch (pCore->getAudioDevice()->recordStatus()) {
-    case MediaCapture::RecordRecording: {
-        int recState = pCore->getAudioDevice()->recordState();
-        if (recState == QMediaRecorder::RecordingState) {
-            if (!play) {
-                pCore->getAudioDevice()->pauseRecording();
-            }
-        } else if (recState == QMediaRecorder::PausedState && play) {
+    case RecordState::Recording:
+        if (!play) {
+            pCore->getAudioDevice()->pauseRecording();
+        }
+        break;
+    case RecordState::Paused:
+        if (play) {
             pCore->getAudioDevice()->resumeRecording();
         }
         break;
-    }
-    case MediaCapture::RecordShowingCountDown:
+    case RecordState::CountDown:
         return;
-    case MediaCapture::RecordMonitoring:
+    case RecordState::Monitoring:
         // Play as normal
     default:
         break;

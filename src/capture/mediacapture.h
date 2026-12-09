@@ -7,6 +7,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #pragma once
 
+#include "recordstate.h"
 #include "wavfilewriter.h"
 
 #include <KMessageWidget>
@@ -65,15 +66,13 @@ class MediaCapture : public QObject
     Q_PROPERTY(int recDuration READ recDuration NOTIFY recDurationChanged)
 
 public:
-    enum RECORDSTATUS { RecordReady, RecordBusy, RecordMonitoring, RecordRecording, RecordShowingCountDown };
-
     MediaCapture(QObject *parent);
     ~MediaCapture() override;
     void recordAudio(const QUuid &uuid, int tid, bool record);
     // TODO: fix video capture
     // void recordVideo(int tid, bool /*record*/);
     /** @brief Returns the audio record status **/
-    MediaCapture::RECORDSTATUS recordStatus() const;
+    RecordState::Status recordStatus() const;
     /** @brief Sets m_path to selected output location **/
     void setCaptureOutputLocation();
     /** @brief Returns m_path **/
@@ -86,6 +85,7 @@ public:
     int getState();
     int currentState;
     Q_INVOKABLE QVector<qreal> levels() const;
+    /** @brief QMediaRecorder::RecorderState value of the recording (QML, recmanager.cpp and getState() use these values) */
     Q_INVOKABLE int recordState() const;
     Q_INVOKABLE int recDuration() const;
     bool changeMonitorState(int tid, bool run);
@@ -94,7 +94,9 @@ public:
     Q_INVOKABLE void switchMonitorState(int tid, bool run);
     void pauseRecording();
     void resumeRecording();
-    /** @brief Start the real audio capture **/
+    /** @brief Starts the countdown (allowCountDown true and enabled in the settings) or the recording, after recordAudio().
+     *  allowCountDown false starts the recording at the end of the countdown, unless it was cancelled.
+     *  Returns the recorded track, or -1 if no recording started */
     int startCapture(bool allowCountDown);
     void initializeAudioSetup();
 
@@ -115,23 +117,17 @@ private:
     QUrl m_path;
     QVector<qreal> m_levels;
     QVector<double> m_recLevels;
-    RECORDSTATUS m_recordStatus{RecordReady};
-    /** @brief QMediaRecorder::RecorderState value of the recording (monitor.cpp and recmanager.cpp use these values) */
-    int m_recordState;
+    RecordState m_state;
     /** @brief Last recorded frame */
     int m_lastPos;
     /** @brief Duration of pre-pause recording */
     int m_recOffset;
+    /** @brief Track requested by the last recordAudio() start; the recorded track is m_state.track() */
     int m_tid;
-    /** @brief Track of the running recording, used for recordStateChanged; -1 when no recording runs */
-    int m_recordingTid{-1};
-    /** @brief true if we started the record countdown */
-    bool m_readyForRecord;
     QMutex m_recMutex;
-    /** @brief Starts writing the file, or resumes a paused recording */
-    void recordOrResume();
-    /** @brief Sets the recording state and status; on stop, clears the levels and finalizes the recording */
-    void setRecordState(QMediaRecorder::RecorderState state);
+    /** @brief Completes the WAV file and returns to monitoring. The stop is reported (recordStateChanged, finalizeRecording)
+     *  from the event loop */
+    void stopRecording();
 
 Q_SIGNALS:
     void levelsChanged();

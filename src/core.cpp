@@ -1964,22 +1964,22 @@ void Core::gotAudioDeviceMessage(const QString &message, KMessageWidget::Message
 
 bool Core::isMediaMonitoring() const
 {
-    return m_capture && m_capture->recordStatus() == MediaCapture::RecordMonitoring;
+    return m_capture && m_capture->recordStatus() == RecordState::Monitoring;
 }
 
 bool Core::isMediaCapturing() const
 {
-    return m_capture && m_capture->recordStatus() == MediaCapture::RecordRecording;
+    return m_capture && (m_capture->recordStatus() == RecordState::Recording || m_capture->recordStatus() == RecordState::Paused);
 }
 
 bool Core::captureShowsCountDown() const
 {
-    return m_capture && m_capture->recordStatus() == MediaCapture::RecordShowingCountDown;
+    return m_capture && m_capture->recordStatus() == RecordState::CountDown;
 }
 
 void Core::switchCapture()
 {
-    Q_EMIT recordAudio(-1, !isMediaCapturing());
+    Q_EMIT recordAudio(-1, !isMediaCapturing() && !captureShowsCountDown());
 }
 
 MediaCapture *Core::audioCapture()

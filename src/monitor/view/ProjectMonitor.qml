@@ -56,8 +56,8 @@ Item {
     function startCountdown() {
         countDownLoader.source = "Countdown.qml"
     }
+    // Hides the countdown without starting the recording (cancel or stop)
     function stopCountdown() {
-        root.startRecording(false)
         countDownLoader.source = ""
     }
 
@@ -138,7 +138,9 @@ Item {
             Connections {
                 target: countDownLoader.item
 
+                // The countdown reached 0: start the recording
                 function onStopCountdown() {
+                    root.startRecording(false)
                     root.stopCountdown()
                 }
             }

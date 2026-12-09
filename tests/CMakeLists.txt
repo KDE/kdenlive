@@ -31,6 +31,7 @@ set(KdenliveTest_SOURCES
     nestingtest.cpp
     projectpathstest.cpp
     otiotest.cpp
+    recordstatetest.cpp
     regressions.cpp
     rendermodeltest.cpp
     renderservertest.cpp
