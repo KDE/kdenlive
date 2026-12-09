@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bosnianuniversetranslation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:59+0000\n"
+"POT-Creation-Date: 2026-12-09 01:04+0000\n"
 "PO-Revision-Date: 2015-01-09 12:00+0100\n"
 "Last-Translator: Samir Ribic <samir.ribic@etf.unsa.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -4333,7 +4333,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_defish0r.xml:14
 #: data/effects/frei0r/frei0r_iirblur.xml:12
 #: data/effects/frei0r/frei0r_medians.xml:8 data/effects/typewriter.xml:22
-#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:341
+#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:340
 #: src/ui/timeremap_ui.ui:197
 #, kde-format
 msgid "Type"
@@ -7315,7 +7315,7 @@ msgstr "Y"
 #: data/effects/fade_from_black.xml:8 data/effects/fade_to_black.xml:8
 #: data/effects/fadein.xml:11 data/effects/fadeout.xml:8
 #: data/effects/timer.xml:85 src/assets/view/widgets/keyframeimport.cpp:170
-#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:347
+#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:346
 #: src/timeline2/view/dialogs/speeddialog.cpp:64
 #: src/timeline2/view/qml/Track.qml:98 src/timeline2/view/qml/Track.qml:124
 #: src/timeline2/view/qml/Track.qml:132 src/ui/clipdurationdialog_ui.ui:18
@@ -7326,7 +7326,7 @@ msgstr "Trajanje"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1287 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, fuzzy, kde-format
@@ -7872,6 +7872,29 @@ msgstr ""
 #, kde-format
 msgid "Text"
 msgstr "Tekst"
+
+#: data/effects/dynamictext.xml:91 data/effects/dynamictext.xml:183
+#, no-c-format, kde-format
+msgid ""
+"You can also enter <i>strftime</i> parameters to customize the output, like: "
+"#createdate %H:%M %D#"
+msgstr ""
+
+#: data/effects/dynamictext.xml:93
+#, kde-format
+msgid ""
+"Timecode,Frame number,File name,Base name,Creation date,File date (GMT),File "
+"date (local),Source frame rate,Source codec,Source bit rate,Source width,"
+"Source height,Source comment"
+msgstr ""
+
+#: data/effects/dynamictext.xml:185
+#, kde-format
+msgid ""
+"Timecode,Frame number,Frame number + 1,File name,Base name,Creation date,"
+"File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
+"rate,Source width,Source height,Source comment"
+msgstr ""
 
 #: data/effects/fade_from_black.xml:4
 #, fuzzy, kde-format
@@ -13644,7 +13667,7 @@ msgid "Displacement amount"
 msgstr "Odbrojavanje"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:12 src/bin/bin.cpp:1934
-#: src/bin/projectitemmodel.cpp:359
+#: src/bin/projectitemmodel.cpp:358
 #, kde-format
 msgid "FPS"
 msgstr ""
@@ -20698,7 +20721,7 @@ msgstr "Prekrivanje efekta"
 msgid "Bin %1 effects"
 msgstr "Efekti za %1"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4935
+#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4937
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -20706,7 +20729,7 @@ msgstr "Efekti za %1"
 msgid "Show log"
 msgstr "Prikaži dnevnik"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4938
+#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4940
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, fuzzy, kde-format
@@ -21787,20 +21810,20 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QTreeWidget, fileList)
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
-#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:332
+#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:331
 #: src/ui/managesubtitles_ui.ui:66 src/ui/managesubtitles_ui.ui:349
 #, kde-format
 msgid "Name"
 msgstr "Naziv"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, listWidget)
-#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:335
+#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:334
 #: src/project/dialogs/projectsettings.cpp:245 src/ui/managecache_ui.ui:369
 #, kde-format
 msgid "Date"
 msgstr "Datum"
 
-#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:338
+#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:337
 #, kde-format
 msgid "Description"
 msgstr "Opis"
@@ -21811,7 +21834,7 @@ msgstr "Opis"
 msgid "Insert Order"
 msgstr "Režim umetanja"
 
-#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:353
+#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:352
 #, kde-format
 msgid "Rating"
 msgstr "Ocjena"
@@ -22125,7 +22148,7 @@ msgstr ""
 msgid "Replace in timeline"
 msgstr "Učitavanje isječaka"
 
-#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7086 src/bin/clipcreator.cpp:357
+#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7088 src/bin/clipcreator.cpp:357
 #: src/effects/effectstack/view/maskmanager.cpp:645
 #, fuzzy, kde-format
 #| msgid "Add clip"
@@ -22257,7 +22280,7 @@ msgstr "Snimak liste izvođenja"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1787 src/project/projectmanager.cpp:1789
+#: src/project/projectmanager.cpp:1789 src/project/projectmanager.cpp:1791
 #: src/ui/managecache_ui.ui:192
 #, fuzzy, kde-format
 #| msgid "Sequence name"
@@ -22474,20 +22497,20 @@ msgid ""
 "better organization of source files. Folders can be nested."
 msgstr ""
 
-#: src/bin/bin.cpp:5000 src/bin/bin.cpp:5033
+#: src/bin/bin.cpp:5002 src/bin/bin.cpp:5035
 #, fuzzy, kde-format
 #| msgid "Create New Sequence"
 msgctxt "@title:window"
 msgid "Create New Sequence"
 msgstr "Napravi novu sekvencu"
 
-#: src/bin/bin.cpp:5003 src/bin/bin.cpp:5006 src/bin/bin.cpp:5036
+#: src/bin/bin.cpp:5005 src/bin/bin.cpp:5008 src/bin/bin.cpp:5038
 #, fuzzy, kde-format
 #| msgid "Sequence name"
 msgid "Sequence %1"
 msgstr "Ime sekvence"
 
-#: src/bin/bin.cpp:5067
+#: src/bin/bin.cpp:5069
 #, fuzzy, kde-format
 msgid "Move Clip"
 msgid_plural "Move Clips"
@@ -22495,19 +22518,19 @@ msgstr[0] "Pomjeri snimke"
 msgstr[1] "Pomjeri snimke"
 msgstr[2] "Pomjeri snimke"
 
-#: src/bin/bin.cpp:5109
+#: src/bin/bin.cpp:5111
 #, fuzzy, kde-format
 msgid "No valid clip to insert"
 msgstr "Nije moguće naći snimak za preradu filtera %1"
 
-#: src/bin/bin.cpp:5122 src/timeline2/view/timelinecontroller.cpp:1893
+#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1893
 #: src/timeline2/view/timelinecontroller.cpp:4055
 #, fuzzy, kde-format
 #| msgid "Select a clip if you want to apply an effect"
 msgid "Select a clip to apply an effect"
 msgstr "Odabrati snimak ako želite primijeniti efekt"
 
-#: src/bin/bin.cpp:5156 src/effects/effectstack/model/effectstackmodel.cpp:761
+#: src/bin/bin.cpp:5158 src/effects/effectstack/model/effectstackmodel.cpp:761
 #: src/effects/effectstack/model/effectstackmodel.cpp:767
 #: src/timeline2/model/timelineitemmodel.cpp:749
 #, fuzzy, kde-format
@@ -22515,25 +22538,25 @@ msgstr "Odabrati snimak ako želite primijeniti efekt"
 msgid "Cannot add effect to clip"
 msgstr "Nije moguće dodavanje video efekta na snimak"
 
-#: src/bin/bin.cpp:5230 src/effects/effectstack/model/effectstackmodel.cpp:717
+#: src/bin/bin.cpp:5232 src/effects/effectstack/model/effectstackmodel.cpp:717
 #, fuzzy, kde-format
 #| msgid "Paste Effects"
 msgid "Paste effect"
 msgstr "Zalijepi efekte"
 
-#: src/bin/bin.cpp:5267 src/bin/bin.cpp:5274
+#: src/bin/bin.cpp:5269 src/bin/bin.cpp:5276
 #, fuzzy, kde-format
 #| msgid "Select a clip to save"
 msgid "Select a clip to add a tag"
 msgstr "Selektuj isječak da ga sčuvate"
 
-#: src/bin/bin.cpp:5413
+#: src/bin/bin.cpp:5415
 #, fuzzy, kde-format
 #| msgid "Edit Duration"
 msgid "Edit Tags"
 msgstr "Uredi trajanje"
 
-#: src/bin/bin.cpp:5750 src/bin/projectclip.cpp:190
+#: src/bin/bin.cpp:5752 src/bin/projectclip.cpp:190
 #: src/bin/projectclip.cpp:2053 src/onlineresources/resourcewidget.cpp:292
 #: src/onlineresources/resourcewidget.cpp:695
 #: src/onlineresources/resourcewidget.cpp:710
@@ -22542,12 +22565,12 @@ msgstr "Uredi trajanje"
 msgid "Unnamed"
 msgstr "Ime datoteke"
 
-#: src/bin/bin.cpp:5814
+#: src/bin/bin.cpp:5816
 #, kde-format
 msgid "Enter path for your image editing application"
 msgstr ""
 
-#: src/bin/bin.cpp:5826
+#: src/bin/bin.cpp:5828
 #, fuzzy, kde-format
 #| msgid ""
 #| "Please set a default application to open images in the Settings dialog"
@@ -22556,12 +22579,12 @@ msgstr ""
 "Molimo vas da odaberete standardnu aplikaciju za otvaranje slika u dijalogu "
 "Podešenja"
 
-#: src/bin/bin.cpp:5831
+#: src/bin/bin.cpp:5833
 #, kde-format
 msgid "Enter path for your audio editing application"
 msgstr ""
 
-#: src/bin/bin.cpp:5843
+#: src/bin/bin.cpp:5845
 #, fuzzy, kde-format
 #| msgid ""
 #| "Please set a default application to open audio files in the Settings "
@@ -22571,7 +22594,7 @@ msgstr ""
 "Molimo vas da odaberete standardnu aplikaciju za otvaranje zvučnih "
 "dokumenata u dijalogu Podešenja"
 
-#: src/bin/bin.cpp:5850
+#: src/bin/bin.cpp:5852
 #, fuzzy, kde-format
 #| msgid ""
 #| "Failed to start the capture application:\n"
@@ -22581,7 +22604,7 @@ msgstr ""
 "Neuspješno pokretanje aplikacije za hvatanje isječaka:\n"
 "%1"
 
-#: src/bin/bin.cpp:5862
+#: src/bin/bin.cpp:5864
 #, fuzzy, kde-format
 #| msgid ""
 #| "Please set a default application to open audio files in the Settings "
@@ -22591,7 +22614,7 @@ msgstr ""
 "Molimo vas da odaberete standardnu aplikaciju za otvaranje zvučnih "
 "dokumenata u dijalogu Podešenja"
 
-#: src/bin/bin.cpp:5872 src/core.cpp:712 src/core.cpp:740
+#: src/bin/bin.cpp:5874 src/core.cpp:802 src/core.cpp:830
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -22601,12 +22624,12 @@ msgstr ""
 msgid "Cannot open file %1"
 msgstr "Ne mogu otvoriti datoteku %1"
 
-#: src/bin/bin.cpp:5909 src/dialogs/profilesdialog.cpp:237
+#: src/bin/bin.cpp:5911 src/dialogs/profilesdialog.cpp:237
 #, kde-format
 msgid "(copy)"
 msgstr ""
 
-#: src/bin/bin.cpp:5919
+#: src/bin/bin.cpp:5921
 #, kde-format
 msgid ""
 "You are editing an external title clip (%1). Do you want to save your "
@@ -22615,111 +22638,111 @@ msgstr ""
 "Obrađujete eksterni isječak naziva (%1). Da li želite spasiti promjene na "
 "imenovanoj datoteci ili da spasite samo izmjene na ovom projektu?"
 
-#: src/bin/bin.cpp:5922 src/titler/titlewidget.cpp:2639
+#: src/bin/bin.cpp:5924 src/titler/titlewidget.cpp:2639
 #, kde-format
 msgid "Save Title"
 msgstr "Sačuvaj naslov"
 
-#: src/bin/bin.cpp:5922
+#: src/bin/bin.cpp:5924
 #, kde-format
 msgid "Save to title file"
 msgstr "Sačuvaj naziv dokumenta"
 
-#: src/bin/bin.cpp:5923
+#: src/bin/bin.cpp:5925
 #, kde-format
 msgid "Save in project only"
 msgstr "Spasi samo u projekat"
 
-#: src/bin/bin.cpp:5950 src/dialogs/clipcreationdialog.cpp:354
+#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:354
 #, kde-format
 msgid "Title clip"
 msgstr "Naslov snimka"
 
-#: src/bin/bin.cpp:5956
+#: src/bin/bin.cpp:5958
 #, fuzzy, kde-format
 #| msgid "Cannot insert clip in timeline"
 msgid "Replace the title clip in the timeline with the new one?"
 msgstr "Nije moguće ubacivanje snimka na vremensku skalu"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Loading clips"
 msgid "Replace Title Clip"
 msgstr "Učitavanje isječaka"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Reload Clip"
 msgid "Replace"
 msgstr "Ponovo učitaj Snimak"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Settings"
 msgid "Keep Existing"
 msgstr "Postavke"
 
-#: src/bin/bin.cpp:6114
+#: src/bin/bin.cpp:6116
 #, kde-format
 msgid "Clip is invalid, will be removed from project."
 msgstr "Okvir je nevažeći, uklonit će se iz projekta."
 
-#: src/bin/bin.cpp:6118
+#: src/bin/bin.cpp:6120
 #, kde-format
 msgid "Invalid clip"
 msgstr "Neispravan snimak"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, fuzzy, kde-format
 #| msgid "Delete proxies"
 msgid "Enable proxies"
 msgstr "Izbriši proxies"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, fuzzy, kde-format
 #| msgid "Delete proxies"
 msgid "Disable proxies"
 msgstr "Izbriši proxies"
 
-#: src/bin/bin.cpp:6418
+#: src/bin/bin.cpp:6420
 #, fuzzy, kde-format
 #| msgid "Rebuild Group"
 msgid "Rebuild proxies"
 msgstr "Ponovo izgradi Grupu"
 
-#: src/bin/bin.cpp:6684
+#: src/bin/bin.cpp:6686
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Project Bin"
 msgstr "Projektne datoteke"
 
-#: src/bin/bin.cpp:6700
+#: src/bin/bin.cpp:6702
 #, fuzzy, kde-format
 #| msgid "Add Track"
 msgid "Add Tracks"
 msgstr "Dodaj traku"
 
-#: src/bin/bin.cpp:6702
+#: src/bin/bin.cpp:6704
 #, fuzzy, kde-format
 #| msgid "Edit Guide"
 msgid "Edit Streams"
 msgstr "Uredi vodic"
 
-#: src/bin/bin.cpp:6721
+#: src/bin/bin.cpp:6723
 #, kde-format
 msgid "Don't ask again"
 msgstr ""
 
 #. i18n("Cancel"), this);
 #. << ac4;
-#: src/bin/bin.cpp:6725
+#: src/bin/bin.cpp:6727
 #, kde-format
 msgid ""
 "Your project needs more audio tracks to handle all streams. Add %1 audio "
 "tracks ?"
 msgstr ""
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Nije moguće pronaći snimak za dodavanje markera"
@@ -22727,7 +22750,7 @@ msgstr "Nije moguće pronaći snimak za dodavanje markera"
 #. i18n: ectx: property (windowTitle), widget (QDialog, MarkerDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ExportGuidesDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
-#: src/bin/bin.cpp:6751 src/bin/model/markerlistmodel.cpp:909
+#: src/bin/bin.cpp:6753 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
 #: src/timeline2/view/timelinecontroller.cpp:1541
 #: src/timeline2/view/timelinecontroller.cpp:1857
@@ -22737,23 +22760,23 @@ msgstr "Nije moguće pronaći snimak za dodavanje markera"
 msgid "Marker"
 msgstr "Marker"
 
-#: src/bin/bin.cpp:6841
+#: src/bin/bin.cpp:6843
 #, fuzzy, kde-format
 #| msgid "Adding clips"
 msgid "Could not find master clip"
 msgstr "Dodavanje isječaka"
 
-#: src/bin/bin.cpp:7108
+#: src/bin/bin.cpp:7110
 #, kde-format
 msgid "<b>%1</b> clips | "
 msgstr ""
 
-#: src/bin/bin.cpp:7110
+#: src/bin/bin.cpp:7112
 #, kde-format
 msgid "<b>%1</b> clips (%2 selected) | "
 msgstr ""
 
-#: src/bin/bin.cpp:7179 src/bin/bin.cpp:7257
+#: src/bin/bin.cpp:7181 src/bin/bin.cpp:7259
 #, fuzzy, kde-format
 #| msgid ""
 #| "Additional streams for clip\n"
@@ -22770,12 +22793,12 @@ msgstr[2] ""
 "Dodatni slijedovi za snimak\n"
 " %1"
 
-#: src/bin/bin.cpp:7200
+#: src/bin/bin.cpp:7202
 #, kde-format
 msgid "Import selected clips"
 msgstr "Uvezi odabrane snimke"
 
-#: src/bin/bin.cpp:7202
+#: src/bin/bin.cpp:7204
 #, kde-format
 msgid ""
 "Additional streams for clip\n"
@@ -22784,55 +22807,55 @@ msgstr ""
 "Dodatni slijedovi za snimak\n"
 " %1"
 
-#: src/bin/bin.cpp:7216 src/mltcontroller/clippropertiescontroller.cpp:735
+#: src/bin/bin.cpp:7218 src/mltcontroller/clippropertiescontroller.cpp:735
 #, kde-format
 msgid "Video stream %1"
 msgstr "Video slijed %1"
 
-#: src/bin/bin.cpp:7231
+#: src/bin/bin.cpp:7233
 #, kde-format
 msgid "Audio stream %1"
 msgstr "Zvučni slijed %1"
 
-#: src/bin/bin.cpp:7284
+#: src/bin/bin.cpp:7286
 #, fuzzy, kde-format
 #| msgid "Delete marker"
 msgid "Remove clip markers"
 msgstr "Izbriši obilježivač"
 
-#: src/bin/bin.cpp:7481
+#: src/bin/bin.cpp:7483
 #, kde-format
 msgctxt "@label:textbox"
 msgid "We recommend that you save the project before the transcode operation"
 msgstr ""
 
-#: src/bin/bin.cpp:7482
+#: src/bin/bin.cpp:7484
 #, fuzzy, kde-format
 #| msgid "Save DVD Project"
 msgctxt "@action:button"
 msgid "Save Project"
 msgstr "Sačuvaj DVD projekat"
 
-#: src/bin/bin.cpp:7483
+#: src/bin/bin.cpp:7485
 #, fuzzy, kde-format
 #| msgid "Transcoding"
 msgctxt "@action:button"
 msgid "Transcode Without Saving"
 msgstr "Dekodiranje"
 
-#: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
+#: src/bin/bin.cpp:7643 src/effects/effectstack/model/effectstackmodel.cpp:198
 #: src/timeline2/model/timelineitemmodel.cpp:1145
 #, fuzzy, kde-format
 #| msgid "Delete effect"
 msgid "Delete effect %1"
 msgstr "Izbriši efekat"
 
-#: src/bin/bin.cpp:7707 src/mainwindow.cpp:272
+#: src/bin/bin.cpp:7709 src/mainwindow.cpp:272
 #, fuzzy, kde-format
 msgid "Project Bin"
 msgstr "Projektne datoteke"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3861
 #, fuzzy, kde-format
 msgid "Project Bin %1"
 msgstr "Projektne datoteke"
@@ -23007,7 +23030,7 @@ msgstr "bez naslova"
 
 #. i18n: ectx: property (text), widget (QLabel, label_name)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/bin/mediabrowser.cpp:212
+#: src/bin/mediabrowser.cpp:227
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:688
 #: src/ui/colorclip_ui.ui:24 src/ui/qtextclip_ui.ui:29
 #: src/ui/slideshowclip_ui.ui:47
@@ -23016,24 +23039,24 @@ msgstr "bez naslova"
 msgid "Name:"
 msgstr "Naziv"
 
-#: src/bin/mediabrowser.cpp:216
+#: src/bin/mediabrowser.cpp:231
 #, fuzzy, kde-format
 #| msgid "Filter %1"
 msgid "Filter:"
 msgstr "Filter %1"
 
-#: src/bin/mediabrowser.cpp:220 src/dialogs/clipcreationdialog.cpp:460
+#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:460
 #, kde-format
 msgid "Ignore subfolder structure"
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:222 src/dialogs/clipcreationdialog.cpp:462
+#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:462
 #, fuzzy, kde-format
 #| msgid "Insert zone in project tree"
 msgid "Do not create subfolders in Project Bin"
 msgstr "Ubaci zonu na stablo projekta"
 
-#: src/bin/mediabrowser.cpp:225 src/dialogs/clipcreationdialog.cpp:465
+#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:465
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23041,18 +23064,18 @@ msgid ""
 "subfolders without creating the subfolders in Project Bin."
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:228 src/dialogs/clipcreationdialog.cpp:455
+#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:455
 #, kde-format
 msgid "Import image sequence"
 msgstr "Unesi slijed slika"
 
-#: src/bin/mediabrowser.cpp:231 src/dialogs/clipcreationdialog.cpp:456
+#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:456
 #, fuzzy, kde-format
 #| msgid "Import image sequence"
 msgid "Try to import an image sequence"
 msgstr "Unesi slijed slika"
 
-#: src/bin/mediabrowser.cpp:233 src/dialogs/clipcreationdialog.cpp:458
+#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:458
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23421,24 +23444,24 @@ msgstr[0] "(%1 snimak)"
 msgstr[1] "(%1 snimak)"
 msgstr[2] "(%1 snimak)"
 
-#: src/bin/projectitemmodel.cpp:344
+#: src/bin/projectitemmodel.cpp:343
 #, fuzzy, kde-format
 #| msgid "Target"
 msgid "Tag"
 msgstr "Odredište"
 
-#: src/bin/projectitemmodel.cpp:350
+#: src/bin/projectitemmodel.cpp:349
 #, fuzzy, kde-format
 #| msgid "I"
 msgid "Id"
 msgstr "I"
 
-#: src/bin/projectitemmodel.cpp:356
+#: src/bin/projectitemmodel.cpp:355
 #, kde-format
 msgid "Usage"
 msgstr ""
 
-#: src/bin/projectitemmodel.cpp:362 src/doc/documentchecker.cpp:2016
+#: src/bin/projectitemmodel.cpp:361 src/doc/documentchecker.cpp:2016
 #: src/doc/documentchecker.cpp:2046 src/doc/documentchecker.cpp:2068
 #: src/mltcontroller/clipcontroller.cpp:541
 #: src/profiles/profilerepository.cpp:149
@@ -23572,34 +23595,34 @@ msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "Uhvati"
 
-#: src/core.cpp:175
+#: src/core.cpp:176
 #, kde-format
 msgid ""
 "Kdenlive crashed on last startup.\n"
 "Do you want to disable experimental GPU processing (Movit) ?"
 msgstr ""
 
-#: src/core.cpp:176
+#: src/core.cpp:177
 #, fuzzy, kde-format
 #| msgid "Delete proxies"
 msgid "Disable GPU processing"
 msgstr "Izbriši proxies"
 
-#: src/core.cpp:277 src/core.cpp:320 src/core.cpp:494
-#: src/project/projectmanager.cpp:930
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:584
+#: src/project/projectmanager.cpp:932
 #, fuzzy, kde-format
 #| msgid "Loading project"
 msgid "Loading project…"
 msgstr "Učitavam projekat"
 
-#: src/core.cpp:454
+#: src/core.cpp:455
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
 "a correct value."
 msgstr ""
 
-#: src/core.cpp:466
+#: src/core.cpp:467
 #, fuzzy, kde-format
 #| msgid "Default Profile"
 msgctxt "@title:window"
@@ -23607,266 +23630,291 @@ msgid "Select Default Profile"
 msgstr "Zadani profil"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:466 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
 #, fuzzy, kde-format
 #| msgid "Profile"
 msgid "Profile:"
 msgstr "Profil"
 
-#: src/core.cpp:479
+#: src/core.cpp:480
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
 "can change this from Kdenlive's settings panel"
 msgstr ""
 
-#: src/core.cpp:792
+#: src/core.cpp:531 src/core.cpp:546 src/titler/unicodedialog.cpp:42
+#, kde-format
+msgid "Details"
+msgstr "Detalji"
+
+#: src/core.cpp:535 src/core.cpp:550
+#, kde-format
+msgid ""
+"Your system is running out of file descriptors (%1 available). This can lead "
+"to crashes. All file monitoring has been stopped to spare some resources. "
+"Check if you can increase the limit on your system, or close other "
+"applications. You can disable the file descriptors check from Kdenlive's "
+"settings, in the environment page."
+msgstr ""
+
+#: src/core.cpp:543 src/core.cpp:558
+#, kde-format
+msgid "System resources low, disabling file monitoring (%1)."
+msgstr ""
+
+#: src/core.cpp:563 src/core.cpp:569
+#, kde-format
+msgid "Resources ok, restarting file monitoring"
+msgstr ""
+
+#: src/core.cpp:882
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr ""
 
-#: src/core.cpp:793
+#: src/core.cpp:883
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr ""
 
-#: src/core.cpp:794
+#: src/core.cpp:884
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "Centriraj horizontalno"
 
-#: src/core.cpp:795
+#: src/core.cpp:885
 #, fuzzy, kde-format
 #| msgid "Radius"
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "Poluprečnik"
 
-#: src/core.cpp:796
+#: src/core.cpp:886
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "Popravi smicanje X"
 
-#: src/core.cpp:797
+#: src/core.cpp:887
 #, fuzzy, kde-format
 #| msgid "Bilinear (good)"
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "Bilinearno (dobro)"
 
-#: src/core.cpp:798
+#: src/core.cpp:888
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "Popravi smicanje Y"
 
-#: src/core.cpp:799
+#: src/core.cpp:889
 #, fuzzy, kde-format
 #| msgid "Bilinear (good)"
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "Bilinearno (dobro)"
 
-#: src/core.cpp:800
+#: src/core.cpp:890
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr ""
 
-#: src/core.cpp:801
+#: src/core.cpp:891
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr ""
 
-#: src/core.cpp:802
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr ""
 
-#: src/core.cpp:803
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr ""
 
-#: src/core.cpp:804
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr ""
 
-#: src/core.cpp:805
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr ""
 
-#: src/core.cpp:806
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr ""
 
-#: src/core.cpp:807
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr ""
 
-#: src/core.cpp:808
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr ""
 
-#: src/core.cpp:809
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr ""
 
-#: src/core.cpp:811
+#: src/core.cpp:901
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "Centriraj horizontalno"
 
-#: src/core.cpp:812
+#: src/core.cpp:902
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "Bez poravnanja"
 
-#: src/core.cpp:813
+#: src/core.cpp:903
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "Centriraj horizontalno"
 
-#: src/core.cpp:814
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr ""
 
-#: src/core.cpp:815
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr ""
 
-#: src/core.cpp:816
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr ""
 
-#: src/core.cpp:817
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr ""
 
-#: src/core.cpp:818
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr ""
 
-#: src/core.cpp:819
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr ""
 
-#: src/core.cpp:820
+#: src/core.cpp:910
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr ""
 
-#: src/core.cpp:821
+#: src/core.cpp:911
 #, fuzzy, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "Centriraj horizontalno"
 
-#: src/core.cpp:822
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr ""
 
-#: src/core.cpp:823
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr ""
 
-#: src/core.cpp:824
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr ""
 
-#: src/core.cpp:825
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr ""
 
-#: src/core.cpp:826
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr ""
 
-#: src/core.cpp:827
+#: src/core.cpp:917
 #, fuzzy, kde-format
 #| msgid "Delete proxies"
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "Izbriši proxies"
 
-#: src/core.cpp:828
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr ""
 
-#: src/core.cpp:829
+#: src/core.cpp:919
 #, fuzzy, kde-format
 #| msgid "Bottom first"
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "Dno prvo"
 
-#: src/core.cpp:830
+#: src/core.cpp:920
 #, fuzzy, kde-format
 #| msgid "Bottom first"
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "Dno prvo"
 
-#: src/core.cpp:831
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr ""
 
-#: src/core.cpp:832
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr ""
 
-#: src/core.cpp:1143
+#: src/core.cpp:1233
 #, fuzzy, kde-format
 #| msgid ""
 #| "Document project folder is invalid, setting it to the default one: %1"
@@ -23874,17 +23922,17 @@ msgid "Your project profile is invalid, rendering might fail."
 msgstr ""
 "Datoteka dokumenta projekta je neispravna, namještanje na standardni: %1"
 
-#: src/core.cpp:1508
+#: src/core.cpp:1598
 #, kde-format
 msgid "Loading clips"
 msgstr "Učitavanje isječaka"
 
-#: src/core.cpp:2018
+#: src/core.cpp:2108
 #, fuzzy, kde-format
 msgid "Marker %1"
 msgstr "Marker"
 
-#: src/core.cpp:2379
+#: src/core.cpp:2469
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -23892,13 +23940,13 @@ msgid ""
 " %1"
 msgstr ""
 
-#: src/core.cpp:2380 src/core.cpp:2391
+#: src/core.cpp:2470 src/core.cpp:2481
 #, fuzzy, kde-format
 #| msgid "Media players"
 msgid "Open Browser"
 msgstr "Medijski reproduktor"
 
-#: src/core.cpp:2390
+#: src/core.cpp:2480
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -24263,7 +24311,7 @@ msgstr "Automatski"
 #: src/dialogs/encodingprofilesdialog.cpp:429
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:871
 #: src/project/dialogs/projectsettings.cpp:908
-#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
+#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:566
 #, kde-format
 msgid "Automatic"
 msgstr "Automatski"
@@ -24344,7 +24392,7 @@ msgstr "Učitaj markere"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2100 src/project/projectmanager.cpp:2106
+#: src/project/projectmanager.cpp:2102 src/project/projectmanager.cpp:2108
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -24442,7 +24490,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr ""
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1989
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1991
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, fuzzy, kde-format
 #| msgid "Cannot create consumer %1."
@@ -25392,7 +25440,7 @@ msgstr "Dodaj u projekat"
 
 #: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
-#: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
+#: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, fuzzy, kde-format
 #| msgid "Destination folder"
 msgid "Open Containing Folder"
@@ -28082,8 +28130,8 @@ msgstr "Slijedeći efekti su uvezeni iz projekta:"
 msgid "Invalid file path"
 msgstr "Neispravan snimak"
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:907
-#: src/project/projectmanager.cpp:959
+#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:908
+#: src/project/projectmanager.cpp:961
 #, fuzzy, kde-format
 #| msgid "Cannot recover this project file"
 msgid "Could not recover corrupted file."
@@ -28173,8 +28221,8 @@ msgstr ""
 "Vaša projekt datoteka je nadograđena do najnovije Kdenlive dokument verzije, "
 "ali nije bio u mogućnosti da kreira sigurnosnu kopiju %1."
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1651
-#: src/project/projectmanager.cpp:1695
+#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1653
+#: src/project/projectmanager.cpp:1697
 #, fuzzy, kde-format
 #| msgid "Project folder: %1"
 msgid "Error moving project folder: %1"
@@ -29805,19 +29853,19 @@ msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr "%1 \\%"
 
-#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:538
+#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:555
 #, kde-format
 msgid "Check your settings, Library path is invalid: %1"
 msgstr ""
 
-#: src/library/librarywidget.cpp:235
+#: src/library/librarywidget.cpp:252
 #, fuzzy, kde-format
 #| msgid "Add clip to project"
 #| msgid_plural "Add clips to project"
 msgid "Add Clip to Project"
 msgstr "Dodaj snimak u projekat"
 
-#: src/library/librarywidget.cpp:236
+#: src/library/librarywidget.cpp:253
 #, fuzzy, kde-kuit-format
 #| msgid "This will remove the selected clip from this project"
 #| msgid_plural "This will remove the selected clips from this project"
@@ -29825,43 +29873,43 @@ msgctxt "@info:whatsthis"
 msgid "Adds the selected library clip to the project bin."
 msgstr "Ovo će skloniti odabrani snimak sa ovog projekta"
 
-#: src/library/librarywidget.cpp:239
+#: src/library/librarywidget.cpp:256
 #, fuzzy, kde-format
 #| msgid "Add clip to project"
 #| msgid_plural "Add clips to project"
 msgid "Delete Clip from Library"
 msgstr "Dodaj snimak u projekat"
 
-#: src/library/librarywidget.cpp:240
+#: src/library/librarywidget.cpp:257
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Deletes the currently selected library clip from the library."
 msgstr ""
 
-#: src/library/librarywidget.cpp:243
+#: src/library/librarywidget.cpp:260
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Create Library Folder"
 msgstr "Napravi direktorij"
 
-#: src/library/librarywidget.cpp:244
+#: src/library/librarywidget.cpp:261
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Creates a new folder in the library."
 msgstr ""
 
-#: src/library/librarywidget.cpp:246
+#: src/library/librarywidget.cpp:263
 #, kde-format
 msgid "Rename Library Clip"
 msgstr ""
 
-#: src/library/librarywidget.cpp:253
+#: src/library/librarywidget.cpp:270
 #, fuzzy, kde-format
 #| msgid "Selection tool"
 msgid "Add Timeline Selection to Library"
 msgstr "Alat za biranje"
 
-#: src/library/librarywidget.cpp:254
+#: src/library/librarywidget.cpp:271
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29869,26 +29917,26 @@ msgid ""
 "that the paths to images, video and audio files are saved as absolute paths."
 msgstr ""
 
-#: src/library/librarywidget.cpp:350
+#: src/library/librarywidget.cpp:367
 #, kde-format
 msgid "You are trying to remove an invalid folder: %1"
 msgstr ""
 
-#: src/library/librarywidget.cpp:355
+#: src/library/librarywidget.cpp:372
 #, kde-format
 msgid ""
 "This will delete the folder %1, including all playlists in it.\n"
 "This cannot be undone"
 msgstr ""
 
-#: src/library/librarywidget.cpp:364
+#: src/library/librarywidget.cpp:381
 #, kde-format
 msgid ""
 "This will delete the MLT playlist:\n"
 "%1"
 msgstr ""
 
-#: src/library/librarywidget.cpp:366
+#: src/library/librarywidget.cpp:383
 #, fuzzy, kde-format
 #| msgid "This will remove the selected clip from this project"
 #| msgid_plural "This will remove the selected clips from this project"
@@ -29897,13 +29945,13 @@ msgid ""
 "%1"
 msgstr "Ovo će skloniti odabrani snimak sa ovog projekta"
 
-#: src/library/librarywidget.cpp:373
+#: src/library/librarywidget.cpp:390
 #, fuzzy, kde-format
 #| msgid "Error removing clip at %1 on track %2"
 msgid "Error removing %1"
 msgstr "Greška prilikom brisnja snimka na %1 na zapisu %2"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, fuzzy, kde-format
 #| msgid "Add clip to project"
 #| msgid_plural "Add clips to project"
@@ -29911,35 +29959,35 @@ msgctxt "@title:window"
 msgid "Add Folder to Library"
 msgstr "Dodaj snimak u projekat"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, fuzzy, kde-format
 #| msgid "Enter sequence name"
 msgid "Enter a folder name"
 msgstr "Unesi ime sekvence"
 
-#: src/library/librarywidget.cpp:412
+#: src/library/librarywidget.cpp:429
 #, fuzzy, kde-format
 #| msgid "Profile already exists"
 msgid "Folder %1 already exists"
 msgstr "Profil već postoji"
 
-#: src/library/librarywidget.cpp:416
+#: src/library/librarywidget.cpp:433
 #, fuzzy, kde-format
 #| msgid "Error opening file"
 msgid "Error creating folder %1"
 msgstr "Greška pri otvaranju datoteke"
 
-#: src/library/librarywidget.cpp:516
+#: src/library/librarywidget.cpp:533
 #, kde-format
 msgid "Library path set to default: %1"
 msgstr ""
 
-#: src/library/librarywidget.cpp:522
+#: src/library/librarywidget.cpp:539
 #, kde-format
 msgid "Library path set to custom: %1"
 msgstr ""
 
-#: src/library/librarywidget.cpp:528
+#: src/library/librarywidget.cpp:545
 #, fuzzy, kde-format
 #| msgid "Cannot write to path: %1"
 msgid "Cannot write to Library path: %1, using default"
@@ -30497,13 +30545,13 @@ msgid ""
 "<br>and the project file will be reloaded"
 msgstr ""
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:635
 #, fuzzy, kde-format
 #| msgid "Cannot use spacer in a locked track"
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "Nemoguće koristiti razmak u zaključanom snimku"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:642
 #, fuzzy, kde-format
 #| msgid "Cannot use spacer in a locked track"
 msgid "Cannot perform operation, target directory already exists: %1"
@@ -35329,7 +35377,7 @@ msgstr "Otvori rezernu kopiju"
 msgid "Save changes to document?"
 msgstr "Sačuvaj promjene dokumenta?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1926
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1928
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -35338,18 +35386,18 @@ msgstr ""
 "Projekat <b>\"%1\"</b> je izmjenjen.\n"
 "Da li želite spasiti imjene?"
 
-#: src/project/projectmanager.cpp:560
+#: src/project/projectmanager.cpp:561
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr ""
 
-#: src/project/projectmanager.cpp:607
+#: src/project/projectmanager.cpp:608
 #, fuzzy, kde-format
 #| msgid "Waiting to process clip"
 msgid "Saving successful"
 msgstr "Čekanje da procesiram isječak"
 
-#: src/project/projectmanager.cpp:622
+#: src/project/projectmanager.cpp:623
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -35357,47 +35405,47 @@ msgid ""
 "files from <b>%1</b> to <b>%2</b>, the project file will then be reloaded"
 msgstr ""
 
-#: src/project/projectmanager.cpp:671
+#: src/project/projectmanager.cpp:672
 #, fuzzy, kde-format
 #| msgid "Save to"
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "Spremiti"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, fuzzy, kde-format
 #| msgid "Auto-saved files exist. Do you want to recover them now?"
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "Postoje automatski spašeni fajlovi. Da li želite da ih obnovite sada?"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, kde-format
 msgid "File Recovery"
 msgstr "Obnavljanje Fajla"
 
-#: src/project/projectmanager.cpp:799 src/project/projectmanager.cpp:945
+#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:947
 #, kde-format
 msgid "Recover"
 msgstr "Obnovi"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:800
 #, fuzzy, kde-format
 #| msgid "Don't recover"
 msgid "Do not recover"
 msgstr "Ne obnavljaj"
 
-#: src/project/projectmanager.cpp:838
+#: src/project/projectmanager.cpp:839
 #, fuzzy, kde-format
 #| msgid "Category"
 msgid "File %1 does not exist"
 msgstr "Kategorija"
 
-#: src/project/projectmanager.cpp:884
+#: src/project/projectmanager.cpp:885
 #, kde-format
 msgid "Opening file %1"
 msgstr "Otvaranje fajla %1"
 
-#: src/project/projectmanager.cpp:944
+#: src/project/projectmanager.cpp:946
 #, fuzzy, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35408,52 +35456,52 @@ msgstr ""
 "%1\n"
 "Da li želite otvoriti rezervnu kopiju?"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1227
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1229
 #, kde-format
 msgid "Error opening file"
 msgstr "Greška pri otvaranju datoteke"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1228
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1230
 #, kde-format
 msgid "Open Backup"
 msgstr "Otvori rezervnu kopiju"
 
-#: src/project/projectmanager.cpp:963
+#: src/project/projectmanager.cpp:965
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Could not open the backup project file."
 msgstr "Ne mogu otvoriti projektnu datoteku %1"
 
-#: src/project/projectmanager.cpp:975
+#: src/project/projectmanager.cpp:977
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Failed to open project file <b>%1</b>."
 msgstr "Ne mogu otvoriti projektnu datoteku %1"
 
-#: src/project/projectmanager.cpp:981
+#: src/project/projectmanager.cpp:983
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr ""
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:985
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
 msgstr ""
 
-#: src/project/projectmanager.cpp:1058
+#: src/project/projectmanager.cpp:1060
 #, fuzzy, kde-format
 #| msgid "Download New Wipes..."
 msgid "Loading timeline…"
 msgstr "Skini nove obrise..."
 
-#: src/project/projectmanager.cpp:1081
+#: src/project/projectmanager.cpp:1083
 #, fuzzy, kde-format
 #| msgid "Preview sequence"
 msgid "Building sequences…"
 msgstr "Prikaži sekvencu"
 
-#: src/project/projectmanager.cpp:1254
+#: src/project/projectmanager.cpp:1256
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid ""
@@ -35461,7 +35509,7 @@ msgid ""
 "%1\n"
 msgstr "Ne mogu otvoriti projektnu datoteku %1"
 
-#: src/project/projectmanager.cpp:1294
+#: src/project/projectmanager.cpp:1296
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -35470,51 +35518,51 @@ msgstr ""
 "Ovo će poništiti sve promjene koje ste napravili nakon što ste posljednji "
 "put sačuvali vaš projekat. Jeste li sigurni da želite nastaviti?"
 
-#: src/project/projectmanager.cpp:1295
+#: src/project/projectmanager.cpp:1297
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Vrati na posljednju sačuvanu verziju"
 
-#: src/project/projectmanager.cpp:1406
+#: src/project/projectmanager.cpp:1408
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
 "file to recover last backup"
 msgstr ""
 
-#: src/project/projectmanager.cpp:1627
+#: src/project/projectmanager.cpp:1629
 #, fuzzy, kde-format
 #| msgid "Project folder: %1"
 msgid "Error moving project folder, cannot access cache folder"
 msgstr "Datoteka projekta: %1"
 
-#: src/project/projectmanager.cpp:1665
+#: src/project/projectmanager.cpp:1667
 #, fuzzy, kde-format
 #| msgid "Use project folder"
 msgid "Moving project folder"
 msgstr "Koristi projekat mape"
 
-#: src/project/projectmanager.cpp:1766 src/project/projectmanager.cpp:1822
-#: src/project/projectmanager.cpp:1826
+#: src/project/projectmanager.cpp:1768 src/project/projectmanager.cpp:1824
+#: src/project/projectmanager.cpp:1828
 #, fuzzy, kde-format
 #| msgid "Sequence name"
 msgid "Sequence 1"
 msgstr "Ime sekvence"
 
-#: src/project/projectmanager.cpp:1777
+#: src/project/projectmanager.cpp:1779
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
 msgstr ""
 
-#: src/project/projectmanager.cpp:1918 src/project/projectmanager.cpp:1931
-#: src/project/projectmanager.cpp:1955 src/project/projectmanager.cpp:1964
+#: src/project/projectmanager.cpp:1920 src/project/projectmanager.cpp:1933
+#: src/project/projectmanager.cpp:1957 src/project/projectmanager.cpp:1966
 #, fuzzy, kde-format
 #| msgid "Project profile: %1"
 msgid "Project profile change aborted"
 msgstr "Profil projekta: %1"
 
-#: src/project/projectmanager.cpp:2094
+#: src/project/projectmanager.cpp:2096
 #, fuzzy, kde-format
 #| msgid "Output file already exists. Do you want to overwrite it?"
 msgid ""
@@ -35522,13 +35570,13 @@ msgid ""
 "Do you want to overwrite it?"
 msgstr "Izlazni dokument već postoji. Da li želite pisati preko?"
 
-#: src/project/projectmanager.cpp:2119
+#: src/project/projectmanager.cpp:2121
 #, fuzzy, kde-format
 #| msgid "Project profile: %1"
 msgid "Project profile changed"
 msgstr "Profil projekta: %1"
 
-#: src/project/projectmanager.cpp:2183
+#: src/project/projectmanager.cpp:2185
 #, fuzzy, kde-format
 #| msgid "Cannot create consumer %1."
 msgid ""
@@ -35536,61 +35584,61 @@ msgid ""
 "%1"
 msgstr "Ne može se kreirati potrošač %1."
 
-#: src/project/projectmanager.cpp:2272
+#: src/project/projectmanager.cpp:2274
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr ""
 
-#: src/project/projectmanager.cpp:2506 src/project/projectmanager.cpp:2561
+#: src/project/projectmanager.cpp:2508 src/project/projectmanager.cpp:2563
 #, fuzzy, kde-format
 #| msgid "Select a clip if you want to apply an effect"
 msgid "Select a clip to create sequence"
 msgstr "Odabrati snimak ako želite primijeniti efekt"
 
-#: src/project/projectmanager.cpp:2512 src/project/projectmanager.cpp:2519
-#: src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2521
+#: src/project/projectmanager.cpp:2571
 #, fuzzy, kde-format
 #| msgid "Select Transition"
 msgid "Sequence creation failed"
 msgstr "Odaberi prijelaz"
 
-#: src/project/projectmanager.cpp:2546
+#: src/project/projectmanager.cpp:2548
 #, fuzzy, kde-format
 #| msgid "Cannot insert clip in timeline"
 msgid "Cannot insert sequence in current timeline"
 msgstr "Nije moguće ubacivanje snimka na vremensku skalu"
 
-#: src/project/projectmanager.cpp:2550
+#: src/project/projectmanager.cpp:2552
 #, fuzzy, kde-format
 #| msgid "Create New Sequence"
 msgid "Create Sequence Clip"
 msgstr "Napravi novu sekvencu"
 
-#: src/project/projectmanager.cpp:2587
+#: src/project/projectmanager.cpp:2589
 #, fuzzy, kde-format
 #| msgid "Select a clip if you want to apply an effect"
 msgid "Copy clips to new Sequence"
 msgstr "Odabrati snimak ako želite primijeniti efekt"
 
-#: src/project/projectmanager.cpp:2679
+#: src/project/projectmanager.cpp:2681
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2682
+#: src/project/projectmanager.cpp:2684
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, fuzzy, kde-format
 #| msgid "Project Tree"
 msgid "Project Already Opened"
 msgstr "Stablo projekta"
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, fuzzy, kde-format
 msgid "Open Anyway"
 msgstr "Obrni"
@@ -39152,11 +39200,6 @@ msgstr "Izbriši efekat"
 msgid "Insert Pattern"
 msgstr "Režim umetanja"
 
-#: src/titler/unicodedialog.cpp:42
-#, kde-format
-msgid "Details"
-msgstr "Detalji"
-
 #: src/titler/unicodedialog.cpp:91
 #, fuzzy, kde-format
 #| msgid ""
@@ -40459,139 +40502,113 @@ msgstr ""
 msgid "Concurrent threads:"
 msgstr "Istovremene teme"
 
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
 #: src/ui/configenv_ui.ui:63
+#, kde-format
+msgid "Show Welcome screen at startup"
+msgstr ""
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: src/ui/configenv_ui.ui:70
 #, kde-format
 msgid "Cached Data"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_18)
-#: src/ui/configenv_ui.ui:69
+#: src/ui/configenv_ui.ui:76
 #, kde-format
 msgid ""
 "Kdenlive will check this limit every 2 weeks. Set to zero to disable "
 "checking."
 msgstr ""
 
+#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_maxcachesize)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:89 src/ui/configenv_ui.ui:587
+#: src/ui/exportguidesdialog_ui.ui:120
+#, fuzzy, kde-format
+#| msgid "Disable effect"
+#| msgid_plural "Disable effects"
+msgid "Disabled"
+msgstr "Onemogući efekt"
+
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_maxcachesize)
-#: src/ui/configenv_ui.ui:82
+#: src/ui/configenv_ui.ui:92
 #, kde-format
 msgid " MiB"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
-#: src/ui/configenv_ui.ui:95
+#: src/ui/configenv_ui.ui:105
 #, kde-format
 msgid "Warn if cached data exceeds:"
 msgstr ""
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
-#: src/ui/configenv_ui.ui:105
-#, kde-format
-msgid "Show Welcome screen at startup"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_checkForUpdate)
-#: src/ui/configenv_ui.ui:112
+#: src/ui/configenv_ui.ui:115
 #, fuzzy, kde-format
 #| msgid "Direct update"
 msgid "Check for updates"
 msgstr "Direktno ažuriranje"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
-#: src/ui/configenv_ui.ui:119
-#, kde-format
-msgid "Prevent sleep when playing and rendering"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:128
-#, kde-format
-msgid "Warn when free memory during rendering is below:"
-msgstr ""
-
-#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:141
-#, kde-format
-msgid " MB"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
-#: src/ui/configenv_ui.ui:172
-#, kde-format
-msgid ""
-"Setting the value too low can lead to renders being aborted without warning."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
-#: src/ui/configenv_ui.ui:190
-#, kde-format
-msgid "Drag window from titlebar only"
-msgstr ""
-
-#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
-#: src/ui/configenv_ui.ui:197
-#, kde-format
-msgid "This will apply to all KDE applications using the Breeze style."
-msgstr ""
-
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: src/ui/configenv_ui.ui:223
+#: src/ui/configenv_ui.ui:126
 #, fuzzy, kde-format
 #| msgid "MLT environment"
 msgid "MLT Environment"
 msgstr "MLT okruženje"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configenv_ui.ui:229
+#: src/ui/configenv_ui.ui:132
 #, fuzzy, kde-format
 #| msgid "FFmpeg"
 msgid "FFmpeg:"
 msgstr "FFmpeg"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
-#: src/ui/configenv_ui.ui:239
+#: src/ui/configenv_ui.ui:142
 #, fuzzy, kde-format
 #| msgid "FFplay"
 msgid "FFplay:"
 msgstr "FF pusti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
-#: src/ui/configenv_ui.ui:249
+#: src/ui/configenv_ui.ui:152
 #, kde-format
 msgid "FFprobe:"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configenv_ui.ui:259
+#: src/ui/configenv_ui.ui:162
 #, fuzzy, kde-format
 #| msgid "MLT profiles folder"
 msgid "MLT profiles folder:"
 msgstr "Folder MLT profila"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configenv_ui.ui:269
+#: src/ui/configenv_ui.ui:172
 #, fuzzy, kde-format
 #| msgid "Melt path"
 msgid "Melt path:"
 msgstr "Istopljeni put"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: src/ui/configenv_ui.ui:293
+#: src/ui/configenv_ui.ui:196
 #, fuzzy, kde-format
 #| msgid "Default folders"
 msgid "Default Folders"
 msgstr "Zadani folderi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/ui/configenv_ui.ui:299
+#: src/ui/configenv_ui.ui:202
 #, fuzzy, kde-format
 #| msgid "Temporary files"
 msgid "Temporary files:"
 msgstr "Privremene datoteke"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: src/ui/configenv_ui.ui:309
+#: src/ui/configenv_ui.ui:212
 #, fuzzy, kde-format
 #| msgid "Capture folder"
 msgid "Capture folder:"
@@ -40600,8 +40617,8 @@ msgstr "Snimanje foldera"
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_librarytodefaultfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:317 src/ui/configenv_ui.ui:361
-#: src/ui/configenv_ui.ui:385
+#: src/ui/configenv_ui.ui:220 src/ui/configenv_ui.ui:264
+#: src/ui/configenv_ui.ui:288
 #, fuzzy, kde-format
 #| msgid "Default folders"
 msgid "Use default folder"
@@ -40609,7 +40626,7 @@ msgstr "Zadani folderi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:322 src/ui/configenv_ui.ui:390
+#: src/ui/configenv_ui.ui:225 src/ui/configenv_ui.ui:293
 #, fuzzy, kde-format
 #| msgid "Use project folder"
 msgid "Always use project folder"
@@ -40617,55 +40634,55 @@ msgstr "Koristi projekat mape"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:327 src/ui/configenv_ui.ui:395
+#: src/ui/configenv_ui.ui:230 src/ui/configenv_ui.ui:298
 #, kde-format
 msgid "Always use custom folder"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
-#: src/ui/configenv_ui.ui:332
+#: src/ui/configenv_ui.ui:235
 #, fuzzy, kde-format
 #| msgid "Use project folder"
 msgid "Always use a custom subfolder of project folder"
 msgstr "Koristi projekat mape"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_captureprojectsubfolder)
-#: src/ui/configenv_ui.ui:342
+#: src/ui/configenv_ui.ui:245
 #, fuzzy, kde-format
 #| msgid "Default folder for project files"
 msgid "Subfolder of project folder"
 msgstr "Zadani folder za projektne datoteke"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
-#: src/ui/configenv_ui.ui:354
+#: src/ui/configenv_ui.ui:257
 #, fuzzy, kde-format
 #| msgid "Capture folder"
 msgid "Library folder:"
 msgstr "Snimanje foldera"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configenv_ui.ui:371
+#: src/ui/configenv_ui.ui:274
 #, fuzzy, kde-format
 #| msgid "No producer for this clip."
 msgid "Folder for rendering, titles, scripts:"
 msgstr "Nema producenta za ovaj isječak."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: src/ui/configenv_ui.ui:427
+#: src/ui/configenv_ui.ui:330
 #, fuzzy, kde-format
 #| msgid "Default apps"
 msgid "Default Apps"
 msgstr "Zadane aplikacije"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configenv_ui.ui:433
+#: src/ui/configenv_ui.ui:336
 #, fuzzy, kde-format
 #| msgid "Image editing"
 msgid "Image editing:"
 msgstr "Uređivanje slike"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultimageapp)
-#: src/ui/configenv_ui.ui:442
+#: src/ui/configenv_ui.ui:345
 #, kde-format
 msgid "Path to image editing application"
 msgstr ""
@@ -40674,69 +40691,136 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QPushButton, kp_audio)
 #. i18n: ectx: property (text), widget (QPushButton, kp_anim)
 #. i18n: ectx: property (text), widget (QPushButton, kp_video)
-#: src/ui/configenv_ui.ui:452 src/ui/configenv_ui.ui:473
-#: src/ui/configenv_ui.ui:498 src/ui/configenv_ui.ui:523
+#: src/ui/configenv_ui.ui:355 src/ui/configenv_ui.ui:376
+#: src/ui/configenv_ui.ui:401 src/ui/configenv_ui.ui:426
 #, fuzzy, kde-format
 #| msgid "Change"
 msgid "Change…"
 msgstr "Promijeni"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultaudioapp)
-#: src/ui/configenv_ui.ui:463
+#: src/ui/configenv_ui.ui:366
 #, kde-format
 msgid "Path to audio editing application"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
-#: src/ui/configenv_ui.ui:482
+#: src/ui/configenv_ui.ui:385
 #, fuzzy, kde-format
 #| msgid "Audio editing"
 msgid "Audio editing:"
 msgstr "Audio uređivanje"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_glaxnimatePath)
-#: src/ui/configenv_ui.ui:491
+#: src/ui/configenv_ui.ui:394
 #, kde-format
 msgid "Path to Glaxnimate executable"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configenv_ui.ui:507
+#: src/ui/configenv_ui.ui:410
 #, fuzzy, kde-format
 #| msgid " Selection duration:"
 msgid "Animation editing:"
 msgstr " Izaberi trajanje:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultvideoapp)
-#: src/ui/configenv_ui.ui:516
+#: src/ui/configenv_ui.ui:419
 #, kde-format
 msgid "Path to video editor executable"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
-#: src/ui/configenv_ui.ui:532
+#: src/ui/configenv_ui.ui:435
 #, fuzzy, kde-format
 #| msgid "Audio editing"
 msgid "Video editing:"
 msgstr "Audio uređivanje"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: src/ui/configenv_ui.ui:553
+#: src/ui/configenv_ui.ui:456
 #, fuzzy, kde-format
 msgid "Mime types"
 msgstr "Mime tip"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configenv_ui.ui:559
+#: src/ui/configenv_ui.ui:462
 #, fuzzy, kde-format
 #| msgid "Additional Settings"
 msgid "Additional clip MIME types"
 msgstr "Dodatne postavke"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: src/ui/configenv_ui.ui:573
+#: src/ui/configenv_ui.ui:476
 #, kde-format
 msgid "Supported clip MIME types"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
+#: src/ui/configenv_ui.ui:496
+#, kde-format
+msgid "Drag window from titlebar only"
+msgstr ""
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
+#: src/ui/configenv_ui.ui:503
+#, kde-format
+msgid "This will apply to all KDE applications using the Breeze style."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
+#: src/ui/configenv_ui.ui:525
+#, kde-format
+msgid "Prevent sleep when playing and rendering"
+msgstr ""
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: src/ui/configenv_ui.ui:532
+#, fuzzy, kde-format
+#| msgid "Online Resources"
+msgid "System Resources"
+msgstr "Online resursi"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
+#: src/ui/configenv_ui.ui:538
+#, kde-format
+msgid ""
+"Setting the value too low can lead to renders being aborted without warning."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:556
+#, kde-format
+msgid "Warn when free memory during rendering is below:"
+msgstr ""
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:569
+#, kde-format
+msgid " MB"
+msgstr ""
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:590
+#, fuzzy, kde-format
+#| msgid "Description"
+msgid " descriptors"
+msgstr "Opis"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/ui/configenv_ui.ui:603
+#, kde-format
+msgid "Warn on low file descriptors availability:"
+msgstr ""
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
+#: src/ui/configenv_ui.ui:623
+#, kde-format
+msgid ""
+"File descriptors is a system settings that defines the maximum concurrent "
+"files that can be opened on your computer. If too many files are opened and "
+"no descriptor is available, Kdenlive might crash. Disable the check by "
+"setting the value to zero."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
@@ -42296,14 +42380,6 @@ msgstr "Pomak"
 #| msgid "Formats"
 msgid "Format:"
 msgstr "Formati"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
-#: src/ui/exportguidesdialog_ui.ui:120
-#, fuzzy, kde-format
-#| msgid "Disable effect"
-#| msgid_plural "Disable effects"
-msgid "Disabled"
-msgstr "Onemogući efekt"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
 #: src/ui/exportguidesdialog_ui.ui:125

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:59+0000\n"
+"POT-Creation-Date: 2026-12-09 01:04+0000\n"
 "PO-Revision-Date: 2026-01-28 22:58+0000\n"
 "Last-Translator: Charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -4441,7 +4441,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_defish0r.xml:14
 #: data/effects/frei0r/frei0r_iirblur.xml:12
 #: data/effects/frei0r/frei0r_medians.xml:8 data/effects/typewriter.xml:22
-#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:341
+#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:340
 #: src/ui/timeremap_ui.ui:197
 #, kde-format
 msgid "Type"
@@ -7526,7 +7526,7 @@ msgstr "Y"
 #: data/effects/fade_from_black.xml:8 data/effects/fade_to_black.xml:8
 #: data/effects/fadein.xml:11 data/effects/fadeout.xml:8
 #: data/effects/timer.xml:85 src/assets/view/widgets/keyframeimport.cpp:170
-#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:347
+#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:346
 #: src/timeline2/view/dialogs/speeddialog.cpp:64
 #: src/timeline2/view/qml/Track.qml:98 src/timeline2/view/qml/Track.qml:124
 #: src/timeline2/view/qml/Track.qml:132 src/ui/clipdurationdialog_ui.ui:18
@@ -7537,7 +7537,7 @@ msgstr "Aga"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1287 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, kde-format
@@ -8079,6 +8079,41 @@ msgstr "Barr, Lár, Bun"
 #, kde-format
 msgid "Text"
 msgstr "Téacs"
+
+#: data/effects/dynamictext.xml:91 data/effects/dynamictext.xml:183
+#, no-c-format, kde-format
+msgid ""
+"You can also enter <i>strftime</i> parameters to customize the output, like: "
+"#createdate %H:%M %D#"
+msgstr ""
+"Is féidir leat paraiméadair <i>strftime</i> a iontráil freisin chun an t-"
+"aschur a shaincheapadh, mar shampla: #createdate %H:%M %D#"
+
+#: data/effects/dynamictext.xml:93
+#, kde-format
+msgid ""
+"Timecode,Frame number,File name,Base name,Creation date,File date (GMT),File "
+"date (local),Source frame rate,Source codec,Source bit rate,Source width,"
+"Source height,Source comment"
+msgstr ""
+"Cód ama, Uimhir fhráma, Ainm comhaid, Ainm bonn, Dáta cruthaithe, Dáta "
+"comhaid (GMT), Dáta comhaid (áitiúil), Ráta fráma foinse, Códac foinse, Ráta "
+"giotán foinse, Leithead foinse, Airde foinse, Trácht foinse"
+
+#: data/effects/dynamictext.xml:185
+#, fuzzy, kde-format
+#| msgid ""
+#| "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
+#| "File date (local),Source frame rate,Source codec,Source bit rate,Source "
+#| "width,Source height,Source comment"
+msgid ""
+"Timecode,Frame number,Frame number + 1,File name,Base name,Creation date,"
+"File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
+"rate,Source width,Source height,Source comment"
+msgstr ""
+"Cód ama, Uimhir fhráma, Ainm comhaid, Ainm bonn, Dáta cruthaithe, Dáta "
+"comhaid (GMT), Dáta comhaid (áitiúil), Ráta fráma foinse, Códac foinse, Ráta "
+"giotán foinse, Leithead foinse, Airde foinse, Trácht foinse"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -14067,7 +14102,7 @@ msgid "Displacement amount"
 msgstr "Méid Imir"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:12 src/bin/bin.cpp:1934
-#: src/bin/projectitemmodel.cpp:359
+#: src/bin/projectitemmodel.cpp:358
 #, kde-format
 msgid "FPS"
 msgstr ""
@@ -21455,7 +21490,7 @@ msgstr "Éifeachtaí rian %1"
 msgid "Bin %1 effects"
 msgstr "Éifeachtaí bosca %1"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4935
+#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4937
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -21463,7 +21498,7 @@ msgstr "Éifeachtaí bosca %1"
 msgid "Show log"
 msgstr "Taispeáin an logchomhad"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4938
+#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4940
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
@@ -22482,20 +22517,20 @@ msgstr "Sórtáil De réir"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, fileList)
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
-#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:332
+#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:331
 #: src/ui/managesubtitles_ui.ui:66 src/ui/managesubtitles_ui.ui:349
 #, kde-format
 msgid "Name"
 msgstr "Ainm"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, listWidget)
-#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:335
+#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:334
 #: src/project/dialogs/projectsettings.cpp:245 src/ui/managecache_ui.ui:369
 #, kde-format
 msgid "Date"
 msgstr "Dáta"
 
-#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:338
+#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:337
 #, kde-format
 msgid "Description"
 msgstr "Cur Síos"
@@ -22505,7 +22540,7 @@ msgstr "Cur Síos"
 msgid "Insert Order"
 msgstr "Cuir Ordú Isteach"
 
-#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:353
+#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:352
 #, kde-format
 msgid "Rating"
 msgstr "Rátáil"
@@ -22813,7 +22848,7 @@ msgstr ""
 msgid "Replace in timeline"
 msgstr "Athsholáthar san amlíne"
 
-#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7086 src/bin/clipcreator.cpp:357
+#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7088 src/bin/clipcreator.cpp:357
 #: src/effects/effectstack/view/maskmanager.cpp:645
 #, kde-format
 msgctxt "@action"
@@ -22929,7 +22964,7 @@ msgstr "Seinmliosta"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1787 src/project/projectmanager.cpp:1789
+#: src/project/projectmanager.cpp:1789 src/project/projectmanager.cpp:1791
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -23133,18 +23168,18 @@ msgstr ""
 "Cruthaíonn sé seo fillteán san áit reatha sa bhosca tionscadail. Ceadaíonn "
 "sé eagrú níos fearr ar chomhaid foinse. Is féidir fillteáin a neadú."
 
-#: src/bin/bin.cpp:5000 src/bin/bin.cpp:5033
+#: src/bin/bin.cpp:5002 src/bin/bin.cpp:5035
 #, kde-format
 msgctxt "@title:window"
 msgid "Create New Sequence"
 msgstr "Cruthaigh Seicheamh Nua"
 
-#: src/bin/bin.cpp:5003 src/bin/bin.cpp:5006 src/bin/bin.cpp:5036
+#: src/bin/bin.cpp:5005 src/bin/bin.cpp:5008 src/bin/bin.cpp:5038
 #, kde-format
 msgid "Sequence %1"
 msgstr "Seicheamh %1"
 
-#: src/bin/bin.cpp:5067
+#: src/bin/bin.cpp:5069
 #, kde-format
 msgid "Move Clip"
 msgid_plural "Move Clips"
@@ -23154,40 +23189,40 @@ msgstr[2] "Bog Gearrthóga"
 msgstr[3] "Bog Gearrthóga"
 msgstr[4] "Bog Gearrthóga"
 
-#: src/bin/bin.cpp:5109
+#: src/bin/bin.cpp:5111
 #, kde-format
 msgid "No valid clip to insert"
 msgstr "Níl aon ghearrthóg bhailí le cur isteach"
 
-#: src/bin/bin.cpp:5122 src/timeline2/view/timelinecontroller.cpp:1893
+#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1893
 #: src/timeline2/view/timelinecontroller.cpp:4055
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "Roghnaigh gearrthóg chun éifeacht a chur i bhfeidhm"
 
-#: src/bin/bin.cpp:5156 src/effects/effectstack/model/effectstackmodel.cpp:761
+#: src/bin/bin.cpp:5158 src/effects/effectstack/model/effectstackmodel.cpp:761
 #: src/effects/effectstack/model/effectstackmodel.cpp:767
 #: src/timeline2/model/timelineitemmodel.cpp:749
 #, kde-format
 msgid "Cannot add effect to clip"
 msgstr "Ní féidir éifeacht a chur leis an ngearrthóg"
 
-#: src/bin/bin.cpp:5230 src/effects/effectstack/model/effectstackmodel.cpp:717
+#: src/bin/bin.cpp:5232 src/effects/effectstack/model/effectstackmodel.cpp:717
 #, kde-format
 msgid "Paste effect"
 msgstr "Éifeacht greamaigh"
 
-#: src/bin/bin.cpp:5267 src/bin/bin.cpp:5274
+#: src/bin/bin.cpp:5269 src/bin/bin.cpp:5276
 #, kde-format
 msgid "Select a clip to add a tag"
 msgstr "Roghnaigh gearrthóg chun clib a chur leis"
 
-#: src/bin/bin.cpp:5413
+#: src/bin/bin.cpp:5415
 #, kde-format
 msgid "Edit Tags"
 msgstr "Cuir Clibeanna in Eagar"
 
-#: src/bin/bin.cpp:5750 src/bin/projectclip.cpp:190
+#: src/bin/bin.cpp:5752 src/bin/projectclip.cpp:190
 #: src/bin/projectclip.cpp:2053 src/onlineresources/resourcewidget.cpp:292
 #: src/onlineresources/resourcewidget.cpp:695
 #: src/onlineresources/resourcewidget.cpp:710
@@ -23195,40 +23230,40 @@ msgstr "Cuir Clibeanna in Eagar"
 msgid "Unnamed"
 msgstr "Gan ainm"
 
-#: src/bin/bin.cpp:5814
+#: src/bin/bin.cpp:5816
 #, kde-format
 msgid "Enter path for your image editing application"
 msgstr "Cuir isteach cosán do d'fheidhmchlár eagarthóireachta íomhá"
 
-#: src/bin/bin.cpp:5826
+#: src/bin/bin.cpp:5828
 #, kde-format
 msgid "Please set a default application to open image files"
 msgstr ""
 "Socraigh feidhmchlár réamhshocraithe chun comhaid íomhá a oscailt le do thoil"
 
-#: src/bin/bin.cpp:5831
+#: src/bin/bin.cpp:5833
 #, kde-format
 msgid "Enter path for your audio editing application"
 msgstr "Cuir isteach cosán do d'fheidhmchlár eagarthóireachta fuaime"
 
-#: src/bin/bin.cpp:5843
+#: src/bin/bin.cpp:5845
 #, kde-format
 msgid "Please set a default application to open audio files"
 msgstr ""
 "Socraigh feidhmchlár réamhshocraithe chun comhaid fuaime a oscailt le do "
 "thoil"
 
-#: src/bin/bin.cpp:5850
+#: src/bin/bin.cpp:5852
 #, kde-format
 msgid "Enter path for your video editing application"
 msgstr ""
 
-#: src/bin/bin.cpp:5862
+#: src/bin/bin.cpp:5864
 #, kde-format
 msgid "Please set a default application to open video files"
 msgstr ""
 
-#: src/bin/bin.cpp:5872 src/core.cpp:712 src/core.cpp:740
+#: src/bin/bin.cpp:5874 src/core.cpp:802 src/core.cpp:830
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -23238,12 +23273,12 @@ msgstr ""
 msgid "Cannot open file %1"
 msgstr "Ní féidir comhad %1 a oscailt"
 
-#: src/bin/bin.cpp:5909 src/dialogs/profilesdialog.cpp:237
+#: src/bin/bin.cpp:5911 src/dialogs/profilesdialog.cpp:237
 #, kde-format
 msgid "(copy)"
 msgstr "(cóip)"
 
-#: src/bin/bin.cpp:5919
+#: src/bin/bin.cpp:5921
 #, kde-format
 msgid ""
 "You are editing an external title clip (%1). Do you want to save your "
@@ -23253,100 +23288,100 @@ msgstr ""
 "do chuid athruithe a shábháil sa chomhad teidil nó na hathruithe a shábháil "
 "don tionscadal seo amháin?"
 
-#: src/bin/bin.cpp:5922 src/titler/titlewidget.cpp:2639
+#: src/bin/bin.cpp:5924 src/titler/titlewidget.cpp:2639
 #, kde-format
 msgid "Save Title"
 msgstr "Sábháil Teideal"
 
-#: src/bin/bin.cpp:5922
+#: src/bin/bin.cpp:5924
 #, kde-format
 msgid "Save to title file"
 msgstr "Sábháil chuig comhad teidil"
 
-#: src/bin/bin.cpp:5923
+#: src/bin/bin.cpp:5925
 #, kde-format
 msgid "Save in project only"
 msgstr "Sábháil sa tionscadal amháin"
 
-#: src/bin/bin.cpp:5950 src/dialogs/clipcreationdialog.cpp:354
+#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:354
 #, kde-format
 msgid "Title clip"
 msgstr "Gearrthóg teidil"
 
-#: src/bin/bin.cpp:5956
+#: src/bin/bin.cpp:5958
 #, fuzzy, kde-format
 #| msgctxt "@info:whatsthis"
 #| msgid "Updates the subtitle display in the timeline."
 msgid "Replace the title clip in the timeline with the new one?"
 msgstr "Nuashonraíonn sé taispeáint na bhfotheideal san amlíne."
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Replace in timeline"
 msgid "Replace Title Clip"
 msgstr "Athsholáthar san amlíne"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Replace clip"
 msgid "Replace"
 msgstr "Athsholáthair gearrthóg"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, fuzzy, kde-format
 #| msgid "Testing"
 msgid "Keep Existing"
 msgstr "Tástáil"
 
-#: src/bin/bin.cpp:6114
+#: src/bin/bin.cpp:6116
 #, kde-format
 msgid "Clip is invalid, will be removed from project."
 msgstr "Tá an ghearrthóg neamhbhailí, bainfear den tionscadal í."
 
-#: src/bin/bin.cpp:6118
+#: src/bin/bin.cpp:6120
 #, kde-format
 msgid "Invalid clip"
 msgstr "Gearrthóg neamhbhailí"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, kde-format
 msgid "Enable proxies"
 msgstr "Cumasaigh seachfhreastalaithe"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, kde-format
 msgid "Disable proxies"
 msgstr "Díchumasaigh seachfhreastalaithe"
 
-#: src/bin/bin.cpp:6418
+#: src/bin/bin.cpp:6420
 #, kde-format
 msgid "Rebuild proxies"
 msgstr "Athchruthaigh seachfhreastalaithe"
 
-#: src/bin/bin.cpp:6684
+#: src/bin/bin.cpp:6686
 #, kde-format
 msgctxt "@title:window"
 msgid "Project Bin"
 msgstr "Bosca Tionscadail"
 
-#: src/bin/bin.cpp:6700
+#: src/bin/bin.cpp:6702
 #, kde-format
 msgid "Add Tracks"
 msgstr "Cuir Rianta leis"
 
-#: src/bin/bin.cpp:6702
+#: src/bin/bin.cpp:6704
 #, kde-format
 msgid "Edit Streams"
 msgstr "Sruthanna a Chur in Eagar"
 
-#: src/bin/bin.cpp:6721
+#: src/bin/bin.cpp:6723
 #, kde-format
 msgid "Don't ask again"
 msgstr "Ná fiafraigh arís"
 
 #. i18n("Cancel"), this);
 #. << ac4;
-#: src/bin/bin.cpp:6725
+#: src/bin/bin.cpp:6727
 #, kde-format
 msgid ""
 "Your project needs more audio tracks to handle all streams. Add %1 audio "
@@ -23355,7 +23390,7 @@ msgstr ""
 "Teastaíonn níos mó rianta fuaime ó do thionscadal chun gach sruth a "
 "láimhseáil. An bhfuil tú ag iarraidh %1 rian fuaime a chur leis?"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Ní féidir gearrthóg a aimsiú chun marcóir a chur leis"
@@ -23363,7 +23398,7 @@ msgstr "Ní féidir gearrthóg a aimsiú chun marcóir a chur leis"
 #. i18n: ectx: property (windowTitle), widget (QDialog, MarkerDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ExportGuidesDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
-#: src/bin/bin.cpp:6751 src/bin/model/markerlistmodel.cpp:909
+#: src/bin/bin.cpp:6753 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
 #: src/timeline2/view/timelinecontroller.cpp:1541
 #: src/timeline2/view/timelinecontroller.cpp:1857
@@ -23373,22 +23408,22 @@ msgstr "Ní féidir gearrthóg a aimsiú chun marcóir a chur leis"
 msgid "Marker"
 msgstr "Marcóir"
 
-#: src/bin/bin.cpp:6841
+#: src/bin/bin.cpp:6843
 #, kde-format
 msgid "Could not find master clip"
 msgstr "Níorbh fhéidir an máistir-ghearrthóg a aimsiú"
 
-#: src/bin/bin.cpp:7108
+#: src/bin/bin.cpp:7110
 #, kde-format
 msgid "<b>%1</b> clips | "
 msgstr "gearrthóga <b>%1</b> | "
 
-#: src/bin/bin.cpp:7110
+#: src/bin/bin.cpp:7112
 #, kde-format
 msgid "<b>%1</b> clips (%2 selected) | "
 msgstr "<b>%1</b> gearrthóga (%2 roghnaithe) | "
 
-#: src/bin/bin.cpp:7179 src/bin/bin.cpp:7257
+#: src/bin/bin.cpp:7181 src/bin/bin.cpp:7259
 #, kde-format
 msgid "Add additional stream for clip"
 msgid_plural "Add additional streams for clip"
@@ -23398,12 +23433,12 @@ msgstr[2] "Cuir sruthanna breise leis don ghearrthóg"
 msgstr[3] "Cuir sruthanna breise leis don ghearrthóg"
 msgstr[4] "Cuir sruthanna breise leis don ghearrthóg"
 
-#: src/bin/bin.cpp:7200
+#: src/bin/bin.cpp:7202
 #, kde-format
 msgid "Import selected clips"
 msgstr "Iompórtáil gearrthóga roghnaithe"
 
-#: src/bin/bin.cpp:7202
+#: src/bin/bin.cpp:7204
 #, kde-format
 msgid ""
 "Additional streams for clip\n"
@@ -23412,51 +23447,51 @@ msgstr ""
 "Sruthanna breise don ghearrthóg\n"
 "%1"
 
-#: src/bin/bin.cpp:7216 src/mltcontroller/clippropertiescontroller.cpp:735
+#: src/bin/bin.cpp:7218 src/mltcontroller/clippropertiescontroller.cpp:735
 #, kde-format
 msgid "Video stream %1"
 msgstr "Sruth físe %1"
 
-#: src/bin/bin.cpp:7231
+#: src/bin/bin.cpp:7233
 #, kde-format
 msgid "Audio stream %1"
 msgstr "Sruth fuaime %1"
 
-#: src/bin/bin.cpp:7284
+#: src/bin/bin.cpp:7286
 #, kde-format
 msgid "Remove clip markers"
 msgstr "Bain marcóirí gearrthóg"
 
-#: src/bin/bin.cpp:7481
+#: src/bin/bin.cpp:7483
 #, kde-format
 msgctxt "@label:textbox"
 msgid "We recommend that you save the project before the transcode operation"
 msgstr "Molaimid duit an tionscadal a shábháil roimh an oibríocht traschódála"
 
-#: src/bin/bin.cpp:7482
+#: src/bin/bin.cpp:7484
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Project"
 msgstr "Sábháil an Tionscadal"
 
-#: src/bin/bin.cpp:7483
+#: src/bin/bin.cpp:7485
 #, kde-format
 msgctxt "@action:button"
 msgid "Transcode Without Saving"
 msgstr "Traschódáil Gan Sábháil"
 
-#: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
+#: src/bin/bin.cpp:7643 src/effects/effectstack/model/effectstackmodel.cpp:198
 #: src/timeline2/model/timelineitemmodel.cpp:1145
 #, kde-format
 msgid "Delete effect %1"
 msgstr "Scrios éifeacht %1"
 
-#: src/bin/bin.cpp:7707 src/mainwindow.cpp:272
+#: src/bin/bin.cpp:7709 src/mainwindow.cpp:272
 #, kde-format
 msgid "Project Bin"
 msgstr "Bosca Tionscadail"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3861
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Bosca Tionscadail %1"
@@ -23616,7 +23651,7 @@ msgstr "Taispeáin an Painéal Réamhamhairc"
 
 #. i18n: ectx: property (text), widget (QLabel, label_name)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/bin/mediabrowser.cpp:212
+#: src/bin/mediabrowser.cpp:227
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:688
 #: src/ui/colorclip_ui.ui:24 src/ui/qtextclip_ui.ui:29
 #: src/ui/slideshowclip_ui.ui:47
@@ -23624,22 +23659,22 @@ msgstr "Taispeáin an Painéal Réamhamhairc"
 msgid "Name:"
 msgstr "Ainm:"
 
-#: src/bin/mediabrowser.cpp:216
+#: src/bin/mediabrowser.cpp:231
 #, kde-format
 msgid "Filter:"
 msgstr "Scagaire:"
 
-#: src/bin/mediabrowser.cpp:220 src/dialogs/clipcreationdialog.cpp:460
+#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:460
 #, kde-format
 msgid "Ignore subfolder structure"
 msgstr "Déan neamhaird de struchtúr na bhfo-fhillteán"
 
-#: src/bin/mediabrowser.cpp:222 src/dialogs/clipcreationdialog.cpp:462
+#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:462
 #, kde-format
 msgid "Do not create subfolders in Project Bin"
 msgstr "Ná cruthaigh fo-fhillteáin i mBosca Tionscadail"
 
-#: src/bin/mediabrowser.cpp:225 src/dialogs/clipcreationdialog.cpp:465
+#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:465
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23650,17 +23685,17 @@ msgstr ""
 "sa fhillteán agus ina fho-fhillteáin a allmhairiú gan na fo-fhillteáin a "
 "chruthú i mBosca Tionscadail."
 
-#: src/bin/mediabrowser.cpp:228 src/dialogs/clipcreationdialog.cpp:455
+#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:455
 #, kde-format
 msgid "Import image sequence"
 msgstr "Iompórtáil seicheamh íomhá"
 
-#: src/bin/mediabrowser.cpp:231 src/dialogs/clipcreationdialog.cpp:456
+#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:456
 #, kde-format
 msgid "Try to import an image sequence"
 msgstr "Déan iarracht seicheamh íomhá a allmhairiú"
 
-#: src/bin/mediabrowser.cpp:233 src/dialogs/clipcreationdialog.cpp:458
+#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:458
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23999,22 +24034,22 @@ msgstr[2] "%1 gearrthóga"
 msgstr[3] "%1 gearrthóga"
 msgstr[4] "%1 gearrthóga"
 
-#: src/bin/projectitemmodel.cpp:344
+#: src/bin/projectitemmodel.cpp:343
 #, kde-format
 msgid "Tag"
 msgstr "Clib"
 
-#: src/bin/projectitemmodel.cpp:350
+#: src/bin/projectitemmodel.cpp:349
 #, kde-format
 msgid "Id"
 msgstr "Aitheantas"
 
-#: src/bin/projectitemmodel.cpp:356
+#: src/bin/projectitemmodel.cpp:355
 #, kde-format
 msgid "Usage"
 msgstr "Úsáid"
 
-#: src/bin/projectitemmodel.cpp:362 src/doc/documentchecker.cpp:2016
+#: src/bin/projectitemmodel.cpp:361 src/doc/documentchecker.cpp:2016
 #: src/doc/documentchecker.cpp:2046 src/doc/documentchecker.cpp:2068
 #: src/mltcontroller/clipcontroller.cpp:541
 #: src/profiles/profilerepository.cpp:149
@@ -24144,7 +24179,7 @@ msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "gabháil"
 
-#: src/core.cpp:175
+#: src/core.cpp:176
 #, kde-format
 msgid ""
 "Kdenlive crashed on last startup.\n"
@@ -24153,18 +24188,18 @@ msgstr ""
 "Thuairteáil Kdenlive an uair dheireanach a thosaigh sé.\n"
 "Ar mhaith leat próiseáil turgnamhach GPU (Movit) a dhíchumasú?"
 
-#: src/core.cpp:176
+#: src/core.cpp:177
 #, kde-format
 msgid "Disable GPU processing"
 msgstr "Díchumasaigh próiseáil GPU"
 
-#: src/core.cpp:277 src/core.cpp:320 src/core.cpp:494
-#: src/project/projectmanager.cpp:930
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:584
+#: src/project/projectmanager.cpp:932
 #, kde-format
 msgid "Loading project…"
 msgstr "Ag lódáil an tionscadail…"
 
-#: src/core.cpp:454
+#: src/core.cpp:455
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
@@ -24173,19 +24208,19 @@ msgstr ""
 "Níl próifíl réamhshocraithe Kdenlive socraithe nó tá sí neamhbhailí, brúigh "
 "OK chun í a shocrú go luach ceart."
 
-#: src/core.cpp:466
+#: src/core.cpp:467
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Default Profile"
 msgstr "Roghnaigh Próifíl Réamhshocraithe"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:466 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
 #, kde-format
 msgid "Profile:"
 msgstr "Próifíl:"
 
-#: src/core.cpp:479
+#: src/core.cpp:480
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
@@ -24194,264 +24229,289 @@ msgstr ""
 "Tá an phróifíl tugtha neamhbhailí. Úsáidimid an phróifíl \"dv_pal\" mar "
 "réamhshocrú, ach is féidir leat é seo a athrú ó phainéal socruithe Kdenlive"
 
-#: src/core.cpp:792
+#: src/core.cpp:531 src/core.cpp:546 src/titler/unicodedialog.cpp:42
+#, kde-format
+msgid "Details"
+msgstr "Sonraí"
+
+#: src/core.cpp:535 src/core.cpp:550
+#, kde-format
+msgid ""
+"Your system is running out of file descriptors (%1 available). This can lead "
+"to crashes. All file monitoring has been stopped to spare some resources. "
+"Check if you can increase the limit on your system, or close other "
+"applications. You can disable the file descriptors check from Kdenlive's "
+"settings, in the environment page."
+msgstr ""
+
+#: src/core.cpp:543 src/core.cpp:558
+#, kde-format
+msgid "System resources low, disabling file monitoring (%1)."
+msgstr ""
+
+#: src/core.cpp:563 src/core.cpp:569
+#, kde-format
+msgid "Resources ok, restarting file monitoring"
+msgstr ""
+
+#: src/core.cpp:882
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr "Barraí Cearnógacha 2"
 
-#: src/core.cpp:793
+#: src/core.cpp:883
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr "Clár Seiceála Beag"
 
-#: src/core.cpp:794
+#: src/core.cpp:884
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "Dallóga Cothrománacha"
 
-#: src/core.cpp:795
+#: src/core.cpp:885
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "Gathach"
 
-#: src/core.cpp:796
+#: src/core.cpp:886
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "Líneach X"
 
-#: src/core.cpp:797
+#: src/core.cpp:887
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "Dé-Líneach X"
 
-#: src/core.cpp:798
+#: src/core.cpp:888
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "Líneach Y"
 
-#: src/core.cpp:799
+#: src/core.cpp:889
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "Dé-Líneach Y"
 
-#: src/core.cpp:800
+#: src/core.cpp:890
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr "Cearnóg"
 
-#: src/core.cpp:801
+#: src/core.cpp:891
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr "Cearnóg 2"
 
-#: src/core.cpp:802
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr "Néal"
 
-#: src/core.cpp:803
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr "Clog Siméadrach"
 
-#: src/core.cpp:804
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr "Barraí Gathacha"
 
-#: src/core.cpp:805
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr "Bíorlach"
 
-#: src/core.cpp:806
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr "Bíorlach 2"
 
-#: src/core.cpp:807
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr "Cuirtín"
 
-#: src/core.cpp:808
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr "Pléasc"
 
-#: src/core.cpp:809
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr "Clog"
 
-#: src/core.cpp:811
+#: src/core.cpp:901
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "Barra Cothrománach"
 
-#: src/core.cpp:812
+#: src/core.cpp:902
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "Barra Ingearach"
 
-#: src/core.cpp:813
+#: src/core.cpp:903
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "Doras Sciatháin Cothrománach"
 
-#: src/core.cpp:814
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr "Doras Sciatháin Ingearach"
 
-#: src/core.cpp:815
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr "Trasnán Doras Sciatháin Iardheisceart-Thuaidh"
 
-#: src/core.cpp:816
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr "Trasnán Doras Sciatháin Iarthuaisceart-Oirthear"
 
-#: src/core.cpp:817
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr "Trasnánach Barr ar Chlé"
 
-#: src/core.cpp:818
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr "Trasnánach Barr ar Dheis"
 
-#: src/core.cpp:819
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr "Eas Maitrís Cothrománach"
 
-#: src/core.cpp:820
+#: src/core.cpp:910
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr "Eas Maitrís Ingearach"
 
-#: src/core.cpp:821
+#: src/core.cpp:911
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "Maitrís Nathair Cothrománach"
 
-#: src/core.cpp:822
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr "Maitrís Nathair Comhthreomhar Cothrománach"
 
-#: src/core.cpp:823
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr "Maitrís Nathair Ingearach"
 
-#: src/core.cpp:824
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr "Maitrís Nathair Ingearach Comhthreomhar"
 
-#: src/core.cpp:825
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr "Sciathán V Suas"
 
-#: src/core.cpp:826
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr "Ciorcal na hIrise"
 
-#: src/core.cpp:827
+#: src/core.cpp:917
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "Iris Dúbailte"
 
-#: src/core.cpp:828
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr "Bosca Iris"
 
-#: src/core.cpp:829
+#: src/core.cpp:919
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "Bosca Bun Ar Dheis"
 
-#: src/core.cpp:830
+#: src/core.cpp:920
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "Bosca Bun Ar Chlé"
 
-#: src/core.cpp:831
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr "Bosca Deas Lár"
 
-#: src/core.cpp:832
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr "Barr an Chloig"
 
-#: src/core.cpp:1143
+#: src/core.cpp:1233
 #, kde-format
 msgid "Your project profile is invalid, rendering might fail."
 msgstr ""
 "Tá próifíl do thionscadail neamhbhailí, d’fhéadfadh teip a bheith ar an "
 "rindreáil."
 
-#: src/core.cpp:1508
+#: src/core.cpp:1598
 #, kde-format
 msgid "Loading clips"
 msgstr "Gearrthóga á lódáil"
 
-#: src/core.cpp:2018
+#: src/core.cpp:2108
 #, kde-format
 msgid "Marker %1"
 msgstr "Marcóir %1"
 
-#: src/core.cpp:2379
+#: src/core.cpp:2469
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -24462,12 +24522,12 @@ msgstr ""
 "ag an url seo a leanas:\n"
 "%1"
 
-#: src/core.cpp:2380 src/core.cpp:2391
+#: src/core.cpp:2470 src/core.cpp:2481
 #, kde-format
 msgid "Open Browser"
 msgstr "Oscail Brabhsálaí"
 
-#: src/core.cpp:2390
+#: src/core.cpp:2480
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -24833,7 +24893,7 @@ msgstr "Uathoibríoch (%1)"
 #: src/dialogs/encodingprofilesdialog.cpp:429
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:871
 #: src/project/dialogs/projectsettings.cpp:908
-#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
+#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:566
 #, kde-format
 msgid "Automatic"
 msgstr "Uathoibríoch"
@@ -24917,7 +24977,7 @@ msgstr "Easpórtáil Sonraí Marcóirí"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2100 src/project/projectmanager.cpp:2106
+#: src/project/projectmanager.cpp:2102 src/project/projectmanager.cpp:2108
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -25010,7 +25070,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "Mura bhfuil tú cinnte, bain triail as:<br/><b>Unicode (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1989
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1991
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -25954,7 +26014,7 @@ msgstr "Cuir leis an Tionscadal Reatha"
 
 #: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
-#: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
+#: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Oscail an Fillteán ina bhfuil"
@@ -28616,8 +28676,8 @@ msgstr "Scriosadh na scagairí/aistrithe seo a leanas ón tionscadal:"
 msgid "Invalid file path"
 msgstr "Cosán comhaid neamhbhailí"
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:907
-#: src/project/projectmanager.cpp:959
+#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:908
+#: src/project/projectmanager.cpp:961
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "Níorbh fhéidir an comhad truaillithe a aisghabháil."
@@ -28707,8 +28767,8 @@ msgstr ""
 "Uasghrádaíodh do chomhad tionscadail go dtí an leagan is déanaí de "
 "dhoiciméad Kdenlive, ach níorbh fhéidir an chóip chúltaca %1 a chruthú."
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1651
-#: src/project/projectmanager.cpp:1695
+#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1653
+#: src/project/projectmanager.cpp:1697
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "Earráid ag bogadh fillteán tionscadail: %1"
@@ -30239,17 +30299,17 @@ msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:538
+#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:555
 #, kde-format
 msgid "Check your settings, Library path is invalid: %1"
 msgstr "Seiceáil do shocruithe, tá cosán na leabharlainne neamhbhailí: %1"
 
-#: src/library/librarywidget.cpp:235
+#: src/library/librarywidget.cpp:252
 #, kde-format
 msgid "Add Clip to Project"
 msgstr "Cuir Gearrthóg leis an Tionscadal"
 
-#: src/library/librarywidget.cpp:236
+#: src/library/librarywidget.cpp:253
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Adds the selected library clip to the project bin."
@@ -30257,12 +30317,12 @@ msgstr ""
 "Cuireann sé an ghearrthóg leabharlainne roghnaithe leis an mbosca "
 "tionscadail."
 
-#: src/library/librarywidget.cpp:239
+#: src/library/librarywidget.cpp:256
 #, kde-format
 msgid "Delete Clip from Library"
 msgstr "Scrios Gearrthóg ón Leabharlann"
 
-#: src/library/librarywidget.cpp:240
+#: src/library/librarywidget.cpp:257
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Deletes the currently selected library clip from the library."
@@ -30270,28 +30330,28 @@ msgstr ""
 "Scriosann sé an ghearrthóg leabharlainne atá roghnaithe faoi láthair ón "
 "leabharlann."
 
-#: src/library/librarywidget.cpp:243
+#: src/library/librarywidget.cpp:260
 #, kde-format
 msgid "Create Library Folder"
 msgstr "Cruthaigh Fillteán Leabharlainne"
 
-#: src/library/librarywidget.cpp:244
+#: src/library/librarywidget.cpp:261
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Creates a new folder in the library."
 msgstr "Cruthaíonn sé fillteán nua sa leabharlann."
 
-#: src/library/librarywidget.cpp:246
+#: src/library/librarywidget.cpp:263
 #, kde-format
 msgid "Rename Library Clip"
 msgstr "Athainmnigh Gearrthóg na Leabharlainne"
 
-#: src/library/librarywidget.cpp:253
+#: src/library/librarywidget.cpp:270
 #, kde-format
 msgid "Add Timeline Selection to Library"
 msgstr "Cuir Rogha Amlíne leis an Leabharlann"
 
-#: src/library/librarywidget.cpp:254
+#: src/library/librarywidget.cpp:271
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30302,12 +30362,12 @@ msgstr ""
 "leis an leabharlann. Tabhair faoi deara go sábháiltear na cosáin chuig "
 "íomhánna, físeáin agus comhaid fuaime mar chosáin absalóideacha."
 
-#: src/library/librarywidget.cpp:350
+#: src/library/librarywidget.cpp:367
 #, kde-format
 msgid "You are trying to remove an invalid folder: %1"
 msgstr "Tá tú ag iarraidh fillteán neamhbhailí a bhaint: %1"
 
-#: src/library/librarywidget.cpp:355
+#: src/library/librarywidget.cpp:372
 #, kde-format
 msgid ""
 "This will delete the folder %1, including all playlists in it.\n"
@@ -30317,7 +30377,7 @@ msgstr ""
 "ann.\n"
 "Ní féidir é seo a chealú"
 
-#: src/library/librarywidget.cpp:364
+#: src/library/librarywidget.cpp:381
 #, kde-format
 msgid ""
 "This will delete the MLT playlist:\n"
@@ -30326,7 +30386,7 @@ msgstr ""
 "Scriosfaidh sé seo seinmliosta MLT:\n"
 "%1"
 
-#: src/library/librarywidget.cpp:366
+#: src/library/librarywidget.cpp:383
 #, kde-format
 msgid ""
 "This will delete the file:\n"
@@ -30335,43 +30395,43 @@ msgstr ""
 "Scriosfaidh sé seo an comhad:\n"
 "%1"
 
-#: src/library/librarywidget.cpp:373
+#: src/library/librarywidget.cpp:390
 #, kde-format
 msgid "Error removing %1"
 msgstr "Earráid ag baint %1"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Folder to Library"
 msgstr "Cuir Fillteán leis an Leabharlann"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, kde-format
 msgid "Enter a folder name"
 msgstr "Cuir isteach ainm fillteáin"
 
-#: src/library/librarywidget.cpp:412
+#: src/library/librarywidget.cpp:429
 #, kde-format
 msgid "Folder %1 already exists"
 msgstr "Tá fillteán %1 ann cheana féin"
 
-#: src/library/librarywidget.cpp:416
+#: src/library/librarywidget.cpp:433
 #, kde-format
 msgid "Error creating folder %1"
 msgstr "Earráid ag cruthú fillteáin %1"
 
-#: src/library/librarywidget.cpp:516
+#: src/library/librarywidget.cpp:533
 #, kde-format
 msgid "Library path set to default: %1"
 msgstr "Cosán leabharlainne socraithe mar réamhshocrú: %1"
 
-#: src/library/librarywidget.cpp:522
+#: src/library/librarywidget.cpp:539
 #, kde-format
 msgid "Library path set to custom: %1"
 msgstr "Cosán leabharlainne socraithe go saincheaptha: %1"
 
-#: src/library/librarywidget.cpp:528
+#: src/library/librarywidget.cpp:545
 #, kde-format
 msgid "Cannot write to Library path: %1, using default"
 msgstr ""
@@ -30942,13 +31002,13 @@ msgstr ""
 "leis seo, ansin bogfar na comhaid shealadacha go léir ó <br/><b>%1</b> go <b>"
 "%2</b>,<br>agus athlódálfar an comhad tionscadail"
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:635
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr ""
 "Ní féidir an oibríocht a dhéanamh, aitheantas doiciméad neamhbhailí: %1"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:642
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr ""
@@ -35646,7 +35706,7 @@ msgstr "Oscail Comhad Cúltaca…"
 msgid "Save changes to document?"
 msgstr "Sábháil athruithe ar an doiciméad?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1926
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1928
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -35655,17 +35715,17 @@ msgstr ""
 "Tá an tionscadal <b>\"%1\"</b> athraithe.\n"
 "Ar mhaith leat do chuid athruithe a shábháil?"
 
-#: src/project/projectmanager.cpp:560
+#: src/project/projectmanager.cpp:561
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr "Theip ar chomhad tionscadail <b>%1</B> a shábháil"
 
-#: src/project/projectmanager.cpp:607
+#: src/project/projectmanager.cpp:608
 #, kde-format
 msgid "Saving successful"
 msgstr "Sábháil rathúil"
 
-#: src/project/projectmanager.cpp:622
+#: src/project/projectmanager.cpp:623
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -35677,43 +35737,43 @@ msgstr ""
 "comhaid shealadacha go léir ó <b>%1</b> go <b>%2</b>, agus athlódálfar an "
 "comhad tionscadail ansin"
 
-#: src/project/projectmanager.cpp:671
+#: src/project/projectmanager.cpp:672
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "Sábháil Cóip"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, kde-format
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "Tá comhad uath-shábháilte ann. Ar mhaith leat é a aisghabháil anois?"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, kde-format
 msgid "File Recovery"
 msgstr "Athshlánú Comhaid"
 
-#: src/project/projectmanager.cpp:799 src/project/projectmanager.cpp:945
+#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:947
 #, kde-format
 msgid "Recover"
 msgstr "Aisghabháil"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:800
 #, kde-format
 msgid "Do not recover"
 msgstr "Ná téarnamh"
 
-#: src/project/projectmanager.cpp:838
+#: src/project/projectmanager.cpp:839
 #, kde-format
 msgid "File %1 does not exist"
 msgstr "Níl comhad %1 ann"
 
-#: src/project/projectmanager.cpp:884
+#: src/project/projectmanager.cpp:885
 #, kde-format
 msgid "Opening file %1"
 msgstr "Ag oscailt comhaid %1"
 
-#: src/project/projectmanager.cpp:944
+#: src/project/projectmanager.cpp:946
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35724,35 +35784,35 @@ msgstr ""
 "%1\n"
 "Ar mhaith leat comhad cúltaca a oscailt?"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1227
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1229
 #, kde-format
 msgid "Error opening file"
 msgstr "Earráid agus comhad á oscailt"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1228
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1230
 #, kde-format
 msgid "Open Backup"
 msgstr "Oscail Cúltaca"
 
-#: src/project/projectmanager.cpp:963
+#: src/project/projectmanager.cpp:965
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "Níorbh fhéidir an comhad tionscadail cúltaca a oscailt."
 
-#: src/project/projectmanager.cpp:975
+#: src/project/projectmanager.cpp:977
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Failed to open project file <b>%1</b>."
 msgstr "Ní féidir comhad tionscadail %1 a oscailt"
 
-#: src/project/projectmanager.cpp:981
+#: src/project/projectmanager.cpp:983
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr ""
 "Rinneadh uasghrádú ar do thionscadal, cruthófar cúltaca an chéad uair eile a "
 "shábhálfar é"
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:985
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
@@ -35760,17 +35820,17 @@ msgstr ""
 "Rinneadh do thionscadal a mhodhnú nuair a osclaíodh é, cruthófar cúltaca an "
 "chéad uair eile a shábhálfar é"
 
-#: src/project/projectmanager.cpp:1058
+#: src/project/projectmanager.cpp:1060
 #, kde-format
 msgid "Loading timeline…"
 msgstr "Ag lódáil an amlíne…"
 
-#: src/project/projectmanager.cpp:1081
+#: src/project/projectmanager.cpp:1083
 #, kde-format
 msgid "Building sequences…"
 msgstr "Sraitheanna tógála…"
 
-#: src/project/projectmanager.cpp:1254
+#: src/project/projectmanager.cpp:1256
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35779,7 +35839,7 @@ msgstr ""
 "Ní féidir an comhad tionscadail a oscailt. Earráid:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1294
+#: src/project/projectmanager.cpp:1296
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -35788,12 +35848,12 @@ msgstr ""
 "Scriosfaidh sé seo gach athrú a rinneadh ó shábháil tú do thionscadal go "
 "deireanach. An bhfuil tú cinnte gur mian leat leanúint ar aghaidh?"
 
-#: src/project/projectmanager.cpp:1295
+#: src/project/projectmanager.cpp:1297
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Fill ar an leagan sábháilte deireanach"
 
-#: src/project/projectmanager.cpp:1406
+#: src/project/projectmanager.cpp:1408
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -35803,25 +35863,25 @@ msgstr ""
 "athoscail do chomhad tionscadail le do thoil chun an cúltaca deireanach a "
 "aisghabháil"
 
-#: src/project/projectmanager.cpp:1627
+#: src/project/projectmanager.cpp:1629
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr ""
 "Earráid ag bogadh fillteán tionscadail, ní féidir rochtain a fháil ar an "
 "bhfillteán taisce"
 
-#: src/project/projectmanager.cpp:1665
+#: src/project/projectmanager.cpp:1667
 #, kde-format
 msgid "Moving project folder"
 msgstr "Ag bogadh fillteán tionscadail"
 
-#: src/project/projectmanager.cpp:1766 src/project/projectmanager.cpp:1822
-#: src/project/projectmanager.cpp:1826
+#: src/project/projectmanager.cpp:1768 src/project/projectmanager.cpp:1824
+#: src/project/projectmanager.cpp:1828
 #, kde-format
 msgid "Sequence 1"
 msgstr "Seicheamh 1"
 
-#: src/project/projectmanager.cpp:1777
+#: src/project/projectmanager.cpp:1779
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -35829,13 +35889,13 @@ msgstr ""
 "Tá an comhad tionscadail truaillithe - theip ar na rianta a luchtú. Déan "
 "iarracht comhad cúltaca a aimsiú?"
 
-#: src/project/projectmanager.cpp:1918 src/project/projectmanager.cpp:1931
-#: src/project/projectmanager.cpp:1955 src/project/projectmanager.cpp:1964
+#: src/project/projectmanager.cpp:1920 src/project/projectmanager.cpp:1933
+#: src/project/projectmanager.cpp:1957 src/project/projectmanager.cpp:1966
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "Cuireadh deireadh le hathrú próifíl an tionscadail"
 
-#: src/project/projectmanager.cpp:2094
+#: src/project/projectmanager.cpp:2096
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -35844,12 +35904,12 @@ msgstr ""
 "Tá comhad aschuir %1 ann cheana féin.\n"
 "Ar mhaith leat é a athscríobh?"
 
-#: src/project/projectmanager.cpp:2119
+#: src/project/projectmanager.cpp:2121
 #, kde-format
 msgid "Project profile changed"
 msgstr "Athraíodh próifíl an tionscadail"
 
-#: src/project/projectmanager.cpp:2183
+#: src/project/projectmanager.cpp:2185
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -35858,59 +35918,59 @@ msgstr ""
 "Ní féidir amlíne a chruthú ón ngearrthóg seo:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2272
+#: src/project/projectmanager.cpp:2274
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr ""
 "Ag allmhairiú gearrthóg seicheamhach, tá sé seo i riocht turgnamhach faoi "
 "láthair"
 
-#: src/project/projectmanager.cpp:2506 src/project/projectmanager.cpp:2561
+#: src/project/projectmanager.cpp:2508 src/project/projectmanager.cpp:2563
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "Roghnaigh gearrthóg chun seicheamh a chruthú"
 
-#: src/project/projectmanager.cpp:2512 src/project/projectmanager.cpp:2519
-#: src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2521
+#: src/project/projectmanager.cpp:2571
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "Theip ar chruthú seicheamh"
 
-#: src/project/projectmanager.cpp:2546
+#: src/project/projectmanager.cpp:2548
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "Ní féidir seicheamh a chur isteach san amlíne reatha"
 
-#: src/project/projectmanager.cpp:2550
+#: src/project/projectmanager.cpp:2552
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "Cruthaigh Gearrthóg Seicheamh"
 
-#: src/project/projectmanager.cpp:2587
+#: src/project/projectmanager.cpp:2589
 #, fuzzy, kde-format
 #| msgid "Switch to next Sequence"
 msgid "Copy clips to new Sequence"
 msgstr "Athraigh go dtí an chéad Seicheamh eile"
 
-#: src/project/projectmanager.cpp:2679
+#: src/project/projectmanager.cpp:2681
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2682
+#: src/project/projectmanager.cpp:2684
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, fuzzy, kde-format
 #| msgid "Project profile changed"
 msgid "Project Already Opened"
 msgstr "Athraíodh próifíl an tionscadail"
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Render Anyway"
@@ -39380,11 +39440,6 @@ msgstr "Éifeacht clóscríbhneora"
 msgid "Insert Pattern"
 msgstr "Cuir Ordú Isteach"
 
-#: src/titler/unicodedialog.cpp:42
-#, kde-format
-msgid "Details"
-msgstr "Sonraí"
-
 #: src/titler/unicodedialog.cpp:91
 #, kde-format
 msgid ""
@@ -40584,14 +40639,20 @@ msgstr ""
 msgid "Concurrent threads:"
 msgstr "Snáitheanna comhuaineacha:"
 
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
 #: src/ui/configenv_ui.ui:63
+#, kde-format
+msgid "Show Welcome screen at startup"
+msgstr "Taispeáin an scáileán Fáilte ag an am tosaithe"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: src/ui/configenv_ui.ui:70
 #, kde-format
 msgid "Cached Data"
 msgstr "Sonraí Taisceáilte"
 
 #. i18n: ectx: property (text), widget (QLabel, label_18)
-#: src/ui/configenv_ui.ui:69
+#: src/ui/configenv_ui.ui:76
 #, kde-format
 msgid ""
 "Kdenlive will check this limit every 2 weeks. Set to zero to disable "
@@ -40600,118 +40661,83 @@ msgstr ""
 "Seiceálfaidh Kdenlive an teorainn seo gach coicís. Socraigh go náid chun "
 "seiceáil a dhíchumasú."
 
+#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_maxcachesize)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:89 src/ui/configenv_ui.ui:587
+#: src/ui/exportguidesdialog_ui.ui:120
+#, kde-format
+msgid "Disabled"
+msgstr "Míchumasaithe"
+
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_maxcachesize)
-#: src/ui/configenv_ui.ui:82
+#: src/ui/configenv_ui.ui:92
 #, kde-format
 msgid " MiB"
 msgstr " MiB"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
-#: src/ui/configenv_ui.ui:95
+#: src/ui/configenv_ui.ui:105
 #, kde-format
 msgid "Warn if cached data exceeds:"
 msgstr "Rabhadh má sháraíonn sonraí taisceáilte:"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
-#: src/ui/configenv_ui.ui:105
-#, kde-format
-msgid "Show Welcome screen at startup"
-msgstr "Taispeáin an scáileán Fáilte ag an am tosaithe"
-
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_checkForUpdate)
-#: src/ui/configenv_ui.ui:112
+#: src/ui/configenv_ui.ui:115
 #, kde-format
 msgid "Check for updates"
 msgstr "Seiceáil le haghaidh nuashonruithe"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
-#: src/ui/configenv_ui.ui:119
-#, kde-format
-msgid "Prevent sleep when playing and rendering"
-msgstr "Cosc a chur ar chodladh agus tú ag imirt agus ag rindreáil"
-
-#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:128
-#, kde-format
-msgid "Warn when free memory during rendering is below:"
-msgstr ""
-
-#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:141
-#, fuzzy, kde-format
-#| msgid " MiB"
-msgid " MB"
-msgstr " MiB"
-
-#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
-#: src/ui/configenv_ui.ui:172
-#, kde-format
-msgid ""
-"Setting the value too low can lead to renders being aborted without warning."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
-#: src/ui/configenv_ui.ui:190
-#, kde-format
-msgid "Drag window from titlebar only"
-msgstr ""
-
-#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
-#: src/ui/configenv_ui.ui:197
-#, kde-format
-msgid "This will apply to all KDE applications using the Breeze style."
-msgstr ""
-
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: src/ui/configenv_ui.ui:223
+#: src/ui/configenv_ui.ui:126
 #, kde-format
 msgid "MLT Environment"
 msgstr "Timpeallacht MLT"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configenv_ui.ui:229
+#: src/ui/configenv_ui.ui:132
 #, kde-format
 msgid "FFmpeg:"
 msgstr "FFmpeg:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
-#: src/ui/configenv_ui.ui:239
+#: src/ui/configenv_ui.ui:142
 #, kde-format
 msgid "FFplay:"
 msgstr "FFplay:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
-#: src/ui/configenv_ui.ui:249
+#: src/ui/configenv_ui.ui:152
 #, kde-format
 msgid "FFprobe:"
 msgstr "FFprobe:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configenv_ui.ui:259
+#: src/ui/configenv_ui.ui:162
 #, kde-format
 msgid "MLT profiles folder:"
 msgstr "Fillteán próifílí MLT:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configenv_ui.ui:269
+#: src/ui/configenv_ui.ui:172
 #, kde-format
 msgid "Melt path:"
 msgstr "Cosán Melt:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: src/ui/configenv_ui.ui:293
+#: src/ui/configenv_ui.ui:196
 #, kde-format
 msgid "Default Folders"
 msgstr "Fillteáin Réamhshocraithe"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/ui/configenv_ui.ui:299
+#: src/ui/configenv_ui.ui:202
 #, kde-format
 msgid "Temporary files:"
 msgstr "Comhaid shealadacha:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: src/ui/configenv_ui.ui:309
+#: src/ui/configenv_ui.ui:212
 #, kde-format
 msgid "Capture folder:"
 msgstr "Fillteán gabhála:"
@@ -40719,65 +40745,65 @@ msgstr "Fillteán gabhála:"
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_librarytodefaultfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:317 src/ui/configenv_ui.ui:361
-#: src/ui/configenv_ui.ui:385
+#: src/ui/configenv_ui.ui:220 src/ui/configenv_ui.ui:264
+#: src/ui/configenv_ui.ui:288
 #, kde-format
 msgid "Use default folder"
 msgstr "Úsáid an fillteán réamhshocraithe"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:322 src/ui/configenv_ui.ui:390
+#: src/ui/configenv_ui.ui:225 src/ui/configenv_ui.ui:293
 #, kde-format
 msgid "Always use project folder"
 msgstr "Úsáid fillteán tionscadail i gcónaí"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:327 src/ui/configenv_ui.ui:395
+#: src/ui/configenv_ui.ui:230 src/ui/configenv_ui.ui:298
 #, kde-format
 msgid "Always use custom folder"
 msgstr "Úsáid fillteán saincheaptha i gcónaí"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
-#: src/ui/configenv_ui.ui:332
+#: src/ui/configenv_ui.ui:235
 #, kde-format
 msgid "Always use a custom subfolder of project folder"
 msgstr ""
 "Bain úsáid as fo-fhillteán saincheaptha de fhillteán an tionscadail i gcónaí"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_captureprojectsubfolder)
-#: src/ui/configenv_ui.ui:342
+#: src/ui/configenv_ui.ui:245
 #, kde-format
 msgid "Subfolder of project folder"
 msgstr "Fo-fhillteán an fhillteáin tionscadail"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
-#: src/ui/configenv_ui.ui:354
+#: src/ui/configenv_ui.ui:257
 #, kde-format
 msgid "Library folder:"
 msgstr "Fillteán leabharlainne:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configenv_ui.ui:371
+#: src/ui/configenv_ui.ui:274
 #, kde-format
 msgid "Folder for rendering, titles, scripts:"
 msgstr "Fillteán le haghaidh rindreála, teidil, scripteanna:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: src/ui/configenv_ui.ui:427
+#: src/ui/configenv_ui.ui:330
 #, kde-format
 msgid "Default Apps"
 msgstr "Aipeanna Réamhshocraithe"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configenv_ui.ui:433
+#: src/ui/configenv_ui.ui:336
 #, kde-format
 msgid "Image editing:"
 msgstr "Eagarthóireacht íomhá:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultimageapp)
-#: src/ui/configenv_ui.ui:442
+#: src/ui/configenv_ui.ui:345
 #, kde-format
 msgid "Path to image editing application"
 msgstr "Cosán chuig feidhmchlár eagarthóireachta íomhá"
@@ -40786,65 +40812,133 @@ msgstr "Cosán chuig feidhmchlár eagarthóireachta íomhá"
 #. i18n: ectx: property (text), widget (QPushButton, kp_audio)
 #. i18n: ectx: property (text), widget (QPushButton, kp_anim)
 #. i18n: ectx: property (text), widget (QPushButton, kp_video)
-#: src/ui/configenv_ui.ui:452 src/ui/configenv_ui.ui:473
-#: src/ui/configenv_ui.ui:498 src/ui/configenv_ui.ui:523
+#: src/ui/configenv_ui.ui:355 src/ui/configenv_ui.ui:376
+#: src/ui/configenv_ui.ui:401 src/ui/configenv_ui.ui:426
 #, kde-format
 msgid "Change…"
 msgstr "Athraigh…"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultaudioapp)
-#: src/ui/configenv_ui.ui:463
+#: src/ui/configenv_ui.ui:366
 #, kde-format
 msgid "Path to audio editing application"
 msgstr "Cosán chuig feidhmchlár eagarthóireachta fuaime"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
-#: src/ui/configenv_ui.ui:482
+#: src/ui/configenv_ui.ui:385
 #, kde-format
 msgid "Audio editing:"
 msgstr "Eagarthóireacht fuaime:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_glaxnimatePath)
-#: src/ui/configenv_ui.ui:491
+#: src/ui/configenv_ui.ui:394
 #, kde-format
 msgid "Path to Glaxnimate executable"
 msgstr "Cosán chuig an inrite Glaxnimate"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configenv_ui.ui:507
+#: src/ui/configenv_ui.ui:410
 #, kde-format
 msgid "Animation editing:"
 msgstr "Eagarthóireacht beochana:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultvideoapp)
-#: src/ui/configenv_ui.ui:516
+#: src/ui/configenv_ui.ui:419
 #, kde-format
 msgid "Path to video editor executable"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
-#: src/ui/configenv_ui.ui:532
+#: src/ui/configenv_ui.ui:435
 #, kde-format
 msgid "Video editing:"
 msgstr ""
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: src/ui/configenv_ui.ui:553
+#: src/ui/configenv_ui.ui:456
 #, kde-format
 msgid "Mime types"
 msgstr "Cineálacha míme"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configenv_ui.ui:559
+#: src/ui/configenv_ui.ui:462
 #, kde-format
 msgid "Additional clip MIME types"
 msgstr "Cineálacha breise MIME gearrthóg"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: src/ui/configenv_ui.ui:573
+#: src/ui/configenv_ui.ui:476
 #, kde-format
 msgid "Supported clip MIME types"
 msgstr "Cineálacha MIME gearrthóg a dtacaítear leo"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
+#: src/ui/configenv_ui.ui:496
+#, kde-format
+msgid "Drag window from titlebar only"
+msgstr ""
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
+#: src/ui/configenv_ui.ui:503
+#, kde-format
+msgid "This will apply to all KDE applications using the Breeze style."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
+#: src/ui/configenv_ui.ui:525
+#, kde-format
+msgid "Prevent sleep when playing and rendering"
+msgstr "Cosc a chur ar chodladh agus tú ag imirt agus ag rindreáil"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: src/ui/configenv_ui.ui:532
+#, fuzzy, kde-format
+#| msgid "Online Resources"
+msgid "System Resources"
+msgstr "Acmhainní Ar Líne"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
+#: src/ui/configenv_ui.ui:538
+#, kde-format
+msgid ""
+"Setting the value too low can lead to renders being aborted without warning."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:556
+#, kde-format
+msgid "Warn when free memory during rendering is below:"
+msgstr ""
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:569
+#, fuzzy, kde-format
+#| msgid " MiB"
+msgid " MB"
+msgstr " MiB"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:590
+#, fuzzy, kde-format
+#| msgid "Job description"
+msgid " descriptors"
+msgstr "Cur síos poist"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/ui/configenv_ui.ui:603
+#, kde-format
+msgid "Warn on low file descriptors availability:"
+msgstr ""
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
+#: src/ui/configenv_ui.ui:623
+#, kde-format
+msgid ""
+"File descriptors is a system settings that defines the maximum concurrent "
+"files that can be opened on your computer. If too many files are opened and "
+"no descriptor is available, Kdenlive might crash. Disable the check by "
+"setting the value to zero."
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27
@@ -42333,12 +42427,6 @@ msgstr "Fritháireamh:"
 #, kde-format
 msgid "Format:"
 msgstr "Formáid:"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
-#: src/ui/exportguidesdialog_ui.ui:120
-#, kde-format
-msgid "Disabled"
-msgstr "Míchumasaithe"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
 #: src/ui/exportguidesdialog_ui.ui:125
@@ -44557,22 +44645,6 @@ msgstr "%1u"
 
 #~ msgid "Cannot resize mix to less than 1 frame"
 #~ msgstr "Ní féidir an meascán a athrú go dtí níos lú ná 1 fhráma"
-
-#~ msgid ""
-#~ "You can also enter <i>strftime</i> parameters to customize the output, "
-#~ "like: #createdate %H:%M %D#"
-#~ msgstr ""
-#~ "Is féidir leat paraiméadair <i>strftime</i> a iontráil freisin chun an t-"
-#~ "aschur a shaincheapadh, mar shampla: #createdate %H:%M %D#"
-
-#~ msgid ""
-#~ "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
-#~ "File date (local),Source frame rate,Source codec,Source bit rate,Source "
-#~ "width,Source height,Source comment"
-#~ msgstr ""
-#~ "Cód ama, Uimhir fhráma, Ainm comhaid, Ainm bonn, Dáta cruthaithe, Dáta "
-#~ "comhaid (GMT), Dáta comhaid (áitiúil), Ráta fráma foinse, Códac foinse, "
-#~ "Ráta giotán foinse, Leithead foinse, Airde foinse, Trácht foinse"
 
 #~ msgid "%1 (copy)"
 #~ msgstr "%1 (cóip)"

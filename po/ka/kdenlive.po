@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:59+0000\n"
-"PO-Revision-Date: 2026-11-29 08:03+0100\n"
+"POT-Creation-Date: 2026-12-09 01:04+0000\n"
+"PO-Revision-Date: 2026-12-08 06:16+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -4265,7 +4265,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_defish0r.xml:14
 #: data/effects/frei0r/frei0r_iirblur.xml:12
 #: data/effects/frei0r/frei0r_medians.xml:8 data/effects/typewriter.xml:22
-#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:341
+#: src/bin/bin.cpp:1918 src/bin/projectitemmodel.cpp:340
 #: src/ui/timeremap_ui.ui:197
 #, kde-format
 msgid "Type"
@@ -7245,7 +7245,7 @@ msgstr "ი"
 #: data/effects/fade_from_black.xml:8 data/effects/fade_to_black.xml:8
 #: data/effects/fadein.xml:11 data/effects/fadeout.xml:8
 #: data/effects/timer.xml:85 src/assets/view/widgets/keyframeimport.cpp:170
-#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:347
+#: src/bin/bin.cpp:1922 src/bin/projectitemmodel.cpp:346
 #: src/timeline2/view/dialogs/speeddialog.cpp:64
 #: src/timeline2/view/qml/Track.qml:98 src/timeline2/view/qml/Track.qml:124
 #: src/timeline2/view/qml/Track.qml:132 src/ui/clipdurationdialog_ui.ui:18
@@ -7256,7 +7256,7 @@ msgstr "ხანგრძლოვობა"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1287 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, kde-format
@@ -7796,6 +7796,43 @@ msgstr "ზედა, შუა, ქვედა"
 #, kde-format
 msgid "Text"
 msgstr "ტექსტი"
+
+#: data/effects/dynamictext.xml:91 data/effects/dynamictext.xml:183
+#, no-c-format, kde-format
+msgid ""
+"You can also enter <i>strftime</i> parameters to customize the output, like: "
+"#createdate %H:%M %D#"
+msgstr ""
+"გამოტანის მოსარგებად <i>strftime</i> პარამეტრის შეყვანაც შეგიძლიათ. მაგ: "
+"#createdate %H:%M %D#"
+
+#: data/effects/dynamictext.xml:93
+#, kde-format
+msgid ""
+"Timecode,Frame number,File name,Base name,Creation date,File date (GMT),File "
+"date (local),Source frame rate,Source codec,Source bit rate,Source width,"
+"Source height,Source comment"
+msgstr ""
+"დროის კოდი, კადრის ნომერი, ფაილის სახელი, საბაზისო სახელი, სრული ბილიკი, "
+"შექმნის თარიღი, ფაილის თარიღი (GMT), ფაილის თარიღი (ლოკალური), წყარო "
+"კადრების სიხშირე, წყარო ბიტური სიჩქარე, წყაროს სიგანე, წყაროს სიმაღლე, "
+"წყაროს კომენტარი"
+
+#: data/effects/dynamictext.xml:185
+#, fuzzy, kde-format
+#| msgid ""
+#| "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
+#| "File date (local),Source frame rate,Source codec,Source bit rate,Source "
+#| "width,Source height,Source comment"
+msgid ""
+"Timecode,Frame number,Frame number + 1,File name,Base name,Creation date,"
+"File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
+"rate,Source width,Source height,Source comment"
+msgstr ""
+"დროის კოდი, კადრის ნომერი, ფაილის სახელი, საბაზისო სახელი, სრული ბილიკი, "
+"შექმნის თარიღი, ფაილის თარიღი (GMT), ფაილის თარიღი (ლოკალური), წყარო "
+"კადრების სიხშირე, წყარო ბიტური სიჩქარე, წყაროს სიგანე, წყაროს სიმაღლე, "
+"წყაროს კომენტარი"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -13470,7 +13507,7 @@ msgid "Displacement amount"
 msgstr "ჩანაცვლების რაოდენობა"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:12 src/bin/bin.cpp:1934
-#: src/bin/projectitemmodel.cpp:359
+#: src/bin/projectitemmodel.cpp:358
 #, kde-format
 msgid "FPS"
 msgstr "კადრი/წმ"
@@ -20556,7 +20593,7 @@ msgstr "ეფექტები ტრეკისთვის %1"
 msgid "Bin %1 effects"
 msgstr "კალათა %1 ეფექტები"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4935
+#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4937
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -20564,7 +20601,7 @@ msgstr "კალათა %1 ეფექტები"
 msgid "Show log"
 msgstr "ჟურნალის ჩვენება"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4938
+#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4940
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
@@ -21559,20 +21596,20 @@ msgstr "დახარისხება"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, fileList)
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
-#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:332
+#: src/bin/bin.cpp:1906 src/bin/projectitemmodel.cpp:331
 #: src/ui/managesubtitles_ui.ui:66 src/ui/managesubtitles_ui.ui:349
 #, kde-format
 msgid "Name"
 msgstr "სახელი"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, listWidget)
-#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:335
+#: src/bin/bin.cpp:1910 src/bin/projectitemmodel.cpp:334
 #: src/project/dialogs/projectsettings.cpp:245 src/ui/managecache_ui.ui:369
 #, kde-format
 msgid "Date"
 msgstr "თარიღი"
 
-#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:338
+#: src/bin/bin.cpp:1914 src/bin/projectitemmodel.cpp:337
 #, kde-format
 msgid "Description"
 msgstr "აღწერა"
@@ -21582,7 +21619,7 @@ msgstr "აღწერა"
 msgid "Insert Order"
 msgstr "ჩასმის მიმდევრობა"
 
-#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:353
+#: src/bin/bin.cpp:1930 src/bin/projectitemmodel.cpp:352
 #, kde-format
 msgid "Rating"
 msgstr "შეფასება"
@@ -21885,7 +21922,7 @@ msgstr ""
 msgid "Replace in timeline"
 msgstr "ჩანაცვლება დროის ხაზზე"
 
-#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7086 src/bin/clipcreator.cpp:357
+#: src/bin/bin.cpp:2958 src/bin/bin.cpp:7088 src/bin/clipcreator.cpp:357
 #: src/effects/effectstack/view/maskmanager.cpp:645
 #, kde-format
 msgctxt "@action"
@@ -21998,7 +22035,7 @@ msgstr "დასაკრავი სია"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1787 src/project/projectmanager.cpp:1789
+#: src/project/projectmanager.cpp:1789 src/project/projectmanager.cpp:1791
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -22200,58 +22237,58 @@ msgstr ""
 "გაძლევთ, წყაროს ფაილები უკეთ დააორგანიზოთ. საქაღალდეები, შეგიძლიათ, "
 "ერთმანეთში ჩაალაგოთ."
 
-#: src/bin/bin.cpp:5000 src/bin/bin.cpp:5033
+#: src/bin/bin.cpp:5002 src/bin/bin.cpp:5035
 #, kde-format
 msgctxt "@title:window"
 msgid "Create New Sequence"
 msgstr "ახალი მიმდევრობის შექმნა"
 
-#: src/bin/bin.cpp:5003 src/bin/bin.cpp:5006 src/bin/bin.cpp:5036
+#: src/bin/bin.cpp:5005 src/bin/bin.cpp:5008 src/bin/bin.cpp:5038
 #, kde-format
 msgid "Sequence %1"
 msgstr "მიმდევრობა %1"
 
-#: src/bin/bin.cpp:5067
+#: src/bin/bin.cpp:5069
 #, kde-format
 msgid "Move Clip"
 msgid_plural "Move Clips"
 msgstr[0] "კლიპის გადატანა"
 msgstr[1] "კლიპების გადატანა"
 
-#: src/bin/bin.cpp:5109
+#: src/bin/bin.cpp:5111
 #, kde-format
 msgid "No valid clip to insert"
 msgstr "ჩასასმელად სწორი კლიპი ვერ ვიპოვე"
 
-#: src/bin/bin.cpp:5122 src/timeline2/view/timelinecontroller.cpp:1893
+#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1893
 #: src/timeline2/view/timelinecontroller.cpp:4055
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "აირჩიეთ კლიპი ეფექტის გადასატარებლად"
 
-#: src/bin/bin.cpp:5156 src/effects/effectstack/model/effectstackmodel.cpp:761
+#: src/bin/bin.cpp:5158 src/effects/effectstack/model/effectstackmodel.cpp:761
 #: src/effects/effectstack/model/effectstackmodel.cpp:767
 #: src/timeline2/model/timelineitemmodel.cpp:749
 #, kde-format
 msgid "Cannot add effect to clip"
 msgstr "ეფექტის კლიპზე დამატება შეუძლებელია"
 
-#: src/bin/bin.cpp:5230 src/effects/effectstack/model/effectstackmodel.cpp:717
+#: src/bin/bin.cpp:5232 src/effects/effectstack/model/effectstackmodel.cpp:717
 #, kde-format
 msgid "Paste effect"
 msgstr "ეფექტის ჩასმა"
 
-#: src/bin/bin.cpp:5267 src/bin/bin.cpp:5274
+#: src/bin/bin.cpp:5269 src/bin/bin.cpp:5276
 #, kde-format
 msgid "Select a clip to add a tag"
 msgstr "აირჩიეთ კლიპი, რომელზეც ჭდის დამატება გნებავთ"
 
-#: src/bin/bin.cpp:5413
+#: src/bin/bin.cpp:5415
 #, kde-format
 msgid "Edit Tags"
 msgstr "ჭდეების ჩასწორება"
 
-#: src/bin/bin.cpp:5750 src/bin/projectclip.cpp:190
+#: src/bin/bin.cpp:5752 src/bin/projectclip.cpp:190
 #: src/bin/projectclip.cpp:2053 src/onlineresources/resourcewidget.cpp:292
 #: src/onlineresources/resourcewidget.cpp:695
 #: src/onlineresources/resourcewidget.cpp:710
@@ -22259,37 +22296,37 @@ msgstr "ჭდეების ჩასწორება"
 msgid "Unnamed"
 msgstr "უსახელო"
 
-#: src/bin/bin.cpp:5814
+#: src/bin/bin.cpp:5816
 #, kde-format
 msgid "Enter path for your image editing application"
 msgstr "შეიყვანეთ ბილიკი თქვენს გამოსახულების რედაქტორამდე"
 
-#: src/bin/bin.cpp:5826
+#: src/bin/bin.cpp:5828
 #, kde-format
 msgid "Please set a default application to open image files"
 msgstr "დააყენეთ ნაგულისხმევი აპლიკაცია გამოსახულების ფაილების გასახსნელად"
 
-#: src/bin/bin.cpp:5831
+#: src/bin/bin.cpp:5833
 #, kde-format
 msgid "Enter path for your audio editing application"
 msgstr "შეიყვანეთ ბილიკი თქვენს ხმის რედაქტორამდე"
 
-#: src/bin/bin.cpp:5843
+#: src/bin/bin.cpp:5845
 #, kde-format
 msgid "Please set a default application to open audio files"
 msgstr "დააყენეთ ნაგულისხმევი აპლიკაცია აუდიოფაილების გასახსნელად"
 
-#: src/bin/bin.cpp:5850
+#: src/bin/bin.cpp:5852
 #, kde-format
 msgid "Enter path for your video editing application"
 msgstr "შეიყვანეთ ბილიკი თქვენს ვიდეორედაქტორამდე"
 
-#: src/bin/bin.cpp:5862
+#: src/bin/bin.cpp:5864
 #, kde-format
 msgid "Please set a default application to open video files"
 msgstr "დააყენეთ ნაგულისხმევი აპლიკაცია ვიდეოფაილების გასახსნელად"
 
-#: src/bin/bin.cpp:5872 src/core.cpp:712 src/core.cpp:740
+#: src/bin/bin.cpp:5874 src/core.cpp:802 src/core.cpp:830
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -22299,12 +22336,12 @@ msgstr "დააყენეთ ნაგულისხმევი აპლ�
 msgid "Cannot open file %1"
 msgstr "ფაილის '%1' გახსნის შეცდომა"
 
-#: src/bin/bin.cpp:5909 src/dialogs/profilesdialog.cpp:237
+#: src/bin/bin.cpp:5911 src/dialogs/profilesdialog.cpp:237
 #, kde-format
 msgid "(copy)"
 msgstr "(ასლი)"
 
-#: src/bin/bin.cpp:5919
+#: src/bin/bin.cpp:5921
 #, kde-format
 msgid ""
 "You are editing an external title clip (%1). Do you want to save your "
@@ -22313,95 +22350,95 @@ msgstr ""
 "არედაქტირებთ გარე ტიტრის კლიპს (%1). გნებავთ შეინახოთ ცვლილებები ტიტრის "
 "ფაილში თუ, მხოლოდ, ამ პროექტში?"
 
-#: src/bin/bin.cpp:5922 src/titler/titlewidget.cpp:2639
+#: src/bin/bin.cpp:5924 src/titler/titlewidget.cpp:2639
 #, kde-format
 msgid "Save Title"
 msgstr "სათაურის შენახვა"
 
-#: src/bin/bin.cpp:5922
+#: src/bin/bin.cpp:5924
 #, kde-format
 msgid "Save to title file"
 msgstr "შენახვა ტირებიან ფაილში"
 
-#: src/bin/bin.cpp:5923
+#: src/bin/bin.cpp:5925
 #, kde-format
 msgid "Save in project only"
 msgstr "შენახვა, მხოლოდ, პროექტში"
 
-#: src/bin/bin.cpp:5950 src/dialogs/clipcreationdialog.cpp:354
+#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:354
 #, kde-format
 msgid "Title clip"
 msgstr "ტიტრის კლიპი"
 
-#: src/bin/bin.cpp:5956
+#: src/bin/bin.cpp:5958
 #, kde-format
 msgid "Replace the title clip in the timeline with the new one?"
 msgstr "ჩანაცვლდეს სათაურის კლიპი დროის ხაზზე ახლით?"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Replace Title Clip"
 msgstr "სათაურის კლიპის ჩანაცვლება"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Replace"
 msgstr "ჩანაცვლება"
 
-#: src/bin/bin.cpp:5957
+#: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Keep Existing"
 msgstr "არსებულის შენარჩუნება"
 
-#: src/bin/bin.cpp:6114
+#: src/bin/bin.cpp:6116
 #, kde-format
 msgid "Clip is invalid, will be removed from project."
 msgstr "კლიპი არასწორია. პროექტიდან წაიშლება."
 
-#: src/bin/bin.cpp:6118
+#: src/bin/bin.cpp:6120
 #, kde-format
 msgid "Invalid clip"
 msgstr "არასწორი კლიპი"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, kde-format
 msgid "Enable proxies"
 msgstr "პროქსიების ჩართვა"
 
-#: src/bin/bin.cpp:6232
+#: src/bin/bin.cpp:6234
 #, kde-format
 msgid "Disable proxies"
 msgstr "პროქსიების გამორთვა"
 
-#: src/bin/bin.cpp:6418
+#: src/bin/bin.cpp:6420
 #, kde-format
 msgid "Rebuild proxies"
 msgstr "პროქსიების თავიდან აგება"
 
-#: src/bin/bin.cpp:6684
+#: src/bin/bin.cpp:6686
 #, kde-format
 msgctxt "@title:window"
 msgid "Project Bin"
 msgstr "პროექტის კალათა"
 
-#: src/bin/bin.cpp:6700
+#: src/bin/bin.cpp:6702
 #, kde-format
 msgid "Add Tracks"
 msgstr "ტრეკების დამატება"
 
-#: src/bin/bin.cpp:6702
+#: src/bin/bin.cpp:6704
 #, kde-format
 msgid "Edit Streams"
 msgstr "ნაკადების ჩასწორება"
 
-#: src/bin/bin.cpp:6721
+#: src/bin/bin.cpp:6723
 #, kde-format
 msgid "Don't ask again"
 msgstr "აღარ მკითხო"
 
 #. i18n("Cancel"), this);
 #. << ac4;
-#: src/bin/bin.cpp:6725
+#: src/bin/bin.cpp:6727
 #, kde-format
 msgid ""
 "Your project needs more audio tracks to handle all streams. Add %1 audio "
@@ -22410,7 +22447,7 @@ msgstr ""
 "თქვენ პროექტს ყველა ნაკადის დასამუშავებლად მეტი აუდიობილიკი სჭირება. "
 "დავამატო %1 აუდიობილიკი?"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1806
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "მარკერის დასამატებელი კლიპი ვერ ვიპოვე"
@@ -22418,7 +22455,7 @@ msgstr "მარკერის დასამატებელი კლი�
 #. i18n: ectx: property (windowTitle), widget (QDialog, MarkerDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ExportGuidesDialog_UI)
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
-#: src/bin/bin.cpp:6751 src/bin/model/markerlistmodel.cpp:909
+#: src/bin/bin.cpp:6753 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
 #: src/timeline2/view/timelinecontroller.cpp:1541
 #: src/timeline2/view/timelinecontroller.cpp:1857
@@ -22428,34 +22465,34 @@ msgstr "მარკერის დასამატებელი კლი�
 msgid "Marker"
 msgstr "მარკერი"
 
-#: src/bin/bin.cpp:6841
+#: src/bin/bin.cpp:6843
 #, kde-format
 msgid "Could not find master clip"
 msgstr "მთავარი კლიპი ვერ ვიპოვე"
 
-#: src/bin/bin.cpp:7108
+#: src/bin/bin.cpp:7110
 #, kde-format
 msgid "<b>%1</b> clips | "
 msgstr "<b>%1</b> კლიპი | "
 
-#: src/bin/bin.cpp:7110
+#: src/bin/bin.cpp:7112
 #, kde-format
 msgid "<b>%1</b> clips (%2 selected) | "
 msgstr "<b>%1</b> კლიპი (%2 მონიშნული) | "
 
-#: src/bin/bin.cpp:7179 src/bin/bin.cpp:7257
+#: src/bin/bin.cpp:7181 src/bin/bin.cpp:7259
 #, kde-format
 msgid "Add additional stream for clip"
 msgid_plural "Add additional streams for clip"
 msgstr[0] "დამატებითი ნაკადის დამატება კლიპისთვის"
 msgstr[1] "დამატებითი ნაკადების დამატება კლიპისთვის"
 
-#: src/bin/bin.cpp:7200
+#: src/bin/bin.cpp:7202
 #, kde-format
 msgid "Import selected clips"
 msgstr "მონიშნულის კლიპების შემოტანა"
 
-#: src/bin/bin.cpp:7202
+#: src/bin/bin.cpp:7204
 #, kde-format
 msgid ""
 "Additional streams for clip\n"
@@ -22464,51 +22501,51 @@ msgstr ""
 "დამატებითი ნაკადების კლიპისთვის\n"
 "%1"
 
-#: src/bin/bin.cpp:7216 src/mltcontroller/clippropertiescontroller.cpp:735
+#: src/bin/bin.cpp:7218 src/mltcontroller/clippropertiescontroller.cpp:735
 #, kde-format
 msgid "Video stream %1"
 msgstr "ვიდეო ნაკადი %1"
 
-#: src/bin/bin.cpp:7231
+#: src/bin/bin.cpp:7233
 #, kde-format
 msgid "Audio stream %1"
 msgstr "აუდიო ნაკადი %1"
 
-#: src/bin/bin.cpp:7284
+#: src/bin/bin.cpp:7286
 #, kde-format
 msgid "Remove clip markers"
 msgstr "კლიპის სანიშნების წაშლა"
 
-#: src/bin/bin.cpp:7481
+#: src/bin/bin.cpp:7483
 #, kde-format
 msgctxt "@label:textbox"
 msgid "We recommend that you save the project before the transcode operation"
 msgstr "გირჩევთ, შეინახოთ პროექტი გადაკოდირების ოპერაციამდე"
 
-#: src/bin/bin.cpp:7482
+#: src/bin/bin.cpp:7484
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Project"
 msgstr "პროექტის შენახვა"
 
-#: src/bin/bin.cpp:7483
+#: src/bin/bin.cpp:7485
 #, kde-format
 msgctxt "@action:button"
 msgid "Transcode Without Saving"
 msgstr "გადაყვანა შენახვის გარეშე"
 
-#: src/bin/bin.cpp:7641 src/effects/effectstack/model/effectstackmodel.cpp:198
+#: src/bin/bin.cpp:7643 src/effects/effectstack/model/effectstackmodel.cpp:198
 #: src/timeline2/model/timelineitemmodel.cpp:1145
 #, kde-format
 msgid "Delete effect %1"
 msgstr "ეფექტის წაშლა: %1"
 
-#: src/bin/bin.cpp:7707 src/mainwindow.cpp:272
+#: src/bin/bin.cpp:7709 src/mainwindow.cpp:272
 #, kde-format
 msgid "Project Bin"
 msgstr "პროექტის კალათა"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3861
 #, kde-format
 msgid "Project Bin %1"
 msgstr "პროექტის კალათა %1"
@@ -22662,7 +22699,7 @@ msgstr "გადახედვის ზოლის ჩვენება"
 
 #. i18n: ectx: property (text), widget (QLabel, label_name)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/bin/mediabrowser.cpp:212
+#: src/bin/mediabrowser.cpp:227
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:688
 #: src/ui/colorclip_ui.ui:24 src/ui/qtextclip_ui.ui:29
 #: src/ui/slideshowclip_ui.ui:47
@@ -22670,22 +22707,22 @@ msgstr "გადახედვის ზოლის ჩვენება"
 msgid "Name:"
 msgstr "სახელი:"
 
-#: src/bin/mediabrowser.cpp:216
+#: src/bin/mediabrowser.cpp:231
 #, kde-format
 msgid "Filter:"
 msgstr "ფილტრი:"
 
-#: src/bin/mediabrowser.cpp:220 src/dialogs/clipcreationdialog.cpp:460
+#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:460
 #, kde-format
 msgid "Ignore subfolder structure"
 msgstr "ქვესაქაღალდეების სტრუქტურის გამოტოვება"
 
-#: src/bin/mediabrowser.cpp:222 src/dialogs/clipcreationdialog.cpp:462
+#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:462
 #, kde-format
 msgid "Do not create subfolders in Project Bin"
 msgstr "არ შექმნა ქვესაქაღალდეები პროექტის კალათაში"
 
-#: src/bin/mediabrowser.cpp:225 src/dialogs/clipcreationdialog.cpp:465
+#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:465
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22695,17 +22732,17 @@ msgstr ""
 "როცა ჩართულია, Kdenlive შემოიტანს ყველა კლიპს, რომელსაც საქაღალდე და მისი "
 "ქვესაქაღალდეების შეიცავს, პროექტის კალათში ქვესაქაღალდეების შექმნის გარეშე."
 
-#: src/bin/mediabrowser.cpp:228 src/dialogs/clipcreationdialog.cpp:455
+#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:455
 #, kde-format
 msgid "Import image sequence"
 msgstr "გამოსახულების მიმდევრობის შემოტანა"
 
-#: src/bin/mediabrowser.cpp:231 src/dialogs/clipcreationdialog.cpp:456
+#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:456
 #, kde-format
 msgid "Try to import an image sequence"
 msgstr "გამოსახულების მიმდევრობის შემოტანის ცდა"
 
-#: src/bin/mediabrowser.cpp:233 src/dialogs/clipcreationdialog.cpp:458
+#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:458
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23036,22 +23073,22 @@ msgid_plural "%1 clips"
 msgstr[0] "%1 კლიპი"
 msgstr[1] "%1 კლიპი"
 
-#: src/bin/projectitemmodel.cpp:344
+#: src/bin/projectitemmodel.cpp:343
 #, kde-format
 msgid "Tag"
 msgstr "იარლიყი"
 
-#: src/bin/projectitemmodel.cpp:350
+#: src/bin/projectitemmodel.cpp:349
 #, kde-format
 msgid "Id"
 msgstr "ID"
 
-#: src/bin/projectitemmodel.cpp:356
+#: src/bin/projectitemmodel.cpp:355
 #, kde-format
 msgid "Usage"
 msgstr "გამოყენება"
 
-#: src/bin/projectitemmodel.cpp:362 src/doc/documentchecker.cpp:2016
+#: src/bin/projectitemmodel.cpp:361 src/doc/documentchecker.cpp:2016
 #: src/doc/documentchecker.cpp:2046 src/doc/documentchecker.cpp:2068
 #: src/mltcontroller/clipcontroller.cpp:541
 #: src/profiles/profilerepository.cpp:149
@@ -23178,7 +23215,7 @@ msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "გადაღება"
 
-#: src/core.cpp:175
+#: src/core.cpp:176
 #, kde-format
 msgid ""
 "Kdenlive crashed on last startup.\n"
@@ -23187,18 +23224,18 @@ msgstr ""
 "Kdenlive, გაშვებისას, ავარიულად დასრულდა.\n"
 "გნებავთ, გამორთოთ საცდელი GPU-ით დამუშავება (Movit) ?"
 
-#: src/core.cpp:176
+#: src/core.cpp:177
 #, kde-format
 msgid "Disable GPU processing"
 msgstr "GPU-ით დამუშავების გამორთვა"
 
-#: src/core.cpp:277 src/core.cpp:320 src/core.cpp:494
-#: src/project/projectmanager.cpp:930
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:584
+#: src/project/projectmanager.cpp:932
 #, kde-format
 msgid "Loading project…"
 msgstr "პროექტის ჩატვირთვა…"
 
-#: src/core.cpp:454
+#: src/core.cpp:455
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
@@ -23207,19 +23244,19 @@ msgstr ""
 "Kdenlive-ის ნაგულისხმევი პროფილი დაყენებული არაა, ან არასწორია. მის სწორ "
 "მნიშვნელობაზე დასაყენებლად დააწექით ღილაკს 'დიახ'."
 
-#: src/core.cpp:466
+#: src/core.cpp:467
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Default Profile"
 msgstr "ნაგულისხმევი პროფილის არჩევა"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:466 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
 #, kde-format
 msgid "Profile:"
 msgstr "პროფილი:"
 
-#: src/core.cpp:479
+#: src/core.cpp:480
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
@@ -23228,262 +23265,287 @@ msgstr ""
 "მითითებული პროფილი არასწორია. ჩვენი ნაგულისხმევია პროფილი \"dv_pal\", მაგრამ "
 "მისი შეცვლა ყოველთვის შეგიძლიათ Kdenlive-ის მორგების პანელიდან"
 
-#: src/core.cpp:792
+#: src/core.cpp:531 src/core.cpp:546 src/titler/unicodedialog.cpp:42
+#, kde-format
+msgid "Details"
+msgstr "დეტალები"
+
+#: src/core.cpp:535 src/core.cpp:550
+#, kde-format
+msgid ""
+"Your system is running out of file descriptors (%1 available). This can lead "
+"to crashes. All file monitoring has been stopped to spare some resources. "
+"Check if you can increase the limit on your system, or close other "
+"applications. You can disable the file descriptors check from Kdenlive's "
+"settings, in the environment page."
+msgstr ""
+
+#: src/core.cpp:543 src/core.cpp:558
+#, kde-format
+msgid "System resources low, disabling file monitoring (%1)."
+msgstr ""
+
+#: src/core.cpp:563 src/core.cpp:569
+#, kde-format
+msgid "Resources ok, restarting file monitoring"
+msgstr ""
+
+#: src/core.cpp:882
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr "კვადრატი 2 ზოლი"
 
-#: src/core.cpp:793
+#: src/core.cpp:883
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr "პატარა უჯრედში"
 
-#: src/core.cpp:794
+#: src/core.cpp:884
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "ჰორიზონტალური ჟალუზი"
 
-#: src/core.cpp:795
+#: src/core.cpp:885
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "რადიალური"
 
-#: src/core.cpp:796
+#: src/core.cpp:886
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "წრფივი X"
 
-#: src/core.cpp:797
+#: src/core.cpp:887
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "ორხაზოვანი X"
 
-#: src/core.cpp:798
+#: src/core.cpp:888
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "წრფივი Y"
 
-#: src/core.cpp:799
+#: src/core.cpp:889
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "ორხაზოვანი Y"
 
-#: src/core.cpp:800
+#: src/core.cpp:890
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr "კვადრატი"
 
-#: src/core.cpp:801
+#: src/core.cpp:891
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr "კვადრატი 2"
 
-#: src/core.cpp:802
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr "ღრუბელი"
 
-#: src/core.cpp:803
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr "სიმეტრიული საათი"
 
-#: src/core.cpp:804
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr "რადიალური ზოლები"
 
-#: src/core.cpp:805
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr "სპირალური"
 
-#: src/core.cpp:806
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr "სპირალი 2"
 
-#: src/core.cpp:807
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr "ფარდა"
 
-#: src/core.cpp:808
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr "იმპულსი"
 
-#: src/core.cpp:809
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr "საათი"
 
-#: src/core.cpp:811
+#: src/core.cpp:901
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "წრფივი, ჰორიზონტალურად"
 
-#: src/core.cpp:812
+#: src/core.cpp:902
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "წრფივი, ვერტიკალურად"
 
-#: src/core.cpp:813
+#: src/core.cpp:903
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "ორხაზოვანი, ჰორიზონტალურად"
 
-#: src/core.cpp:814
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr "ორხაზოვანი, ვერტიკალურად"
 
-#: src/core.cpp:815
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr "ორხაზოვანი დიაგონალურად ქვედა მარცხნიდან ზედა მარჯვენამდე"
 
-#: src/core.cpp:816
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr "ორხაზოვანი დიაგონალურად ქვედა მარჯვნიდან ზედა მარცხენამდე"
 
-#: src/core.cpp:817
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr "დიაგონალურად ზედა მარცხენა"
 
-#: src/core.cpp:818
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr "დიაგონალურად ზედა მარჯვენა"
 
-#: src/core.cpp:819
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr "მატრიცული ჩანჩქერი, ჰორიზონტალურად"
 
-#: src/core.cpp:820
+#: src/core.cpp:910
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr "მატრიცული ჩანჩქერი, ვერტიკალურად"
 
-#: src/core.cpp:821
+#: src/core.cpp:911
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "მატრიცული გველი, ჰორიზონტალურად"
 
-#: src/core.cpp:822
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr "მატრიცული გველი, პარალელური ჰორიზონტალურად"
 
-#: src/core.cpp:823
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr "მატრიცული გველი, ვერტიკალურად"
 
-#: src/core.cpp:824
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr "მატრიცული გველი, პარალელური ვერტიკალურად"
 
-#: src/core.cpp:825
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr "ორხაზოვანი V ზემოთ"
 
-#: src/core.cpp:826
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr "ირისული დიაფრაგმა"
 
-#: src/core.cpp:827
+#: src/core.cpp:917
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "ორმაგი ირისული დიაფრაგმა"
 
-#: src/core.cpp:828
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr "მართკუთხედი ირისული დიაფრაგმა"
 
-#: src/core.cpp:829
+#: src/core.cpp:919
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "მართკუთხედი ქვემოთ მარჯვნივ"
 
-#: src/core.cpp:830
+#: src/core.cpp:920
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "მართკუთხედი ქვემოთ მარცხნივ"
 
-#: src/core.cpp:831
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr "მართკუთხედი მარჯვნივ ცენტრში"
 
-#: src/core.cpp:832
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr "საათი ზემოთ"
 
-#: src/core.cpp:1143
+#: src/core.cpp:1233
 #, kde-format
 msgid "Your project profile is invalid, rendering might fail."
 msgstr "თქვენი პროექტის ფაილი არასწორია. რენდერი, შეიძლება, ჩავარდეს."
 
-#: src/core.cpp:1508
+#: src/core.cpp:1598
 #, kde-format
 msgid "Loading clips"
 msgstr "კლიპების ჩატვირთვა"
 
-#: src/core.cpp:2018
+#: src/core.cpp:2108
 #, kde-format
 msgid "Marker %1"
 msgstr "მარკერი %1"
 
-#: src/core.cpp:2379
+#: src/core.cpp:2469
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -23494,12 +23556,12 @@ msgstr ""
 "მისამართიდან:\n"
 "%1"
 
-#: src/core.cpp:2380 src/core.cpp:2391
+#: src/core.cpp:2470 src/core.cpp:2481
 #, kde-format
 msgid "Open Browser"
 msgstr "ბრაუზერის გახსნა"
 
-#: src/core.cpp:2390
+#: src/core.cpp:2480
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -23860,7 +23922,7 @@ msgstr "ავტომატური (%1)"
 #: src/dialogs/encodingprofilesdialog.cpp:429
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:871
 #: src/project/dialogs/projectsettings.cpp:908
-#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:138
+#: src/transitions/view/transitionstackview.cpp:40 src/ui/configenv_ui.ui:566
 #, kde-format
 msgid "Automatic"
 msgstr "ავტომატური"
@@ -23943,7 +24005,7 @@ msgstr "მარკერის მონაცემების გატა�
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2100 src/project/projectmanager.cpp:2106
+#: src/project/projectmanager.cpp:2102 src/project/projectmanager.cpp:2108
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -24036,7 +24098,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "თუ დარწმუნებული არ ბრძანდებით, სცადეთ :<br/><b>Unicode (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1989
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1991
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -24944,7 +25006,7 @@ msgstr "მიმდინარე პროექტში დამატე�
 
 #: src/dialogs/renderwidget.cpp:2844
 #: src/effects/effectstack/view/maskmanager.cpp:684
-#: src/library/librarywidget.cpp:263 src/project/dialogs/backupwidget.cpp:42
+#: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "შემცველი საქაღალდის გახსნა"
@@ -27565,8 +27627,8 @@ msgstr "პროექტიდან წაიშალა შემდეგ�
 msgid "Invalid file path"
 msgstr "ფაილის არასწორი ბილიკი"
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:907
-#: src/project/projectmanager.cpp:959
+#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:908
+#: src/project/projectmanager.cpp:961
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "დაზიანებული ფაილი ვერ აღვადგინე."
@@ -27650,8 +27712,8 @@ msgstr ""
 "თქვენი პროექტის ფაილი განახლდა უკანასკნელ Kdenlive-ის დოკუმენტის ვერსიამდე, "
 "მაგრამ მარქაფის ასლის, %1, შექმნა ვერ მოხერხდა."
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1651
-#: src/project/projectmanager.cpp:1695
+#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1653
+#: src/project/projectmanager.cpp:1697
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "პროექტის ბილიკის გადატანის შეცდომა: %1"
@@ -29149,55 +29211,55 @@ msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:538
+#: src/library/librarywidget.cpp:194 src/library/librarywidget.cpp:555
 #, kde-format
 msgid "Check your settings, Library path is invalid: %1"
 msgstr "შეამოწმეთ პარამეტრები. ბიბლიოთეკის ბილიკი არასწორია: %1"
 
-#: src/library/librarywidget.cpp:235
+#: src/library/librarywidget.cpp:252
 #, kde-format
 msgid "Add Clip to Project"
 msgstr "კლიპის დამატება პროექტისთვის"
 
-#: src/library/librarywidget.cpp:236
+#: src/library/librarywidget.cpp:253
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Adds the selected library clip to the project bin."
 msgstr "მიმდინარე ბიბლიოთეკის კლიპის პროექტში ჩამატება."
 
-#: src/library/librarywidget.cpp:239
+#: src/library/librarywidget.cpp:256
 #, kde-format
 msgid "Delete Clip from Library"
 msgstr "კლიპის წაშლა ბიბლიოთეკიდან"
 
-#: src/library/librarywidget.cpp:240
+#: src/library/librarywidget.cpp:257
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Deletes the currently selected library clip from the library."
 msgstr "წაშლის მონიშნულ ბიბლიოთეკის კლიპს ბიბლიოთეკიდან."
 
-#: src/library/librarywidget.cpp:243
+#: src/library/librarywidget.cpp:260
 #, kde-format
 msgid "Create Library Folder"
 msgstr "ბიბლიოთეკის საქაღალდის შექმნა"
 
-#: src/library/librarywidget.cpp:244
+#: src/library/librarywidget.cpp:261
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Creates a new folder in the library."
 msgstr "ბიბლიოთეკაში ახალ საქაღალდეს შექმნის."
 
-#: src/library/librarywidget.cpp:246
+#: src/library/librarywidget.cpp:263
 #, kde-format
 msgid "Rename Library Clip"
 msgstr "ბიბლიოთეკის კლიპის სახელის გადარქმევა"
 
-#: src/library/librarywidget.cpp:253
+#: src/library/librarywidget.cpp:270
 #, kde-format
 msgid "Add Timeline Selection to Library"
 msgstr "დროის ხაზის მონიშნულის ჩამატება ბიბლიოთეკაში"
 
-#: src/library/librarywidget.cpp:254
+#: src/library/librarywidget.cpp:271
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29208,12 +29270,12 @@ msgstr ""
 "დაიმახსოვრეთ, რომ ბილიკები გამოსახულებებამდე, ვიდეოებამდე და აუდიოს "
 "ფაილებამდე აბსოლუტური ბილიკის სახით ჩაიწერება."
 
-#: src/library/librarywidget.cpp:350
+#: src/library/librarywidget.cpp:367
 #, kde-format
 msgid "You are trying to remove an invalid folder: %1"
 msgstr "ცდილობთ წაშალოთ არასწორი საქაღალდე: %1"
 
-#: src/library/librarywidget.cpp:355
+#: src/library/librarywidget.cpp:372
 #, kde-format
 msgid ""
 "This will delete the folder %1, including all playlists in it.\n"
@@ -29222,7 +29284,7 @@ msgstr ""
 "ეს წაშლის საქაღალდეს %1, მასში არსებული დასაკრავი სიების ჩათვლით.\n"
 "ქმედება შეუქცევადია"
 
-#: src/library/librarywidget.cpp:364
+#: src/library/librarywidget.cpp:381
 #, kde-format
 msgid ""
 "This will delete the MLT playlist:\n"
@@ -29231,7 +29293,7 @@ msgstr ""
 "ეს წაშლის MLT დასაკრავ სიას:\n"
 "%1"
 
-#: src/library/librarywidget.cpp:366
+#: src/library/librarywidget.cpp:383
 #, kde-format
 msgid ""
 "This will delete the file:\n"
@@ -29240,43 +29302,43 @@ msgstr ""
 "ეს წაშლის ფაილს:\n"
 "%1"
 
-#: src/library/librarywidget.cpp:373
+#: src/library/librarywidget.cpp:390
 #, kde-format
 msgid "Error removing %1"
 msgstr "%1-ის წაშლის შეცდომა"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Folder to Library"
 msgstr "&საქაღალდის ბიბლიოთეკაში ჩამატება"
 
-#: src/library/librarywidget.cpp:390
+#: src/library/librarywidget.cpp:407
 #, kde-format
 msgid "Enter a folder name"
 msgstr "შეიყვანეთ საქაღალდის სახელი"
 
-#: src/library/librarywidget.cpp:412
+#: src/library/librarywidget.cpp:429
 #, kde-format
 msgid "Folder %1 already exists"
 msgstr "საქაღალდე უკვე არსბეობს: \"%1\""
 
-#: src/library/librarywidget.cpp:416
+#: src/library/librarywidget.cpp:433
 #, kde-format
 msgid "Error creating folder %1"
 msgstr "შეცდომა საქაღალდის შექმნისას: %1"
 
-#: src/library/librarywidget.cpp:516
+#: src/library/librarywidget.cpp:533
 #, kde-format
 msgid "Library path set to default: %1"
 msgstr "ბიბლიოთეკის ბილიკი დაყენებულია ნაგულისხმევზე: %1"
 
-#: src/library/librarywidget.cpp:522
+#: src/library/librarywidget.cpp:539
 #, kde-format
 msgid "Library path set to custom: %1"
 msgstr "ბიბლიოთეკის ბილიკი დაყენებულია მომხმარებლის მნიშვნელობაზე: %1"
 
-#: src/library/librarywidget.cpp:528
+#: src/library/librarywidget.cpp:545
 #, kde-format
 msgid "Cannot write to Library path: %1, using default"
 msgstr "ვერ ჩავწერე ბიბლიოთეკის ბილიკზე %1. ნაგულისხმევს გამოვიყენებ"
@@ -29463,11 +29525,10 @@ msgid "Core team member, expert advice, testing"
 msgstr "გუნდის ძირითადი წევრი, ექსპერტის რჩევები, ტესტირება"
 
 #: src/main.cpp:317
-#, fuzzy, kde-format
-#| msgid "Save animation as"
+#, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Kde Translation Teams"
-msgstr "ანიმაციის შენახვა, როგორც"
+msgstr "Temuri Doghonadze <temuri.doghonadze@gmail.com>"
 
 #: src/main.cpp:322
 #, kde-format
@@ -29827,12 +29888,12 @@ msgstr ""
 "გადაიტანს ყველა დროებით ფაილს საქაღალდიდან <br/><b>%1</b> საქაღალდეში <b>%2</"
 "b>,<br>და პროექტის ფაილი თავიდან ჩაიტვირთება"
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:635
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "ოპერაციის შესრულება შეუძლებელია. არასწორი დოკუმენტის ID: %1"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:642
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "ოპერაციის შესრულება შეუძლებელია. სამიზნე საქაღალდე უკვე არსებობს: %1"
@@ -34406,7 +34467,7 @@ msgstr "მარქაფის ფაილის გახსნა…"
 msgid "Save changes to document?"
 msgstr "შევინახო დოკუმენტის ცვლილებები?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1926
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1928
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -34415,17 +34476,17 @@ msgstr ""
 "პროექტი <b>\"%1\"</b> შეიცვალა.\n"
 "გნებავთ ამ ცვლილებების შენახვა??"
 
-#: src/project/projectmanager.cpp:560
+#: src/project/projectmanager.cpp:561
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr "პროექტის ფაილის <br><b>%1</B> შენახვა ჩავარდა"
 
-#: src/project/projectmanager.cpp:607
+#: src/project/projectmanager.cpp:608
 #, kde-format
 msgid "Saving successful"
 msgstr "შენახვა წარმატებულია"
 
-#: src/project/projectmanager.cpp:622
+#: src/project/projectmanager.cpp:623
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -34436,43 +34497,43 @@ msgstr ""
 "პროექტის ფაილთან შეინახოთ. ეს დროებით ფაილებს <b>%1</b>-დან <b>%2</b>-ში "
 "გადაიტანს, შემდეგ კი პროექტის ფაილი თავიდან ჩაიტვირთება"
 
-#: src/project/projectmanager.cpp:671
+#: src/project/projectmanager.cpp:672
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "ასლის შენახვა"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, kde-format
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "არსებობს ავტოშენახული ფაილი. გნებავთ აღდგენა ახლა?"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:799
 #, kde-format
 msgid "File Recovery"
 msgstr "ფაილის აღდგენა"
 
-#: src/project/projectmanager.cpp:799 src/project/projectmanager.cpp:945
+#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:947
 #, kde-format
 msgid "Recover"
 msgstr "აღდგენა"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:800
 #, kde-format
 msgid "Do not recover"
 msgstr "არ აღადგინო"
 
-#: src/project/projectmanager.cpp:838
+#: src/project/projectmanager.cpp:839
 #, kde-format
 msgid "File %1 does not exist"
 msgstr "ფაილი არ არსებობს: %1"
 
-#: src/project/projectmanager.cpp:884
+#: src/project/projectmanager.cpp:885
 #, kde-format
 msgid "Opening file %1"
 msgstr "ფაილის გახსნა: %1"
 
-#: src/project/projectmanager.cpp:944
+#: src/project/projectmanager.cpp:946
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -34483,49 +34544,49 @@ msgstr ""
 "%1\n"
 "გავხსნა მარქაფის ფაილი?"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1227
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1229
 #, kde-format
 msgid "Error opening file"
 msgstr "შეცდომა ფაილის გახსნისას"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1228
+#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1230
 #, kde-format
 msgid "Open Backup"
 msgstr "მარქაფის გასნა"
 
-#: src/project/projectmanager.cpp:963
+#: src/project/projectmanager.cpp:965
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "მარქაფი პროექტის ფაილის გახსნა შეუძლებელია."
 
-#: src/project/projectmanager.cpp:975
+#: src/project/projectmanager.cpp:977
 #, kde-format
 msgid "Failed to open project file <b>%1</b>."
 msgstr "პროექტის ფაილის <b>%1</b>. გახსნა შეუძლებელია."
 
-#: src/project/projectmanager.cpp:981
+#: src/project/projectmanager.cpp:983
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr "თქვენი პროექტის ვერსია აწეულია. მარქაფი შემდეგი შენახვისას შეიქმნება"
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:985
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
 msgstr ""
 "თქვენი პროექტი შეიცვალა გახსნისას. მარქაფი შემდეგი შენახვისას შეიქმნება"
 
-#: src/project/projectmanager.cpp:1058
+#: src/project/projectmanager.cpp:1060
 #, kde-format
 msgid "Loading timeline…"
 msgstr "დროის ხაზის ჩატვირთვა…"
 
-#: src/project/projectmanager.cpp:1081
+#: src/project/projectmanager.cpp:1083
 #, kde-format
 msgid "Building sequences…"
 msgstr "მიმდევრობების აგება…"
 
-#: src/project/projectmanager.cpp:1254
+#: src/project/projectmanager.cpp:1256
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -34534,7 +34595,7 @@ msgstr ""
 "პროექტის ფაილის გახსნა შეუძლებელია. შეცდომა:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1294
+#: src/project/projectmanager.cpp:1296
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -34543,12 +34604,12 @@ msgstr ""
 "ეს წაშლის ყველა ცვლილებას, რომელიც თქვენს პროექტში ბოლო შენახვის შემდეგ "
 "შეიტანეთ. დარწმუნებული ბრძანდებით, რომ გნებავთ, გააგრძელოთ?"
 
-#: src/project/projectmanager.cpp:1295
+#: src/project/projectmanager.cpp:1297
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "ბოლო შენახულ ვერსიაზე დაბრუნება"
 
-#: src/project/projectmanager.cpp:1406
+#: src/project/projectmanager.cpp:1408
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -34557,24 +34618,24 @@ msgstr ""
 "პროექტის დაზიანებულია. მარქაფი შეუძლებელია. დახურეთ და თავიდან გახსენით "
 "პროექტი, რათა ბოლო ბოლო მარქაფზე აღადგინოთ"
 
-#: src/project/projectmanager.cpp:1627
+#: src/project/projectmanager.cpp:1629
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr ""
 "პროექტის საქაღალდის გადატანის შეცდომა. კეშის საქაღლდესთან წვდომა აკრძალულია"
 
-#: src/project/projectmanager.cpp:1665
+#: src/project/projectmanager.cpp:1667
 #, kde-format
 msgid "Moving project folder"
 msgstr "პროექტის საქაღალდის გადატანა"
 
-#: src/project/projectmanager.cpp:1766 src/project/projectmanager.cpp:1822
-#: src/project/projectmanager.cpp:1826
+#: src/project/projectmanager.cpp:1768 src/project/projectmanager.cpp:1824
+#: src/project/projectmanager.cpp:1828
 #, kde-format
 msgid "Sequence 1"
 msgstr "მიმდევრობა 1"
 
-#: src/project/projectmanager.cpp:1777
+#: src/project/projectmanager.cpp:1779
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -34582,13 +34643,13 @@ msgstr ""
 "პროექტის ფაილი დაზიანებულია - ტრეკების ჩატვირთვა ჩავარდა. ვცადო მარქაფის "
 "ფაილის პოვნა?"
 
-#: src/project/projectmanager.cpp:1918 src/project/projectmanager.cpp:1931
-#: src/project/projectmanager.cpp:1955 src/project/projectmanager.cpp:1964
+#: src/project/projectmanager.cpp:1920 src/project/projectmanager.cpp:1933
+#: src/project/projectmanager.cpp:1957 src/project/projectmanager.cpp:1966
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "პროექტის პროფილის შეცვლა გაუქმდა"
 
-#: src/project/projectmanager.cpp:2094
+#: src/project/projectmanager.cpp:2096
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -34597,12 +34658,12 @@ msgstr ""
 "გამოტანის ფაილი %1 უკვე არსებობს.\n"
 "გნებავთ, გადააწეროთ თავზე?"
 
-#: src/project/projectmanager.cpp:2119
+#: src/project/projectmanager.cpp:2121
 #, kde-format
 msgid "Project profile changed"
 msgstr "პროექტის პროფილი შეიცვალა"
 
-#: src/project/projectmanager.cpp:2183
+#: src/project/projectmanager.cpp:2185
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -34611,43 +34672,43 @@ msgstr ""
 "დროის ხაზი ვერ შევქმენი კლიპიდან:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2272
+#: src/project/projectmanager.cpp:2274
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr "მიმდევრობის კლიპის შემოტანა. ეს ფუნქცია ჯერჯერობით ექსპერიმენტულია"
 
-#: src/project/projectmanager.cpp:2506 src/project/projectmanager.cpp:2561
+#: src/project/projectmanager.cpp:2508 src/project/projectmanager.cpp:2563
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "აირჩიეთ კლიპი მიმდევრობის შესაქმნელად"
 
-#: src/project/projectmanager.cpp:2512 src/project/projectmanager.cpp:2519
-#: src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2521
+#: src/project/projectmanager.cpp:2571
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "მიმდევრობის შექმნა ჩავარდა"
 
-#: src/project/projectmanager.cpp:2546
+#: src/project/projectmanager.cpp:2548
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "მიმდევრობის ჩასმა მიმდინარე დროის ხაზში შეუძლებელია"
 
-#: src/project/projectmanager.cpp:2550
+#: src/project/projectmanager.cpp:2552
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "მიმდევრობის კლიპის შექმნა"
 
-#: src/project/projectmanager.cpp:2587
+#: src/project/projectmanager.cpp:2589
 #, kde-format
 msgid "Copy clips to new Sequence"
 msgstr "კლიპების კოპირება ახალ მიმდევრობაზე"
 
-#: src/project/projectmanager.cpp:2679
+#: src/project/projectmanager.cpp:2681
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr "<br>ბლოკის მფლობელი: პროცესი %1 %2-ზე."
 
-#: src/project/projectmanager.cpp:2682
+#: src/project/projectmanager.cpp:2684
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
@@ -34657,12 +34718,12 @@ msgstr ""
 "%2<br><br>თუ მას ორ სესიაში გახსნით, ამან, შეიძლება, მონაცემების დაკარგვა "
 "გამოიწვიოს."
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, kde-format
 msgid "Project Already Opened"
 msgstr "პროექტი უკვე ღიაა"
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2688
 #, kde-format
 msgid "Open Anyway"
 msgstr "მაინც გახსნა"
@@ -38040,11 +38101,6 @@ msgstr "საბეჭდი მანქანის ეფექტი"
 msgid "Insert Pattern"
 msgstr "ნიმუშის ჩასმა"
 
-#: src/titler/unicodedialog.cpp:42
-#, kde-format
-msgid "Details"
-msgstr "დეტალები"
-
 #: src/titler/unicodedialog.cpp:91
 #, kde-format
 msgid ""
@@ -39240,14 +39296,20 @@ msgstr ""
 msgid "Concurrent threads:"
 msgstr "ერთდროული ნაკადები:"
 
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
 #: src/ui/configenv_ui.ui:63
+#, kde-format
+msgid "Show Welcome screen at startup"
+msgstr "მისალმების ეკრანის ჩვენება გაშვებისას"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: src/ui/configenv_ui.ui:70
 #, kde-format
 msgid "Cached Data"
 msgstr "დაკეშილი მონაცემები"
 
 #. i18n: ectx: property (text), widget (QLabel, label_18)
-#: src/ui/configenv_ui.ui:69
+#: src/ui/configenv_ui.ui:76
 #, kde-format
 msgid ""
 "Kdenlive will check this limit every 2 weeks. Set to zero to disable "
@@ -39256,121 +39318,83 @@ msgstr ""
 "Kdenlive შეზღუდვას ყოველ 2 კვირაში შეამოწმეთ. დააყენეთ 0, რომ ეს შემოწმება "
 "გამორთოთ."
 
+#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_maxcachesize)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:89 src/ui/configenv_ui.ui:587
+#: src/ui/exportguidesdialog_ui.ui:120
+#, kde-format
+msgid "Disabled"
+msgstr "გამორთულია"
+
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_maxcachesize)
-#: src/ui/configenv_ui.ui:82
+#: src/ui/configenv_ui.ui:92
 #, kde-format
 msgid " MiB"
 msgstr " მიბ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
-#: src/ui/configenv_ui.ui:95
+#: src/ui/configenv_ui.ui:105
 #, kde-format
 msgid "Warn if cached data exceeds:"
 msgstr "გაფრთხილება, როცა დაკეშილი მონაცემები გადააჭარბებს:"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showWelcome)
-#: src/ui/configenv_ui.ui:105
-#, kde-format
-msgid "Show Welcome screen at startup"
-msgstr "მისალმების ეკრანის ჩვენება გაშვებისას"
-
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_checkForUpdate)
-#: src/ui/configenv_ui.ui:112
+#: src/ui/configenv_ui.ui:115
 #, kde-format
 msgid "Check for updates"
 msgstr "განახლებების შემოწმება"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
-#: src/ui/configenv_ui.ui:119
-#, kde-format
-msgid "Prevent sleep when playing and rendering"
-msgstr "ძილის თავიდან აცილება დაკვრისას და რენდერისას"
-
-#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:128
-#, kde-format
-msgid "Warn when free memory during rendering is below:"
-msgstr ""
-"გაფრთხილება, როცა რენდერისას თავისუფალი მეხსიერების რაოდენობა ნაკლებია, "
-"ვიდრე:"
-
-#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
-#: src/ui/configenv_ui.ui:141
-#, kde-format
-msgid " MB"
-msgstr " მბ"
-
-#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
-#: src/ui/configenv_ui.ui:172
-#, kde-format
-msgid ""
-"Setting the value too low can lead to renders being aborted without warning."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
-#: src/ui/configenv_ui.ui:190
-#, kde-format
-msgid "Drag window from titlebar only"
-msgstr "ფანჯრის, მხოლოდ, ქუდით გადათრევა"
-
-#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
-#: src/ui/configenv_ui.ui:197
-#, kde-format
-msgid "This will apply to all KDE applications using the Breeze style."
-msgstr ""
-"ეს გამოყენებული იქნება ყველა KDE-ის აპლიკაციაზე, რომელიც სტილს Breeze "
-"იყენებს."
-
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: src/ui/configenv_ui.ui:223
+#: src/ui/configenv_ui.ui:126
 #, kde-format
 msgid "MLT Environment"
 msgstr "MLT-ის გარემო"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: src/ui/configenv_ui.ui:229
+#: src/ui/configenv_ui.ui:132
 #, kde-format
 msgid "FFmpeg:"
 msgstr "FFmpeg:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
-#: src/ui/configenv_ui.ui:239
+#: src/ui/configenv_ui.ui:142
 #, kde-format
 msgid "FFplay:"
 msgstr "FFplay:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
-#: src/ui/configenv_ui.ui:249
+#: src/ui/configenv_ui.ui:152
 #, kde-format
 msgid "FFprobe:"
 msgstr "FFprobe:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/ui/configenv_ui.ui:259
+#: src/ui/configenv_ui.ui:162
 #, kde-format
 msgid "MLT profiles folder:"
 msgstr "MLT-ის პროფილების საქაღალდე:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/ui/configenv_ui.ui:269
+#: src/ui/configenv_ui.ui:172
 #, kde-format
 msgid "Melt path:"
 msgstr "Melt-ის ბილიკი:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: src/ui/configenv_ui.ui:293
+#: src/ui/configenv_ui.ui:196
 #, kde-format
 msgid "Default Folders"
 msgstr "ნაგულისხმევი საქაღალდეები"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: src/ui/configenv_ui.ui:299
+#: src/ui/configenv_ui.ui:202
 #, kde-format
 msgid "Temporary files:"
 msgstr "დროებითი ფაილები:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: src/ui/configenv_ui.ui:309
+#: src/ui/configenv_ui.ui:212
 #, kde-format
 msgid "Capture folder:"
 msgstr "გადაღების საქაღალდე:"
@@ -39378,64 +39402,64 @@ msgstr "გადაღების საქაღალდე:"
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_librarytodefaultfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:317 src/ui/configenv_ui.ui:361
-#: src/ui/configenv_ui.ui:385
+#: src/ui/configenv_ui.ui:220 src/ui/configenv_ui.ui:264
+#: src/ui/configenv_ui.ui:288
 #, kde-format
 msgid "Use default folder"
 msgstr "ნაგულისხმევი საქაღალდის გამოყენება"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:322 src/ui/configenv_ui.ui:390
+#: src/ui/configenv_ui.ui:225 src/ui/configenv_ui.ui:293
 #, kde-format
 msgid "Always use project folder"
 msgstr "ყოველთვის პროექტის საქაღალდის გამოყენება"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_videotodefaultfolder)
-#: src/ui/configenv_ui.ui:327 src/ui/configenv_ui.ui:395
+#: src/ui/configenv_ui.ui:230 src/ui/configenv_ui.ui:298
 #, kde-format
 msgid "Always use custom folder"
 msgstr "ყოველთვის მომხმარებლის საქაღალდის გამიყენება"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_capturetoprojectfolder)
-#: src/ui/configenv_ui.ui:332
+#: src/ui/configenv_ui.ui:235
 #, kde-format
 msgid "Always use a custom subfolder of project folder"
 msgstr "ყოველთვის პროექტის საქაღალდის მომხმარებლის ქვესაქაღალდის გამოყენება"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_captureprojectsubfolder)
-#: src/ui/configenv_ui.ui:342
+#: src/ui/configenv_ui.ui:245
 #, kde-format
 msgid "Subfolder of project folder"
 msgstr "პროექტის საქაღალდის ქვესაქაღალდე"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
-#: src/ui/configenv_ui.ui:354
+#: src/ui/configenv_ui.ui:257
 #, kde-format
 msgid "Library folder:"
 msgstr "ბიბლიოთეკის საქაღალდე:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
-#: src/ui/configenv_ui.ui:371
+#: src/ui/configenv_ui.ui:274
 #, kde-format
 msgid "Folder for rendering, titles, scripts:"
 msgstr "საქაღალდე რენდერის, ტიტრებისა და სკრიპტებისთვის:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: src/ui/configenv_ui.ui:427
+#: src/ui/configenv_ui.ui:330
 #, kde-format
 msgid "Default Apps"
 msgstr "ნაგულისხმევი აპები"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: src/ui/configenv_ui.ui:433
+#: src/ui/configenv_ui.ui:336
 #, kde-format
 msgid "Image editing:"
 msgstr "გამოსახულების ჩასწორება:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultimageapp)
-#: src/ui/configenv_ui.ui:442
+#: src/ui/configenv_ui.ui:345
 #, kde-format
 msgid "Path to image editing application"
 msgstr "ბილიკი თქვენს გამოსახულების რედაქტორამდე"
@@ -39444,65 +39468,136 @@ msgstr "ბილიკი თქვენს გამოსახულებ�
 #. i18n: ectx: property (text), widget (QPushButton, kp_audio)
 #. i18n: ectx: property (text), widget (QPushButton, kp_anim)
 #. i18n: ectx: property (text), widget (QPushButton, kp_video)
-#: src/ui/configenv_ui.ui:452 src/ui/configenv_ui.ui:473
-#: src/ui/configenv_ui.ui:498 src/ui/configenv_ui.ui:523
+#: src/ui/configenv_ui.ui:355 src/ui/configenv_ui.ui:376
+#: src/ui/configenv_ui.ui:401 src/ui/configenv_ui.ui:426
 #, kde-format
 msgid "Change…"
 msgstr "ცვლილება…"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultaudioapp)
-#: src/ui/configenv_ui.ui:463
+#: src/ui/configenv_ui.ui:366
 #, kde-format
 msgid "Path to audio editing application"
 msgstr "ბილიკი თქვენს ხმის რედაქტორამდე"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
-#: src/ui/configenv_ui.ui:482
+#: src/ui/configenv_ui.ui:385
 #, kde-format
 msgid "Audio editing:"
 msgstr "აუდიოს ჩასწორება:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_glaxnimatePath)
-#: src/ui/configenv_ui.ui:491
+#: src/ui/configenv_ui.ui:394
 #, kde-format
 msgid "Path to Glaxnimate executable"
 msgstr "ბილიკი Glanximate-ის გამშვებ ფაილამდე"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: src/ui/configenv_ui.ui:507
+#: src/ui/configenv_ui.ui:410
 #, kde-format
 msgid "Animation editing:"
 msgstr "ანიმაციის ჩსაწორება:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_defaultvideoapp)
-#: src/ui/configenv_ui.ui:516
+#: src/ui/configenv_ui.ui:419
 #, kde-format
 msgid "Path to video editor executable"
 msgstr "ბილიკი ვიდეორედაქტორის გამშვებ ფაილამდე"
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
-#: src/ui/configenv_ui.ui:532
+#: src/ui/configenv_ui.ui:435
 #, kde-format
 msgid "Video editing:"
 msgstr "ვიდეოს ჩასწორება:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: src/ui/configenv_ui.ui:553
+#: src/ui/configenv_ui.ui:456
 #, kde-format
 msgid "Mime types"
 msgstr "Mime ტიპები"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: src/ui/configenv_ui.ui:559
+#: src/ui/configenv_ui.ui:462
 #, kde-format
 msgid "Additional clip MIME types"
 msgstr "დამატებითი კლიპის MIME ტიპები"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: src/ui/configenv_ui.ui:573
+#: src/ui/configenv_ui.ui:476
 #, kde-format
 msgid "Supported clip MIME types"
 msgstr "მხარდაჭერილი კლიპის MIME tipebi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dragFromTitlebarOnly)
+#: src/ui/configenv_ui.ui:496
+#, kde-format
+msgid "Drag window from titlebar only"
+msgstr "ფანჯრის, მხოლოდ, ქუდით გადათრევა"
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton)
+#: src/ui/configenv_ui.ui:503
+#, kde-format
+msgid "This will apply to all KDE applications using the Breeze style."
+msgstr ""
+"ეს გამოყენებული იქნება ყველა KDE-ის აპლიკაციაზე, რომელიც სტილს Breeze "
+"იყენებს."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_usePowerManagement)
+#: src/ui/configenv_ui.ui:525
+#, kde-format
+msgid "Prevent sleep when playing and rendering"
+msgstr "ძილის თავიდან აცილება დაკვრისას და რენდერისას"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: src/ui/configenv_ui.ui:532
+#, fuzzy, kde-format
+#| msgid "Online Resources"
+msgid "System Resources"
+msgstr "რესურსები ინტერნეტში"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
+#: src/ui/configenv_ui.ui:538
+#, kde-format
+msgid ""
+"Setting the value too low can lead to renders being aborted without warning."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:556
+#, kde-format
+msgid "Warn when free memory during rendering is below:"
+msgstr ""
+"გაფრთხილება, როცა რენდერისას თავისუფალი მეხსიერების რაოდენობა ნაკლებია, "
+"ვიდრე:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
+#: src/ui/configenv_ui.ui:569
+#, kde-format
+msgid " MB"
+msgstr " მბ"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
+#: src/ui/configenv_ui.ui:590
+#, fuzzy, kde-format
+#| msgid "Job description"
+msgid " descriptors"
+msgstr "დავალების აღწერა"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/ui/configenv_ui.ui:603
+#, kde-format
+msgid "Warn on low file descriptors availability:"
+msgstr ""
+
+#. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
+#: src/ui/configenv_ui.ui:623
+#, kde-format
+msgid ""
+"File descriptors is a system settings that defines the maximum concurrent "
+"files that can be opened on your computer. If too many files are opened and "
+"no descriptor is available, Kdenlive might crash. Disable the check by "
+"setting the value to zero."
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27
@@ -40983,12 +41078,6 @@ msgstr "წანაცვლება:"
 #, kde-format
 msgid "Format:"
 msgstr "ფორმატი:"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
-#: src/ui/exportguidesdialog_ui.ui:120
-#, kde-format
-msgid "Disabled"
-msgstr "გამორთულია"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, offsetTimeComboBox)
 #: src/ui/exportguidesdialog_ui.ui:125
@@ -43204,23 +43293,6 @@ msgstr "%1სთ"
 #~ msgstr ""
 #~ "პროექტის საცავის საქაღალდე <b>%1</b> აღმოჩენილი არაა. შეიყვანეთ "
 #~ "განახლებული მდებარეობა ამ პროექტის ფაილების შესანახად."
-
-#~ msgid ""
-#~ "You can also enter <i>strftime</i> parameters to customize the output, "
-#~ "like: #createdate %H:%M %D#"
-#~ msgstr ""
-#~ "გამოტანის მოსარგებად <i>strftime</i> პარამეტრის შეყვანაც შეგიძლიათ. მაგ: "
-#~ "#createdate %H:%M %D#"
-
-#~ msgid ""
-#~ "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
-#~ "File date (local),Source frame rate,Source codec,Source bit rate,Source "
-#~ "width,Source height,Source comment"
-#~ msgstr ""
-#~ "დროის კოდი, კადრის ნომერი, ფაილის სახელი, საბაზისო სახელი, სრული ბილიკი, "
-#~ "შექმნის თარიღი, ფაილის თარიღი (GMT), ფაილის თარიღი (ლოკალური), წყარო "
-#~ "კადრების სიხშირე, წყარო ბიტური სიჩქარე, წყაროს სიგანე, წყაროს სიმაღლე, "
-#~ "წყაროს კომენტარი"
 
 #~ msgid "%1 (copy)"
 #~ msgstr "%1 (ასლი)"
