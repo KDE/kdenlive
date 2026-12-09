@@ -314,7 +314,7 @@ int main(int argc, char *argv[])
     aboutData.addCredit(i18n("Bruno Santos"), i18n("Testing"));
     aboutData.addCredit(i18n("Massimo Stella"), i18n("Core team member, expert advice, testing"));
 
-    aboutData.setTranslator(i18nc("NAME OF TRANSLATORS", "Kde Translation Teams"), QString());
+    aboutData.setTranslator(i18nc("KDE translation teams", "KDE Translation Teams"), QString());
     aboutData.setOrganizationDomain(QByteArray("kde.org"));
 
     aboutData.addComponent(aboutData.displayName(), QString(), KDENLIVE_FULL_VERSION_STRING, aboutData.homepage());
