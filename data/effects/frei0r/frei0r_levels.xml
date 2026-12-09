@@ -88,7 +88,7 @@
             <comment><![CDATA[Moves the white point to the left: all pixels with that value or higher will be white.<br>
                 This makes bright areas even brighter, influences the mid-tones a little and the dark areas not at all. Increases contrast.]]></comment>
         </parameter>
-        <parameter type="animated" name="Gamma" default="0.25" min="0" max="4" factor="4" decimals="1">
+        <parameter type="animated" name="Gamma" default="0.25" min="0" max="4" factor="4" decimals="3">
             <name>Gamma</name>
             <comment><![CDATA[Changes the overall brightness of the image.<br>
                 Affects only the mid-tones, black and white are not influenced. Default is 25%, equivalent to Gamma 1.0). Lower values (moving the bar to the left) make the image darker, higher values (moving the bar to the right) make it brighter.]]></comment>
@@ -127,7 +127,7 @@
             <comment><![CDATA[Moves the white point to the left: all pixels with that value or higher will be white.<br>
                 This makes bright areas even brighter, influences the mid-tones a little and the dark areas not at all. Increases contrast.]]></comment>
         </parameter>
-        <parameter type="animated" name="Gamma" default="0.25" min="0.01" max="4" factor="4" decimals="1">
+        <parameter type="animated" name="Gamma" default="0.25" min="0.01" max="4" factor="4" decimals="3">
             <name>Gamma</name>
             <comment><![CDATA[Changes the overall brightness of the image.<br>
                 Affects only the mid-tones, black and white are not influenced. Default is 1. Lower values (moving the bar to the left) make the image darker, higher values (moving the bar to the right) make it brighter.]]></comment>
