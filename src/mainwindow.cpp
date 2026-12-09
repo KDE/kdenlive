@@ -1577,8 +1577,10 @@ void MainWindow::slotEditKeys()
     connect(dialog, &KShortcutsDialog::saved, this, [this] {
         pCore->mediaBrowser()->detectShortcutConflicts();
         guiFactory()->refreshActionProperties();
-        // Drop cached data
+        // Drop cached data and re-merge ui_standards.rc (stripped by reloadXML() inside refreshActionProperties())
         guiFactory()->removeClient(this);
+        loadStandardsXmlFile();
+        setXMLFile(xmlFile(), true);
         guiFactory()->addClient(this);
         saveNewToolbarConfig();
     });
