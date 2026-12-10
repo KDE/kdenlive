@@ -440,18 +440,18 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     m_forceSize->setCurrentAction(freeAction);
     connect(m_forceSize, &KSelectAction::actionTriggered, this, &Monitor::slotForceSize);
 
-    if (m_id == Kdenlive::ClipMonitor) {
-        m_background = new KSelectAction(QIcon::fromTheme(QStringLiteral("paper-color")), i18n("Background Color"), this);
-        QAction *blackAction = m_background->addAction(QIcon(), i18n("Black"));
-        blackAction->setData("black");
-        QAction *whiteAction = m_background->addAction(QIcon(), i18n("White"));
-        whiteAction->setData("white");
-        QAction *pinkAction = m_background->addAction(QIcon(), i18n("Pink"));
-        pinkAction->setData("#ff00ff");
-        QAction *checkerboardAction = m_background->addAction(QIcon(), i18n("Checkerboard"));
-        checkerboardAction->setData("checkerboard");
+    m_background = new KSelectAction(QIcon::fromTheme(QStringLiteral("paper-color")), i18n("Background Color"), this);
+    QAction *blackAction = m_background->addAction(QIcon(), i18n("Black"));
+    blackAction->setData("black");
+    QAction *whiteAction = m_background->addAction(QIcon(), i18n("White"));
+    whiteAction->setData("white");
+    QAction *pinkAction = m_background->addAction(QIcon(), i18n("Pink"));
+    pinkAction->setData("#ff00ff");
+    QAction *checkerboardAction = m_background->addAction(QIcon(), i18n("Checkerboard"));
+    checkerboardAction->setData("checkerboard");
 
-        m_configMenuAction->addAction(m_background);
+    m_configMenuAction->addAction(m_background);
+    if (m_id == Kdenlive::ClipMonitor) {
         if (KdenliveSettings::monitor_background() == whiteAction->data().toString()) {
             m_background->setCurrentAction(whiteAction);
         } else if (KdenliveSettings::monitor_background() == pinkAction->data().toString()) {
@@ -464,6 +464,21 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
         connect(m_background, &KSelectAction::actionTriggered, this, [this](QAction *a) {
             KdenliveSettings::setMonitor_background(a->data().toString());
             buildBackgroundedProducer(position());
+        });
+    } else {
+        if (KdenliveSettings::timeline_background() == whiteAction->data().toString()) {
+            m_background->setCurrentAction(whiteAction);
+        } else if (KdenliveSettings::timeline_background() == pinkAction->data().toString()) {
+            m_background->setCurrentAction(pinkAction);
+        } else if (KdenliveSettings::timeline_background() == checkerboardAction->data().toString()) {
+            m_background->setCurrentAction(checkerboardAction);
+        } else {
+            m_background->setCurrentAction(blackAction);
+        }
+        connect(m_background, &KSelectAction::actionTriggered, this, [this](QAction *a) {
+            KdenliveSettings::setTimeline_background(a->data().toString());
+            pCore->window()->getCurrentTimeline()->model()->makeTransparentBg(false);
+            refreshMonitor(true);
         });
     }
 
@@ -864,7 +879,7 @@ void Monitor::buildBackgroundedProducer(int pos)
         Mlt::Tractor trac(pCore->getProjectProfile());
         // Pass the clipId that is used to check identity in some places
         trac.set("kdenlive:id", m_controller->clipId().toLatin1().constData());
-        QString color = QStringLiteral("color:%1").arg(KdenliveSettings::monitor_background());
+        const QString color = QStringLiteral("color:%1").arg(KdenliveSettings::monitor_background());
         std::shared_ptr<Mlt::Producer> bg(new Mlt::Producer(pCore->getProjectProfile(), color.toUtf8().constData()));
         bg->set("length", maxDuration + 1);
         bg->set("out", maxDuration);

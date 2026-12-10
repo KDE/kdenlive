@@ -8140,7 +8140,7 @@ void TimelineModel::makeTransparentBg(bool transparent)
         m_blackClip->set("resource", 0);
         m_blackClip->set("mlt_image_format", "yuv422");
     } else {
-        m_blackClip->set("resource", "black");
+        m_blackClip->set("resource", KdenliveSettings::timeline_background().toUtf8().constData());
         m_blackClip->set("mlt_image_format", "rgba");
     }
     m_blackClip->unlock();
