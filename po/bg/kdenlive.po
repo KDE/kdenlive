@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 03:10+0000\n"
-"PO-Revision-Date: 2026-12-01 23:24+0100\n"
+"PO-Revision-Date: 2026-12-09 16:26+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -19689,8 +19689,8 @@ msgid ""
 "Defines the frequency of stored keyframes. A keyframe is created every steps "
 "frames."
 msgstr ""
-"Определя колко често се записват ключови кадри. Нов ключов кадър се създава "
-"през толкова кадъра, колкото е стойността на стъпката."
+"Определя честотата на съхраняваните ключови кадри. Ключов кадър се създава "
+"на всеки брой кадри, зададен в стъпката."
 
 #: data/effects/tracker.xml:21
 #, kde-format
@@ -23467,12 +23467,12 @@ msgstr "Изтриване на ефект %1"
 #: src/bin/bin.cpp:7707 src/mainwindow.cpp:272
 #, kde-format
 msgid "Project Bin"
-msgstr "Проектен контейнер"
+msgstr "Контейнер на проекта"
 
 #: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
 #, kde-format
 msgid "Project Bin %1"
-msgstr "Проектен контейнер %1"
+msgstr "Контейнер на проекта %1"
 
 #: src/bin/bincommands.cpp:19 src/bin/bincommands.cpp:39
 #, kde-format
@@ -30977,10 +30977,10 @@ msgid ""
 "click</shortcut> for multiple selection, <shortcut>Meta drag</shortcut> to "
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
-"<shortcut>Shift + плъзгане</shortcut> за избиране с рамка, <shortcut>Shift + "
+"<shortcut>Shift + влачене</shortcut> за избиране с рамка, <shortcut>Shift + "
 "клик</shortcut> за множествено избиране, <shortcut>Meta + плъзгане</"
-"shortcut> за преместване на групиран клип в друга писта, <shortcut>Ctrl + "
-"плъзгане</shortcut> за панорамиране"
+"shortcut> за преместване на групиран клип в друга пътека, <shortcut>Ctrl + "
+"влачене</shortcut> за панорамиране"
 
 #: src/mainwindow.cpp:2376
 #, kde-kuit-format
@@ -30991,10 +30991,10 @@ msgid ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan"
 msgstr ""
-"<shortcut>Shift + плъзгане</shortcut> за правоъгълно маркиране, "
+"<shortcut>Shift + влачене</shortcut> за правоъгълно маркиране, "
 "<shortcut>Shift + кликване</shortcut> за множествено маркиране, "
-"<shortcut>Meta + Alt + плъзгане</shortcut> за преместване на групиран клип в "
-"друга писта, <shortcut>Ctrl + плъзгане</shortcut> за панорамиране"
+"<shortcut>Meta + Alt + влачене</shortcut> за преместване на групиран клип в "
+"друга пътека, <shortcut>Ctrl + влачене</shortcut> за панорамиране"
 
 #: src/mainwindow.cpp:2379
 #, kde-format
