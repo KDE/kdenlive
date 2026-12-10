@@ -513,7 +513,7 @@ Q_SIGNALS:
     void updateLibraryPath();
     // void updateMonitorProfile();
     /** @brief Call config dialog on a selected page / tab */
-    void showConfigDialog(Kdenlive::ConfigPage, int);
+    void showConfigDialog(Kdenlive::ConfigPage, int page = -1);
     void finalizeRecording(const QUuid uuid, const QString &captureFile);
     void autoScrollChanged();
     void centeredPlayheadChanged();

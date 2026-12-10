@@ -72,7 +72,7 @@ MaskManager::MaskManager(QWidget *parent)
     buttonAbort->hide();
     samStatus->setCloseButtonVisible(false);
     samStatus->hide();
-    samStatus->setText(i18n("Please configure the SAM2 plugin"));
+    samStatus->setText(i18n("Please configure the object detection plugin"));
     samStatus->setMessageType(KMessageWidget::Warning);
     QAction *ac = new QAction(i18n("Configure"), this);
     connect(ac, &QAction::triggered, this, []() { pCore->window()->slotShowPreferencePage(Kdenlive::PageSpeech, 1); });
@@ -193,7 +193,10 @@ bool MaskManager::initMaskMode(bool autoAdd, bool editMode)
 {
     if (!m_maskHelper->pythonReady()) {
         // Check our python env is working
-        KMessageBox::information(this, i18n("Please configure the SAM2 plugin"));
+        if (KMessageBox::warningContinueCancel(this, i18n("The object detection plugin needs to be installed"), {}, KGuiItem(i18n("Configure…"))) ==
+            KMessageBox::Continue) {
+            Q_EMIT pCore->showConfigDialog(Kdenlive::PageMask);
+        }
         return false;
     }
     // Define operating zone

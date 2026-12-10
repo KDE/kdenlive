@@ -1042,6 +1042,11 @@ void KdenliveSettingsDialog::showPage(Kdenlive::ConfigPage page, int option)
         m_pluginsPage->setActiveTab(option);
         break;
     }
+    case Kdenlive::PageMask: {
+        setCurrentPage(m_pageSpeech);
+        m_pluginsPage->setActiveTab(1);
+        break;
+    }
     default:
         setCurrentPage(m_pageMisc);
     }

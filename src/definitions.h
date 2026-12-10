@@ -36,6 +36,7 @@ enum ConfigPage {
     PageProjectDefaults,
     PageColorsGuides,
     PageSpeech,
+    PageMask,
     NoPage
 };
 
