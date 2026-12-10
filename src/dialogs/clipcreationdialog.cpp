@@ -32,6 +32,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KRecentDirs>
+#include <KUrlComboBox>
 #include <KWindowConfig>
 
 #include <QDialog>
@@ -490,6 +491,7 @@ void ClipCreationDialog::createClipsCommand(KdenliveDoc *doc, const QString &par
     auto dialogFilter = FileFilter::Builder().defaultCategories().toKFilter();
     fileWidget->setFilters(dialogFilter, dialogFilter.first());
     fileWidget->setMode(KFile::Files | KFile::ExistingOnly | KFile::LocalOnly | KFile::Directory);
+    fileWidget->locationEdit()->setFocus();
     KSharedConfig::Ptr conf = KSharedConfig::openConfig();
     dlg->winId(); // Make sure window gets created before getting the handle
     QWindow *handle = dlg->windowHandle();
