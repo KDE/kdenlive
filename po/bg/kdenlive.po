@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:04+0000\n"
-"PO-Revision-Date: 2026-12-08 19:07+0100\n"
+"POT-Creation-Date: 2026-12-10 01:01+0000\n"
+"PO-Revision-Date: 2026-12-09 16:25+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -8106,6 +8106,10 @@ msgid ""
 "You can also enter <i>strftime</i> parameters to customize the output, like: "
 "#createdate %H:%M %D#"
 msgstr ""
+"Можете също да въведете параметри за <i>strftime</i>, за да персонализирате "
+"изхода, например: #createdate %H:%M %D# (или Можете също да въведете "
+"параметри на <i>strftime</i> за персонализиране на изхода, като например: "
+"#createdate %H:%M %D#"
 
 #: data/effects/dynamictext.xml:93
 #, kde-format
@@ -8114,6 +8118,9 @@ msgid ""
 "date (local),Source frame rate,Source codec,Source bit rate,Source width,"
 "Source height,Source comment"
 msgstr ""
+"Времекод,Номер на кадър,Име на файл,Базово име,Дата на създаване,Дата на "
+"файла (GMT),Дата на файла (местно време),Изходна кадрова честота,Изходен "
+"кодек,Изходен битрейт,Изходна ширина,Изходна височина,Изходен коментар"
 
 #: data/effects/dynamictext.xml:185
 #, kde-format
@@ -8122,6 +8129,10 @@ msgid ""
 "File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
 "rate,Source width,Source height,Source comment"
 msgstr ""
+"Времекод,Номер на кадър,Номер на кадър + 1,Име на файл,Базово име,Дата на "
+"създаване,Дата на файла (GMT),Дата на файла (местно време),Изходна кадрова "
+"честота,Изходен кодек,Изходен битрейт,Изходна ширина,Изходна височина,"
+"Изходен коментар"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -19712,8 +19723,8 @@ msgid ""
 "Defines the frequency of stored keyframes. A keyframe is created every steps "
 "frames."
 msgstr ""
-"Определя колко често се записват ключови кадри. Нов ключов кадър се създава "
-"през толкова кадъра, колкото е стойността на стъпката."
+"Определя честотата на съхраняваните ключови кадри. Ключов кадър се създава "
+"на всеки брой кадри, зададен в стъпката."
 
 #: data/effects/tracker.xml:21
 #, kde-format
@@ -23393,7 +23404,7 @@ msgstr ""
 "Вашият проект се нуждае от повече звукови пътеки за обработка на всички "
 "потоци. Да се добави ли звукова пътека %1?"
 
-#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1806
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1808
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Няма открит клип за добавяне на маркер"
@@ -23490,12 +23501,12 @@ msgstr "Изтриване на ефект %1"
 #: src/bin/bin.cpp:7709 src/mainwindow.cpp:272
 #, kde-format
 msgid "Project Bin"
-msgstr "Проектен контейнер"
+msgstr "Контейнер на проекта"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3861
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3863
 #, kde-format
 msgid "Project Bin %1"
-msgstr "Проектен контейнер %1"
+msgstr "Контейнер на проекта %1"
 
 #: src/bin/bincommands.cpp:19 src/bin/bincommands.cpp:39
 #, kde-format
@@ -24228,16 +24239,24 @@ msgid ""
 "applications. You can disable the file descriptors check from Kdenlive's "
 "settings, in the environment page."
 msgstr ""
+"Системата ви изчерпва файловите дескриптори (налични са %1). Това може да "
+"доведе до сривове. Наблюдението на всички файлове е спряно, за да се спестят "
+"ресурси. Проверете дали можете да увеличите ограничението в системата си или "
+"затворете други приложения. Можете да изключите проверката за файлови "
+"дескриптори от настройките на Kdenlive, на страницата „Среда“."
 
 #: src/core.cpp:543 src/core.cpp:558
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
 msgstr ""
+"Системните ресурси са на изчерпване, наблюдението на файловете се изключва "
+"(%1)."
 
 #: src/core.cpp:563 src/core.cpp:569
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
 msgstr ""
+"Системните ресурси са възстановени, наблюдението на файловете се възобновява"
 
 #: src/core.cpp:882
 #, kde-format
@@ -28576,7 +28595,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Файлът с субтитри:<br/>%1<br/>вече съществува. Презаписване на файла?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2423
 #, kde-format
 msgid "Overwrite"
 msgstr "Презаписване"
@@ -29802,7 +29821,7 @@ msgid "Generators"
 msgstr "Генератори"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2761
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2763
 #, kde-format
 msgid "Extract Audio"
 msgstr "Извличане на аудио"
@@ -30535,9 +30554,11 @@ msgid "Core team member, expert advice, testing"
 msgstr "Член на основния екип, експертни съвети, тестване"
 
 #: src/main.cpp:317
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Kde Translation Teams"
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Kde Translation Teams"
+msgctxt "KDE translation teams"
+msgid "KDE Translation Teams"
 msgstr "Преводачески екипи на KDE"
 
 #: src/main.cpp:322
@@ -30934,7 +30955,7 @@ msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Общи"
 
-#: src/mainwindow.cpp:1651
+#: src/mainwindow.cpp:1653
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -30943,28 +30964,28 @@ msgstr ""
 "Това ще изтрие конфигурационния файл на Kdenlive и ще рестартира "
 "приложението. Желаете ли да продължите?"
 
-#: src/mainwindow.cpp:1652
+#: src/mainwindow.cpp:1654
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Нулиране на конфигурацията"
 
-#: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
+#: src/mainwindow.cpp:1826 src/mainwindow.cpp:1853
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Не може да бъде намерен клип за да се премахне маркера"
 
-#: src/mainwindow.cpp:1834 src/mainwindow.cpp:1890
+#: src/mainwindow.cpp:1836 src/mainwindow.cpp:1892
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Няма открит маркер при текущото време на курсора"
 
-#: src/mainwindow.cpp:1856 src/mainwindow.cpp:1866
+#: src/mainwindow.cpp:1858 src/mainwindow.cpp:1868
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Възникна грешка при изтриване на маркери"
 
-#: src/mainwindow.cpp:1883 src/timeline2/view/timelinecontroller.cpp:1467
+#: src/mainwindow.cpp:1885 src/timeline2/view/timelinecontroller.cpp:1467
 #: src/timeline2/view/timelinecontroller.cpp:1475
 #: src/timeline2/view/timelinecontroller.cpp:1496
 #: src/timeline2/view/timelinecontroller.cpp:1536
@@ -30974,46 +30995,46 @@ msgstr "Възникна грешка при изтриване на марке�
 msgid "Cannot find clip to edit marker"
 msgstr "Няма открит клип за редактиране на маркера"
 
-#: src/mainwindow.cpp:1935
+#: src/mainwindow.cpp:1937
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "Категорията на маркера не съществува"
 
-#: src/mainwindow.cpp:2070 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2072 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Зона за презаписване"
 
-#: src/mainwindow.cpp:2072 src/mainwindow.cpp:2091
+#: src/mainwindow.cpp:2074 src/mainwindow.cpp:2093
 #: src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3734
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Неуспешно вмъкване на зона"
 
-#: src/mainwindow.cpp:2082
+#: src/mainwindow.cpp:2084
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "Няма избран клип в контейнера на проекта"
 
-#: src/mainwindow.cpp:2089 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2091 src/timeline2/model/timelinefunctions.cpp:895
 #: src/timeline2/view/timelinecontroller.cpp:3732
 #, kde-format
 msgid "Insert zone"
 msgstr "Вмъкване на зона"
 
-#: src/mainwindow.cpp:2156
+#: src/mainwindow.cpp:2158
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Невъзможно е добавянето на ефект към активния елемент"
 
-#: src/mainwindow.cpp:2218
+#: src/mainwindow.cpp:2220
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Ниво на мащабиране: %1/%2"
 
-#: src/mainwindow.cpp:2371
+#: src/mainwindow.cpp:2373
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31022,13 +31043,13 @@ msgid ""
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan, "
 "<shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"<shortcut>Shift + влачене</shortcut> за избиране с правоъгълник, "
-"<shortcut>Shift + щракване</shortcut> за избиране на няколко, <shortcut>Meta "
-"+ влачене</shortcut> за преместване на групиран клип в друга писта, "
-"<shortcut>Ctrl + влачене</shortcut> за преместване на изгледа, "
-"<shortcut>Shift + посочване</shortcut> за бързо превъртане"
+"<shortcut>Shift + влачене</shortcut> за правоъгълен избор, <shortcut>Shift + "
+"щракване</shortcut> за множествен избор, <shortcut>Meta + влачене</shortcut> "
+"за преместване на групиран клип на друга пътека, <shortcut>Ctrl + влачене</"
+"shortcut> за панорамиране, <shortcut>Shift + посочване</shortcut> за "
+"превъртане по кадрите"
 
-#: src/mainwindow.cpp:2375
+#: src/mainwindow.cpp:2377
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31037,30 +31058,30 @@ msgid ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan, <shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"<shortcut>Shift + влачене</shortcut> за избиране с правоъгълник, "
-"<shortcut>Shift + щракване</shortcut> за избиране на няколко, <shortcut>Meta "
-"+ Alt + влачене</shortcut> за преместване на групиран клип в друга писта, "
-"<shortcut>Ctrl + влачене</shortcut> за преместване на изгледа, "
-"<shortcut>Shift + посочване</shortcut> за бързо превъртане"
+"<shortcut>Shift + влачене</shortcut> за правоъгълен избор, <shortcut>Shift + "
+"щракване</shortcut> за множествен избор, <shortcut>Meta + Alt + влачене</"
+"shortcut> за преместване на групиран клип на друга пътека, <shortcut>Ctrl + "
+"влачене</shortcut> за панорамиране, <shortcut>Shift + посочване</shortcut> "
+"за превъртане по кадрите"
 
-#: src/mainwindow.cpp:2379
+#: src/mainwindow.cpp:2381
 #, kde-format
 msgid "Select"
 msgstr "Избиране"
 
-#: src/mainwindow.cpp:2381
+#: src/mainwindow.cpp:2383
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>Shift</shortcut> за предварителен преглед на изрязания кадър"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2382 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2384 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Ножче"
 
-#: src/mainwindow.cpp:2386
+#: src/mainwindow.cpp:2388
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31071,12 +31092,12 @@ msgstr ""
 "<shortcut>Shift</shortcut> и за преместване на водачите. Може да се "
 "комбинират и двата модификатора."
 
-#: src/mainwindow.cpp:2387
+#: src/mainwindow.cpp:2389
 #, kde-format
 msgid "Spacer"
 msgstr "Разделител"
 
-#: src/mainwindow.cpp:2389
+#: src/mainwindow.cpp:2391
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31086,13 +31107,13 @@ msgstr ""
 "<shortcut>Кликване</shortcut> върху елемент за плъзгане на съдържанието му, "
 "<shortcut>Shift + кликване</shortcut> за множествено избиране"
 
-#: src/mainwindow.cpp:2390
+#: src/mainwindow.cpp:2392
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Плъзгане"
 
-#: src/mainwindow.cpp:2395
+#: src/mainwindow.cpp:2397
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31105,13 +31126,13 @@ msgstr ""
 "избиране на елемент в група, <shortcut>Ctrl + влачене</shortcut> за "
 "панорамиране"
 
-#: src/mainwindow.cpp:2397
+#: src/mainwindow.cpp:2399
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Изместване"
 
-#: src/mainwindow.cpp:2403
+#: src/mainwindow.cpp:2405
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31121,109 +31142,109 @@ msgstr ""
 "<shortcut>Кликване</shortcut> върху изглед на пътека в монитора на проекта "
 "извежда на преден план всички пътеки без активната"
 
-#: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2406 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Мултикамера"
 
-#: src/mainwindow.cpp:2419
+#: src/mainwindow.cpp:2421
 #, kde-format
 msgid "Insert"
 msgstr "Вмъкване"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
+#: src/mainwindow.cpp:2653 src/mainwindow.cpp:2655
 #, kde-format
 msgid "Scopes"
 msgstr "Видеоанализатори"
 
-#: src/mainwindow.cpp:2658
+#: src/mainwindow.cpp:2660
 #, kde-format
 msgid "Project Bins"
 msgstr "Контейнери на проекта"
 
-#: src/mainwindow.cpp:2735
+#: src/mainwindow.cpp:2737
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Задачи за клипове"
 
-#: src/mainwindow.cpp:2754
+#: src/mainwindow.cpp:2756
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Конфигуриране на задачи за клипове…"
 
-#: src/mainwindow.cpp:2760
+#: src/mainwindow.cpp:2762
 #, kde-format
 msgid "Transcoders"
 msgstr "Прекодиране"
 
-#: src/mainwindow.cpp:2827
+#: src/mainwindow.cpp:2829
 #, kde-format
 msgid "-merged"
 msgstr "-слити"
 
-#: src/mainwindow.cpp:2830
+#: src/mainwindow.cpp:2832
 #, kde-format
 msgid "-stream-%1"
 msgstr "-поток-%1"
 
-#: src/mainwindow.cpp:2863 src/mainwindow.cpp:3201
+#: src/mainwindow.cpp:2865 src/mainwindow.cpp:3203
 #, kde-format
 msgid "Interface"
 msgstr "Интерфейс"
 
-#: src/mainwindow.cpp:2934
+#: src/mainwindow.cpp:2936
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Файлове за прекодиране"
 
-#: src/mainwindow.cpp:3108
+#: src/mainwindow.cpp:3110
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Файлът на проекта не можа да бъде запазен за архивиране."
 
-#: src/mainwindow.cpp:3116
+#: src/mainwindow.cpp:3118
 #, kde-format
 msgid "Archiving project"
 msgstr "Архивиране на проект"
 
-#: src/mainwindow.cpp:3215
+#: src/mainwindow.cpp:3217
 #, kde-format
 msgid "Raise %1"
 msgstr "Повдигане на %1"
 
-#: src/mainwindow.cpp:3286
+#: src/mainwindow.cpp:3288
 #, kde-format
 msgid "Icon Size"
 msgstr "Размер на иконите"
 
-#: src/mainwindow.cpp:3290
+#: src/mainwindow.cpp:3292
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "По подразбиране"
 
-#: src/mainwindow.cpp:3311 src/mainwindow.cpp:3339
+#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Малък (%1x%2)"
 
-#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
+#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Среден (%1x%2)"
 
-#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
+#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Голям (%1x%2)"
 
-#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
+#: src/mainwindow.cpp:3319 src/mainwindow.cpp:3347
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Огромен (%1x%2)"
 
-#: src/mainwindow.cpp:3401
+#: src/mainwindow.cpp:3403
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
@@ -31232,22 +31253,22 @@ msgstr ""
 "Това ще скрие лентата с менюта напълно. Можете да я покажете отново чрез Ctrl"
 "+M."
 
-#: src/mainwindow.cpp:3401
+#: src/mainwindow.cpp:3403
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Скриване на лентата с менюта"
 
-#: src/mainwindow.cpp:4038
+#: src/mainwindow.cpp:4040
 #, kde-format
 msgid "Go to download page"
 msgstr "Отиване към страницата за изтегляне"
 
-#: src/mainwindow.cpp:4044
+#: src/mainwindow.cpp:4046
 #, kde-format
 msgid "Never check again"
 msgstr "Повече да не се проверява"
 
-#: src/mainwindow.cpp:4047
+#: src/mainwindow.cpp:4049
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31256,7 +31277,7 @@ msgstr ""
 "Вашата версия на Kdenlive е по-стара от 1 година; силно препоръчително е да "
 "я актуализирате"
 
-#: src/mainwindow.cpp:4051
+#: src/mainwindow.cpp:4053
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31264,7 +31285,7 @@ msgstr ""
 "Версията на Kdenlive е по-стара от 6 месеца; препоръчително е да я "
 "актуализирате"
 
-#: src/mainwindow.cpp:4093
+#: src/mainwindow.cpp:4095
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Проверка на размера на кешираните данни"
@@ -40656,10 +40677,9 @@ msgstr "Предотвратяване на спящ режим при възп�
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/ui/configenv_ui.ui:532
-#, fuzzy, kde-format
-#| msgid "Online Resources"
+#, kde-format
 msgid "System Resources"
-msgstr "Онлайн ресурси"
+msgstr "Системни ресурси"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:538
@@ -40684,16 +40704,15 @@ msgstr " MB"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
 #: src/ui/configenv_ui.ui:590
-#, fuzzy, kde-format
-#| msgid "Job description"
+#, kde-format
 msgid " descriptors"
-msgstr "Описание на задачата"
+msgstr " дескриптори"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configenv_ui.ui:603
 #, kde-format
 msgid "Warn on low file descriptors availability:"
-msgstr ""
+msgstr "Предупреждение при ниска наличност на файлови дескриптори:"
 
 #. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
 #: src/ui/configenv_ui.ui:623
@@ -40704,6 +40723,10 @@ msgid ""
 "no descriptor is available, Kdenlive might crash. Disable the check by "
 "setting the value to zero."
 msgstr ""
+"Файловите дескриптори са системна настройка, която определя максималния брой "
+"файлове, които могат да бъдат отворени едновременно на компютъра ви. Ако се "
+"отворят твърде много файлове и няма наличен дескриптор, Kdenlive може да се "
+"срине. Можете да изключите проверката, като зададете стойност нула."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27
