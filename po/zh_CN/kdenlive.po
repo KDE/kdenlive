@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:01+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -20890,7 +20890,7 @@ msgstr "保存效果"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -20898,7 +20898,7 @@ msgstr "输入预设名称"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1691
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr "输入此预设的名称："
@@ -21707,7 +21707,7 @@ msgstr "某些项目无法删除。请检查在已锁定的轨道上是否存在
 msgid "Delete bin Clips"
 msgstr "删除项目素材箱片段"
 
-#: src/bin/bin.cpp:2644 src/effects/effectstack/view/maskmanager.cpp:266
+#: src/bin/bin.cpp:2644 src/effects/effectstack/view/maskmanager.cpp:269
 #, kde-format
 msgid "Missing source clip"
 msgstr "缺少来源素材"
@@ -21874,7 +21874,7 @@ msgid "Replace in timeline"
 msgstr "替换时间轴中的片段"
 
 #: src/bin/bin.cpp:2958 src/bin/bin.cpp:7088 src/bin/clipcreator.cpp:357
-#: src/effects/effectstack/view/maskmanager.cpp:645
+#: src/effects/effectstack/view/maskmanager.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Add clip"
@@ -22312,7 +22312,7 @@ msgstr "保存到字幕文件"
 msgid "Save in project only"
 msgstr "仅保存到项目"
 
-#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:354
+#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:355
 #, kde-format
 msgid "Title clip"
 msgstr "标题片段"
@@ -22585,7 +22585,7 @@ msgstr "可移动设备"
 msgid "Loading done"
 msgstr "加载完成"
 
-#: src/bin/clipcreator.cpp:653 src/dialogs/clipcreationdialog.cpp:554
+#: src/bin/clipcreator.cpp:653 src/dialogs/clipcreationdialog.cpp:556
 #, kde-format
 msgid "Add clip"
 msgid_plural "Add clips"
@@ -22655,17 +22655,17 @@ msgstr "名称："
 msgid "Filter:"
 msgstr "过滤："
 
-#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:460
+#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:461
 #, kde-format
 msgid "Ignore subfolder structure"
 msgstr "忽略子文件夹结构"
 
-#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:462
+#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:463
 #, kde-format
 msgid "Do not create subfolders in Project Bin"
 msgstr "不要在项目素材箱中创建子文件夹"
 
-#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:465
+#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:466
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22675,17 +22675,17 @@ msgstr ""
 "启用此项后，Kdenlive 将导入文件夹及其子文件夹中包含的所有片段，但不会在项目素"
 "材箱中创建子文件夹。"
 
-#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:455
+#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:456
 #, kde-format
 msgid "Import image sequence"
 msgstr "导入图像序列"
 
-#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:456
+#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:457
 #, kde-format
 msgid "Try to import an image sequence"
 msgstr "尝试导入图像序列"
 
-#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:458
+#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:459
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22976,7 +22976,7 @@ msgstr ""
 msgid "Invalid"
 msgstr "无效"
 
-#: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:137
+#: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
 #: src/timeline2/model/timelinefunctions.cpp:1580
 #, kde-format
@@ -23508,64 +23508,64 @@ msgstr ""
 "这将打开浏览器以显示以下链接：\n"
 "%1"
 
-#: src/dialogs/clipcreationdialog.cpp:58
+#: src/dialogs/clipcreationdialog.cpp:59
 #, kde-format
 msgid "Color Clip Dialog"
 msgstr "颜色片段对话框"
 
-#: src/dialogs/clipcreationdialog.cpp:59
+#: src/dialogs/clipcreationdialog.cpp:60
 #, kde-format
 msgctxt "@title:window"
 msgid "Color Clip"
 msgstr "颜色片段"
 
-#: src/dialogs/clipcreationdialog.cpp:60
+#: src/dialogs/clipcreationdialog.cpp:61
 #, kde-format
 msgid "Color Clip"
 msgstr "颜色片段"
 
-#: src/dialogs/clipcreationdialog.cpp:62
+#: src/dialogs/clipcreationdialog.cpp:63
 #, kde-format
 msgid "Clip Name"
 msgstr "片段名称"
 
-#: src/dialogs/clipcreationdialog.cpp:111
+#: src/dialogs/clipcreationdialog.cpp:112
 #, kde-format
 msgid "Create animation"
 msgstr "创建动画"
 
-#: src/dialogs/clipcreationdialog.cpp:119
+#: src/dialogs/clipcreationdialog.cpp:120
 #, kde-format
 msgid "Save animation as"
 msgstr "另存动画为"
 
-#: src/dialogs/clipcreationdialog.cpp:122
+#: src/dialogs/clipcreationdialog.cpp:123
 #, kde-format
 msgid "Animation duration"
 msgstr "动画时长"
 
-#: src/dialogs/clipcreationdialog.cpp:206
+#: src/dialogs/clipcreationdialog.cpp:207
 #, kde-format
 msgid "Create Animation clip"
 msgstr "创建动画片段"
 
-#: src/dialogs/clipcreationdialog.cpp:226
+#: src/dialogs/clipcreationdialog.cpp:227
 #, kde-format
 msgctxt "@title:window"
 msgid "Text Clip"
 msgstr "文本片段"
 
-#: src/dialogs/clipcreationdialog.cpp:244
+#: src/dialogs/clipcreationdialog.cpp:245
 #, kde-format
 msgid "Text Clip"
 msgstr "文本片段"
 
-#: src/dialogs/clipcreationdialog.cpp:303
+#: src/dialogs/clipcreationdialog.cpp:304
 #, kde-format
 msgid "Create Text clip"
 msgstr "创建文本片段"
 
-#: src/dialogs/clipcreationdialog.cpp:376
+#: src/dialogs/clipcreationdialog.cpp:377
 #, kde-format
 msgid "Template title clip"
 msgstr "模板字幕片段"
@@ -24908,7 +24908,7 @@ msgid "Add to Current Project"
 msgstr "添加到当前项目"
 
 #: src/dialogs/renderwidget.cpp:2844
-#: src/effects/effectstack/view/maskmanager.cpp:684
+#: src/effects/effectstack/view/maskmanager.cpp:687
 #: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
 msgid "Open Containing Folder"
@@ -24984,8 +24984,8 @@ msgstr "使用默认文件夹：%1"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:387
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:418
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:419
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1273
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1274
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1279
 #, kde-format
 msgid "Always use active project folder"
 msgstr "总是使用活动项目文件夹"
@@ -24994,8 +24994,8 @@ msgstr "总是使用活动项目文件夹"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:391
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:422
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:423
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1277
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1282
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1283
 #, kde-format
 msgid "Always use project folder: %1"
 msgstr "总是使用项目文件夹：%1"
@@ -25134,40 +25134,40 @@ msgstr "RtAudio"
 msgid "Monitor %1"
 msgstr "监视器 %1"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1052
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1057
 #, kde-format
 msgid "Enter path to the audio editing application"
 msgstr "输入音频编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1060
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1065
 #, kde-format
 msgid "Enter path to the image editing application"
 msgstr "输入图像编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1068
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1073
 #: src/glaxnimatelauncher.cpp:30
 #, kde-format
 msgid "Enter path to the Glaxnimate application"
 msgstr "输入 Glaxnimate 应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1076
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1081
 #, kde-format
 msgid "Enter path to the video editing application"
 msgstr "输入视频编辑应用程序的路径"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1158
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1205
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1163
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1210
 #: src/project/dialogs/projectsettings.cpp:539
 #, kde-format
 msgid "Please select a video profile"
 msgstr "请选择视频编码方案"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1566
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr "Kdenlive 必须重启才能更改此设置"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1694
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -28139,9 +28139,9 @@ msgid "Flip"
 msgstr "翻转"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#: src/effects/effectstack/view/maskmanager.cpp:196
-#, kde-format
-msgid "Please configure the SAM2 plugin"
+#, fuzzy, kde-format
+#| msgid "Please configure the SAM2 plugin"
+msgid "Please configure the object detection plugin"
 msgstr "请配置 SAM2 插件"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
@@ -28154,7 +28154,18 @@ msgstr "任务失败"
 msgid "Mask plugin crashed"
 msgstr "蒙版插件已崩溃。"
 
-#: src/effects/effectstack/view/maskmanager.cpp:215
+#: src/effects/effectstack/view/maskmanager.cpp:196
+#, kde-format
+msgid "The object detection plugin needs to be installed"
+msgstr ""
+
+#: src/effects/effectstack/view/maskmanager.cpp:196
+#, fuzzy, kde-format
+#| msgid "Configure"
+msgid "Configure…"
+msgstr "配置"
+
+#: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
 msgid ""
 "Creating masks for clips more than a few seconds long can fail due to memory "
@@ -28164,52 +28175,52 @@ msgstr ""
 "为数秒以上的剪辑创建蒙版可能会因内存不足而失败。您可以尝试在设置中启用 <i>转"
 "移视频到 CPU</i> 选项，或者改为创建时长较短的多个蒙版。"
 
-#: src/effects/effectstack/view/maskmanager.cpp:246
+#: src/effects/effectstack/view/maskmanager.cpp:249
 #, kde-format
 msgid "Another transcode task is running, try later."
 msgstr "另一个转码任务正在运行，请稍后重试。"
 
-#: src/effects/effectstack/view/maskmanager.cpp:251
+#: src/effects/effectstack/view/maskmanager.cpp:254
 #, kde-format
 msgid "Another mask task is running, try later."
 msgstr "另一个蒙版任务正在运行，请稍后重试。"
 
-#: src/effects/effectstack/view/maskmanager.cpp:260
+#: src/effects/effectstack/view/maskmanager.cpp:263
 #, kde-format
 msgid "Cannot open temporary file"
 msgstr "无法打开临时文件"
 
-#: src/effects/effectstack/view/maskmanager.cpp:273
+#: src/effects/effectstack/view/maskmanager.cpp:276
 #, kde-format
 msgid "Cannot access project folder"
 msgstr "无法访问项目文件夹"
 
-#: src/effects/effectstack/view/maskmanager.cpp:324
+#: src/effects/effectstack/view/maskmanager.cpp:327
 #, kde-format
 msgid "Exporting video frames for analysis"
 msgstr "导出视频帧供分析"
 
-#: src/effects/effectstack/view/maskmanager.cpp:328
+#: src/effects/effectstack/view/maskmanager.cpp:331
 #, kde-format
 msgid "Exporting video frames"
 msgstr "导出视频帧"
 
-#: src/effects/effectstack/view/maskmanager.cpp:341
+#: src/effects/effectstack/view/maskmanager.cpp:344
 #, kde-format
 msgid "Missing source frames"
 msgstr "缺少来源帧"
 
-#: src/effects/effectstack/view/maskmanager.cpp:445
+#: src/effects/effectstack/view/maskmanager.cpp:448
 #, kde-format
 msgid "mask %1"
 msgstr "蒙版 %1"
 
-#: src/effects/effectstack/view/maskmanager.cpp:448
+#: src/effects/effectstack/view/maskmanager.cpp:451
 #, kde-format
 msgid "Generating mask %1"
 msgstr "正在生成蒙版 %1"
 
-#: src/effects/effectstack/view/maskmanager.cpp:616
+#: src/effects/effectstack/view/maskmanager.cpp:619
 #, kde-format
 msgid ""
 "This will delete mask <b>%1</b> file:<br/>%2<br/>This operation cannot be "

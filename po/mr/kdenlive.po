@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:01+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2013-03-28 14:37+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -20962,7 +20962,7 @@ msgstr "परिणाम :"
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:129
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Preset Name"
@@ -20970,7 +20970,7 @@ msgstr ""
 
 #: src/assets/view/assetparameterview.cpp:414
 #: src/dialogs/customcamcorderdialog.cpp:131
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1686
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1691
 #, kde-format
 msgid "Enter the name of this preset:"
 msgstr ""
@@ -21816,7 +21816,7 @@ msgstr ""
 msgid "Delete bin Clips"
 msgstr "संचयीका काढून टाका (&D)"
 
-#: src/bin/bin.cpp:2644 src/effects/effectstack/view/maskmanager.cpp:266
+#: src/bin/bin.cpp:2644 src/effects/effectstack/view/maskmanager.cpp:269
 #, kde-format
 msgid "Missing source clip"
 msgstr ""
@@ -21976,7 +21976,7 @@ msgid "Replace in timeline"
 msgstr "परियोजना : %1"
 
 #: src/bin/bin.cpp:2958 src/bin/bin.cpp:7088 src/bin/clipcreator.cpp:357
-#: src/effects/effectstack/view/maskmanager.cpp:645
+#: src/effects/effectstack/view/maskmanager.cpp:648
 #, fuzzy, kde-format
 #| msgid "All Files"
 msgctxt "@action"
@@ -22430,7 +22430,7 @@ msgstr ""
 msgid "Save in project only"
 msgstr ""
 
-#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:354
+#: src/bin/bin.cpp:5952 src/dialogs/clipcreationdialog.cpp:355
 #, kde-format
 msgid "Title clip"
 msgstr ""
@@ -22712,7 +22712,7 @@ msgstr "पूर्वावलोकन"
 msgid "Loading done"
 msgstr "दाखल करत आहे..."
 
-#: src/bin/clipcreator.cpp:653 src/dialogs/clipcreationdialog.cpp:554
+#: src/bin/clipcreator.cpp:653 src/dialogs/clipcreationdialog.cpp:556
 #, kde-format
 msgid "Add clip"
 msgid_plural "Add clips"
@@ -22786,17 +22786,17 @@ msgstr "नाव"
 msgid "Filter:"
 msgstr "गाळणी"
 
-#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:460
+#: src/bin/mediabrowser.cpp:235 src/dialogs/clipcreationdialog.cpp:461
 #, kde-format
 msgid "Ignore subfolder structure"
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:462
+#: src/bin/mediabrowser.cpp:237 src/dialogs/clipcreationdialog.cpp:463
 #, kde-format
 msgid "Do not create subfolders in Project Bin"
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:465
+#: src/bin/mediabrowser.cpp:240 src/dialogs/clipcreationdialog.cpp:466
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22804,17 +22804,17 @@ msgid ""
 "subfolders without creating the subfolders in Project Bin."
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:455
+#: src/bin/mediabrowser.cpp:243 src/dialogs/clipcreationdialog.cpp:456
 #, kde-format
 msgid "Import image sequence"
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:456
+#: src/bin/mediabrowser.cpp:246 src/dialogs/clipcreationdialog.cpp:457
 #, kde-format
 msgid "Try to import an image sequence"
 msgstr ""
 
-#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:458
+#: src/bin/mediabrowser.cpp:248 src/dialogs/clipcreationdialog.cpp:459
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23123,7 +23123,7 @@ msgstr ""
 msgid "Invalid"
 msgstr "प्रोफाईल \"%1\" संपादित करा"
 
-#: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:137
+#: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
 #: src/timeline2/model/timelinefunctions.cpp:1580
 #, fuzzy, kde-format
@@ -23663,72 +23663,72 @@ msgid ""
 " %1"
 msgstr ""
 
-#: src/dialogs/clipcreationdialog.cpp:58
+#: src/dialogs/clipcreationdialog.cpp:59
 #, fuzzy, kde-format
 #| msgid "Color 2"
 msgid "Color Clip Dialog"
 msgstr "रंग 2"
 
-#: src/dialogs/clipcreationdialog.cpp:59
+#: src/dialogs/clipcreationdialog.cpp:60
 #, fuzzy, kde-format
 #| msgid "Color 2"
 msgctxt "@title:window"
 msgid "Color Clip"
 msgstr "रंग 2"
 
-#: src/dialogs/clipcreationdialog.cpp:60
+#: src/dialogs/clipcreationdialog.cpp:61
 #, kde-format
 msgid "Color Clip"
 msgstr ""
 
-#: src/dialogs/clipcreationdialog.cpp:62
+#: src/dialogs/clipcreationdialog.cpp:63
 #, fuzzy, kde-format
 #| msgid "Speed"
 msgid "Clip Name"
 msgstr "वेग"
 
-#: src/dialogs/clipcreationdialog.cpp:111
+#: src/dialogs/clipcreationdialog.cpp:112
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Create animation"
 msgstr "संचयीका बनवा"
 
-#: src/dialogs/clipcreationdialog.cpp:119
+#: src/dialogs/clipcreationdialog.cpp:120
 #, fuzzy, kde-format
 #| msgid "Animation"
 msgid "Save animation as"
 msgstr "ऍनीमेशन"
 
-#: src/dialogs/clipcreationdialog.cpp:122
+#: src/dialogs/clipcreationdialog.cpp:123
 #, fuzzy, kde-format
 #| msgid "Duration:"
 msgid "Animation duration"
 msgstr "कालावधी :"
 
-#: src/dialogs/clipcreationdialog.cpp:206
+#: src/dialogs/clipcreationdialog.cpp:207
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Create Animation clip"
 msgstr "संचयीका बनवा"
 
-#: src/dialogs/clipcreationdialog.cpp:226
+#: src/dialogs/clipcreationdialog.cpp:227
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Text Clip"
 msgstr "प्रतिमेचा आकार"
 
-#: src/dialogs/clipcreationdialog.cpp:244
+#: src/dialogs/clipcreationdialog.cpp:245
 #, fuzzy, kde-format
 msgid "Text Clip"
 msgstr "प्रतिमेचा आकार"
 
-#: src/dialogs/clipcreationdialog.cpp:303
+#: src/dialogs/clipcreationdialog.cpp:304
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Create Text clip"
 msgstr "संचयीका बनवा"
 
-#: src/dialogs/clipcreationdialog.cpp:376
+#: src/dialogs/clipcreationdialog.cpp:377
 #, kde-format
 msgid "Template title clip"
 msgstr ""
@@ -25082,7 +25082,7 @@ msgid "Add to Current Project"
 msgstr "ट्रॅक"
 
 #: src/dialogs/renderwidget.cpp:2844
-#: src/effects/effectstack/view/maskmanager.cpp:684
+#: src/effects/effectstack/view/maskmanager.cpp:687
 #: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, fuzzy, kde-format
 msgid "Open Containing Folder"
@@ -25157,8 +25157,8 @@ msgstr "संचयीका काढून टाका (&D)"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:387
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:418
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:419
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1273
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1274
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1279
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Always use active project folder"
@@ -25168,8 +25168,8 @@ msgstr "संचयीका बनवा"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:391
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:422
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:423
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1277
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1278
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1282
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1283
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgid "Always use project folder: %1"
@@ -25309,40 +25309,40 @@ msgstr "ऑडिओ"
 msgid "Monitor %1"
 msgstr "मॉनिटर %1"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1052
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1057
 #, kde-format
 msgid "Enter path to the audio editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1060
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1065
 #, kde-format
 msgid "Enter path to the image editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1068
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1073
 #: src/glaxnimatelauncher.cpp:30
 #, kde-format
 msgid "Enter path to the Glaxnimate application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1076
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1081
 #, kde-format
 msgid "Enter path to the video editing application"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1158
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1205
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1163
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1210
 #: src/project/dialogs/projectsettings.cpp:539
 #, fuzzy, kde-format
 msgid "Please select a video profile"
 msgstr "रूपरेषा नष्ट करा (&D)"
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1561
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1566
 #, kde-format
 msgid "Kdenlive must be restarted to change this setting"
 msgstr ""
 
-#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1689
+#: src/dialogs/settings/kdenlivesettingsdialog.cpp:1694
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:695
 #, kde-format
 msgid "A profile with that name already exists"
@@ -28322,9 +28322,8 @@ msgid "Flip"
 msgstr ""
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#: src/effects/effectstack/view/maskmanager.cpp:196
 #, fuzzy, kde-format
-msgid "Please configure the SAM2 plugin"
+msgid "Please configure the object detection plugin"
 msgstr "निवड साधन (&S)"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
@@ -28337,7 +28336,17 @@ msgstr ""
 msgid "Mask plugin crashed"
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:215
+#: src/effects/effectstack/view/maskmanager.cpp:196
+#, kde-format
+msgid "The object detection plugin needs to be installed"
+msgstr ""
+
+#: src/effects/effectstack/view/maskmanager.cpp:196
+#, fuzzy, kde-format
+msgid "Configure…"
+msgstr "संयोजीत करा"
+
+#: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
 msgid ""
 "Creating masks for clips more than a few seconds long can fail due to memory "
@@ -28345,52 +28354,52 @@ msgid ""
 "the settings, or create several masks for shorter durations."
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:246
+#: src/effects/effectstack/view/maskmanager.cpp:249
 #, kde-format
 msgid "Another transcode task is running, try later."
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:251
+#: src/effects/effectstack/view/maskmanager.cpp:254
 #, kde-format
 msgid "Another mask task is running, try later."
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:260
+#: src/effects/effectstack/view/maskmanager.cpp:263
 #, fuzzy, kde-format
 msgid "Cannot open temporary file"
 msgstr "फाईल उघडतेवेळी त्रुटी"
 
-#: src/effects/effectstack/view/maskmanager.cpp:273
+#: src/effects/effectstack/view/maskmanager.cpp:276
 #, fuzzy, kde-format
 msgid "Cannot access project folder"
 msgstr "फाईल उघडतेवेळी त्रुटी"
 
-#: src/effects/effectstack/view/maskmanager.cpp:324
+#: src/effects/effectstack/view/maskmanager.cpp:327
 #, kde-format
 msgid "Exporting video frames for analysis"
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:328
+#: src/effects/effectstack/view/maskmanager.cpp:331
 #, fuzzy, kde-format
 msgid "Exporting video frames"
 msgstr "आयात"
 
-#: src/effects/effectstack/view/maskmanager.cpp:341
+#: src/effects/effectstack/view/maskmanager.cpp:344
 #, kde-format
 msgid "Missing source frames"
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:445
+#: src/effects/effectstack/view/maskmanager.cpp:448
 #, kde-format
 msgid "mask %1"
 msgstr ""
 
-#: src/effects/effectstack/view/maskmanager.cpp:448
+#: src/effects/effectstack/view/maskmanager.cpp:451
 #, fuzzy, kde-format
 msgid "Generating mask %1"
 msgstr "सामान्य"
 
-#: src/effects/effectstack/view/maskmanager.cpp:616
+#: src/effects/effectstack/view/maskmanager.cpp:619
 #, kde-format
 msgid ""
 "This will delete mask <b>%1</b> file:<br/>%2<br/>This operation cannot be "
