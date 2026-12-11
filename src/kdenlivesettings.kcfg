@@ -609,7 +609,7 @@
     </entry>
 
     <entry name="timeline_background" type="String">
-      <label>Background color for clip monitor (only visible with transparent clips).</label>
+      <label>Background color for project monitor (only visible with transparent clips).</label>
       <default>black</default>
     </entry>
     
