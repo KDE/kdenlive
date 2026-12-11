@@ -494,8 +494,19 @@ void AssetListWidget::setFilterName(const QString &pattern)
 {
     QItemSelectionModel *sel = m_effectsTree->selectionModel();
     QModelIndex current = m_proxyModel->getModelIndex(sel->currentIndex());
-    m_proxyModel->setFilterName(!pattern.isEmpty(), pattern);
     if (!pattern.isEmpty()) {
+        if (!m_filterActive) {
+            m_expandedCategories.clear();
+            QVariantList cats = m_proxyModel->getCategories();
+            for (const auto &cat : cats) {
+                QModelIndex idx = cat.toModelIndex();
+                if (m_effectsTree->isExpanded(idx)) {
+                    m_expandedCategories << QPersistentModelIndex(m_proxyModel->mapToSource(idx));
+                }
+            }
+            m_filterActive = true;
+        }
+        m_proxyModel->setFilterName(true, pattern);
         QVariantList mapped = m_proxyModel->getCategories();
         for (auto &ix : mapped) {
             m_effectsTree->setExpanded(ix.toModelIndex(), true);
@@ -504,7 +515,24 @@ void AssetListWidget::setFilterName(const QString &pattern)
         sel->setCurrentIndex(ix, QItemSelectionModel::ClearAndSelect);
         m_effectsTree->scrollTo(ix);
     } else {
-        m_effectsTree->scrollTo(m_proxyModel->mapFromSource(current));
+        m_proxyModel->setFilterName(false, pattern);
+        if (m_filterActive) {
+            m_effectsTree->collapseAll();
+            for (const auto &pIdx : std::as_const(m_expandedCategories)) {
+                if (pIdx.isValid()) {
+                    m_effectsTree->setExpanded(m_proxyModel->mapFromSource(pIdx), true);
+                }
+            }
+            m_expandedCategories.clear();
+            m_filterActive = false;
+            QModelIndex currentProxy = sel->currentIndex();
+            if (currentProxy.isValid() && currentProxy.parent().isValid()) {
+                m_effectsTree->setExpanded(currentProxy.parent(), true);
+            }
+            m_effectsTree->scrollTo(currentProxy);
+        } else {
+            m_effectsTree->scrollTo(m_proxyModel->mapFromSource(current));
+        }
     }
 }
 
