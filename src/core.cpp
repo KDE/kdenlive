@@ -599,6 +599,10 @@ void Core::buildDocks()
     connect(m_mixerWidget, &MixerManager::updateRecVolume, m_capture.get(), &MediaCapture::setAudioVolume);
     connect(m_mixerWidget, &MixerManager::showEffectStack, m_projectManager, &ProjectManager::showTrackEffectStack);
 
+    // Keep effects initialization before graphics widget construction.
+    // Deferring it can cause OpenGL initialization failures on Wayland.
+    EffectsRepository::get();
+
     // Media Browser
     m_mediaBrowser = new MediaBrowser(m_mainWindow);
 
