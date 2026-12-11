@@ -2324,12 +2324,7 @@ bool Monitor::slotOpenClip(const std::shared_ptr<ProjectClip> &controller, int i
                 if (m_audioMeterWidget->audioChannels == 0 || !m_controller->hasAudio()) {
                     m_glMonitor->getControllerProxy()->setAudioThumb();
                 } else {
-                    QList<int> streamIndexes = m_controller->activeStreams().keys();
-                    if (streamIndexes.count() == 1 && streamIndexes.at(0) == INT_MAX) {
-                        // Display all streams
-                        streamIndexes = m_controller->audioStreams().keys();
-                    }
-                    m_glMonitor->getControllerProxy()->setAudioThumb(streamIndexes, m_controller->activeStreamChannels());
+                    updateAudioThumbs();
                 }
             }
             buildBackgroundedProducer(seekPos);
@@ -2987,15 +2982,24 @@ void Monitor::prepareAudioThumb()
 {
     if (m_controller) {
         m_glMonitor->getControllerProxy()->setAudioThumb();
-        if (!m_controller->audioStreams().isEmpty() && m_controller->hasAudio()) {
-            QList<int> streamIndexes = m_controller->activeStreams().keys();
-            if (streamIndexes.count() == 1 && streamIndexes.at(0) == INT_MAX) {
-                // Display all streams
-                streamIndexes = m_controller->audioStreams().keys();
-            }
-            m_glMonitor->getControllerProxy()->setAudioThumb(streamIndexes, m_controller->activeStreamChannels());
-        }
+        updateAudioThumbs();
     }
+}
+
+void Monitor::updateAudioThumbs()
+{
+    const QList<int> allStreams = m_controller->audioStreams().keys();
+    QList<int> streamIndexes = m_controller->activeStreams().keys();
+    if (streamIndexes.count() == 1 && streamIndexes.at(0) == INT_MAX) {
+        // Display all streams
+        streamIndexes = allStreams;
+    }
+    // Translate absolute streams to relative
+    QList<int> relativeStreams;
+    for (auto &i : streamIndexes) {
+        relativeStreams << allStreams.indexOf(i);
+    }
+    m_glMonitor->getControllerProxy()->setAudioThumb(relativeStreams, m_controller->activeStreamChannels());
 }
 
 void Monitor::slotSwitchAudioMonitor()

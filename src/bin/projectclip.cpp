@@ -1089,6 +1089,7 @@ std::shared_ptr<Mlt::Producer> ProjectClip::getTimelineProducer(int trackId, int
         std::shared_ptr<Mlt::Producer> prod(m_disabledProducer->cut(-1, duration > 0 ? duration : -1));
         // Ensure we don't lose audio index
         prod->set("kdenlive:audio_index", audioStream);
+        prod->set("kdenlive:astream", audioStreamIndex(audioStream));
         if (m_clipType == ClipType::Timeline) {
             prod->set("set.test_audio", 1);
             prod->set("set.test_image", 1);
@@ -1256,6 +1257,9 @@ std::pair<std::shared_ptr<Mlt::Producer>, bool> ProjectClip::giveMasterAndGetTim
                 if (master->property_exists("kdenlive:audio_index")) {
                     disabledProducer->set("kdenlive:audio_index", master->get_int("kdenlive:audio_index"));
                 }
+                if (master->property_exists("kdenlive:astream")) {
+                    disabledProducer->set("kdenlive:astream", master->get_int("kdenlive:astream"));
+                }
                 return {disabledProducer, false};
             }
             // We have a good id, this clip can be used
@@ -1326,6 +1330,9 @@ std::pair<std::shared_ptr<Mlt::Producer>, bool> ProjectClip::giveMasterAndGetTim
                 auto disabledProducer = std::make_shared<Mlt::Producer>(m_disabledProducer->cut(master->get_in(), master->get_out()));
                 if (master->property_exists("kdenlive:audio_index")) {
                     disabledProducer->set("kdenlive:audio_index", master->get_int("kdenlive:audio_index"));
+                }
+                if (master->property_exists("kdenlive:astream")) {
+                    disabledProducer->set("kdenlive:astream", master->get_int("kdenlive:astream"));
                 }
                 return {disabledProducer, true};
             }
@@ -2155,7 +2162,7 @@ void ProjectClip::discardAudioThumb(bool recreate)
     QString audioThumbPath;
     const QList<int> streams = m_audioInfo->streams().keys();
     // Delete audio thumbnail data
-    for (const int &st : streams) {
+    for (int st = 0; st < streams.count(); st++) {
         // Delete stored thumbnail
         if (recreate || m_clipType != ClipType::Timeline) {
             audioThumbPath = getAudioThumbPath(st);
@@ -2188,7 +2195,7 @@ int ProjectClip::getAudioStreamFfmpegIndex(int mltStream)
     return -1;
 }
 
-const QString ProjectClip::getAudioThumbPath(int stream)
+const QString ProjectClip::getAudioThumbPath(int streamPosition)
 {
     if (audioInfo() == nullptr) {
         return QString();
@@ -2204,7 +2211,7 @@ const QString ProjectClip::getAudioThumbPath(int stream)
         return QString();
     }
     QString audioPath = thumbFolder.absoluteFilePath(clipHash);
-    audioPath.append(QLatin1Char('_') + QString::number(stream));
+    audioPath.append(QLatin1Char('_') + QString::number(streamPosition));
     int roundedFps = int(pCore->getCurrentFps());
     audioPath.append(QStringLiteral("_%1_audio.dat").arg(roundedFps));
     return audioPath;
@@ -2842,14 +2849,14 @@ int16_t ProjectClip::getAudioMax(const int streamIdx) const
     return std::numeric_limits<int16_t>::max();
 }
 
-QVector<int16_t> ProjectClip::audioFrameCache(const int streamIdx) const
+QVector<int16_t> ProjectClip::audioFrameCache(const int streamPosition) const
 {
-    const QString key = QStringLiteral("_kdenlive:audio%1").arg(streamIdx);
+    const QString key = QStringLiteral("_kdenlive:audio%1").arg(streamPosition);
     if (m_masterProducer->property_exists(key.toUtf8().constData())) {
         const auto audioData = *static_cast<QVector<int16_t> *>(m_masterProducer->get_data(key.toUtf8().constData()));
         return audioData;
     }
-    qWarning() << "Audio levels not found for bin" << m_binId << ", STREAM: " << streamIdx << ", TYPE: " << m_clipType;
+    qWarning() << "Audio levels not found for bin" << m_binId << ", STREAM: " << streamPosition << ", TYPE: " << m_clipType;
     return {};
 }
 

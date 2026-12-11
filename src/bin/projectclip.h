@@ -214,8 +214,8 @@ public:
     /** @brief Delete cached audio thumb - needs to be recreated */
     void discardAudioThumb(bool recreate = false);
     void discardVideoThumbs();
-    /** @brief Get path for this clip's audio thumbnail */
-    const QString getAudioThumbPath(int stream);
+    /** @brief Get path for this clip's audio thumbnail using the stream's relative index */
+    const QString getAudioThumbPath(int streamPosition);
     /** @brief Returns true if this producer has audio and can be splitted on timeline*/
     bool isSplittable() const;
 

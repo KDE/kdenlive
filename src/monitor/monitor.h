@@ -288,6 +288,7 @@ private:
     bool monitorVisible() const;
     /** @brief Returns a filter with requested name if it already exists on the producer, nullptr otherwise */
     Mlt::Filter *getFilter(const QString &name, std::shared_ptr<Mlt::Producer> producer);
+    void updateAudioThumbs();
     /** To easily get them when creating the right click menu */
     QAction *m_markIn;
     QAction *m_markOut;

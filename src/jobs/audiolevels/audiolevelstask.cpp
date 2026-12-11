@@ -157,17 +157,18 @@ void AudioLevelsTask::run()
         service = QStringLiteral("xml");
     }
 
-    const QMap<int, QString> streams = binClip->audioInfo()->streams();
-    for (auto streamIdx = streams.cbegin(), end = streams.cend(); streamIdx != end; ++streamIdx) {
+    const QList<int> streams = binClip->audioInfo()->streams().keys();
+    int streamPosition = 0;
+    for (auto streamIdx : streams) {
         if (m_isCanceled) {
             break;
         }
 
-        auto clbk = [this, binClip, ix = streamIdx.key()](const int progress, const QVector<int16_t> &levels) {
+        auto clbk = [this, binClip, ix = streamPosition](const int progress, const QVector<int16_t> &levels) {
             progressCallback(binClip, levels, ix, progress);
         };
 
-        const QString cachePath = binClip->getAudioThumbPath(streamIdx.key());
+        const QString cachePath = binClip->getAudioThumbPath(streamPosition);
         QVector<int16_t> levels;
         bool skipSaving = cachePath.isEmpty();
         if (!m_isCanceled && !m_isForce && !cachePath.isEmpty() && QFile::exists(cachePath)) {
@@ -180,12 +181,12 @@ void AudioLevelsTask::run()
             // if the resource is a media file, we can use libav for speed
             const auto fps = producer->get_fps();
             const QString res = qstrdup(producer->get("resource"));
-            levels = generateLibav(streamIdx.key(), res, lengthInFrames, fps, clbk, m_isCanceled);
+            levels = generateLibav(streamIdx, res, lengthInFrames, fps, clbk, m_isCanceled);
         }
 
         if (!m_isCanceled && levels.empty()) {
             // else, or if using libav failed, use MLT
-            const int channels = binClip->audioInfo()->channelsForStream(streamIdx.key());
+            const int channels = binClip->audioInfo()->channelsForStream(streamIdx);
             if (isTimeline) {
                 int duration = binClip->frameDuration();
                 if (duration < 2) {
@@ -194,24 +195,25 @@ void AudioLevelsTask::run()
                 }
                 QTemporaryFile *tmpFile = binClip->getSequenceTmpResource();
                 if (tmpFile) {
-                    levels = generateMLT(streamIdx.key(), service, tmpFile->fileName(), channels, clbk, m_isCanceled, duration);
+                    levels = generateMLT(streamIdx, service, tmpFile->fileName(), channels, clbk, m_isCanceled, duration);
                     delete tmpFile;
                 }
             } else {
                 const QString res = qstrdup(producer->get("resource"));
-                levels = generateMLT(streamIdx.key(), service, res, channels, clbk, m_isCanceled);
+                levels = generateMLT(streamIdx, service, res, channels, clbk, m_isCanceled);
             }
         }
 
         if (!m_isCanceled && !levels.empty()) {
-            storeLevels(binClip, streamIdx.key(), levels);
-            storeMax(binClip, streamIdx.key(), levels);
+            storeLevels(binClip, streamPosition, levels);
+            storeMax(binClip, streamPosition, levels);
             if (!skipSaving && !isTimeline) {
                 saveLevelsToCache(cachePath, levels);
             }
             m_progress = 100;
             QMetaObject::invokeMethod(m_object, "updateJobProgress");
         }
+        streamPosition++;
     }
     QMetaObject::invokeMethod(m_object, "updateAudioThumbnail", Q_ARG(bool, true));
 }

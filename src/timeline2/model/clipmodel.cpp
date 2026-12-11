@@ -1167,16 +1167,18 @@ bool ClipModel::audioMultiStream() const
 
 int ClipModel::audioStream() const
 {
+    READ_LOCK();
     if (m_currentState == PlaylistState::Disabled) {
-        return m_producer->get_int("kdenlive:audio_index");
+        int previousIndex = m_producer->get_int("kdenlive:audio_index");
+        return pCore->projectItemModel()->getClipByBinID(m_binClipId)->audioStreamIndex(previousIndex);
     }
-    return m_producer->parent().get_int("audio_index");
+    return m_producer->parent().get_int("astream");
 }
 
 int ClipModel::audioStreamIndex() const
 {
     READ_LOCK();
-    return pCore->projectItemModel()->getClipByBinID(m_binClipId)->audioStreamIndex(audioStream()) + 1;
+    return m_producer->parent().get_int("astream") + 1;
 }
 
 int ClipModel::fadeIn() const
