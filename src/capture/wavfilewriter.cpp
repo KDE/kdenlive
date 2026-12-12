@@ -5,6 +5,7 @@
 
 #include "wavfilewriter.h"
 
+#include <KLocalizedString>
 #include <QByteArray>
 #include <QtEndian>
 
@@ -50,14 +51,14 @@ bool WavFileWriter::open(const QString &path, const QAudioFormat &format)
 {
     m_errorString.clear();
     if (m_file.isOpen()) {
-        m_errorString = QStringLiteral("A file is already open");
+        m_errorString = i18n("A file is already open");
         return false;
     }
     const QAudioFormat::SampleFormat sampleFormat = format.sampleFormat();
     const bool isFloat = sampleFormat == QAudioFormat::Float;
     if (!format.isValid() || format.channelCount() > 0xFFFF ||
         (sampleFormat != QAudioFormat::UInt8 && sampleFormat != QAudioFormat::Int16 && sampleFormat != QAudioFormat::Int32 && !isFloat)) {
-        m_errorString = QStringLiteral("Unsupported audio format");
+        m_errorString = i18n("Unsupported audio format");
         return false;
     }
     const quint16 channels = quint16(format.channelCount());
@@ -189,7 +190,7 @@ qint64 WavFileWriter::close()
     }
     // After a write error (e.g. a full disk) the audio written until then is still a valid file: keep it
     if (QFile::exists(m_finalPath)) {
-        m_errorString = QStringLiteral("%1 already exists").arg(m_finalPath);
+        m_errorString = i18n("%1 already exists", m_finalPath);
         return -1;
     }
     if (!m_file.rename(m_finalPath)) {
