@@ -28,6 +28,7 @@ RenderJob::RenderJob(const QString &render, const QString &scenelist, const QStr
     , m_frame(0)
     , m_framein(in)
     , m_frameout(out)
+    , m_totalFrames(in >= 0 && out >= in ? out - in + 1 : 0)
     , m_pid(pid)
     , m_dualpass(false)
     , m_subtitleFile(subtitleFile)
@@ -185,6 +186,7 @@ void RenderJob::updateProgress()
         args["url"] = m_dest;
         args["progress"] = m_progress;
         args["frame"] = m_frame;
+        args["totalFrames"] = m_totalFrames;
         method["setRenderingProgress"] = args;
         m_kdenlivesocket->write(QJsonDocument(method).toJson());
         m_kdenlivesocket->flush();
@@ -228,6 +230,7 @@ void RenderJob::start()
             args["url"] = m_dest;
             args["progress"] = 0;
             args["frame"] = 0;
+            args["totalFrames"] = m_totalFrames;
             method["setRenderingProgress"] = args;
             m_kdenlivesocket->write(QJsonDocument(method).toJson());
             m_kdenlivesocket->flush();

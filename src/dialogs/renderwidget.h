@@ -94,7 +94,7 @@ public:
     void loadConfig();
     void setGuides(std::weak_ptr<MarkerListModel> guidesModel);
     void focusItem(const QString &profile = QString());
-    void setRenderProgress(const QString &dest, int progress = 0, int frame = 0);
+    void setRenderProgress(const QString &dest, int progress = 0, int frame = 0, int totalFrames = 0);
     void setRenderStatus(const QString &dest, int status, const QString &error);
     void setRenderProfile(const QMap<QString, QString> &props);
     void saveRenderProfile();

@@ -53,6 +53,7 @@ private:
     int m_frame;
     int m_framein;
     int m_frameout;
+    int m_totalFrames{0};
     /** @brief The process id of the Kdenlive instance, used to create the local socket instance. */
     int m_pid;
     bool m_dualpass;

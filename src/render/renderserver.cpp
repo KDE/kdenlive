@@ -100,7 +100,8 @@ void RenderServer::handleJson(const QJsonObject &json, QLocalSocket *socket)
         const auto url = obj.value("url").toString();
         const auto progress = obj.value("progress").toInt();
         const auto frame = obj.value("frame").toInt();
-        Q_EMIT setRenderingProgress(url, progress, frame);
+        const auto totalFrames = obj.value("totalFrames").toInt();
+        Q_EMIT setRenderingProgress(url, progress, frame, totalFrames);
     }
     if (json.contains("setRenderingFinished")) {
         const QJsonObject obj = json.value("setRenderingFinished").toObject();

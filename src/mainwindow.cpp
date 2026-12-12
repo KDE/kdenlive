@@ -1344,11 +1344,11 @@ void MainWindow::slotCheckRenderStatus()
         m_renderWidget->missingClips(pCore->bin()->hasMissingClips());*/
 }
 
-void MainWindow::setRenderingProgress(const QString &url, int progress, int frame)
+void MainWindow::setRenderingProgress(const QString &url, int progress, int frame, int totalFrames)
 {
     Q_EMIT setRenderProgress(progress);
     if (m_renderWidget) {
-        m_renderWidget->setRenderProgress(url, progress, frame);
+        m_renderWidget->setRenderProgress(url, progress, frame, totalFrames);
     }
 }
 

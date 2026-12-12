@@ -22,7 +22,7 @@ public:
     static QList<QByteArray> takeMessages(QByteArray &buffer);
 
 Q_SIGNALS:
-    void setRenderingProgress(const QString &url, int progress, int frame);
+    void setRenderingProgress(const QString &url, int progress, int frame, int totalFrames);
     void setRenderingFinished(const QString &url, int status, const QString &error);
 
 public Q_SLOTS:

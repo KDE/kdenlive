@@ -1677,7 +1677,7 @@ void RenderWidget::parseProfiles(const QString &selectedProfile)
     focusItem(selectedProfile);
 }
 
-void RenderWidget::setRenderProgress(const QString &dest, int progress, int frame)
+void RenderWidget::setRenderProgress(const QString &dest, int progress, int frame, int totalFrames)
 {
     RenderJobItem *item = findJobItem(dest);
     qDebug() << "RECEIVED PROGRESS INFO: " << dest << ", progress:" << progress << ", FRM: " << frame;
@@ -1746,7 +1746,11 @@ void RenderWidget::setRenderProgress(const QString &dest, int progress, int fram
         if (speed < 0) {
             // return;
         }
-        est.append(i18n(" (frame %1 @ %2 fps)", frame, speed));
+        if (totalFrames > 0) {
+            est.append(i18n(" (frame %1 / %2 @ %3 fps)", frame, totalFrames, speed));
+        } else {
+            est.append(i18n(" (frame %1 @ %2 fps)", frame, speed));
+        }
         item->setData(1, Qt::UserRole, est);
         item->setData(1, LastTimeRole, elapsedTime);
         item->setData(1, LastFrameRole, frame);
