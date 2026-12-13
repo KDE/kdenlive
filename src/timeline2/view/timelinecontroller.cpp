@@ -56,6 +56,7 @@
 #include <QQuickItem>
 #include <QtMath>
 
+#include <algorithm>
 #include <memory>
 #include <utility>
 
@@ -4628,7 +4629,8 @@ void TimelineController::handleSelectionChange()
         }
     }
     Q_EMIT selectionStateChanged(selectionState(selectedItems));
-    Q_EMIT timelineClipSelected(clip != nullptr);
+    const bool hasClip = std::any_of(selectedItems.cbegin(), selectedItems.cend(), [this](int id) { return m_model->isClip(id); });
+    Q_EMIT timelineClipSelected(hasClip);
 }
 
 TimelineController::SelectionState TimelineController::selectionState() const
