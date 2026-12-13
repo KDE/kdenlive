@@ -7,12 +7,47 @@
 // test specific headers
 #include "doc/kdenlivedoc.h"
 #include "timeline2/model/builders/meltBuilder.hpp"
+#include "transitions/transitionsrepository.hpp"
 
+#include <QApplication>
 #include <QDomImplementation>
+#include <QInputDialog>
+#include <QScopeGuard>
+#include <QTemporaryDir>
 #include <QTemporaryFile>
+#include <QTimer>
 #include <QUndoGroup>
 
 using namespace fakeit;
+
+namespace {
+
+void saveSelection(const std::shared_ptr<TimelineItemModel> &timeline, const std::unordered_set<int> &selection, const QDir &targetDir, int duration,
+                   const QString &name)
+{
+    QTimer::singleShot(0, [name]() {
+        auto *dialog = qobject_cast<QInputDialog *>(QApplication::activeModalWidget());
+        if (dialog) {
+            dialog->setTextValue(name);
+            dialog->accept();
+        }
+    });
+    TimelineFunctions::saveTimelineSelection(timeline, selection, targetDir, duration);
+}
+
+bool exportedFileHasAudio(const QString &path)
+{
+    Mlt::Profile profile;
+    const QByteArray resource = QByteArray("xml:") + QFile::encodeName(path);
+    Mlt::Producer producer(profile, nullptr, resource.constData());
+    REQUIRE(producer.is_valid());
+    std::unique_ptr<Mlt::Frame> frame(producer.get_frame());
+    REQUIRE(frame);
+    REQUIRE(frame->is_valid());
+    return frame->get_int("test_audio") == 0;
+}
+
+} // namespace
 
 TEST_CASE("Save File", "[SF]")
 {
@@ -161,6 +196,67 @@ TEST_CASE("Save File", "[SF]")
         REQUIRE(timeline->getClipPlaytime(cid3) == 500);
         pCore->projectManager()->closeCurrentDocument(false, false);
     }
+}
+
+TEST_CASE("Save timeline selection preserves audio detection", "[TimelineSelection]")
+{
+    auto binModel = pCore->projectItemModel();
+    binModel->clean();
+    std::shared_ptr<DocUndoStack> undoStack = std::make_shared<DocUndoStack>(nullptr);
+
+    KdenliveDoc document(undoStack);
+    pCore->projectManager()->testSetDocument(&document);
+    auto cleanup = qScopeGuard([&]() {
+        pCore->projectManager()->closeCurrentDocument(false, false);
+        binModel->clean();
+    });
+    QDateTime documentDate = QDateTime::currentDateTime();
+    KdenliveTests::updateTimeline(false, QString(), QString(), documentDate, 0);
+    auto timeline = document.getTimeline(document.uuid());
+    pCore->projectManager()->testSetActiveTimeline(timeline);
+
+    const int audioTrack = timeline->getTrackIndexFromPosition(0);
+    const int videoTrack = timeline->getTrackIndexFromPosition(2);
+    REQUIRE(timeline->isAudioTrack(audioTrack));
+    REQUIRE_FALSE(timeline->isAudioTrack(videoTrack));
+
+    const QString videoBinId = KdenliveTests::createProducer(pCore->getProjectProfile(), "red", binModel, 24);
+    const QString audioBinId = KdenliveTests::createProducerWithSound(pCore->getProjectProfile(), binModel, 24);
+    QMap<int, QString> audioInfo;
+    audioInfo.insert(1, QStringLiteral("stream1"));
+    KdenliveTests::setAudioTargets(timeline, audioInfo);
+    int videoClip = -1;
+    int avClip = -1;
+    REQUIRE(timeline->requestClipInsertion(videoBinId, videoTrack, 0, videoClip));
+    REQUIRE(timeline->requestClipInsertion(audioBinId, videoTrack, 24, avClip));
+    const int audioClip = timeline->getClipSplitPartner(avClip);
+    REQUIRE(audioClip > -1);
+
+    QString compositionService;
+    for (const auto &transition : TransitionsRepository::get()->getNames()) {
+        if (TransitionsRepository::get()->isComposition(transition.first)) {
+            compositionService = transition.first;
+            break;
+        }
+    }
+    REQUIRE_FALSE(compositionService.isEmpty());
+    const int composition = CompositionModel::construct(timeline, compositionService, QString(), 24);
+    REQUIRE(timeline->requestCompositionMove(composition, videoTrack, 0));
+    TimelineFunctions::setCompositionATrack(timeline, composition, 0);
+
+    QTemporaryDir exportDir;
+    REQUIRE(exportDir.isValid());
+    const std::unordered_set<int> videoOnlySelection{videoClip, composition};
+    saveSelection(timeline, videoOnlySelection, QDir(exportDir.path()), 24, QStringLiteral("video-only"));
+    const QString videoOnlyPath = exportDir.filePath(QStringLiteral("video-only.mlt"));
+    REQUIRE(QFile::exists(videoOnlyPath));
+    REQUIRE_FALSE(exportedFileHasAudio(videoOnlyPath));
+
+    const std::unordered_set<int> audioSelection{videoClip, audioClip, composition};
+    saveSelection(timeline, audioSelection, QDir(exportDir.path()), 48, QStringLiteral("with-audio"));
+    const QString audioPath = exportDir.filePath(QStringLiteral("with-audio.mlt"));
+    REQUIRE(QFile::exists(audioPath));
+    REQUIRE(exportedFileHasAudio(audioPath));
 }
 
 TEST_CASE("Check File Corruption", "[CFC]")
