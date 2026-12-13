@@ -263,8 +263,10 @@ void ProxyTask::run()
             // Create a new proxy file with video from camcorder proxy and audio from source clip
             const QString proxyPath = binClip->getProducerProperty(QStringLiteral("kdenlive:camcorderproxy"));
             parameters << QStringLiteral("-an") << QStringLiteral("-i") << proxyPath;
-            parameters << QStringLiteral("-vn") << QStringLiteral("-i") << source;
-            parameters << QStringLiteral("-map") << QStringLiteral("0:v") << QStringLiteral("-map") << QStringLiteral("1:a");
+            if (binClip->audioStreamsCount() > 0) {
+                parameters << QStringLiteral("-vn") << QStringLiteral("-i") << source;
+                parameters << QStringLiteral("-map") << QStringLiteral("0:v") << QStringLiteral("-map") << QStringLiteral("1:a");
+            }
             parameters << QStringLiteral("-c:v") << QStringLiteral("copy") << dest;
         } else {
             QString proxyParams;
