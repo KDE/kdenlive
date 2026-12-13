@@ -1615,6 +1615,8 @@ void TimelineFunctions::saveTimelineSelection(const std::shared_ptr<TimelineItem
             }
         }
     }
+    const bool hasAudioTrack = std::any_of(sourceTracks.cbegin(), sourceTracks.cend(),
+                                           [&timeline](int trackId) { return trackId >= 0 && timeline->getTrackById_const(trackId)->isAudioTrack(); });
     qDebug() << "==========\nGOT SOUREC TRACKS: " << sourceTracks << "\n\nGGGGGGGGGGGGGGGGGGGGGGG";
     // Build target timeline
     Mlt::Tractor newTractor(pCore->getProjectProfile());
@@ -1633,7 +1635,9 @@ void TimelineFunctions::saveTimelineSelection(const std::shared_ptr<TimelineItem
             newTrackPlaylist->set("aspect_ratio", 1);
             newTrackPlaylist->set("length", INT_MAX);
             newTrackPlaylist->set("mlt_image_format", "rgba");
-            newTrackPlaylist->set("set.test_audio", 0);
+            if (hasAudioTrack) {
+                newTrackPlaylist->set("set.test_audio", 0);
+            }
             newTrackPlaylist->set_in_and_out(0, duration);
             newTractor.set_track(*newTrackPlaylist, ix);
             sourceTracks.insert(0, ix);
