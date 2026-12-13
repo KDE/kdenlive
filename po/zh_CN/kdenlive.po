@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -4812,11 +4812,13 @@ msgid ""
 "        <b><i>Note</i></b>: This effect does not reset during playback due "
 "to frame buffer issues but renders correctly."
 msgstr ""
+"慢慢更新较暗的像素。使用不同<i>平面</i>的结果取决于像素格式。<br><b><i>注意</"
+"i></b>：由于帧缓冲问题，这个效果在播放过程中不会重置，但渲染是正确的。"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:10
 #, kde-format
 msgid "Results depend on pixel format"
-msgstr ""
+msgstr "结果取决于像素格式"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:11
 #, kde-format
@@ -4824,6 +4826,8 @@ msgid ""
 "All,None,Luma/Y/Red,Chroma/U/Green,Chroma/V/Blue,Alpha (α),YU,YV,UV,YUV,Yα,"
 "Uα,YUα,Vα,YVα,UVα"
 msgstr ""
+"全部,无,亮度/Y/红色,色度/U/绿色,色度/V/蓝色,阿尔法 (α),YU,YV,UV,YUV,Yα,Uα,"
+"YUα,Vα,YVα,UVα"
 
 #: data/effects/avfilter/avfilter_lenscorrection.xml:4
 #, kde-format
@@ -5551,27 +5555,27 @@ msgstr "将prewitt运算符应用于输入视频流"
 #: data/effects/avfilter/avfilter_pseudocolor.xml:4
 #, kde-format
 msgid "Pseudocolor"
-msgstr ""
+msgstr "伪彩色"
 
 #: data/effects/avfilter/avfilter_pseudocolor.xml:5
 #, kde-format
 msgid "Alter frame colors in video with pseudocolors."
-msgstr ""
+msgstr "使用伪彩色更改视频中的帧颜色。"
 
 #: data/effects/avfilter/avfilter_pseudocolor.xml:8
 #, kde-format
 msgid "Base Component"
-msgstr ""
+msgstr "基础组件"
 
 #: data/effects/avfilter/avfilter_pseudocolor.xml:9
 #, kde-format
 msgid "Red,Green,Blue,Alpha"
-msgstr ""
+msgstr "红,绿,蓝,Alpha"
 
 #: data/effects/avfilter/avfilter_pseudocolor.xml:12
 #, kde-format
 msgid "Preset"
-msgstr ""
+msgstr "预设"
 
 #: data/effects/avfilter/avfilter_pseudocolor.xml:13
 #, kde-format
@@ -5580,6 +5584,8 @@ msgid ""
 "Highlights,Solar,Nominal,Preferred,Total,Spectral,Cool,Heat,Fiery,Blues,"
 "Green,Helix"
 msgstr ""
+"无,岩浆,地狱,等离子,翠绿,涡轮,Cividis,范围1,范围2,阴影,高光,太阳,标称,首选,总"
+"计,光谱,冷色,热色,炽热,蓝色,绿色,螺旋"
 
 #: data/effects/avfilter/avfilter_random.xml:4
 #, kde-format
@@ -5900,12 +5906,12 @@ msgstr "最临近,双线性"
 #: data/effects/avfilter/avfilter_shufflepixels.xml:4
 #, kde-format
 msgid "Shuffle Pixels"
-msgstr ""
+msgstr "像素混洗"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:5
 #, kde-format
 msgid "Reorder pixels in video frames."
-msgstr ""
+msgstr "重新排序视频帧中的像素。"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:10
 #, kde-format
@@ -5914,31 +5920,34 @@ msgid ""
 "        A forward shuffle can be reversed by using <b>inverse</b>, setting "
 "the same parameters, and the exact same seed value."
 msgstr ""
+"设置混洗方向。<br>\n"
+"        正向混洗可以通过使用<b>反向</b>、设置相同的参数以及完全相同的种子值来"
+"进行反转。"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:11
 #, kde-format
 msgid "Forward,Inverse"
-msgstr ""
+msgstr "正向,反向"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:15
 #, kde-format
 msgid "Set shuffle mode"
-msgstr ""
+msgstr "设置混洗模式"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:16
 #, kde-format
 msgid "Horizontal,Vertical,Block"
-msgstr ""
+msgstr "水平,垂直,块"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:20
 #, kde-format
 msgid "Set shuffle block width size"
-msgstr ""
+msgstr "设置混洗块宽度"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:24
 #, kde-format
 msgid "Set shuffle block height size"
-msgstr ""
+msgstr "设置混洗块高度"
 
 #: data/effects/avfilter/avfilter_shufflepixels.xml:27
 #: data/effects/ladspa/ladspa_1402.xml:8 data/effects/typewriter.xml:18
@@ -5954,6 +5963,9 @@ msgid ""
 "original input. For example, to reverse forward shuffle you need to use the "
 "same parameters and exact same seed and to set direction to inverse."
 msgstr ""
+"设置用于像素混洗的随机种子。<br>\n"
+"        主要用于设置以便能够反转过滤过程以获取原始输入。例如，要反转正向混"
+"洗，你需要使用相同的参数、完全相同的种子，并将方向设置为反向。"
 
 #: data/effects/avfilter/avfilter_shuffleplanes.xml:4
 #, kde-format
@@ -7993,14 +8005,14 @@ msgstr "填充图像或黑色背景"
 #: data/effects/frei0r/frei0r_3dperspective.xml:4
 #, kde-format
 msgid "3D Perspective"
-msgstr ""
+msgstr "3D 透视"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:5
 #, kde-format
 msgid ""
 "Simulated 3D plane rotation with adjustable perspective strength, like a "
 "fake-3D camera transform."
-msgstr ""
+msgstr "模拟带有可调节透视强度的 3D 平面旋转，类似于伪 3D 相机变换。"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:8
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:8
@@ -8013,7 +8025,7 @@ msgstr "Yaw - 偏航"
 #: data/effects/frei0r/frei0r_3dperspective.xml:9
 #, kde-format
 msgid "Amount of rotation around Z axis (pointing up)"
-msgstr ""
+msgstr "绕 Z 轴（指向上方）的旋转量"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:12
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:13
@@ -8026,7 +8038,7 @@ msgstr "Pitch - 俯仰"
 #: data/effects/frei0r/frei0r_3dperspective.xml:13
 #, kde-format
 msgid "Amount of rotation around y axis (pointing right)"
-msgstr ""
+msgstr "绕 y 轴（指向右侧）的旋转量"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:16
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:18
@@ -8039,42 +8051,42 @@ msgstr "Roll - 横滚"
 #: data/effects/frei0r/frei0r_3dperspective.xml:17
 #, kde-format
 msgid "Amount of rotation around X axis (pointing into the screen)"
-msgstr ""
+msgstr "绕 X 轴（指向屏幕内）的旋转量"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:20
 #, kde-format
 msgid "Perspective"
-msgstr ""
+msgstr "透视"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:21
 #, kde-format
 msgid "Amount of perspective distortion"
-msgstr ""
+msgstr "透视扭曲程度"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:25
 #, no-c-format, kde-format
 msgid "Amount of zoom (max 400%)"
-msgstr ""
+msgstr "缩放程度（最大 400%）"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:28
 #, kde-format
 msgid "Pan horizontal"
-msgstr ""
+msgstr "水平平移"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:29
 #, kde-format
 msgid "Horizontal displacement"
-msgstr ""
+msgstr "水平位移"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:32
 #, kde-format
 msgid "Pan vertical"
-msgstr ""
+msgstr "垂直平移"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:33
 #, kde-format
 msgid "Vertical displacement"
-msgstr ""
+msgstr "垂直位移"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:4
 #, kde-format
@@ -8485,6 +8497,9 @@ msgid ""
 "        <b><i>Note</i></b>: This effect does not reset during playback due "
 "to frame buffer issues but renders correctly."
 msgstr ""
+"随时间延迟的 Alpha 平滑位块传输。<br>\n"
+"        <b><i>注意</i></b>：由于帧缓冲区问题，此效果在播放期间不会重置，但渲"
+"染正常。"
 
 #: data/effects/frei0r/frei0r_bezier_curves.xml:4
 #, kde-format
@@ -9753,37 +9768,37 @@ msgstr "None,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"
 #: data/effects/frei0r/frei0r_camerashake.xml:4
 #, kde-format
 msgid "Camera Shake Ultimate"
-msgstr ""
+msgstr "摄像机抖动 Ultimate"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:5
 #, kde-format
 msgid "Camera movement effect with rotation, opacity, and blur"
-msgstr ""
+msgstr "带有旋转、不透明度和模糊的相机运动效果"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:8
 #, kde-format
 msgid "Amplitude X"
-msgstr ""
+msgstr "振幅 X"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:9
 #, kde-format
 msgid "Maximum horizontal shake amplitude"
-msgstr ""
+msgstr "最大水平抖动振幅"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:12
 #, kde-format
 msgid "Amplitude Y"
-msgstr ""
+msgstr "振幅 Y"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:13
 #, kde-format
 msgid "Maximum vertical shake amplitude"
-msgstr ""
+msgstr "最大垂直抖动振幅"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:17
 #, kde-format
 msgid "Maximum rotation shake (capped at 45deg)"
-msgstr ""
+msgstr "最大旋转抖动（上限 45 度）"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:22
 #, no-c-format, kde-format
@@ -9792,36 +9807,39 @@ msgid ""
 "        This is in addition to 100%. For example: 0% means not additional "
 "zoom; 100% means image is twice as large (total of 200% of original size)."
 msgstr ""
+"缩放因子以隐藏黑色边框。<br>\n"
+"        这是在 100% 的基础上。例如：0% 表示没有额外缩放；100% 表示图像放大两"
+"倍（总共为原始大小的 200%）。"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:25
 #, kde-format
 msgid "Shake intensity"
-msgstr ""
+msgstr "抖动强度"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:26
 #, kde-format
 msgid "Speed or frequency of the shake"
-msgstr ""
+msgstr "抖动速度或频率"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:30
 #, kde-format
 msgid "Opacity of the effect"
-msgstr ""
+msgstr "效果不透明度"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:33
 #, kde-format
 msgid "Motion blur"
-msgstr ""
+msgstr "运动模糊"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:34
 #, kde-format
 msgid "Amount of motion blur (capped at 20px)"
-msgstr ""
+msgstr "运动模糊量（上限 20 像素）"
 
 #: data/effects/frei0r/frei0r_camerashake.xml:38
 #, kde-format
 msgid "Background color for exposed borders"
-msgstr ""
+msgstr "暴露边缘的背景颜色"
 
 #: data/effects/frei0r/frei0r_cartoon.xml:4
 #, kde-format
@@ -10808,7 +10826,7 @@ msgstr "帧之间的亮度变化量"
 #: data/effects/frei0r/frei0r_flarefx.xml:4
 #, kde-format
 msgid "FlareFX"
-msgstr ""
+msgstr "FlareFX"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:5
 #, kde-format
@@ -10817,26 +10835,28 @@ msgid ""
 "a scattering of small reflectors that travel through the frame center as the "
 "light source moves, based on the classic GIMP FlareFX algorithm"
 msgstr ""
+"模拟阳光照射相机镜头：明亮核心、彩色光环，以及随着光源移动穿过画面中心传播的"
+"小型反射器散射，基于经典的 GIMP FlareFX 算法"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:9
 #, kde-format
 msgid "Horizontal position of the light source"
-msgstr ""
+msgstr "光源水平位置"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:13
 #, kde-format
 msgid "Vertical position of the light source"
-msgstr ""
+msgstr "光源垂直位置"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:17
 #, kde-format
 msgid "Overall opacity/intensity of the flare overlay"
-msgstr ""
+msgstr "耀斑叠加的整体不透明度/强度"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:21
 #, kde-format
 msgid "Size of the flare"
-msgstr ""
+msgstr "耀斑大小"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:24
 #: data/effects/ladspa/ladspa_phaser.xml:17
@@ -10849,12 +10869,12 @@ msgstr "扩展"
 msgid ""
 "How far the small reflectors travel through the frame center as the light "
 "moves off-center"
-msgstr ""
+msgstr "当光源偏离中心时，小型反射器穿过画面中心的传播距离"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:29
 #, kde-format
 msgid "Tint color of the flare"
-msgstr ""
+msgstr "耀斑色调"
 
 #: data/effects/frei0r/frei0r_flippo.xml:4
 #, kde-format
@@ -10967,22 +10987,22 @@ msgstr "创建炫目的发光效果"
 #: data/effects/frei0r/frei0r_harris0r.xml:4
 #, kde-format
 msgid "Harris Shutter Effect"
-msgstr ""
+msgstr "哈里斯快门效果"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:5
 #, kde-format
 msgid "Creates the Harris shutter effect: dynamic RGB split with a delay."
-msgstr ""
+msgstr "创建哈里斯快门效果：带延迟的动态 RGB 分离。"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:9
 #, kde-format
 msgid "Harris shutter color filtering delay"
-msgstr ""
+msgstr "哈里斯快门颜色过滤延迟"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:12
 #, kde-format
 msgid "Simple"
-msgstr ""
+msgstr "简单"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:14
 #, kde-format
@@ -10990,6 +11010,8 @@ msgid ""
 "Use simple effect instead of smooth.<br>\n"
 "        Reduces RAM usage, less eye-pleasing"
 msgstr ""
+"使用简单效果代替平滑效果。<br>\n"
+"        减少内存使用，视觉效果较差"
 
 #: data/effects/frei0r/frei0r_heatmap0r.xml:4
 #, kde-format
@@ -12201,29 +12223,29 @@ msgstr "当输入图像超出边界时，重复并翻转图像，同时允许调
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:4
 #, kde-format
 msgid "Motion Extraction"
-msgstr ""
+msgstr "运动提取"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:5
 #, kde-format
 msgid ""
 "reveals motion by comparing the current frame with a delayed copy of the "
 "stream"
-msgstr ""
+msgstr "通过将当前帧与流的延迟副本进行比较来揭示运动"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:9
 #, kde-format
 msgid "Select mode"
-msgstr ""
+msgstr "选择模式"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:10
 #, kde-format
 msgid "Negative overlay,Absolute difference,Motion mask"
-msgstr ""
+msgstr "负片叠加,绝对差值,运动遮罩"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:13
 #, kde-format
 msgid "Time Offset"
-msgstr ""
+msgstr "时间偏移"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:15
 #, kde-format
@@ -12231,6 +12253,8 @@ msgid ""
 "Time offset in seconds (0-2).<br>\n"
 "        Limited to 128 frames / 1 GiB of history; 0 = previous frame"
 msgstr ""
+"时间偏移（秒）(0-2)。<br>\n"
+"        限制为 128 帧 / 1 GiB 历史；0 = 上一帧"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:20
 #, kde-format
@@ -12238,11 +12262,13 @@ msgid ""
 "Opacity of the inverted delayed<br>\n"
 "        frame in negative overlay mode"
 msgstr ""
+"负片叠加模式下反转延迟<br>\n"
+"        帧的不透明度"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:24
 #, kde-format
 msgid "Amplification of the differences"
-msgstr ""
+msgstr "差异的放大"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:29
 #, kde-format
@@ -12250,6 +12276,8 @@ msgid ""
 "Compare luminance only and<br>\n"
 "        produce a grayscale result"
 msgstr ""
+"仅比较亮度并<br>\n"
+"        生成灰度结果"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:34
 #, kde-format
@@ -12257,6 +12285,8 @@ msgid ""
 "Ignore differences smaller than<br>\n"
 "        this to suppress noise"
 msgstr ""
+"忽略小于此值的差异<br>\n"
+"        以抑制噪点"
 
 #: data/effects/frei0r/frei0r_ndvi.xml:4
 #, kde-format
@@ -12927,7 +12957,7 @@ msgstr "柔化"
 #: data/effects/frei0r/frei0r_shadert0y.xml:4
 #, kde-format
 msgid "Shadert0y"
-msgstr ""
+msgstr "Shadert0y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:5
 #, kde-format
@@ -12935,49 +12965,51 @@ msgid ""
 "Runs a Shadertoy-style GLSL script offscreen via OpenGL, with file slots, "
 "custom iParams, and alpha control."
 msgstr ""
+"通过 OpenGL 在离屏环境中运行 Shadertoy 风格的 GLSL 脚本，支持文件插槽、自定"
+"义 iParams 和 alpha 控制。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:8
 #, kde-format
 msgid "Script File"
-msgstr ""
+msgstr "脚本文件"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:9
 #, kde-format
 msgid ""
 "Select the main .glsl or .frag file. If empty, a default color shader is "
 "used."
-msgstr ""
+msgstr "选择主 .glsl 或 .frag 文件。如果为空，则使用默认颜色着色器。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:13
 #, kde-format
 msgid "Time multiplier. Negative values reverse time."
-msgstr ""
+msgstr "时间乘数。负值将反转时间。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:16
 #, kde-format
 msgid "Flip Video Y"
-msgstr ""
+msgstr "翻转视频 Y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:17
 #, kde-format
 msgid "Flip input video vertically."
-msgstr ""
+msgstr "垂直翻转输入视频。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:20
 #, kde-format
 msgid "Use Shader Alpha"
-msgstr ""
+msgstr "使用着色器 Alpha"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:21
 #, kde-format
 msgid ""
 "Off = force alpha to 1.0 (opaque). On = keep the alpha written by the shader."
-msgstr ""
+msgstr "关闭 = 强制 alpha 为 1.0（不透明）。开启 = 保留着色器写入的 alpha。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:24
 #, kde-format
 msgid "iChannel0"
-msgstr ""
+msgstr "iChannel0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:25
 #: data/effects/frei0r/frei0r_shadert0y.xml:29
@@ -12985,188 +13017,188 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:37
 #, kde-format
 msgid "None,Current Clip,File 0,File 1,File 2,File 3,Video Alpha"
-msgstr ""
+msgstr "无,当前片段,文件 0,文件 1,文件 2,文件 3,视频 Alpha"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:28
 #, kde-format
 msgid "iChannel1"
-msgstr ""
+msgstr "iChannel1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:32
 #, kde-format
 msgid "iChannel2"
-msgstr ""
+msgstr "iChannel2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:36
 #, kde-format
 msgid "iChannel3"
-msgstr ""
+msgstr "iChannel3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:41
 #, kde-format
 msgid "File 0"
-msgstr ""
+msgstr "文件 0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:42
 #, kde-format
 msgid ""
 "Image, video, or basic .glsl buffer used when an iChannel is set to File 0."
-msgstr ""
+msgstr "当 iChannel 设置为文件 0 时使用的图像、视频或基础 .glsl 缓冲区。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:46
 #, kde-format
 msgid "File 1"
-msgstr ""
+msgstr "文件 1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:47
 #, kde-format
 msgid ""
 "Image, video, or basic .glsl buffer used when an iChannel is set to File 1."
-msgstr ""
+msgstr "当 iChannel 设置为文件 1 时使用的图像、视频或基础 .glsl 缓冲区。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:51
 #, kde-format
 msgid "File 2"
-msgstr ""
+msgstr "文件 2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:52
 #, kde-format
 msgid ""
 "Image, video, or basic .glsl buffer used when an iChannel is set to File 2."
-msgstr ""
+msgstr "当 iChannel 设置为文件 2 时使用的图像、视频或基础 .glsl 缓冲区。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:56
 #, kde-format
 msgid "File 3"
-msgstr ""
+msgstr "文件 3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:57
 #, kde-format
 msgid ""
 "Image, video, or basic .glsl buffer used when an iChannel is set to File 3."
-msgstr ""
+msgstr "当 iChannel 设置为文件 3 时使用的图像、视频或基础 .glsl 缓冲区。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:60
 #, kde-format
 msgid "Mouse X"
-msgstr ""
+msgstr "鼠标 X"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:61
 #, kde-format
 msgid "Normalized mouse X. 0 = left."
-msgstr ""
+msgstr "归一化鼠标 X。0 = 左侧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:64
 #, kde-format
 msgid "Mouse Y"
-msgstr ""
+msgstr "鼠标 Y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:65
 #, kde-format
 msgid "Normalized mouse Y. 0 = bottom."
-msgstr ""
+msgstr "归一化鼠标 Y。0 = 底部。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:68
 #, kde-format
 msgid "Render Width"
-msgstr ""
+msgstr "渲染宽度"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:69
 #, kde-format
 msgid ""
 "Internal shader render width (horizontal). 0 = use incoming frame width."
-msgstr ""
+msgstr "内部着色器渲染宽度（水平）。0 = 使用传入帧的宽度。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:72
 #, kde-format
 msgid "Render Height"
-msgstr ""
+msgstr "渲染高度"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:73
 #, kde-format
 msgid ""
 "Internal shader render height (vertical). 0 = use incoming frame height."
-msgstr ""
+msgstr "内部着色器渲染高度（垂直）。0 = 使用传入帧的高度。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:76
 #, kde-format
 msgid "iParam0"
-msgstr ""
+msgstr "iParam0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:77
 #, kde-format
 msgid "Shader uniform iParam0. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam0。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:80
 #, kde-format
 msgid "iParam1"
-msgstr ""
+msgstr "iParam1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:81
 #, kde-format
 msgid "Shader uniform iParam1. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam1。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:84
 #, kde-format
 msgid "iParam2"
-msgstr ""
+msgstr "iParam2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:85
 #, kde-format
 msgid "Shader uniform iParam2. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam2。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:88
 #, kde-format
 msgid "iParam3"
-msgstr ""
+msgstr "iParam3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:89
 #, kde-format
 msgid "Shader uniform iParam3. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam3。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:92
 #, kde-format
 msgid "iParam4"
-msgstr ""
+msgstr "iParam4"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:93
 #, kde-format
 msgid "Shader uniform iParam4. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam4。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:96
 #, kde-format
 msgid "iParam5"
-msgstr ""
+msgstr "iParam5"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:97
 #, kde-format
 msgid "Shader uniform iParam5. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam5。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:100
 #, kde-format
 msgid "iParam6"
-msgstr ""
+msgstr "iParam6"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:101
 #, kde-format
 msgid "Shader uniform iParam6. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam6。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:104
 #, kde-format
 msgid "iParam7"
-msgstr ""
+msgstr "iParam7"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:105
 #, kde-format
 msgid "Shader uniform iParam7. Can be keyframed."
-msgstr ""
+msgstr "着色器统一变量 iParam7。可设置关键帧。"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:4
 #, kde-format
@@ -13255,7 +13287,7 @@ msgstr "转印图像的锐利程度。"
 #: data/effects/frei0r/frei0r_slitscan0r.xml:4
 #, kde-format
 msgid "Slit Scan"
-msgstr ""
+msgstr "缝隙扫描"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:6
 #, kde-format
@@ -13265,16 +13297,19 @@ msgid ""
 "of consecutive frames are laid side by side, so one axis of the image "
 "becomes time."
 msgstr ""
+"包含扫描和星际之门模式的缝隙扫描滤镜。<br>\n"
+"    每帧仅贡献细缝下的像素，连续帧的缝隙并排排列，因此图像的一个轴将变为时间"
+"轴。"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:10
 #, kde-format
 msgid "Scan or Stargate"
-msgstr ""
+msgstr "扫描或星际之门"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:11
 #, kde-format
 msgid "Scan,Stargate"
-msgstr ""
+msgstr "扫描,星际之门"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:16
 #, kde-format
@@ -13282,6 +13317,8 @@ msgid ""
 "Position of the slit across<br>\n"
 "        the input. 0=left/top, 1=right/bottom"
 msgstr ""
+"输入图像上缝隙的<br>\n"
+"        位置。0=左/上，1=右/下"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:19 data/effects/wave.xml:28
 #: src/dialogs/Splash.qml:947
@@ -13292,7 +13329,7 @@ msgstr "垂直"
 #: data/effects/frei0r/frei0r_slitscan0r.xml:20
 #, kde-format
 msgid "Sample a column instead of a row"
-msgstr ""
+msgstr "采样列而非行"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:25
 #, kde-format
@@ -13300,6 +13337,8 @@ msgid ""
 "Slit width, 1-64 px: how far<br>\n"
 "        the image advances per frame"
 msgstr ""
+"缝隙宽度，1-64 像素：<br>\n"
+"        图像每帧推进的距离"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:30
 #, kde-format
@@ -13307,6 +13346,8 @@ msgid ""
 "Scan: new slits enter at the<br>\n"
 "        left/top edge; Stargate: slits flow inwards"
 msgstr ""
+"扫描：新缝隙从<br>\n"
+"        左侧/顶部边缘进入；星际之门：缝隙向内流动"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:35
 #, kde-format
@@ -13314,11 +13355,13 @@ msgid ""
 "Stargate: how far the tunnel<br>\n"
 "        reaches (size of the dark hole in the middle)"
 msgstr ""
+"星际之门：隧道延伸的<br>\n"
+"        距离（中间黑洞的大小）"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:38
 #, kde-format
 msgid "Fade"
-msgstr ""
+msgstr "淡化"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:40
 #, kde-format
@@ -13326,6 +13369,8 @@ msgid ""
 "Stargate: darken the walls with<br>\n"
 "        distance, as in a long exposure."
 msgstr ""
+"星际之门：随距离<br>\n"
+"        使墙壁变暗，如同长曝光效果。"
 
 #: data/effects/frei0r/frei0r_sobel.xml:4
 #, kde-format
@@ -13551,33 +13596,33 @@ msgstr "内核大小"
 #: data/effects/frei0r/frei0r_squigglevision.xml:4
 #, kde-format
 msgid "Squigglevision"
-msgstr ""
+msgstr "抖动视觉"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:5
 #, kde-format
 msgid "Creates a hand-drawn wobble effect"
-msgstr ""
+msgstr "创建手绘抖动效果"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:9
 #, kde-format
 msgid "Displacement amount"
-msgstr ""
+msgstr "位移量"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:12 src/bin/bin.cpp:1934
 #: src/bin/projectitemmodel.cpp:358
 #, kde-format
 msgid "FPS"
-msgstr ""
+msgstr "FPS"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:13
 #, kde-format
 msgid "Squiggle updates per second"
-msgstr ""
+msgstr "每秒抖动更新次数"
 
 #: data/effects/frei0r/frei0r_squigglevision.xml:17
 #, kde-format
 msgid "Noise cell size"
-msgstr ""
+msgstr "噪点单元大小"
 
 #: data/effects/frei0r/frei0r_tehroxx0r.xml:4
 #, kde-format
@@ -13765,61 +13810,61 @@ msgstr "柔和度"
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:4
 #, kde-format
 msgid "Whirl and Pinch"
-msgstr ""
+msgstr "旋转与收缩"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:5
 #, kde-format
 msgid "Creates a whirl and pinch effect."
-msgstr ""
+msgstr "创建旋转和收缩效果。"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:8
 #, kde-format
 msgid "Whirl"
-msgstr ""
+msgstr "旋转"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:9
 #, kde-format
 msgid ""
 "Amount of whirl. 0 means -720 degrees, 0.5 is neutral (no whirl), 1 means "
 "+720 degrees."
-msgstr ""
+msgstr "旋转量。0 表示 -720 度，0.5 为中性（无旋转），1 表示 +720 度。"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:12
 #, kde-format
 msgid "Pinch"
-msgstr ""
+msgstr "收缩"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:13
 #, kde-format
 msgid ""
 "Amount of pinching. 0 means pinch out, 0.5 is neutral (no pinch), 1 means "
 "pinch in."
-msgstr ""
+msgstr "收缩量。0 表示向外扩张，0.5 为中性（无收缩），1 表示向内收缩。"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:17
 #, kde-format
 msgid "Radius. 1 means the entire frame is affected."
-msgstr ""
+msgstr "半径。1 表示影响整个画面。"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:20
 #, kde-format
 msgid "Center X"
-msgstr ""
+msgstr "中心 X"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:21
 #, kde-format
 msgid "Horizontal position"
-msgstr ""
+msgstr "水平位置"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:24
 #, kde-format
 msgid "Center Y"
-msgstr ""
+msgstr "中心 Y"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:25
 #, kde-format
 msgid "Vertical position"
-msgstr ""
+msgstr "垂直位置"
 
 #: data/effects/frei0r/mask_start_frei0r_alphaspot.xml:4
 #, kde-format
@@ -14926,11 +14971,13 @@ msgid ""
 "      delay that will be applied to the delayed signal, relative to the dry "
 "signal."
 msgstr ""
+"这是相对于干信号，<br>\n"
+"      应用于延迟信号的最大延迟时间。"
 
 #: data/effects/ladspa/ladspa_1191.xml:19
 #, kde-format
 msgid "LFO Frequency"
-msgstr ""
+msgstr "LFO 频率"
 
 #: data/effects/ladspa/ladspa_1191.xml:21
 #, kde-format
@@ -14939,6 +14986,8 @@ msgid ""
 "      that the 'LFO' will move at. The LFO isn't actually an oscillator, but "
 "it does vary periodically."
 msgstr ""
+"这是“低频振荡器（LFO）”移动的核心频率。<br>\n"
+"      低频振荡器实际上并不是一个振荡器，但它确实会周期性变化。"
 
 #: data/effects/ladspa/ladspa_1191.xml:26
 #, kde-format
@@ -14947,11 +14996,13 @@ msgid ""
 "      output to the input, increases the depth of the effect, but makes it "
 "sound less like a real flanger."
 msgstr ""
+"将反馈从输出应用到输入，<br>\n"
+"      会增加效果的深度，但会使声音听起来不那么像真实的镶边器。"
 
 #: data/effects/ladspa/ladspa_1192.xml:4
 #, kde-format
 msgid "Fractionally Addressed Delay Line"
-msgstr ""
+msgstr "分数寻址延迟线"
 
 #: data/effects/ladspa/ladspa_1192.xml:6
 #, kde-format
@@ -14960,6 +15011,8 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"分数寻址延迟线 (LADSPA 1192)<br>\n"
+"   自动适应消费者的通道数和采样率。"
 
 #: data/effects/ladspa/ladspa_1195.xml:4
 #: data/effects/ladspa/ladspa_declipper.xml:4
@@ -14973,11 +15026,13 @@ msgid ""
 "Declipper (LADSPA 1195)<br>\n"
 "   Removes nasty clicks from input signals, not very kind to them though."
 msgstr ""
+"去削波器（LADSPA 1195）<br>\n"
+"   移除输入信号中刺耳的咔哒声，不过对信号不太友好"
 
 #: data/effects/ladspa/ladspa_1196.xml:4
 #, kde-format
 msgid "Fast Overdrive"
-msgstr ""
+msgstr "快速过载"
 
 #: data/effects/ladspa/ladspa_1196.xml:6
 #, kde-format
@@ -14986,11 +15041,13 @@ msgid ""
 "   A simple overdrive. Compresses the extreme peaks to make a sound similar "
 "to an overdriven amplifier."
 msgstr ""
+"快速过载 (LADSPA 1196)<br>\n"
+"   一个简单的过载效果。压缩极端峰值，使声音类似于过载放大器。"
 
 #: data/effects/ladspa/ladspa_1196.xml:9
 #, kde-format
 msgid "Drive Level"
-msgstr ""
+msgstr "驱动电平"
 
 #: data/effects/ladspa/ladspa_1196.xml:11
 #, kde-format
@@ -14998,11 +15055,13 @@ msgid ""
 "Controls the point at<br>\n"
 "      which the signal starts to distort, and the degree of distortion."
 msgstr ""
+"控制信号开始<br>\n"
+"      失真的点以及失真程度。"
 
 #: data/effects/ladspa/ladspa_1202.xml:4
 #, kde-format
 msgid "Decimator"
-msgstr ""
+msgstr "降采样器"
 
 #: data/effects/ladspa/ladspa_1202.xml:6
 #, kde-format
@@ -15012,31 +15071,34 @@ msgid ""
 "of the input signal, allows non integer values for smooth transitions "
 "between clean and lo-fi signals."
 msgstr ""
+"降采样器 (LADSPA 1202)<br>\n"
+"   对输入信号进行抽取（降低有效采样率）并降低位深，允许使用非整数值以实现干净"
+"信号与低保真信号之间的平滑过渡。"
 
 #: data/effects/ladspa/ladspa_1202.xml:9
 #, kde-format
 msgid "Bit Depth"
-msgstr ""
+msgstr "位深"
 
 #: data/effects/ladspa/ladspa_1202.xml:10
 #, kde-format
 msgid "The bit depth that the signal will be reduced to"
-msgstr ""
+msgstr "信号将被降低到的位深"
 
 #: data/effects/ladspa/ladspa_1202.xml:13
 #, kde-format
 msgid "Sample Rate"
-msgstr ""
+msgstr "采样率"
 
 #: data/effects/ladspa/ladspa_1202.xml:14
 #, kde-format
 msgid "The sample rate that the signal will be resampled at"
-msgstr ""
+msgstr "信号将被重采样的采样率"
 
 #: data/effects/ladspa/ladspa_1203.xml:4
 #, kde-format
 msgid "Single Band Parametric"
-msgstr ""
+msgstr "单频段参数均衡器"
 
 #: data/effects/ladspa/ladspa_1203.xml:6
 #, kde-format
@@ -15044,21 +15106,23 @@ msgid ""
 "Single Band Parametric (LADSPA 1203)<br>\n"
 "   A single band of a parametric filter."
 msgstr ""
+"单频段参数均衡器 (LADSPA 1203)<br>\n"
+"   参数滤波器的单个频段。"
 
 #: data/effects/ladspa/ladspa_1203.xml:9
 #, kde-format
 msgid "Gain (dB)"
-msgstr ""
+msgstr "增益 (dB)"
 
 #: data/effects/ladspa/ladspa_1203.xml:10
 #, kde-format
 msgid "The attenuation/gain of the eq"
-msgstr ""
+msgstr "均衡器的衰减/增益"
 
 #: data/effects/ladspa/ladspa_1203.xml:13
 #, kde-format
 msgid "Frequency (Hz)"
-msgstr ""
+msgstr "频率 (Hz)"
 
 #: data/effects/ladspa/ladspa_1203.xml:15
 #, kde-format
@@ -15068,11 +15132,13 @@ msgid ""
 "and <i>Bandwidth</i>: if the high pitch (<i>Frequency</i> * 2^<i>Bandwidth</"
 "i>) goes over half the sample rate, you will get aliasing."
 msgstr ""
+"中心频率（即衰减最多<br>/最少的点）。注意 <i>频率</i> 和 <i>带宽</i> 取高值的"
+"情况：如果高音（<i>频率</i> * 2^<i>带宽</i>）超过采样率的一半，就会出现混叠。"
 
 #: data/effects/ladspa/ladspa_1203.xml:18
 #, kde-format
 msgid "Bandwidth (octaves)"
-msgstr ""
+msgstr "带宽（八度）"
 
 #: data/effects/ladspa/ladspa_1203.xml:20
 #, kde-format
@@ -15080,11 +15146,13 @@ msgid ""
 "The pitch difference from the<br>\n"
 "      centre before the attenuation has reached half the <i>Gain</i>."
 msgstr ""
+"在衰减达到<i>增益</i>一半之前<br>\n"
+"      与中心音高的差异。"
 
 #: data/effects/ladspa/ladspa_1207.xml:4
 #, kde-format
 msgid "DC Offset Remover"
-msgstr ""
+msgstr "直流偏移去除器"
 
 #: data/effects/ladspa/ladspa_1207.xml:6
 #, kde-format
@@ -15093,11 +15161,14 @@ msgid ""
 "   Simply removes the DC (0 Hz) component from an audio signal, uses a high "
 "pass filter, so has some side effects, but they should be minimal."
 msgstr ""
+"直流偏移去除器 (LADSPA 1207)<br>\n"
+"   简单地从音频信号中去除直流 (0 Hz) 成分，使用高通滤波器，因此会有一些副作"
+"用，但应该是最小的。"
 
 #: data/effects/ladspa/ladspa_1213.xml:4
 #, kde-format
 msgid "Foldover Distortion"
-msgstr ""
+msgstr "折叠失真"
 
 #: data/effects/ladspa/ladspa_1213.xml:6
 #, kde-format
@@ -15107,6 +15178,8 @@ msgid ""
 "distortion. Probably should have a <i>DC Offset Remover</i> on the output, "
 "but it's not always necessary."
 msgstr ""
+"折叠失真（LADSPA 1213）<br>使用正弦波近似来模拟电子管风格的折叠失真。可能应该"
+"在输出端加一个<i>直流偏置去除器</i>，但并不总是必要。"
 
 #: data/effects/ladspa/ladspa_1213.xml:9 data/effects/ladspa/ladspa_2158.xml:9
 #, kde-format
@@ -15116,22 +15189,22 @@ msgstr "驱动"
 #: data/effects/ladspa/ladspa_1213.xml:10
 #, kde-format
 msgid "Controls the degree of distortion"
-msgstr ""
+msgstr "控制失真程度"
 
 #: data/effects/ladspa/ladspa_1213.xml:13
 #, kde-format
 msgid "Skew"
-msgstr ""
+msgstr "偏斜"
 
 #: data/effects/ladspa/ladspa_1213.xml:14
 #, kde-format
 msgid "Controls the asymmetry of the waveform"
-msgstr ""
+msgstr "控制波形的不对称性"
 
 #: data/effects/ladspa/ladspa_1218.xml:4
 #, kde-format
 msgid "4x4 Pole Allpass"
-msgstr ""
+msgstr "4x4 极全通滤波器"
 
 #: data/effects/ladspa/ladspa_1218.xml:6
 #, kde-format
@@ -15140,61 +15213,63 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"4x4 极全通滤波器 (LADSPA 1218)<br>\n"
+"   自动适应消费者的通道数和采样率。"
 
 #: data/effects/ladspa/ladspa_1218.xml:9
 #, kde-format
 msgid "Frequency 1"
-msgstr ""
+msgstr "频率 1"
 
 #: data/effects/ladspa/ladspa_1218.xml:12
 #, kde-format
 msgid "Feedback 1"
-msgstr ""
+msgstr "反馈 1"
 
 #: data/effects/ladspa/ladspa_1218.xml:15
 #, kde-format
 msgid "Frequency 2"
-msgstr ""
+msgstr "频率 2"
 
 #: data/effects/ladspa/ladspa_1218.xml:18
 #, kde-format
 msgid "Feedback 2"
-msgstr ""
+msgstr "反馈 2"
 
 #: data/effects/ladspa/ladspa_1218.xml:21
 #, kde-format
 msgid "Frequency 3"
-msgstr ""
+msgstr "频率 3"
 
 #: data/effects/ladspa/ladspa_1218.xml:24
 #, kde-format
 msgid "Feedback 3"
-msgstr ""
+msgstr "反馈 3"
 
 #: data/effects/ladspa/ladspa_1218.xml:27
 #, kde-format
 msgid "Frequency 4"
-msgstr ""
+msgstr "频率 4"
 
 #: data/effects/ladspa/ladspa_1218.xml:30
 #, kde-format
 msgid "Feedback 4"
-msgstr ""
+msgstr "反馈 4"
 
 #: data/effects/ladspa/ladspa_1219.xml:4
 #, kde-format
 msgid "Auto Phaser"
-msgstr ""
+msgstr "自动移相器"
 
 #: data/effects/ladspa/ladspa_1219.xml:5
 #, kde-format
 msgid "Auto Phaser (LADSPA 1219)"
-msgstr ""
+msgstr "自动移相器 (LADSPA 1219)"
 
 #: data/effects/ladspa/ladspa_1219.xml:8
 #, kde-format
 msgid "Attack Time"
-msgstr ""
+msgstr "启动时间"
 
 #: data/effects/ladspa/ladspa_1219.xml:11 data/effects/ladspa/ladspa_1886.xml:8
 #: data/effects/ladspa/ladspa_1887.xml:18
@@ -15205,27 +15280,27 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1897.xml:15
 #, kde-format
 msgid "Decay Time"
-msgstr ""
+msgstr "衰减时间"
 
 #: data/effects/ladspa/ladspa_1219.xml:14
 #, kde-format
 msgid "Modulation Depth"
-msgstr ""
+msgstr "调制深度"
 
 #: data/effects/ladspa/ladspa_1219.xml:20
 #, kde-format
 msgid "Spread (octaves)"
-msgstr ""
+msgstr "扩展（八度）"
 
 #: data/effects/ladspa/ladspa_1402.xml:4
 #, kde-format
 msgid "Delayorama"
-msgstr ""
+msgstr "Delayorama"
 
 #: data/effects/ladspa/ladspa_1402.xml:5
 #, kde-format
 msgid "Delayorama (LADSPA 1402)"
-msgstr ""
+msgstr "Delayorama (LADSPA 1402)"
 
 #: data/effects/ladspa/ladspa_1402.xml:10
 #, kde-format
@@ -15234,111 +15309,113 @@ msgid ""
 "      will be used to stagger the delays and amplitudes if random is turned "
 "up on them. Changing this forces the random values to be recalculated."
 msgstr ""
+"控制用于在开启随机功能时<br>\n"
+"      错开延迟和幅度的随机数。更改此项将强制重新计算随机值。"
 
 #: data/effects/ladspa/ladspa_1402.xml:14
 #, kde-format
 msgid "Controls the gain of the input signal"
-msgstr ""
+msgstr "控制输入信号的增益"
 
 #: data/effects/ladspa/ladspa_1402.xml:18
 #, kde-format
 msgid "Controls the amount of output signal fed back into the input"
-msgstr ""
+msgstr "控制反馈到输入的输信号量"
 
 #: data/effects/ladspa/ladspa_1402.xml:21
 #, kde-format
 msgid "Number of Taps"
-msgstr ""
+msgstr "抽头数量"
 
 #: data/effects/ladspa/ladspa_1402.xml:22
 #, kde-format
 msgid "Controls the number of taps in the delay"
-msgstr ""
+msgstr "控制延迟中的抽头数量"
 
 #: data/effects/ladspa/ladspa_1402.xml:25
 #, kde-format
 msgid "First Delay"
-msgstr ""
+msgstr "首次延迟"
 
 #: data/effects/ladspa/ladspa_1402.xml:26
 #, kde-format
 msgid "The time of the first delay"
-msgstr ""
+msgstr "首次延迟的时间"
 
 #: data/effects/ladspa/ladspa_1402.xml:29
 #, kde-format
 msgid "Delay Range"
-msgstr ""
+msgstr "延迟范围"
 
 #: data/effects/ladspa/ladspa_1402.xml:30
 #, kde-format
 msgid "The time difference between the first and last delay"
-msgstr ""
+msgstr "首次与末次延迟之间的时间差"
 
 #: data/effects/ladspa/ladspa_1402.xml:33
 #, kde-format
 msgid "Delay Change"
-msgstr ""
+msgstr "延迟变化"
 
 #: data/effects/ladspa/ladspa_1402.xml:34
 #, kde-format
 msgid "The scaling factor between one delay and the next"
-msgstr ""
+msgstr "相邻两次延迟之间的缩放因子"
 
 #: data/effects/ladspa/ladspa_1402.xml:37
 #, kde-format
 msgid "Delay Random"
-msgstr ""
+msgstr "延迟随机"
 
 #: data/effects/ladspa/ladspa_1402.xml:38
 #, kde-format
 msgid "The random factor applied to the delay"
-msgstr ""
+msgstr "应用于延迟的随机因子"
 
 #: data/effects/ladspa/ladspa_1402.xml:41
 #, kde-format
 msgid "Amplitude Change"
-msgstr ""
+msgstr "幅度变化"
 
 #: data/effects/ladspa/ladspa_1402.xml:42
 #, kde-format
 msgid "The scaling factor between one amplitude and the next"
-msgstr ""
+msgstr "相邻两个幅度之间的缩放因子"
 
 #: data/effects/ladspa/ladspa_1402.xml:45
 #, kde-format
 msgid "Amplitude Random"
-msgstr ""
+msgstr "幅度随机"
 
 #: data/effects/ladspa/ladspa_1402.xml:46
 #, kde-format
 msgid "The random factor applied to the amplitude"
-msgstr ""
+msgstr "应用于幅度的随机因子"
 
 #: data/effects/ladspa/ladspa_1402.xml:49
 #, kde-format
 msgid "Dry/Wet Mix"
-msgstr ""
+msgstr "干/湿混合"
 
 #: data/effects/ladspa/ladspa_1402.xml:50
 #, kde-format
 msgid "The level of delayed sound mixed into the output"
-msgstr ""
+msgstr "混合到输出中的延迟声音电平"
 
 #: data/effects/ladspa/ladspa_1403.xml:4
 #, kde-format
 msgid "Dyson Compressor"
-msgstr ""
+msgstr "Dyson 压缩器"
 
 #: data/effects/ladspa/ladspa_1403.xml:5
 #, kde-format
 msgid "Dyson Compressor (LADSPA 1403)"
-msgstr ""
+msgstr "Dyson 压缩器 (LADSPA 1403)"
 
 #: data/effects/ladspa/ladspa_1403.xml:8
 #, kde-format
 msgid "Peak Limit"
-msgstr ""
+msgstr "峰值限制"
 
 #: data/effects/ladspa/ladspa_1403.xml:10
 #, kde-format
@@ -15346,12 +15423,14 @@ msgid ""
 "Controls the desired limit<br>\n"
 "      of the output signal"
 msgstr ""
+"控制输出信号的<br>\n"
+"      目标限制值"
 
 #: data/effects/ladspa/ladspa_1403.xml:13
 #: data/effects/ladspa/ladspa_1913.xml:19
 #, kde-format
 msgid "Release Time"
-msgstr ""
+msgstr "释放时间"
 
 #: data/effects/ladspa/ladspa_1403.xml:15
 #, kde-format
@@ -15359,21 +15438,23 @@ msgid ""
 "Controls the time taken for<br>\n"
 "      the compressor to relax its gain control over the input signal"
 msgstr ""
+"控制压缩器<br>\n"
+"      放松对输入信号增益控制所需的时间"
 
 #: data/effects/ladspa/ladspa_1403.xml:18
 #, kde-format
 msgid "Fast Compression Ratio"
-msgstr ""
+msgstr "快速压缩比"
 
 #: data/effects/ladspa/ladspa_1403.xml:21
 #, kde-format
 msgid "Compression Ratio"
-msgstr ""
+msgstr "压缩比"
 
 #: data/effects/ladspa/ladspa_1404.xml:4
 #, kde-format
 msgid "Crossover Distortion"
-msgstr ""
+msgstr "分频失真"
 
 #: data/effects/ladspa/ladspa_1404.xml:6
 #, kde-format
@@ -15382,26 +15463,28 @@ msgid ""
 "   This is a simulation of the distortion that happens in class B and AB "
 "power amps when the signal crosses 0."
 msgstr ""
+"交越失真 (LADSPA 1404)<br>\n"
+"   这是一种模拟，当信号穿过0时，B类和AB类功放会发生的失真。"
 
 #: data/effects/ladspa/ladspa_1404.xml:9
 #, kde-format
 msgid "Crossover Amplitude"
-msgstr ""
+msgstr "交叉幅度"
 
 #: data/effects/ladspa/ladspa_1404.xml:10
 #, kde-format
 msgid "Controls the point at which the output signal becomes linear"
-msgstr ""
+msgstr "控制输出信号变为线性的点"
 
 #: data/effects/ladspa/ladspa_1404.xml:14
 #, kde-format
 msgid "Controls degree of smoothing of the crossover point"
-msgstr ""
+msgstr "控制分频点的平滑度"
 
 #: data/effects/ladspa/ladspa_1407.xml:4
 #, kde-format
 msgid "Aliasing"
-msgstr ""
+msgstr "混叠"
 
 #: data/effects/ladspa/ladspa_1407.xml:6
 #, kde-format
@@ -15410,21 +15493,23 @@ msgid ""
 "   Simulates aliasing using nyquist frequency modulation. Produces wacky "
 "results if the blocks aren't even numbers of samples long."
 msgstr ""
+"混叠（LADSPA 1407）<br>\n"
+"   使用奈奎斯特频率调制模拟混叠。如果块的样本数不是偶数，则会产生奇怪的结果。"
 
 #: data/effects/ladspa/ladspa_1407.xml:9
 #, kde-format
 msgid "Aliasing Level"
-msgstr ""
+msgstr "混叠水平"
 
 #: data/effects/ladspa/ladspa_1407.xml:10
 #, kde-format
 msgid "Controls the amount of simulated aliasing in the output."
-msgstr ""
+msgstr "控制输出中模拟混叠的量。"
 
 #: data/effects/ladspa/ladspa_1408.xml:4
 #, kde-format
 msgid "Barry's Satan Maximiser"
-msgstr ""
+msgstr "Barry 的恶魔最大化器"
 
 #: data/effects/ladspa/ladspa_1408.xml:6
 #, kde-format
@@ -15434,21 +15519,24 @@ msgid ""
 "and hard knee. Not really as a compressor, but good harsh (non-musical) "
 "distortion."
 msgstr ""
+"巴里撒旦最大化器 (LADSPA 1408)<br>\n"
+"   以极短的启动和衰减、无限比率和硬膝压缩信号。并不是真正意义上的压缩器，但适"
+"合产生刺耳（非音乐性）失真。"
 
 #: data/effects/ladspa/ladspa_1408.xml:9
 #, kde-format
 msgid "Decay Time (samples)"
-msgstr ""
+msgstr "衰减时间（采样）"
 
 #: data/effects/ladspa/ladspa_1408.xml:10
 #, kde-format
 msgid "Controls the envelope decay time."
-msgstr ""
+msgstr "控制包络衰减时间。"
 
 #: data/effects/ladspa/ladspa_1408.xml:13
 #, kde-format
 msgid "Knee Point"
-msgstr ""
+msgstr "拐点"
 
 #: data/effects/ladspa/ladspa_1408.xml:15
 #, kde-format
@@ -15457,21 +15545,23 @@ msgid ""
 "      ie. the point above which the compression kicks in. 0 will have no "
 "effect, -90 will remove virtually all dynamic range."
 msgstr ""
+"控制拐点滚降位置，<br>\n"
+"      即高于此点时压缩开始生效。0 将没有效果，-90 将几乎移除所有动态范围。"
 
 #: data/effects/ladspa/ladspa_1410.xml:4
 #, kde-format
 msgid "Gate"
-msgstr ""
+msgstr "噪声门"
 
 #: data/effects/ladspa/ladspa_1410.xml:5
 #, kde-format
 msgid "Gate (LADSPA 1410)"
-msgstr ""
+msgstr "门控（LADSPA 1410）"
 
 #: data/effects/ladspa/ladspa_1410.xml:8
 #, kde-format
 msgid "LF Key Filter"
-msgstr ""
+msgstr "低频键控滤波器"
 
 #: data/effects/ladspa/ladspa_1410.xml:10
 #, kde-format
@@ -15479,11 +15569,13 @@ msgid ""
 "Controls the cutoff of<br>\n"
 "      the low frequency filter (highpass)"
 msgstr ""
+"低频滤波器（高通）<br>\n"
+"      控制截止频率"
 
 #: data/effects/ladspa/ladspa_1410.xml:13
 #, kde-format
 msgid "HF Key Filter"
-msgstr ""
+msgstr "高频键控滤波器"
 
 #: data/effects/ladspa/ladspa_1410.xml:15
 #, kde-format
@@ -15491,6 +15583,8 @@ msgid ""
 "Controls the cutoff of<br>\n"
 "      the high frequency filter (lowpass)"
 msgstr ""
+"控制高频滤波器（低通）的截止<br>\n"
+"      频率"
 
 #: data/effects/ladspa/ladspa_1410.xml:20
 #, kde-format
@@ -15498,6 +15592,8 @@ msgid ""
 "Controls the level at<br>\n"
 "      which the gate will open"
 msgstr ""
+"控制噪声门<br>\n"
+"      开启的电平阈值"
 
 #: data/effects/ladspa/ladspa_1410.xml:25
 #, kde-format
@@ -15505,11 +15601,13 @@ msgid ""
 "Controls the time the<br>\n"
 "      gate will take to open fully"
 msgstr ""
+"控制噪声门<br>\n"
+"      完全开启所需的时间"
 
 #: data/effects/ladspa/ladspa_1410.xml:28
 #, kde-format
 msgid "Hold"
-msgstr ""
+msgstr "保持"
 
 #: data/effects/ladspa/ladspa_1410.xml:30
 #, kde-format
@@ -15517,6 +15615,8 @@ msgid ""
 "Controls the minimum<br>\n"
 "      time the gate will stay open for"
 msgstr ""
+"控制门限保持打开状态的<br>\n"
+"      最短时间"
 
 #: data/effects/ladspa/ladspa_1410.xml:35
 #, kde-format
@@ -15524,6 +15624,8 @@ msgid ""
 "Controls the time the<br>\n"
 "      gate will take to close fully"
 msgstr ""
+"控制噪声门<br>\n"
+"      完全关闭所需的时间"
 
 #: data/effects/ladspa/ladspa_1410.xml:40
 #, kde-format
@@ -15531,26 +15633,28 @@ msgid ""
 "Controls the difference<br>\n"
 "      between the gate's open and closed state"
 msgstr ""
+"控制噪声门<br>\n"
+"      开启与关闭状态之间的差异"
 
 #: data/effects/ladspa/ladspa_1410.xml:43
 #, kde-format
 msgid "Output Monitor"
-msgstr ""
+msgstr "输出监听"
 
 #: data/effects/ladspa/ladspa_1410.xml:44
 #, kde-format
 msgid "Controls output monitor"
-msgstr ""
+msgstr "控制输出监听"
 
 #: data/effects/ladspa/ladspa_1410.xml:45
 #, kde-format
 msgid "Key (listen),Gate (normal output),Bypass"
-msgstr ""
+msgstr "触发（监听）,门限（正常输出）,直通"
 
 #: data/effects/ladspa/ladspa_1411.xml:4
 #, kde-format
 msgid "Comb Splitter"
-msgstr ""
+msgstr "梳状分离器"
 
 #: data/effects/ladspa/ladspa_1411.xml:6
 #, kde-format
@@ -15560,21 +15664,24 @@ msgid ""
 "intervals, skewed by f/2 Hz between the two outputs. Mixing the two outputs "
 "will get you exactly the input signal."
 msgstr ""
+"梳状分离器（LADSPA 1411）<br>\n"
+"   将输入分为两部分，频率峰值以 f Hz 为间隔，两个输出之间偏移 f/2 Hz。混合两"
+"个输出将得到完全相同的输入信号。"
 
 #: data/effects/ladspa/ladspa_1411.xml:10
 #, kde-format
 msgid "The distance between the frequency peaks"
-msgstr ""
+msgstr "频率峰值之间的距离"
 
 #: data/effects/ladspa/ladspa_1415.xml:4
 #, kde-format
 msgid "FM Oscillator"
-msgstr ""
+msgstr "FM 振荡器"
 
 #: data/effects/ladspa/ladspa_1415.xml:5
 #, kde-format
 msgid "FM Oscillator (LADSPA 1415)"
-msgstr ""
+msgstr "FM 振荡器（LADSPA 1415）"
 
 #: data/effects/ladspa/ladspa_1415.xml:8 src/scopes/scopemanager.cpp:275
 #, kde-format
@@ -15584,17 +15691,17 @@ msgstr "波形图"
 #: data/effects/ladspa/ladspa_1415.xml:9
 #, kde-format
 msgid "The shape of the waveform"
-msgstr ""
+msgstr "波形形状"
 
 #: data/effects/ladspa/ladspa_1415.xml:10
 #, kde-format
 msgid "Sine,Triangle,Square,Saw"
-msgstr ""
+msgstr "正弦,三角,方波,锯齿"
 
 #: data/effects/ladspa/ladspa_1423.xml:4
 #, kde-format
 msgid "SWH Plate Reverb"
-msgstr ""
+msgstr "SWH 板式混响"
 
 #: data/effects/ladspa/ladspa_1423.xml:6
 #, kde-format
@@ -15603,11 +15710,13 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "audio stream"
 msgstr ""
+"SWH 板式混响（LADSPA 1423）<br>\n"
+"   自动适应音频流的通道数和采样率"
 
 #: data/effects/ladspa/ladspa_1423.xml:9
 #, kde-format
 msgid "Reverb Time"
-msgstr ""
+msgstr "混响时间"
 
 #: data/effects/ladspa/ladspa_1423.xml:12
 #: data/effects/ladspa/ladspa_reverb.xml:11
@@ -15619,12 +15728,12 @@ msgstr "衰减"
 #: data/effects/ladspa/ladspa_1423.xml:15
 #, kde-format
 msgid "Dry/wet mix"
-msgstr ""
+msgstr "干/湿混合"
 
 #: data/effects/ladspa/ladspa_1430.xml:4
 #, kde-format
 msgid "Chebyshev Distortion"
-msgstr ""
+msgstr "切比雪夫失真"
 
 #: data/effects/ladspa/ladspa_1430.xml:6
 #, kde-format
@@ -15634,21 +15743,24 @@ msgid ""
 "signal rises more and more harmonics will for added to the output signal. "
 "The distortion control sets the sensitivity of the input."
 msgstr ""
+"切比雪夫失真（LADSPA 1430）<br>\n"
+"   此效果由输入信号的包络触发。随着信号电平的升高，输出信号中会添加越来越多的"
+"谐波。失真控制设置输入的灵敏度。"
 
 #: data/effects/ladspa/ladspa_1430.xml:9
 #, kde-format
 msgid "Distortion"
-msgstr ""
+msgstr "失真"
 
 #: data/effects/ladspa/ladspa_1430.xml:10
 #, kde-format
 msgid "Sets the sensitivity of the input"
-msgstr ""
+msgstr "设置输入的灵敏度"
 
 #: data/effects/ladspa/ladspa_1431.xml:4
 #, kde-format
 msgid "Bode Frequency Shifter"
-msgstr ""
+msgstr "Bode 移频器"
 
 #: data/effects/ladspa/ladspa_1431.xml:6
 #, kde-format
@@ -15662,22 +15774,28 @@ msgid ""
 "it uses a Hilbert Transformer, which is much simpler to implement in digital "
 "systems."
 msgstr ""
+"<b>Bode 移频器</b>（LADSPA 1431）<br>\n"
+"   Bode/Moog 移频器是一种流行的模拟合成器模块，其工作原理是将输入信号的所有频"
+"率向上或向下平移指定的频率。该效果同时向两个方向进行移频，因为这在计算上几乎"
+"不需要额外的开销，且同时拥有双向移频通常非常实用。与核心采用 Dome 滤波器的模"
+"拟 Bode/Moog 移频器不同，该插件使用了希尔伯特变换器，这在数字系统中实现起来要"
+"简单得多。"
 
 #: data/effects/ladspa/ladspa_1431.xml:9
 #, kde-format
 msgid "Frequency Shift"
-msgstr ""
+msgstr "频率偏移"
 
 #: data/effects/ladspa/ladspa_1431.xml:10
 #: data/effects/ladspa/ladspa_1432.xml:20
 #, kde-format
 msgid "Controls the frequency shift applied to the input signal"
-msgstr ""
+msgstr "控制应用于输入信号的频率偏移"
 
 #: data/effects/ladspa/ladspa_1432.xml:4
 #, kde-format
 msgid "Bode Frequency Shifter (CV)"
-msgstr ""
+msgstr "Bode 移频器（CV）"
 
 #: data/effects/ladspa/ladspa_1432.xml:6
 #, kde-format
@@ -15691,31 +15809,37 @@ msgid ""
 "it uses a Hilbert Transformer, which is much simpler to implement in digital "
 "systems."
 msgstr ""
+"<b>Bode 移频器 (CV)</b> (LADSPA 1432)<br>\n"
+"   Bode/Moog 移频器是一种流行的模拟合成器模块，其工作原理是将输入信号的所有频"
+"率向上或向下平移指定的频率。该效果同时向两个方向进行移频，因为这在计算上几乎"
+"不需要额外的开销，且同时拥有双向移频通常非常实用。与核心采用 Dome 滤波器的模"
+"拟 Bode/Moog 移频器不同，该插件使用了希尔伯特变换器（Hilbert Transformer），"
+"这在数字系统中实现起来要简单得多。"
 
 #: data/effects/ladspa/ladspa_1432.xml:9
 #, kde-format
 msgid "Base Shift"
-msgstr ""
+msgstr "基准偏移"
 
 #: data/effects/ladspa/ladspa_1432.xml:13
 #, kde-format
 msgid "Down,Both,Up"
-msgstr ""
+msgstr "向下,双向,向上"
 
 #: data/effects/ladspa/ladspa_1432.xml:16
 #, kde-format
 msgid "CV Attenuation"
-msgstr ""
+msgstr "CV 衰减"
 
 #: data/effects/ladspa/ladspa_1432.xml:19
 #, kde-format
 msgid "Shift CV"
-msgstr ""
+msgstr "偏移 CV"
 
 #: data/effects/ladspa/ladspa_1433.xml:4
 #, kde-format
 msgid "AM Pitch Shifter"
-msgstr ""
+msgstr "AM 变调器"
 
 #: data/effects/ladspa/ladspa_1433.xml:6
 #, kde-format
@@ -15726,6 +15850,10 @@ msgid ""
 "the two readpointers according to the sine of the distance from the write "
 "pointer."
 msgstr ""
+"AM 变调器（LADSPA 1433）<br>\n"
+"   该效果通过在环形缓冲区上运行一个单调递增的写入指针和两个按音高缩放的读取指"
+"针来实现。输出信号根据与写入指针距离的正弦值，在两个读取指针之间进行交叉淡"
+"化。"
 
 #: data/effects/ladspa/ladspa_1433.xml:9 data/effects/ladspa/ladspa_pitch.xml:4
 #, kde-format
@@ -15738,11 +15866,13 @@ msgid ""
 "The multiple of the output pitch.<br>\n"
 "      For example, 2.00 will increase the pitch by one octave."
 msgstr ""
+"输出音高的倍数。<br>\n"
+"      例如，2.00 将把音高提高一个八度。"
 
 #: data/effects/ladspa/ladspa_1433.xml:14
 #, kde-format
 msgid "Buffer Size"
-msgstr ""
+msgstr "缓冲区大小"
 
 #: data/effects/ladspa/ladspa_1433.xml:16
 #, kde-format
@@ -15751,11 +15881,13 @@ msgid ""
 "      Small buffers will sound fluttery, large buffers will have flangy "
 "sounding echos."
 msgstr ""
+"缓冲区大小的数量级。<br>\n"
+"      较小的缓冲区听起来会有颤音效果，较大的缓冲区会产生镶边般的回声。"
 
 #: data/effects/ladspa/ladspa_1438.xml:4
 #, kde-format
 msgid "DJ Flanger"
-msgstr ""
+msgstr "DJ 镶边器"
 
 #: data/effects/ladspa/ladspa_1438.xml:6
 #, kde-format
@@ -15763,11 +15895,13 @@ msgid ""
 "DJ Flanger (LADSPA 1438)<br>\n"
 "   This is a flanger which is more or less typical of DJ mixing desks"
 msgstr ""
+"DJ 镶边器（LADSPA 1438）<br>\n"
+"   这是一款大体上具有 DJ 混音台典型特征的镶边器"
 
 #: data/effects/ladspa/ladspa_1438.xml:9
 #, kde-format
 msgid "LFO sync"
-msgstr ""
+msgstr "LFO 同步"
 
 #: data/effects/ladspa/ladspa_1438.xml:11
 #, kde-format
@@ -15776,41 +15910,43 @@ msgid ""
 "      it resets the phase of the LFO back to the start of the cycle. Used to "
 "sync the LFO to the track."
 msgstr ""
+"当从关闭切换到开启时<br>\n"
+"      会将 LFO 的相位重置回周期的起点。用于将 LFO 与音轨同步。"
 
 #: data/effects/ladspa/ladspa_1438.xml:14
 #, kde-format
 msgid "LFO period"
-msgstr ""
+msgstr "LFO 周期"
 
 #: data/effects/ladspa/ladspa_1438.xml:15
 #, kde-format
 msgid "The cycle period of the LFO in seconds"
-msgstr ""
+msgstr "LFO 的周期（以秒为单位）"
 
 #: data/effects/ladspa/ladspa_1438.xml:19
 #, kde-format
 msgid "The maximum delay the LFO will use to flange in milliseconds"
-msgstr ""
+msgstr "LFO 用于产生镶边效果的最大延迟（以毫秒为单位）"
 
 #: data/effects/ladspa/ladspa_1438.xml:23
 #, kde-format
 msgid "The amount of the delays output that is mixed back into the delay"
-msgstr ""
+msgstr "混合回延迟中的延迟输出量"
 
 #: data/effects/ladspa/ladspa_1886.xml:4
 #, kde-format
 msgid "Exponential Signal Decay"
-msgstr ""
+msgstr "指数信号衰减"
 
 #: data/effects/ladspa/ladspa_1886.xml:5
 #, kde-format
 msgid "Exponential Signal Decay (LADSPA 1886)"
-msgstr ""
+msgstr "指数信号衰减（LADSPA 1886）"
 
 #: data/effects/ladspa/ladspa_1887.xml:4
 #, kde-format
 msgid "Comb Delay Line (linear interpolation)"
-msgstr ""
+msgstr "梳状延迟线（线性插值）"
 
 #: data/effects/ladspa/ladspa_1887.xml:6
 #, kde-format
@@ -15818,6 +15954,8 @@ msgid ""
 "Comb Delay Line (linear interpolation) (LADSPA 1887)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"梳状延迟线（线性插值）（LADSPA 1887）<br>\n"
+"   基于 James McCartney 在 SuperCollider 中的工作。"
 
 #: data/effects/ladspa/ladspa_1887.xml:9 data/effects/ladspa/ladspa_1888.xml:9
 #: data/effects/ladspa/ladspa_1889.xml:9 data/effects/ladspa/ladspa_1895.xml:9
@@ -15825,7 +15963,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1900.xml:9
 #, kde-format
 msgid "Max Delay"
-msgstr ""
+msgstr "最大延迟"
 
 #: data/effects/ladspa/ladspa_1887.xml:11
 #: data/effects/ladspa/ladspa_1888.xml:11
@@ -15835,6 +15973,8 @@ msgid ""
 "Maximum delay.<br>\n"
 "      Used to set the delay buffer size upon activation. Cannot be modulated."
 msgstr ""
+"最大延迟。<br>\n"
+"      用于在激活时设置延迟缓冲区大小。不可调制。"
 
 #: data/effects/ladspa/ladspa_1887.xml:14
 #: data/effects/ladspa/ladspa_1888.xml:14
@@ -15845,7 +15985,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1900.xml:12
 #, kde-format
 msgid "Delay Time"
-msgstr ""
+msgstr "延迟时间"
 
 #: data/effects/ladspa/ladspa_1887.xml:20
 #: data/effects/ladspa/ladspa_1888.xml:20
@@ -15856,11 +15996,13 @@ msgid ""
 "      by 60 decibels. If this time is negative then the feedback coefficient "
 "will be negative, thus emphasizing only odd harmonics at an octave lower."
 msgstr ""
+"回声衰减 60 分贝所需的时间。<br>\n"
+"      如果此时间为负，则反馈系数将为负，从而仅强调低八度的奇次谐波。"
 
 #: data/effects/ladspa/ladspa_1888.xml:4
 #, kde-format
 msgid "Comb Delay Line (cubic spline interpolation)"
-msgstr ""
+msgstr "梳状延迟线（三次样条插值）"
 
 #: data/effects/ladspa/ladspa_1888.xml:6
 #, kde-format
@@ -15868,11 +16010,13 @@ msgid ""
 "Comb Delay Line (cubic spline interpolation) (LADSPA 1888)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"梳状延迟线（三次样条插值）（LADSPA 1888）<br>\n"
+"   基于 James McCartney 在 SuperCollider 中的工作。"
 
 #: data/effects/ladspa/ladspa_1889.xml:4
 #, kde-format
 msgid "Comb Delay Line (non-interpolating)"
-msgstr ""
+msgstr "梳状延迟线（非插值）"
 
 #: data/effects/ladspa/ladspa_1889.xml:6
 #, kde-format
@@ -15880,11 +16024,13 @@ msgid ""
 "Comb Delay Line (non-interpolating) (LADSPA 1889)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"梳状延迟线（非插值）（LADSPA 1889）<br>\n"
+"   基于 James McCartney 在 SuperCollider 中的工作。"
 
 #: data/effects/ladspa/ladspa_1890.xml:4
 #, kde-format
 msgid "GLAME Highpass"
-msgstr ""
+msgstr "GLAME 高通"
 
 #: data/effects/ladspa/ladspa_1890.xml:6
 #, kde-format
@@ -15894,20 +16040,23 @@ msgid ""
 "you to tweak the number of stages used for filtering. Every stage adds two "
 "more poles, which leads to a steeper dropoff."
 msgstr ""
+"GLAME 高通滤波器（LADSPA 1890）<br>\n"
+"   使用切比雪夫系数的 IIR 高通滤波器。该滤波器允许您调整用于滤波的级数。每一"
+"级增加两个极点，从而导致更陡峭的滚降。"
 
 #: data/effects/ladspa/ladspa_1890.xml:9 data/effects/ladspa/ladspa_1891.xml:9
 #: data/effects/ladspa/ladspa_1902.xml:8 data/effects/ladspa/ladspa_1903.xml:8
 #: data/effects/ladspa/ladspa_1904.xml:8
 #, kde-format
 msgid "Cutoff Frequency"
-msgstr ""
+msgstr "截止频率"
 
 #: data/effects/ladspa/ladspa_1890.xml:12
 #: data/effects/ladspa/ladspa_1891.xml:12
 #: data/effects/ladspa/ladspa_1892.xml:15
 #, kde-format
 msgid "Stages"
-msgstr ""
+msgstr "级数"
 
 #: data/effects/ladspa/ladspa_1890.xml:14
 #: data/effects/ladspa/ladspa_1891.xml:14
@@ -15917,11 +16066,13 @@ msgid ""
 "Every stage adds two more<br>\n"
 "      poles, which leads to a steeper dropoff."
 msgstr ""
+"每一级增加两个极点，<br>\n"
+"      从而导致更陡峭的滚降。"
 
 #: data/effects/ladspa/ladspa_1891.xml:4
 #, kde-format
 msgid "GLAME Lowpass"
-msgstr ""
+msgstr "GLAME 低通"
 
 #: data/effects/ladspa/ladspa_1891.xml:6
 #, kde-format
@@ -15931,11 +16082,14 @@ msgid ""
 "you to tweak the number of stages used for filtering. Every stage adds two "
 "more poles, which leads to a steeper dropoff."
 msgstr ""
+"GLAME 低通滤波器（LADSPA 1891）<br>\n"
+"   使用切比雪夫系数的 IIR 低通滤波器。该滤波器允许您调整用于滤波的级数。每一"
+"级增加两个极点，从而导致更陡峭的滚降。"
 
 #: data/effects/ladspa/ladspa_1892.xml:4
 #, kde-format
 msgid "GLAME Bandpass"
-msgstr ""
+msgstr "GLAME 带通"
 
 #: data/effects/ladspa/ladspa_1892.xml:6
 #, kde-format
@@ -15945,6 +16099,9 @@ msgid ""
 "you to tweak the number of stages used for filtering. Every stage adds two "
 "more poles, which leads to a steeper dropoff."
 msgstr ""
+"GLAME 带通滤波器（LADSPA 1892）<br>\n"
+"   使用切比雪夫系数的 IIR 带通滤波器。该滤波器允许您调整用于滤波的级数。每一"
+"级增加两个极点，从而导致更陡峭的滚降。"
 
 #: data/effects/ladspa/ladspa_1892.xml:9 data/effects/ladspa/ladspa_1893.xml:9
 #: data/effects/sox/sox_band.xml:8
@@ -15956,12 +16113,12 @@ msgstr "中心频率"
 #: data/effects/ladspa/ladspa_1893.xml:12
 #, kde-format
 msgid "Bandwidth"
-msgstr ""
+msgstr "带宽"
 
 #: data/effects/ladspa/ladspa_1893.xml:4
 #, kde-format
 msgid "GLAME Bandpass Analog"
-msgstr ""
+msgstr "GLAME 模拟带通"
 
 #: data/effects/ladspa/ladspa_1893.xml:6
 #, kde-format
@@ -15969,11 +16126,13 @@ msgid ""
 "GLAME Bandpass Analog Filter (LADSPA 1893)<br>\n"
 "   IIR bandpass filter modeled after an analog circuit"
 msgstr ""
+"GLAME 模拟带通滤波器（LADSPA 1893）<br>\n"
+"   模拟电路建模的 IIR 带通滤波器"
 
 #: data/effects/ladspa/ladspa_1895.xml:4
 #, kde-format
 msgid "Allpass Delay Line (Non-interpolating)"
-msgstr ""
+msgstr "全通延迟线（非插值）"
 
 #: data/effects/ladspa/ladspa_1895.xml:6
 #, kde-format
@@ -15982,6 +16141,8 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"全通延迟线（非插值）（LADSPA 1895）<br>\n"
+"   自动适应消费者的通道数和采样率。"
 
 #: data/effects/ladspa/ladspa_1895.xml:17
 #: data/effects/ladspa/ladspa_1896.xml:17
@@ -15992,11 +16153,13 @@ msgid ""
 "      If this time is negative, then the feedback coefficient will be "
 "negative, thus emphasizing only odd harmonics at an octave lower."
 msgstr ""
+"回声衰减 60 dB 所需的时间。<br>\n"
+"      如果此时间为负，则反馈系数将为负，从而仅强调低八度的奇次谐波。"
 
 #: data/effects/ladspa/ladspa_1896.xml:4
 #, kde-format
 msgid "Allpass Delay Line (Linear Interpolation)"
-msgstr ""
+msgstr "全通延迟线（线性插值）"
 
 #: data/effects/ladspa/ladspa_1896.xml:6
 #, kde-format
@@ -16005,11 +16168,13 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"全通延迟线（LADSPA 1896）<br>\n"
+"   自动适应消费者的通道数和采样率。"
 
 #: data/effects/ladspa/ladspa_1897.xml:4
 #, kde-format
 msgid "Allpass Delay Line (Cubic Spline Interpolation)"
-msgstr ""
+msgstr "全通延迟线（三次样条插值）"
 
 #: data/effects/ladspa/ladspa_1897.xml:6
 #, kde-format
@@ -16018,11 +16183,13 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"全通延迟线（LADSPA 1897）<br>\n"
+"   自动适应消费者的通道数和采样率。"
 
 #: data/effects/ladspa/ladspa_1900.xml:4
 #, kde-format
 msgid "Simple Delay Line (Cubic Spline Interpolation)"
-msgstr ""
+msgstr "简单延迟线（三次样条插值）"
 
 #: data/effects/ladspa/ladspa_1900.xml:6
 #, kde-format
@@ -16030,11 +16197,13 @@ msgid ""
 "Simple Delay Line (LADSPA 1900)<br>\n"
 "   Uses cubic spline interpolation"
 msgstr ""
+"简单延迟线（LADSPA 1900）<br>\n"
+"   使用三次样条插值"
 
 #: data/effects/ladspa/ladspa_1901.xml:4
 #, kde-format
 msgid "DJ EQ"
-msgstr ""
+msgstr "DJ 均衡器"
 
 #: data/effects/ladspa/ladspa_1901.xml:6
 #, kde-format
@@ -16043,83 +16212,85 @@ msgid ""
 "   The design for this plugin is taken from the Allen & Heath Xone 32 DJ "
 "mixer."
 msgstr ""
+"DJ 均衡器（LADSPA 1901）<br>\n"
+"   此插件的设计取自 Allen & Heath Xone 32 DJ 混音台。"
 
 #: data/effects/ladspa/ladspa_1901.xml:9 data/effects/ladspa/ladspa_1907.xml:9
 #, kde-format
 msgid "Lo Gain"
-msgstr ""
+msgstr "低频增益"
 
 #: data/effects/ladspa/ladspa_1901.xml:10
 #: data/effects/ladspa/ladspa_1907.xml:10
 #, kde-format
 msgid "Controls the gain of the low (100Hz) peak/dip band"
-msgstr ""
+msgstr "控制低频 (100Hz) 峰值/凹陷频段的增益"
 
 #: data/effects/ladspa/ladspa_1901.xml:13
 #: data/effects/ladspa/ladspa_1907.xml:13
 #, kde-format
 msgid "Mid Gain"
-msgstr ""
+msgstr "中频增益"
 
 #: data/effects/ladspa/ladspa_1901.xml:14
 #: data/effects/ladspa/ladspa_1907.xml:14
 #, kde-format
 msgid "Controls the gain of the mid (1,000Hz) peak/dip band"
-msgstr ""
+msgstr "控制中频 (1,000Hz) 峰值/凹陷频段的增益"
 
 #: data/effects/ladspa/ladspa_1901.xml:17
 #: data/effects/ladspa/ladspa_1907.xml:17
 #, kde-format
 msgid "Hi Gain"
-msgstr ""
+msgstr "高频增益"
 
 #: data/effects/ladspa/ladspa_1901.xml:18
 #: data/effects/ladspa/ladspa_1907.xml:18
 #, kde-format
 msgid "Controls the gain of the high (10,000Hz) shelf band"
-msgstr ""
+msgstr "控制高频 (10,000Hz) 搁架频段的增益"
 
 #: data/effects/ladspa/ladspa_1902.xml:4
 #, kde-format
 msgid "GLAME Butterworth X-Over"
-msgstr ""
+msgstr "GLAME 巴特沃斯分频器"
 
 #: data/effects/ladspa/ladspa_1902.xml:5
 #, kde-format
 msgid "Butterworth Crossover Filter (LADSPA 1902)"
-msgstr ""
+msgstr "巴特沃斯分频滤波器（LADSPA 1902）"
 
 #: data/effects/ladspa/ladspa_1902.xml:11
 #: data/effects/ladspa/ladspa_1903.xml:11
 #: data/effects/ladspa/ladspa_1904.xml:11
 #, kde-format
 msgid "Resonance"
-msgstr ""
+msgstr "谐振"
 
 #: data/effects/ladspa/ladspa_1903.xml:4
 #, kde-format
 msgid "GLAME Butterworth Lowpass"
-msgstr ""
+msgstr "GLAME 巴特沃斯低通"
 
 #: data/effects/ladspa/ladspa_1903.xml:5
 #, kde-format
 msgid "Butterworth Lowpass Filter (LADSPA 1903)"
-msgstr ""
+msgstr "巴特沃斯低通滤波器（LADSPA 1903）"
 
 #: data/effects/ladspa/ladspa_1904.xml:4
 #, kde-format
 msgid "GLAME Butterworth Highpass"
-msgstr ""
+msgstr "GLAME 巴特沃斯高通"
 
 #: data/effects/ladspa/ladspa_1904.xml:5
 #, kde-format
 msgid "Butterworth Highpass Filter (LADSPA 1904)"
-msgstr ""
+msgstr "巴特沃斯高通滤波器（LADSPA 1904）"
 
 #: data/effects/ladspa/ladspa_1905.xml:4
 #, kde-format
 msgid "VyNil (Vinyl Effect)"
-msgstr ""
+msgstr "VyNil（黑胶效果）"
 
 #: data/effects/ladspa/ladspa_1905.xml:6
 #, kde-format
@@ -16127,6 +16298,8 @@ msgid ""
 "Vynil Effect (LADSPA 1905)<br>\n"
 "   Simulates an old vynil effect"
 msgstr ""
+"黑胶效果（LADSPA 1905）<br>\n"
+"   模拟老式黑胶唱片效果"
 
 #: data/effects/ladspa/ladspa_1905.xml:9
 #: src/project/dialogs/projectsettings.cpp:239
@@ -16140,6 +16313,8 @@ msgid ""
 "The date of the recording/<br>\n"
 "      playback equipment to be simulated"
 msgstr ""
+"要模拟的录音/<br>\n"
+"      播放设备的年份"
 
 #: data/effects/ladspa/ladspa_1905.xml:14
 #: data/effects/ladspa/ladspa_vinyl.xml:11
@@ -16150,17 +16325,17 @@ msgstr "RPM"
 #: data/effects/ladspa/ladspa_1905.xml:15
 #, kde-format
 msgid "The rotational speed of the platter"
-msgstr ""
+msgstr "唱盘的转速"
 
 #: data/effects/ladspa/ladspa_1905.xml:16
 #, kde-format
 msgid "33 1/3,45,78"
-msgstr ""
+msgstr "33 1/3,45,78"
 
 #: data/effects/ladspa/ladspa_1905.xml:19
 #, kde-format
 msgid "Surface Warping"
-msgstr ""
+msgstr "表面翘曲"
 
 #: data/effects/ladspa/ladspa_1905.xml:21
 #, kde-format
@@ -16168,6 +16343,8 @@ msgid ""
 "The degree of variation in<br>\n"
 "      height of the record surfaced"
 msgstr ""
+"唱片表面<br>\n"
+"      高度变化的程度"
 
 #: data/effects/ladspa/ladspa_1905.xml:24
 #: data/effects/ladspa/ladspa_vinyl.xml:17
@@ -16181,6 +16358,8 @@ msgid ""
 "The number of scratches on<br>\n"
 "      the record surface"
 msgstr ""
+"唱片表面的<br>\n"
+"      划痕数量"
 
 #: data/effects/ladspa/ladspa_1905.xml:29
 #: data/effects/ladspa/ladspa_vinyl.xml:20
@@ -16191,12 +16370,12 @@ msgstr "磨损"
 #: data/effects/ladspa/ladspa_1905.xml:30
 #, kde-format
 msgid "The amount of wear on the grooves"
-msgstr ""
+msgstr "凹槽的磨损程度"
 
 #: data/effects/ladspa/ladspa_1907.xml:4
 #, kde-format
 msgid "DJ EQ (mono)"
-msgstr ""
+msgstr "DJ 均衡器（单声道）"
 
 #: data/effects/ladspa/ladspa_1907.xml:6
 #, kde-format
@@ -16205,11 +16384,13 @@ msgid ""
 "   The design for this plugin is taken from the Allen & Heath Xone 32 DJ "
 "mixer."
 msgstr ""
+"DJ 均衡器（单声道）（LADSPA 1907）<br>\n"
+"   此插件的设计取自 Allen & Heath Xone 32 DJ 混音台。"
 
 #: data/effects/ladspa/ladspa_1913.xml:4
 #, kde-format
 msgid "Fast Lookahead Limiter"
-msgstr ""
+msgstr "快速预知限幅器"
 
 #: data/effects/ladspa/ladspa_1913.xml:6
 #, kde-format
@@ -16219,6 +16400,9 @@ msgid ""
 "latency to the input signal, but it guarantees that there will be no signals "
 "over the limit, and tries to get the minimum amount of distortion."
 msgstr ""
+"快速预知限幅器（LADSPA 1913）<br>\n"
+"   这是一个起音时间为 5ms 的限幅器。它为输入信号增加了略多于 5ms 的延迟，但它"
+"保证不会有超过限制的信号，并尽量获得最小的失真。"
 
 #: data/effects/ladspa/ladspa_1913.xml:11
 #, kde-format
@@ -16227,6 +16411,8 @@ msgid ""
 "      to the input stage. Can be used to trim gain to bring it roughly under "
 "the limit or to push the signal against the limit."
 msgstr ""
+"应用于输入级的增益。<br>\n"
+"      可用于微调增益以使其大致低于限制，或将信号推向限制。"
 
 #: data/effects/ladspa/ladspa_1913.xml:16
 #, kde-format
@@ -16235,6 +16421,8 @@ msgid ""
 "      Peaks over this level will be attenuated as smoothly as possible to "
 "bring them as close as possible to this level."
 msgstr ""
+"最大输出幅度。<br>\n"
+"      超过此电平的峰值将尽可能平滑地被衰减，以使其尽可能接近此电平。"
 
 #: data/effects/ladspa/ladspa_1913.xml:21
 #, kde-format
@@ -16242,11 +16430,13 @@ msgid ""
 "The time taken for the<br>\n"
 "      limiters attenuation to return to 0 dB"
 msgstr ""
+"限幅器的衰减<br>\n"
+"      返回 0 dB 所需的时间"
 
 #: data/effects/ladspa/ladspa_1913.xml:24
 #, kde-format
 msgid "Attenuation"
-msgstr ""
+msgstr "衰减"
 
 #: data/effects/ladspa/ladspa_1913.xml:26
 #, kde-format
@@ -16254,6 +16444,8 @@ msgid ""
 "The current attenuation<br>\n"
 "      of the signal coming out of the delay buffer"
 msgstr ""
+"从延迟缓冲区输出的<br>\n"
+"      信号的当前衰减"
 
 #: data/effects/ladspa/ladspa_2141.xml:4
 #, kde-format
@@ -18686,7 +18878,7 @@ msgstr "HH:MM:SS,HH:MM:SS.S,MM:SS,MM:SS.SS,MM:SS.SSS,SS,SS.S,SS.SS,SS.SSS"
 #: data/effects/timer.xml:60
 #, kde-format
 msgid "Start (HH:MM:SS.SSS)"
-msgstr ""
+msgstr "开始 (HH:MM:SS.SSS)"
 
 #: data/effects/timer.xml:62
 #, kde-format
@@ -18695,17 +18887,19 @@ msgid ""
 "        The text will be frozen at 00:00:00.000 from the start of the filter "
 "until the start time has elapsed."
 msgstr ""
+"计时器开始正数或倒数计时的时间。<br>\n"
+"        从滤镜开始到开始时间过去之前，文本将冻结在 00:00:00.000。"
 
 #: data/effects/timer.xml:63 data/effects/timer.xml:69
 #: data/effects/timer.xml:76
 #, kde-format
 msgid "HH:MM:SS.SSS"
-msgstr ""
+msgstr "HH:MM:SS.SSS"
 
 #: data/effects/timer.xml:66
 #, kde-format
 msgid "Duration (HH:MM:SS.SSS)"
-msgstr ""
+msgstr "持续时间 (HH:MM:SS.SSS)"
 
 #: data/effects/timer.xml:68
 #, kde-format
@@ -18714,11 +18908,13 @@ msgid ""
 "<br>\n"
 "The text will be frozen at the duration time after the duration has elapsed."
 msgstr ""
+"开始时间过去后，计时器的最大经过持续时间。<br>\n"
+"持续时间过去后，文本将冻结在持续时间处。"
 
 #: data/effects/timer.xml:72
 #, kde-format
 msgid "Offset (HH:MM:SS.SSS)"
-msgstr ""
+msgstr "偏移量 (HH:MM:SS.SSS)"
 
 #: data/effects/timer.xml:75
 #, kde-format
@@ -18729,6 +18925,10 @@ msgid ""
 "        When the direction is <i>Up</i>, the timer will count up starting "
 "from <i>Offset</i>."
 msgstr ""
+"要添加到计时器值的偏移量。<br>\n"
+"        当方向为<i>向下</i>时，计时器将倒数至<i>偏移量</i>，而不是 "
+"00:00:00.000。<br>\n"
+"        当方向为<i>向上</i>时，计时器将从<i>偏移量</i>开始正数计时。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QTreeWidget, eventList)
@@ -18766,6 +18966,9 @@ msgid ""
 "When the direction is <i>Up</i>, the timer will count up starting from "
 "<i>Offset</i>."
 msgstr ""
+"要添加到计时器值的偏移量。\n"
+"当方向为<i>向下</i>时，计时器将倒数至<i>偏移量</i>，而不是 00:00:00.000。\n"
+"当方向为<i>向上</i>时，计时器将从<i>偏移量</i>开始正数计时。"
 
 #: data/effects/timer.xml:100
 #, kde-format
@@ -18779,18 +18982,23 @@ msgid ""
 "seconds per second of playback and stop at playback time 00:00:08.000 with "
 "value 00:00:37."
 msgstr ""
+"时钟速度乘数。<br>\n"
+"        例如，速度 10.0 使计时器在每秒钟的播放中走 10 秒。<br><br>\n"
+"        缩放持续时间，但不影响<i>开始</i>或<i>偏移量</i>。例如：开始 5s，持续"
+"时间 30s，偏移量 7s，速度 10.0 将使计时器在播放时间 00:00:05.000 开始，值为 "
+"00:00:07，每秒播放计数 10 秒，并在播放时间 00:00:08.000 停止，值为 00:00:37。"
 
 #: data/effects/timer.xml:104
 #, kde-format
 msgid ""
 "Whether the counter should count up from 00:00:00.000 or down from the "
 "duration time."
-msgstr ""
+msgstr "计数器是从 00:00:00.000 开始正数计时，还是从持续时间开始倒数计时。"
 
 #: data/effects/timer.xml:105
 #, kde-format
 msgid "Up,Down"
-msgstr ""
+msgstr "向上,向下"
 
 #: data/effects/tracker.xml:4
 #, kde-format
@@ -18875,11 +19083,13 @@ msgid ""
 "Defines how many frames it takes<br>\n"
 "        to display the next character, word, or line"
 msgstr ""
+"定义显示下一个字符、单词或行<br>\n"
+"        所需的帧数"
 
 #: data/effects/typewriter.xml:13
 #, kde-format
 msgid "Fluctuation"
-msgstr ""
+msgstr "波动"
 
 #: data/effects/typewriter.xml:15
 #, kde-format
@@ -18887,21 +19097,23 @@ msgid ""
 "Varies the step position by<br>\n"
 "        random value following normal distribution"
 msgstr ""
+"按照正态分布的随机值<br>\n"
+"        改变步进位置"
 
 #: data/effects/typewriter.xml:19
 #, kde-format
 msgid "Seed value for the random generator"
-msgstr ""
+msgstr "随机生成器的种子值"
 
 #: data/effects/typewriter.xml:23
 #, kde-format
 msgid "Expansion type"
-msgstr ""
+msgstr "展开类型"
 
 #: data/effects/typewriter.xml:24
 #, kde-format
 msgid "Char by char,Word by word,Line by line"
-msgstr ""
+msgstr "逐字符,逐单词,逐行"
 
 #: data/effects/vidstab.xml:4
 #, kde-format
@@ -19442,34 +19654,34 @@ msgstr "为合成执行仿射变形。"
 #: data/transitions/autoduck.xml:4
 #, kde-format
 msgid "Auto Duck"
-msgstr ""
+msgstr "自动闪避"
 
 #: data/transitions/autoduck.xml:5
 #, kde-format
 msgid ""
 "Applies a volume change on the lower track depending on the volume of the "
 "upper track."
-msgstr ""
+msgstr "根据上方轨道的音量，对下方轨道应用音量变化。"
 
 #: data/transitions/autoduck.xml:8
 #, kde-format
 msgid "Ducking Threshold"
-msgstr ""
+msgstr "闪避阈值"
 
 #: data/transitions/autoduck.xml:11
 #, kde-format
 msgid "Ducking Attenuation"
-msgstr ""
+msgstr "闪避衰减"
 
 #: data/transitions/autoduck.xml:14
 #, kde-format
 msgid "Ducking Fade In"
-msgstr ""
+msgstr "闪避淡入"
 
 #: data/transitions/autoduck.xml:17
 #, kde-format
 msgid "Ducking Fade Out"
-msgstr ""
+msgstr "闪避淡出"
 
 #: data/transitions/composite.xml:4
 #, kde-format
@@ -20765,19 +20977,19 @@ msgstr "在 %1 检测到缺失的关键帧，已自动重新添加"
 #: src/assets/keyframes/model/keyframemodellist.cpp:1178
 #, kde-format
 msgid "Scale keyframes"
-msgstr ""
+msgstr "缩放关键帧"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:1184
 #, kde-format
 msgid "Failed to move keyframe"
-msgstr ""
+msgstr "移动关键帧失败"
 
 #: src/assets/keyframes/view/keyframeview.cpp:90
 #, kde-format
 msgid ""
 "<b>Shift Drag</b> for rubberband selection, <b>Alt Drag</b> to scale "
 "multiple keyframes"
-msgstr ""
+msgstr "<b>Shift+拖拽</b> 进行框选，<b>Alt+拖拽</b> 缩放多个关键帧"
 
 #: src/assets/keyframes/view/keyframeview.cpp:153
 #, kde-format
@@ -20981,7 +21193,7 @@ msgstr "应用当前位置数值到所选关键帧"
 #: src/assets/view/widgets/keyframecontainer.cpp:180
 #, kde-format
 msgid "Use Same Type As Previous Keyframe"
-msgstr ""
+msgstr "使用与上一个关键帧相同的类型"
 
 #: src/assets/view/widgets/keyframecontainer.cpp:186
 #: src/assets/view/widgets/keyframecontainer.cpp:199
@@ -21438,6 +21650,8 @@ msgid ""
 "When selected mutes all other audio tracks.\n"
 "Use Shift+Click to select multiple tracks to play at the same time."
 msgstr ""
+"选中时将静音所有其他音频轨道。\n"
+"使用 Shift+点击 可选择多个轨道同时播放。"
 
 #: src/audiomixer/mixerwidget.cpp:237
 #, kde-format
@@ -21628,7 +21842,7 @@ msgstr "显示评分"
 #: src/bin/bin.cpp:1996
 #, kde-format
 msgid "Show FPS"
-msgstr ""
+msgstr "显示 FPS"
 
 #: src/bin/bin.cpp:2008
 #, kde-format
@@ -21836,6 +22050,9 @@ msgid ""
 "\n"
 "Do you want to cancel all pending replace actions?\n"
 msgstr ""
+"您选择了多个待替换的剪辑。\n"
+"\n"
+"是否要取消所有待处理的替换操作？\n"
 
 #: src/bin/bin.cpp:2877 src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
@@ -21845,7 +22062,7 @@ msgstr "否"
 #: src/bin/bin.cpp:2877
 #, kde-format
 msgid "Yes, cancel all actions"
-msgstr ""
+msgstr "是，取消所有操作"
 
 #: src/bin/bin.cpp:2925
 #, kde-format
@@ -22133,7 +22350,7 @@ msgstr "转码为便于编辑的格式…"
 #: src/bin/bin.cpp:4777
 #, kde-format
 msgid "Insert at Timecode"
-msgstr ""
+msgstr "在时间码处插入"
 
 #: src/bin/bin.cpp:4782
 #, kde-format
@@ -22320,22 +22537,22 @@ msgstr "标题片段"
 #: src/bin/bin.cpp:5958
 #, kde-format
 msgid "Replace the title clip in the timeline with the new one?"
-msgstr ""
+msgstr "是否用新的标题剪辑替换时间线上的标题剪辑？"
 
 #: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Replace Title Clip"
-msgstr ""
+msgstr "替换标题剪辑"
 
 #: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Replace"
-msgstr ""
+msgstr "替换"
 
 #: src/bin/bin.cpp:5959
 #, kde-format
 msgid "Keep Existing"
-msgstr ""
+msgstr "保留现有"
 
 #: src/bin/bin.cpp:6116
 #, kde-format
@@ -23121,27 +23338,33 @@ msgstr "添加标签"
 msgid "New tag"
 msgstr "新标签"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
-msgstr ""
+msgstr "未找到音频设备"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "录制格式已调整为 %1 声道，%2 Hz。"
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
-msgstr ""
+msgstr "访问 %1 时出错"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
-msgstr ""
+msgstr "通过 %1 进行监听"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "无法读取文件夹 %1"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23149,11 +23372,34 @@ msgid ""
 msgstr ""
 "正在监听音频。按<b>空格键</b>以开始/暂停录制，按 <b>Esc</b> 键结束监听。"
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "启用从混音器到录音的音频监视"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "捕获"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "文件已存在"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "不支持的视频格式：%1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "文件已存在"
 
 #: src/core.cpp:176
 #, kde-format
@@ -24345,7 +24591,7 @@ msgstr "预设名称不能为空"
 msgid ""
 "The render profile contains unsupported parameters, like <i>%1</i> please "
 "remove them."
-msgstr ""
+msgstr "渲染配置文件包含不支持的参数（如 <i>%1</i>），请将其移除。"
 
 #: src/dialogs/renderpresetdialog.cpp:899
 #, kde-kuit-format
@@ -24448,7 +24694,7 @@ msgstr "正方形 (1:1)"
 #: src/dialogs/renderwidget.cpp:397
 #, kde-format
 msgid "One Field (fast, half vertical resolution)"
-msgstr ""
+msgstr "单场（快速，垂直分辨率减半）"
 
 #: src/dialogs/renderwidget.cpp:398 src/monitor/monitormanager.cpp:639
 #, kde-format
@@ -24533,17 +24779,17 @@ msgstr ""
 #: src/dialogs/renderwidget.cpp:549
 #, kde-format
 msgid "Do nothing"
-msgstr ""
+msgstr "无操作"
 
 #: src/dialogs/renderwidget.cpp:550
 #, kde-format
 msgid "Close Kdenlive"
-msgstr ""
+msgstr "关闭 Kdenlive"
 
 #: src/dialogs/renderwidget.cpp:555
 #, kde-format
 msgid "Shut down computer"
-msgstr ""
+msgstr "关闭计算机"
 
 #: src/dialogs/renderwidget.cpp:593
 #, kde-format
@@ -24615,13 +24861,13 @@ msgstr "转码"
 msgid ""
 "Master audio is muted, so there will be no audio stream in the rendered "
 "file. Do you want to continue rendering?"
-msgstr ""
+msgstr "主音频已静音，因此渲染的文件中将没有音频流。是否继续渲染？"
 
 #: src/dialogs/renderwidget.cpp:997
 #, kde-format
 msgctxt "@action:button"
 msgid "Render"
-msgstr ""
+msgstr "渲染"
 
 #: src/dialogs/renderwidget.cpp:1007 src/project/dialogs/archivewidget.cpp:1016
 #, kde-format
@@ -24747,7 +24993,7 @@ msgstr "<strong>导出 %1 已崩溃</strong><br />"
 #: src/dialogs/renderwidget.cpp:1970
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
-msgstr ""
+msgstr "您确定要中止当前任务吗"
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
 #: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
@@ -24768,7 +25014,7 @@ msgstr "中止"
 #: src/dialogs/renderwidget.cpp:1978
 #, kde-format
 msgid "Are you sure you want to remove the waiting job from queue?"
-msgstr ""
+msgstr "确定要从队列中移除等待的任务吗？"
 
 #: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
 #, kde-format
@@ -24778,7 +25024,7 @@ msgstr "移除任务"
 #: src/dialogs/renderwidget.cpp:2113
 #, kde-format
 msgid "Start Selected Scripts"
-msgstr ""
+msgstr "启动所选脚本"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
 #: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
@@ -24789,7 +25035,7 @@ msgstr "执行脚本"
 #: src/dialogs/renderwidget.cpp:2114
 #, kde-format
 msgid "Delete Selected Scripts"
-msgstr ""
+msgstr "删除所选脚本"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
 #: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
@@ -24801,24 +25047,24 @@ msgstr "删除脚本"
 #: src/dialogs/renderwidget.cpp:2115
 #, kde-format
 msgid "Copy Selected Commands"
-msgstr ""
+msgstr "复制所选命令"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
 #: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
 #, kde-format
 msgid "Copy Command"
-msgstr ""
+msgstr "复制命令"
 
 #: src/dialogs/renderwidget.cpp:2137
 #, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
-msgstr ""
+msgstr "输出文件 %1 已存在。是否要覆盖它？"
 
 #: src/dialogs/renderwidget.cpp:2185
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
-msgstr[0] ""
+msgstr[0] "您确定要删除所选的 %1 个脚本吗？"
 
 #: src/dialogs/renderwidget.cpp:2226
 #, kde-format
@@ -24826,11 +25072,13 @@ msgid ""
 "Render command copied to clipboard:\n"
 "%1"
 msgstr ""
+"渲染命令已复制到剪贴板：\n"
+"%1"
 
 #: src/dialogs/renderwidget.cpp:2428
 #, kde-format
 msgid "Cannot start the waiting render jobs"
-msgstr ""
+msgstr "无法启动等待中的渲染任务"
 
 #: src/dialogs/renderwidget.cpp:2583
 #, kde-format
@@ -24840,7 +25088,7 @@ msgstr "导出的文件长度：%1"
 #: src/dialogs/renderwidget.cpp:2586
 #, kde-format
 msgid "Timecode Offset: %1"
-msgstr ""
+msgstr "时间码偏移：%1"
 
 #: src/dialogs/renderwidget.cpp:2591
 #, kde-format
@@ -24857,7 +25105,7 @@ msgstr "输出位置不可写，请选择另一个位置"
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
 "free disk space. Rendering might fail."
-msgstr ""
+msgstr "渲染结果的文件大小约为 %1，但磁盘剩余空间仅有 %2。渲染可能会失败。"
 
 #: src/dialogs/renderwidget.cpp:2612
 #, kde-format
@@ -24865,6 +25113,8 @@ msgid ""
 "Your disk space is limited.\n"
 "There is %1 free disk space and the render result will roughly take %2."
 msgstr ""
+"您的磁盘空间有限。\n"
+"剩余磁盘空间为 %1，而渲染结果大约需要 %2。"
 
 #: src/dialogs/renderwidget.cpp:2627
 #, kde-format
@@ -24891,7 +25141,7 @@ msgid ""
 msgid_plural ""
 "One Field deinterlacing may halve the vertical resolution of %1 interlaced "
 "clips: %2"
-msgstr[0] ""
+msgstr[0] "单场去交错可能使 %1 个隔行素材的垂直分辨率减半：%2"
 
 #: src/dialogs/renderwidget.cpp:2815
 #, kde-format
@@ -24972,7 +25222,7 @@ msgstr "项目默认值"
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:354
 #, kde-format
 msgid "Colors and Grid"
-msgstr ""
+msgstr "颜色和网格"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:383
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:429
@@ -25073,6 +25323,8 @@ msgid ""
 "utm_campaign=kdenlive_inapp&utm_term=jogshuttle_settings\">our "
 "documentation</a>."
 msgstr ""
+"有关设备配置，请参阅<a href=\\\"https:configuration_jogshuttle.html#windows?"
+"utm_campaign=kdenlive_inapp&utm_term=jogshuttle_settings\\\">我们的文档</a>。"
 
 #. i18n: ectx: Menu (transcoders)
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:692
@@ -25519,7 +25771,7 @@ msgstr ""
 #: src/dialogs/speechdialog.cpp:450
 #, kde-format
 msgid "Speech recognition failed"
-msgstr ""
+msgstr "语音识别失败"
 
 #: src/dialogs/speechdialog.cpp:456
 #, kde-format
@@ -25529,7 +25781,7 @@ msgstr "字幕已导入"
 #: src/dialogs/speechdialog.cpp:457
 #, kde-format
 msgid "Speech recognition finished, subtitles imported"
-msgstr ""
+msgstr "语音识别完成，字幕已导入"
 
 #: src/dialogs/speechdialog.cpp:489
 #, kde-format
@@ -26252,7 +26504,7 @@ msgstr "捐赠…"
 #: src/dialogs/Splash.qml:824
 #, kde-format
 msgid "<h3>Welcome to Kdenlive Quick Setup</h3>"
-msgstr ""
+msgstr "<h3>欢迎使用 Kdenlive 快速设置</h3>"
 
 #: src/dialogs/Splash.qml:830
 #, kde-format
@@ -27186,6 +27438,8 @@ msgid ""
 "Project's temporary folder was missing and now recreated at:\n"
 "%1"
 msgstr ""
+"项目的临时文件夹缺失，现已在以下位置重新创建：\n"
+"%1"
 
 #: src/doc/documentchecker.cpp:263
 #, kde-format
@@ -27196,6 +27450,10 @@ msgid ""
 "location:\n"
 "%2"
 msgstr ""
+"无法访问文件夹：\n"
+"%1\n"
+"禁用项目文件夹中的临时文件存储，使用默认位置：\n"
+"%2"
 
 #: src/doc/documentchecker.cpp:284
 #, kde-format
@@ -27206,6 +27464,10 @@ msgid ""
 "location:\n"
 "%2"
 msgstr ""
+"无法访问文件夹：\n"
+"%1\n"
+"禁用自定义文件夹中的临时文件存储，使用默认位置：\n"
+"%2"
 
 #: src/doc/documentchecker.cpp:2006
 #, kde-format
@@ -27490,6 +27752,9 @@ msgid ""
 "Please check the permissions.\n"
 "Defaulting to system folders"
 msgstr ""
+"项目目录 %1 不可写入。\n"
+"请检查权限。\n"
+"默认使用系统文件夹"
 
 #: src/doc/kdenlivedoc.cpp:301
 #, kde-format
@@ -27498,6 +27763,9 @@ msgid ""
 "%1\n"
 "is invalid, using system default folders"
 msgstr ""
+"文档项目文件夹：\n"
+"%1\n"
+"无效，使用系统默认文件夹"
 
 #: src/doc/kdenlivedoc.cpp:615 src/doc/kdenlivedoc.cpp:625
 #, kde-format
@@ -27622,11 +27890,14 @@ msgid ""
 "security risks, create a new proxy profile in the project settings with "
 "these parameters:<br><code>%2<br>Extension: %3</code>"
 msgstr ""
+"项目文件 <b>%1</b> 包含未知的代理配置文件，将被丢弃。这只会影响新创建的代理剪"
+"辑。如果您确实需要保留此配置文件，并且了解 ffmpeg 语法和潜在的安全风险，请在"
+"项目设置中使用以下参数创建新的代理配置文件：<br><code>%2<br>扩展名: %3</code>"
 
 #: src/doc/kdenlivedoc.cpp:1984
 #, kde-format
 msgid "Abort Loading"
-msgstr ""
+msgstr "中止加载"
 
 #: src/doc/kdenlivedoc.cpp:2011
 #, kde-format
@@ -27657,7 +27928,7 @@ msgstr "此项目使用了非标准的帧率 (%1)，这将导致片段错位和�
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
-msgstr ""
+msgstr "项目的视频配置文件已损坏，使用默认配置"
 
 #: src/doc/kdenlivedoc.cpp:2227
 #, kde-format
@@ -28024,6 +28295,8 @@ msgid ""
 "it. <b>Alt Drag</b> to copy it to a single item in a group. <b>Shift Drag</"
 "b> to focus target on drop."
 msgstr ""
+"<b>拖动</b>效果到另一个时间轴剪辑、轨道或项目剪辑以复制它。<b>Alt + 拖动</b>"
+"将其复制到组中的单个项目。<b>Shift + 拖动</b>在放置时聚焦目标。"
 
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:648
 #, kde-format
@@ -28139,10 +28412,9 @@ msgid "Flip"
 msgstr "翻转"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#, fuzzy, kde-format
-#| msgid "Please configure the SAM2 plugin"
+#, kde-format
 msgid "Please configure the object detection plugin"
-msgstr "请配置 SAM2 插件"
+msgstr ""
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
 #, kde-format
@@ -28160,10 +28432,9 @@ msgid "The object detection plugin needs to be installed"
 msgstr ""
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgid "Configure…"
-msgstr "配置"
+msgstr ""
 
 #: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
@@ -28250,7 +28521,7 @@ msgstr "用户文件"
 #: src/filefilter.cpp:135
 #, kde-format
 msgid "Kdenlive Files"
-msgstr ""
+msgstr "Kdenlive 文件"
 
 #: src/filefilter.cpp:137
 #, kde-format
@@ -29169,7 +29440,7 @@ msgstr "Jean-Baptiste Mardelle"
 #, kde-format
 msgid ""
 "Core team member, main developer and maintainer, MLT, and KDE SC 4 / KF5 port"
-msgstr ""
+msgstr "核心团队成员，主要开发者和维护者，MLT，以及 KDE SC 4 / KF5 移植"
 
 #: src/main.cpp:298
 #, kde-format
@@ -29179,7 +29450,7 @@ msgstr "Julius Künzel"
 #: src/main.cpp:298
 #, kde-format
 msgid "Core team member, feature development, packaging, bug fixing"
-msgstr ""
+msgstr "核心团队成员，功能开发，打包，错误修复"
 
 #: src/main.cpp:299
 #, kde-format
@@ -29209,7 +29480,7 @@ msgstr "Simon A. Eugster"
 #: src/main.cpp:303
 #, kde-format
 msgid "Color scopes, decimal separator issue, bug fixing"
-msgstr ""
+msgstr "颜色示波器，小数分隔符问题，错误修复"
 
 #: src/main.cpp:304
 #, kde-format
@@ -29229,17 +29500,17 @@ msgstr "Farid Abdelnour"
 #: src/main.cpp:306
 #, kde-format
 msgid "Logo, promotion, testing"
-msgstr ""
+msgstr "Logo，推广，测试"
 
 #: src/main.cpp:307
 #, kde-format
 msgid "balooii"
-msgstr ""
+msgstr "balooii"
 
 #: src/main.cpp:307
 #, kde-format
 msgid "Monitor, scopes, and timeline QOL improvements"
-msgstr ""
+msgstr "监视器，示波器和时间线体验优化"
 
 #: src/main.cpp:308
 #, kde-format
@@ -29264,23 +29535,23 @@ msgstr "MLT 维护者、程序缺陷修复等"
 #: src/main.cpp:310
 #, kde-format
 msgid "Darby Johnston"
-msgstr ""
+msgstr "Darby Johnston"
 
 #: src/main.cpp:310
 #, kde-format
 msgid "OTIO rewrite"
-msgstr ""
+msgstr "OTIO 重写"
 
 #: src/main.cpp:311
 #, kde-format
 msgid "Bernd Jordan"
-msgstr ""
+msgstr "Bernd Jordan"
 
 #: src/main.cpp:311
 #, kde-format
 msgid ""
 "Core team member, documentation, effect UI and testing, community support"
-msgstr ""
+msgstr "核心团队成员，文档，效果 UI 和测试，社区支持"
 
 #: src/main.cpp:312
 #, kde-format
@@ -29290,7 +29561,7 @@ msgstr "Eugen Mohr"
 #: src/main.cpp:312
 #, kde-format
 msgid "Core team member, documentation maintainer, bug triaging, testing"
-msgstr ""
+msgstr "核心团队成员，文档维护者，错误分类，测试"
 
 #: src/main.cpp:313
 #, kde-format
@@ -29315,14 +29586,13 @@ msgstr "Massimo Stella"
 #: src/main.cpp:315
 #, kde-format
 msgid "Core team member, expert advice, testing"
-msgstr ""
+msgstr "核心团队成员，专业建议，测试"
 
 #: src/main.cpp:317
-#, fuzzy, kde-format
-#| msgid "Save animation as"
+#, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
-msgstr "另存动画为"
+msgstr ""
 
 #: src/main.cpp:322
 #, kde-format
@@ -29398,13 +29668,13 @@ msgstr "在 UI 中显示一些开发的特定功能，禁用所有素材排除�
 #: src/main.cpp:369
 #, kde-format
 msgid "Save a json report about components in the given path."
-msgstr ""
+msgstr "在给定路径中保存关于组件的 JSON 报告。"
 
 #: src/main.cpp:372
 #, kde-format
 msgid ""
 "Verify whether a Kdenlive project file is valid, print details, and exit."
-msgstr ""
+msgstr "验证 Kdenlive 项目文件是否有效，打印详细信息并退出。"
 
 #: src/main.cpp:375
 #, kde-format
@@ -29644,6 +29914,8 @@ msgid ""
 "all temporary files from <br/><b>%1</b> to the project file location and "
 "reload"
 msgstr ""
+"项目尚未保存。<br/>此操作将首先保存项目，然后将所有临时文件从 <br/><b>%1</b> "
+"移动到项目文件位置并重新加载"
 
 #: src/mainwindow.cpp:1229
 #, kde-format
@@ -29772,6 +30044,10 @@ msgid ""
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan, "
 "<shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
+"<shortcut>Shift + 拖动</shortcut>进行框选，<shortcut>Shift + 单击</shortcut>"
+"进行多选，<shortcut>Meta + 拖动</shortcut>将组合的剪辑移动到其他轨道，"
+"<shortcut>Ctrl + 拖动</shortcut>进行平移，<shortcut>Shift + 悬停</shortcut>进"
+"行快进/快退"
 
 #: src/mainwindow.cpp:2377
 #, kde-kuit-format
@@ -29782,6 +30058,10 @@ msgid ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan, <shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
+"<shortcut>Shift + 拖动</shortcut>进行框选，<shortcut>Shift + 单击</shortcut>"
+"进行多选，<shortcut>Meta + Alt + 拖动</shortcut>将组合的剪辑移动到其他轨道，"
+"<shortcut>Ctrl + 拖动</shortcut>进行平移，<shortcut>Shift + 悬停</shortcut>进"
+"行快进/快退"
 
 #: src/mainwindow.cpp:2381
 #, kde-format
@@ -30029,7 +30309,7 @@ msgstr "导出按钮"
 #: src/mainwindow_actions.cpp:141
 #, kde-format
 msgid "Delete Timeline Selection"
-msgstr ""
+msgstr "删除时间线选中项"
 
 #: src/mainwindow_actions.cpp:143
 #: src/timeline2/view/qml/AudioRecordButton.qml:155
@@ -30892,12 +31172,12 @@ msgstr "保存片段部分到素材箱"
 #: src/mainwindow_actions.cpp:924
 #, kde-format
 msgid "Enable Selected Clips"
-msgstr ""
+msgstr "启用选中的剪辑"
 
 #: src/mainwindow_actions.cpp:926
 #, kde-format
 msgid "Disable Selected Clips"
-msgstr ""
+msgstr "禁用选中的剪辑"
 
 #: src/mainwindow_actions.cpp:931
 #, kde-format
@@ -30953,7 +31233,7 @@ msgstr "分割片段"
 #: src/mainwindow_actions.cpp:966
 #, kde-format
 msgid "Replace with Bin Selection"
-msgstr ""
+msgstr "替换为资源库选中项"
 
 #: src/mainwindow_actions.cpp:969
 #, kde-format
@@ -31063,7 +31343,7 @@ msgstr "移除所有轨道中的空白区域"
 #: src/mainwindow_actions.cpp:1035
 #, kde-format
 msgid "Switch Solo Audio Track"
-msgstr ""
+msgstr "切换单独音轨"
 
 #: src/mainwindow_actions.cpp:1038
 #, kde-format
@@ -32331,6 +32611,9 @@ msgid ""
 "shortcut> or <shortcut>arrows</shortcut> to seek, <shortcut>Ctrl wheel</"
 "shortcut> to zoom"
 msgstr ""
+"<shortcut>单击</shortcut>播放，<shortcut>双击</shortcut>全屏，<shortcut>悬停"
+"右侧</shortcut>显示工具栏，<shortcut>滚轮</shortcut>或<shortcut>方向键</"
+"shortcut>跳转，<shortcut>Ctrl+滚轮</shortcut>缩放"
 
 #: src/monitor/view/EffectToolBar.qml:68 src/monitor/view/MaskToolBar.qml:58
 #: src/monitor/view/MultiScreenToolBar.qml:67
@@ -32379,7 +32662,7 @@ msgstr "移动工具栏"
 #: src/monitor/view/EffectToolBar.qml:172
 #, kde-format
 msgid "Automatic Keyframes is ON"
-msgstr ""
+msgstr "自动关键帧已开启"
 
 #: src/monitor/view/MaskToolBar.qml:64
 #, kde-format
@@ -32788,7 +33071,7 @@ msgstr "未知许可证"
 #: src/onlineresources/resourcewidget.cpp:612
 #, kde-format
 msgid "Please be patient while the preview is loading"
-msgstr ""
+msgstr "预览加载中，请耐心等待"
 
 #: src/onlineresources/resourcewidget.cpp:620
 #, kde-format
@@ -32818,6 +33101,8 @@ msgid ""
 "Using these resources may be restricted by license terms or local laws.\n"
 "Do you want to add license attribution to your Project Notes?"
 msgstr ""
+"使用这些资源可能受许可条款或当地法律的限制。\n"
+"是否要将许可署名添加到项目说明中？"
 
 #: src/onlineresources/resourcewidget.cpp:707
 #, kde-format
@@ -32858,7 +33143,7 @@ msgstr "数据已导入"
 #: src/onlineresources/resourcewidget.cpp:789
 #, kde-format
 msgid "Try importing again to establish a new connection"
-msgstr ""
+msgstr "请尝试重新导入以建立新连接"
 
 #: src/onlineresources/resourcewidget.cpp:790
 #, kde-format
@@ -33150,7 +33435,7 @@ msgstr ""
 #: src/project/dialogs/archivewidget.cpp:428
 #, kde-format
 msgid "Archive contains an unsafe path or symbolic link"
-msgstr ""
+msgstr "归档包含不安全的路径或符号链接"
 
 #: src/project/dialogs/archivewidget.cpp:452
 #, kde-format
@@ -33266,12 +33551,12 @@ msgstr "归档项目时出错：%1"
 #, kde-format
 msgid ""
 "Extraction destination must be a directory and must not be a symbolic link"
-msgstr ""
+msgstr "解压目标必须是目录，且不能是符号链接"
 
 #: src/project/dialogs/archivewidget.cpp:1398
 #, kde-format
 msgid "Extraction destination must be empty"
-msgstr ""
+msgstr "解压目标必须为空"
 
 #: src/project/dialogs/archivewidget.cpp:1408
 #, kde-format
@@ -33309,32 +33594,32 @@ msgstr "显示 %1 的备份文件"
 #: src/project/dialogs/guidecategories.cpp:31
 #, kde-format
 msgid "Project Bin Tags"
-msgstr ""
+msgstr "项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:34
 #, kde-format
 msgid "Delete Tag"
-msgstr ""
+msgstr "删除标签"
 
 #: src/project/dialogs/guidecategories.cpp:36
 #, kde-format
 msgid "Add a Project Bin tag"
-msgstr ""
+msgstr "添加项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:37
 #, kde-format
 msgid "Edit the selected Project Bin tag"
-msgstr ""
+msgstr "编辑选中的项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:38
 #, kde-format
 msgid "Delete the selected Project Bin tag"
-msgstr ""
+msgstr "删除选中的项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:52
 #, kde-format
 msgid "Edit Project Bin Tag"
-msgstr ""
+msgstr "编辑项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:52
 #, kde-format
@@ -33349,12 +33634,12 @@ msgstr "此颜色已用于另一个类别"
 #: src/project/dialogs/guidecategories.cpp:158
 #, kde-format
 msgid "Custom Tag"
-msgstr ""
+msgstr "自定义标签"
 
 #: src/project/dialogs/guidecategories.cpp:170
 #, kde-format
 msgid "Custom Tag (%1)"
-msgstr ""
+msgstr "自定义标签 (%1)"
 
 #: src/project/dialogs/guidecategories.cpp:173
 #, kde-format
@@ -33364,7 +33649,7 @@ msgstr "类别 %1"
 #: src/project/dialogs/guidecategories.cpp:194
 #, kde-format
 msgid "Delete Project Bin Tag"
-msgstr ""
+msgstr "删除项目资源库标签"
 
 #: src/project/dialogs/guidecategories.cpp:194
 #, kde-format
@@ -33606,17 +33891,17 @@ msgstr "任意"
 #: src/project/dialogs/profilewidget.cpp:362
 #, kde-format
 msgid "Landscape"
-msgstr ""
+msgstr "横向"
 
 #: src/project/dialogs/profilewidget.cpp:362
 #, kde-format
 msgid "Portrait"
-msgstr ""
+msgstr "纵向"
 
 #: src/project/dialogs/profilewidget.cpp:362
 #, kde-format
 msgid "Square"
-msgstr ""
+msgstr "方形"
 
 #: src/project/dialogs/profilewidget.cpp:366
 #, kde-format
@@ -34236,7 +34521,7 @@ msgstr "无法打开备份项目文件"
 #: src/project/projectmanager.cpp:977
 #, kde-format
 msgid "Failed to open project file <b>%1</b>."
-msgstr ""
+msgstr "无法打开项目文件 <b>%1</b>。"
 
 #: src/project/projectmanager.cpp:983
 #, kde-format
@@ -34374,7 +34659,7 @@ msgstr "复制片段至新序列"
 #: src/project/projectmanager.cpp:2681
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
-msgstr ""
+msgstr "<br>锁定者：%2 上的进程 %1。"
 
 #: src/project/projectmanager.cpp:2684
 #, kde-format
@@ -34382,16 +34667,18 @@ msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
+"项目 <b>\"%1\"</b> 似乎已在另一个 Kdenlive 会话中打开。%2<br><br>在两个会话中"
+"同时打开它可能会导致数据丢失。"
 
 #: src/project/projectmanager.cpp:2688
 #, kde-format
 msgid "Project Already Opened"
-msgstr ""
+msgstr "项目已打开"
 
 #: src/project/projectmanager.cpp:2688
 #, kde-format
 msgid "Open Anyway"
-msgstr ""
+msgstr "仍要打开"
 
 #: src/project/transcodeseek.cpp:47 src/project/transcodeseek.cpp:60
 #, kde-format
@@ -35707,12 +35994,12 @@ msgstr "无法移动所选组合"
 #: src/timeline2/model/timelinefunctions.cpp:1243
 #, kde-format
 msgid "Enable clips"
-msgstr ""
+msgstr "启用剪辑"
 
 #: src/timeline2/model/timelinefunctions.cpp:1243
 #, kde-format
 msgid "Disable clips"
-msgstr ""
+msgstr "禁用剪辑"
 
 #: src/timeline2/model/timelinefunctions.cpp:1259
 #, kde-format
@@ -36277,12 +36564,12 @@ msgstr "在波纹模式中调整大小。"
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:296
 #, kde-format
 msgid "Resize All to Same Duration"
-msgstr ""
+msgstr "将所有剪辑调整为相同持续时间"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:297
 #, kde-format
 msgid "Resize Each Clip Using Available Space"
-msgstr ""
+msgstr "使用可用空间调整每个剪辑的大小"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:302
 #, kde-format
@@ -36295,11 +36582,17 @@ msgid ""
 "\n"
 "Use Ripple mode to push other clips out of the way\n"
 msgstr ""
+"空间不足，无法将所有剪辑调整到请求的持续时间。\n"
+"\n"
+"您可以将所有剪辑调整为相同的 %1 帧持续时间，使用可用空间\n"
+"调整每个剪辑的大小，或中止操作\n"
+"\n"
+"使用波纹模式推开其他剪辑\n"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:306
 #, kde-format
 msgid "Not Enough Space"
-msgstr ""
+msgstr "空间不足"
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:432
 #, kde-format
@@ -36357,7 +36650,7 @@ msgstr[0] " 轨道"
 #, kde-format
 msgid "Warning: %1 clip will be deleted."
 msgid_plural "Warning: %1 clips will be deleted."
-msgstr[0] ""
+msgstr[0] "警告：将删除 %1 个剪辑。"
 
 #: src/timeline2/view/previewmanager.cpp:81
 #, kde-format
@@ -36701,7 +36994,7 @@ msgstr "拖动时间轴时无法进行操作"
 #: src/timeline2/view/timelinecontroller.cpp:971
 #, kde-format
 msgid "Could not duplicate clip"
-msgstr ""
+msgstr "无法复制剪辑"
 
 #: src/timeline2/view/timelinecontroller.cpp:1029
 #: src/timeline2/view/timelinecontroller.cpp:5883
@@ -36777,7 +37070,7 @@ msgstr "无法移除所有片段"
 #: src/timeline2/view/timelinecontroller.cpp:3220
 #, kde-format
 msgid "Select an audio track to activate solo mode"
-msgstr ""
+msgstr "选择一个音轨以激活单独模式"
 
 #: src/timeline2/view/timelinecontroller.cpp:3272
 #: src/timeline2/view/timelinecontroller.cpp:3277
@@ -36807,22 +37100,22 @@ msgstr "请点击轨道的目标区段以选择目标轨道"
 #: src/timeline2/view/timelinecontroller.cpp:3804
 #, kde-format
 msgid "Clip not found in project bin"
-msgstr ""
+msgstr "在项目资源库中未找到剪辑"
 
 #: src/timeline2/view/timelinecontroller.cpp:3812
 #, kde-format
 msgid "No timecode metadata found in clip"
-msgstr ""
+msgstr "在剪辑中未找到时间码元数据"
 
 #: src/timeline2/view/timelinecontroller.cpp:3818
 #, kde-format
 msgid "Please select a target track"
-msgstr ""
+msgstr "请选择一个目标轨道"
 
 #: src/timeline2/view/timelinecontroller.cpp:3824
 #, kde-format
 msgid "Failed to insert clip at %1 on track %2"
-msgstr ""
+msgstr "在轨道 %2 的 %1 处插入剪辑失败"
 
 #: src/timeline2/view/timelinecontroller.cpp:3875
 #, kde-format
@@ -36905,39 +37198,41 @@ msgid ""
 "No replacement clip selected in project bin. Select a clip in the bin and "
 "try this action again, or import a new clip."
 msgstr ""
+"未在项目资源库中选择替换剪辑。请在资源库中选择一个剪辑并重试此操作，或导入一"
+"个新剪辑。"
 
 #: src/timeline2/view/timelinecontroller.cpp:4714
 #: src/timeline2/view/timelinecontroller.cpp:4770
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
-msgstr ""
+msgstr "替换剪辑"
 
 #: src/timeline2/view/timelinecontroller.cpp:4714
 #, kde-format
 msgid "Import New Clip"
-msgstr ""
+msgstr "导入新剪辑"
 
 #: src/timeline2/view/timelinecontroller.cpp:4757
 #, kde-format
 msgid "Incompatible clip types for replacement"
-msgstr ""
+msgstr "用于替换的剪辑类型不兼容"
 
 #: src/timeline2/view/timelinecontroller.cpp:4764
 #, kde-format
 msgid "Replace clip <b>%1</b> with <b>%2</b>?"
-msgstr ""
+msgstr "将剪辑 <b>%1</b> 替换为 <b>%2</b>？"
 
 #: src/timeline2/view/timelinecontroller.cpp:4767
 #, kde-format
 msgid "Replace <b>%1</b> clip with <b>%2</b>?"
 msgid_plural "Replace <b>%1</b> clips with <b>%2</b>?"
-msgstr[0] ""
+msgstr[0] "将 <b>%1</b> 个剪辑替换为 <b>%2</b>？"
 
 #: src/timeline2/view/timelinecontroller.cpp:4770
 #, kde-format
 msgid "Replace Clip"
-msgstr ""
+msgstr "替换剪辑"
 
 #: src/timeline2/view/timelinecontroller.cpp:4994
 #, kde-format
@@ -36982,7 +37277,7 @@ msgstr[0] "插入轨道"
 #: src/timeline2/view/timelinecontroller.cpp:5949
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
-msgstr ""
+msgstr "当前项目中没有字幕。无法导出。"
 
 #: src/timeline2/view/timelinecontroller.cpp:5960
 #, kde-format
@@ -37097,11 +37392,6 @@ msgstr "不改变大小"
 #, kde-format
 msgid "Close %1"
 msgstr "关闭 %1"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "启用从混音器到录音的音频监视"
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
@@ -37414,12 +37704,12 @@ msgstr "添加图像…"
 #: src/titler/titlewidget.cpp:475
 #, kde-format
 msgid "Undo"
-msgstr ""
+msgstr "撤销"
 
 #: src/titler/titlewidget.cpp:483
 #, kde-format
 msgid "Redo"
-msgstr ""
+msgstr "重做"
 
 #: src/titler/titlewidget.cpp:492
 #, kde-format
@@ -37439,7 +37729,7 @@ msgstr "下载新的标题模板…"
 #: src/titler/titlewidget.cpp:577
 #, kde-format
 msgid "Move / Resize"
-msgstr ""
+msgstr "移动 / 调整大小"
 
 #: src/titler/titlewidget.cpp:622
 #, kde-format
@@ -37454,7 +37744,7 @@ msgstr "创建标题"
 #: src/titler/titlewidget.cpp:740
 #, kde-format
 msgid "Keep Aspect Ratio"
-msgstr ""
+msgstr "保持宽高比"
 
 #: src/titler/titlewidget.cpp:916
 #, kde-format
@@ -37483,12 +37773,12 @@ msgstr "添加图像"
 #: src/titler/titlewidget.cpp:3345
 #, kde-format
 msgid "Z-Index"
-msgstr ""
+msgstr "Z 轴顺序"
 
 #: src/titler/titlewidget.cpp:1638
 #, kde-format
 msgid "Change Value"
-msgstr ""
+msgstr "更改值"
 
 #: src/titler/titlewidget.cpp:1903
 #, kde-format
@@ -37515,71 +37805,71 @@ msgstr "+Y"
 #: src/titler/titlewidget.cpp:1975
 #, kde-format
 msgid "Change Background"
-msgstr ""
+msgstr "更改背景"
 
 #: src/titler/titlewidget.cpp:2150
 #, kde-format
 msgid ""
 "Mixed text selection: showing the first selected character. Changing a value "
 "applies it to the selection."
-msgstr ""
+msgstr "混合文本选择：显示第一个选中的字符。更改值将应用于所选内容。"
 
 #: src/titler/titlewidget.cpp:2174
 #, kde-format
 msgid ""
 "Mixed outline widths: showing the first selected character. Changing the "
 "width applies only that property to the selection."
-msgstr ""
+msgstr "混合轮廓宽度：显示第一个选中的字符。更改宽度仅将该属性应用于所选内容。"
 
 #: src/titler/titlewidget.cpp:2175
 #, kde-format
 msgid ""
 "Outline width. Applies to selected text, or to the whole object outside text "
 "editing."
-msgstr ""
+msgstr "轮廓宽度。适用于选定的文本，或在文本编辑之外适用于整个对象。"
 
 #: src/titler/titlewidget.cpp:2177
 #, kde-format
 msgid ""
 "Mixed outline colors: showing the first selected character. Changing the "
 "color preserves each character's outline width."
-msgstr ""
+msgstr "混合轮廓颜色：显示第一个选中的字符。更改颜色将保留每个字符的轮廓宽度。"
 
 #: src/titler/titlewidget.cpp:2178
 #, kde-format
 msgid ""
 "Outline color. Applies to selected text, or to the whole object outside text "
 "editing."
-msgstr ""
+msgstr "轮廓颜色。适用于选定的文本，或在文本编辑之外适用于整个对象。"
 
 #: src/titler/titlewidget.cpp:2190
 #, kde-format
 msgid "Selection-only shadows require an updated MLT title renderer."
-msgstr ""
+msgstr "仅选中的阴影需要更新后的 MLT 标题渲染器。"
 
 #: src/titler/titlewidget.cpp:2191
 #, kde-format
 msgid ""
 "Mixed shadows: showing the first selected character. Changes apply only the "
 "edited property."
-msgstr ""
+msgstr "混合阴影：显示第一个选中的字符。更改仅应用已编辑的属性。"
 
 #: src/titler/titlewidget.cpp:2192
 #, kde-format
 msgid ""
 "Shadow. Applies to selected text, or to the whole object outside text "
 "editing."
-msgstr ""
+msgstr "阴影。适用于选中的文字，或者在文字编辑之外应用到整个对象。"
 
 #: src/titler/titlewidget.cpp:2295
 #, kde-format
 msgid "Update Text"
-msgstr ""
+msgstr "更新文本"
 
 #: src/titler/titlewidget.cpp:2348
 #, kde-format
 msgid "Update Shape"
-msgstr ""
+msgstr "更新形状"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotate)
 #: src/titler/titlewidget.cpp:2416 src/ui/titlewidget_ui.ui:526
@@ -37621,7 +37911,7 @@ msgstr[0] "此标题有 %1 个缺失元素"
 #: src/titler/titlewidget.cpp:2702
 #, kde-format
 msgid "Remove missing elements"
-msgstr ""
+msgstr "移除缺失的元素"
 
 #: src/titler/titlewidget.cpp:2762
 #, kde-format
@@ -37636,7 +37926,7 @@ msgstr "添加为新标题"
 #: src/titler/titlewidget.cpp:2810
 #, kde-format
 msgid "Delete Missing Items"
-msgstr ""
+msgstr "删除缺失的项目"
 
 #: src/titler/titlewidget.cpp:2828
 #, kde-format
@@ -37646,7 +37936,7 @@ msgstr "缺少以下文件："
 #: src/titler/titlewidget.cpp:2836
 #, kde-format
 msgid "All missing files recovered"
-msgstr ""
+msgstr "所有丢失的文件已恢复"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, search_line)
 #: src/titler/titlewidget.cpp:2842 src/ui/textbasededit_ui.ui:263
@@ -37657,7 +37947,7 @@ msgstr "搜索"
 #: src/titler/titlewidget.cpp:2859
 #, kde-format
 msgid "Enter folder for search"
-msgstr ""
+msgstr "输入要搜索的文件夹"
 
 #: src/titler/titlewidget.cpp:3123
 #, kde-format
@@ -37674,17 +37964,17 @@ msgstr "结束视图"
 #: src/titler/titlewidget.cpp:3889
 #, kde-format
 msgid "Update Shadow"
-msgstr ""
+msgstr "更新阴影"
 
 #: src/titler/titlewidget.cpp:3914
 #, kde-format
 msgid "Typewriter Effect"
-msgstr ""
+msgstr "打字机效果"
 
 #: src/titler/titlewidget.cpp:4040
 #, kde-format
 msgid "Insert Pattern"
-msgstr ""
+msgstr "插入图案"
 
 #: src/titler/unicodedialog.cpp:91
 #, kde-format
@@ -39104,36 +39394,34 @@ msgstr "播放和渲染时防止休眠"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/ui/configenv_ui.ui:532
-#, fuzzy, kde-format
-#| msgid "Online Resources"
+#, kde-format
 msgid "System Resources"
-msgstr "在线资源"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:538
 #, kde-format
 msgid ""
 "Setting the value too low can lead to renders being aborted without warning."
-msgstr ""
+msgstr "将此值设置得太低可能会导致渲染在没有警告的情况下中止。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_lowMemoryThreshold)
 #: src/ui/configenv_ui.ui:556
 #, kde-format
 msgid "Warn when free memory during rendering is below:"
-msgstr ""
+msgstr "当渲染期间可用内存低于以下值时发出警告："
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
 #: src/ui/configenv_ui.ui:569
 #, kde-format
 msgid " MB"
-msgstr ""
+msgstr " MB"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
 #: src/ui/configenv_ui.ui:590
-#, fuzzy, kde-format
-#| msgid "Job description"
+#, kde-format
 msgid " descriptors"
-msgstr "任务描述"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configenv_ui.ui:603
@@ -39527,7 +39815,7 @@ msgstr "代理"
 #: src/ui/configprojectdefaults_ui.ui:53
 #, kde-format
 msgid "Markers and Tags"
-msgstr ""
+msgstr "标记和标签"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableproxy)
 #: src/ui/configproxy_ui.ui:21
@@ -39910,7 +40198,7 @@ msgstr "添加效果时时移到片段"
 #: src/ui/configtimeline_ui.ui:87
 #, kde-format
 msgid "Return playhead to start position on stop"
-msgstr ""
+msgstr "停止时将播放头返回到起始位置"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: src/ui/configtimeline_ui.ui:101
@@ -40987,7 +41275,7 @@ msgstr "样式"
 #: src/ui/managesubtitles_ui.ui:323
 #, kde-format
 msgid "Edit…"
-msgstr ""
+msgstr "编辑…"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
 #: src/ui/managesubtitles_ui.ui:354
@@ -41864,7 +42152,7 @@ msgstr "错误日志"
 #: src/ui/renderwidget_ui.ui:1065
 #, kde-format
 msgid "After rendering:"
-msgstr ""
+msgstr "渲染后："
 
 #. i18n: ectx: attribute (title), widget (QWidget, scriptsTab)
 #: src/ui/renderwidget_ui.ui:1098
@@ -42773,26 +43061,3 @@ msgstr "%1 分"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 小时"
-
-#~ msgid "NAME OF TRANSLATORS"
-#~ msgstr ""
-#~ "AngelSherry, DuckSoft, fangzheng, Guo Yunhe, ikochina, magsom, Monstorix, "
-#~ "mrwang, ovo-Tim, phone-burner, Tyson Tan, Wu Junjie(ShiroAzusa), Yuchen "
-#~ "Deng, Zhang Jie, 大宝, 潘晓宇, 阎金昭"
-
-#~ msgid "EMAIL OF TRANSLATORS"
-#~ msgstr ""
-#~ "angelsherry@kde.org, ducksoft@kde.org, fangzheng@kde.org, i@guoyunhe.me, "
-#~ "ikochina@kde.org, magsom@kde.org, Monstorix@kde.org, mywang@kde.org, ovo-"
-#~ "Tim@kde.org, phone-burner@kde.org, tds00@qq.com, azusa@shiroazusa.net, "
-#~ "loaden@kde.org, zhangjie@kde.org, linux.dabao@gmail.com, panxiaoyu6@kde."
-#~ "org, leonardyan@kde.org"
-
-#~ msgid "Capture is not yet available on Mac OS X."
-#~ msgstr "捕获功能暂不支持 macOS。"
-
-#~ msgid "Default capture device"
-#~ msgstr "默认捕获设备"
-
-#~ msgid "Screen grab"
-#~ msgstr "屏幕捕获"

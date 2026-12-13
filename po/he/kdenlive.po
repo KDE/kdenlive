@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2026-11-20 11:00+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -23030,29 +23030,35 @@ msgstr "הוספת תגית"
 msgid "New tag"
 msgstr "תגית חדשה"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "לא נמצא התקן שמע"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "תסדיר ההקלטה כוון ל־%1 ערוצים, %2 הרץ."
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "%1 בעיבוד"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "צג %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "לא ניתן לקרוא את התיקייה %1"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23060,11 +23066,34 @@ msgid ""
 msgstr ""
 "שמע במעקב. לחיצה על <b>רווח</b> תתחיל/תשהה את ההקלטה, <b>Esc</b> לסיום."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "יש להפעיל מעקב שמע מהמערבל כדי להקליט"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "צילום"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "הקובץ כבר קיים"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "תסדיר וידאו לא נתמך: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "הקובץ כבר קיים"
 
 #: src/core.cpp:176
 #, kde-format
@@ -37268,11 +37297,6 @@ msgstr "לא לשנות גודל"
 #, kde-format
 msgid "Close %1"
 msgstr "סגירת %1"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "יש להפעיל מעקב שמע מהמערבל כדי להקליט"
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format

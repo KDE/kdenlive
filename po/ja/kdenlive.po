@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2026-08-27 00:59+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -23785,42 +23785,71 @@ msgstr "トラックの追加"
 msgid "New tag"
 msgstr ""
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, fuzzy, kde-format
 #| msgid "No image found"
 msgid "No audio device found"
 msgstr "画像が見つかりません"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "%1を処理中"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "モニタ %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot create folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "フォルダ %1 を作成できません。"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
 "end."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr ""
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, fuzzy, kde-format
 #| msgid "Capture"
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "キャプチャ"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "Profile already exists"
+msgid "A file is already open"
+msgstr "プロファイルは既に存在しています"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "未対応のビデオ形式です: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "Profile already exists"
+msgid "%1 already exists"
+msgstr "プロファイルは既に存在しています"
 
 #: src/core.cpp:176
 #, kde-format
@@ -38535,11 +38564,6 @@ msgstr "サイズ変更"
 #, kde-format
 msgid "Close %1"
 msgstr "%1 を閉じる"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr ""
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format

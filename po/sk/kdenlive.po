@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -8027,19 +8027,15 @@ msgstr ""
 "Bitová rýchlosť zdroja,Šírka zdroja,Výška zdroja,Komentár zdroja"
 
 #: data/effects/dynamictext.xml:185
-#, fuzzy, kde-format
-#| msgid ""
-#| "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
-#| "File date (local),Source frame rate,Source codec,Source bit rate,Source "
-#| "width,Source height,Source comment"
+#, kde-format
 msgid ""
 "Timecode,Frame number,Frame number + 1,File name,Base name,Creation date,"
 "File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
 "rate,Source width,Source height,Source comment"
 msgstr ""
-"Časový kód,Číslo snímky,Názov súboru,Základný názov,Dátum vytvorenia,Dátum "
-"súboru (GMT),Dátum súboru (lokálny),Rýchlosť snímok zdroja,Kodek zdroja,"
-"Bitová rýchlosť zdroja,Šírka zdroja,Výška zdroja,Komentár zdroja"
+"Časový kód,Číslo snímky,Číslo snímky + 1,Názov súboru,Základný názov,Dátum "
+"vytvorenia,Dátum súboru (GMT),Dátum súboru (lokálny),Rýchlosť snímok zdroja,"
+"Kodek zdroja,Bitová rýchlosť zdroja,Šírka zdroja,Výška zdroja,Komentár zdroja"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -23951,27 +23947,33 @@ msgstr "Pridať štítok"
 msgid "New tag"
 msgstr "Nová značka"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "Nenašlo sa žiadne zvukové zariadenie"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "Formát nahrávania upravený na %1 kanálov, %2 Hz."
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
 msgstr "Chyba prístupu k %1"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "Sledovanie cez %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "Nie je možné čítať priečinok %1"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23980,11 +23982,34 @@ msgstr ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
 "end."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "Povoliť monitorovanie zvuku z mixéra pre nahrávanie"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "zachytiť"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "Súbor už existuje"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "Nepodporovaný video formát: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "Súbor už existuje"
 
 #: src/core.cpp:176
 #, kde-format
@@ -24050,16 +24075,21 @@ msgid ""
 "applications. You can disable the file descriptors check from Kdenlive's "
 "settings, in the environment page."
 msgstr ""
+"Vášmu systému dochádzajú deskriptory súborov (dostupných %1). To môže viesť "
+"k pádom. Všetko sledovanie súborov bolo zastavené, aby sa ušetrili "
+"prostriedky. Skontrolujte, či môžete v systéme zvýšiť limit, alebo zatvorte "
+"iné aplikácie. Kontrolu deskriptorov súborov môžete vypnúť v nastaveniach "
+"Kdenlive na stránke prostredia."
 
 #: src/core.cpp:543 src/core.cpp:558
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
-msgstr ""
+msgstr "Málo systémových prostriedkov, sledovanie súborov sa vypína (%1)."
 
 #: src/core.cpp:563 src/core.cpp:569
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
-msgstr ""
+msgstr "Prostriedky v poriadku, sledovanie súborov sa znova spúšťa"
 
 #: src/core.cpp:886
 #, kde-format
@@ -29126,10 +29156,9 @@ msgid "Flip"
 msgstr "Prevrátiť"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#, fuzzy, kde-format
-#| msgid "Please configure the SAM2 plugin"
+#, kde-format
 msgid "Please configure the object detection plugin"
-msgstr "Prosím, nakonfigurujte modul SAM2"
+msgstr "Nastavte modul detekcie objektov"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
 #, kde-format
@@ -29144,13 +29173,12 @@ msgstr "Modul masky spadol"
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
 msgid "The object detection plugin needs to be installed"
-msgstr ""
+msgstr "Modul detekcie objektov musí byť nainštalovaný"
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgid "Configure…"
-msgstr "Nastaviť"
+msgstr "Nastaviť..."
 
 #: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
@@ -30317,11 +30345,10 @@ msgid "Core team member, expert advice, testing"
 msgstr "Člen hlavného tímu, odborné rady, testovanie"
 
 #: src/main.cpp:317
-#, fuzzy, kde-format
-#| msgid "Save animation as"
+#, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
-msgstr "Uložiť animáciu ako"
+msgstr "Prekladateľské tímy KDE"
 
 #: src/main.cpp:322
 #, kde-format
@@ -30793,13 +30820,7 @@ msgid "Zoom Level: %1/%2"
 msgstr "Úroveň priblíženia: %1/%2"
 
 #: src/mainwindow.cpp:2373
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta "
-#| "drag</shortcut> to move a grouped clip to another track, <shortcut>Ctrl "
-#| "drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -30807,18 +30828,14 @@ msgid ""
 "move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan, "
 "<shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
-"click</shortcut> for multiple selection, <shortcut>Meta drag</shortcut> to "
-"move a grouped clip to another track, <shortcut>Ctrl drag</shortcut> to pan"
+"<shortcut>Shift + ťahanie</shortcut> pre výber obdĺžnikom, <shortcut>Shift + "
+"kliknutie</shortcut> pre viacnásobný výber, <shortcut>Meta + ťahanie</"
+"shortcut> na presun zoskupeného klipu na inú stopu, <shortcut>Ctrl + "
+"ťahanie</shortcut> na posun, <shortcut>Shift + prejdenie myšou</shortcut> na "
+"prehľadávanie"
 
 #: src/mainwindow.cpp:2377
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "<shortcut>Shift drag</shortcut> for rubber-band selection, "
-#| "<shortcut>Shift click</shortcut> for multiple selection, <shortcut>Meta + "
-#| "Alt drag</shortcut> to move a grouped clip to another track, "
-#| "<shortcut>Ctrl drag</shortcut> to pan"
+#, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
 "<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
@@ -30826,10 +30843,11 @@ msgid ""
 "shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
 "shortcut> to pan, <shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
-"<shortcut>Shift drag</shortcut> for rubber-band selection, <shortcut>Shift "
-"click</shortcut> for multiple selection, <shortcut>Meta + Alt drag</"
-"shortcut> to move a grouped clip to another track, <shortcut>Ctrl drag</"
-"shortcut> to pan"
+"<shortcut>Shift + ťahanie</shortcut> pre výber obdĺžnikom, <shortcut>Shift + "
+"kliknutie</shortcut> pre viacnásobný výber, <shortcut>Meta + Alt + ťahanie</"
+"shortcut> na presun zoskupeného klipu na inú stopu, <shortcut>Ctrl + "
+"ťahanie</shortcut> na posun, <shortcut>Shift + prejdenie myšou</shortcut> na "
+"prehľadávanie"
 
 #: src/mainwindow.cpp:2381
 #, kde-format
@@ -38311,11 +38329,6 @@ msgstr "Nezmeniť veľkosť"
 msgid "Close %1"
 msgstr "Zavrieť %1"
 
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "Povoliť monitorovanie zvuku z mixéra pre nahrávanie"
-
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
 msgid "Rename Sequence"
@@ -40356,10 +40369,9 @@ msgstr "Zabrániť prechodu do režimu spánku počas prehrávania a vykresľova
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/ui/configenv_ui.ui:532
-#, fuzzy, kde-format
-#| msgid "Online Resources"
+#, kde-format
 msgid "System Resources"
-msgstr "Online zdroje"
+msgstr "Systémové prostriedky"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:538
@@ -40383,16 +40395,15 @@ msgstr " MB"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
 #: src/ui/configenv_ui.ui:590
-#, fuzzy, kde-format
-#| msgid "Job description"
+#, kde-format
 msgid " descriptors"
-msgstr "Popis úlohy"
+msgstr " deskriptorov"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configenv_ui.ui:603
 #, kde-format
 msgid "Warn on low file descriptors availability:"
-msgstr ""
+msgstr "Upozorniť na nízku dostupnosť deskriptorov súborov:"
 
 #. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
 #: src/ui/configenv_ui.ui:623
@@ -40403,6 +40414,10 @@ msgid ""
 "no descriptor is available, Kdenlive might crash. Disable the check by "
 "setting the value to zero."
 msgstr ""
+"Deskriptory súborov sú systémové nastavenie, ktoré určuje maximálny počet "
+"súčasne otvorených súborov na vašom počítači. Ak je otvorených príliš veľa "
+"súborov a nie je dostupný žiadny deskriptor, Kdenlive môže spadnúť. Kontrolu "
+"vypnete nastavením hodnoty na nulu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27

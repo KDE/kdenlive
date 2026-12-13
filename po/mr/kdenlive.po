@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2013-03-28 14:37+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -23281,39 +23281,65 @@ msgstr "प्रतिमा जोडा"
 msgid "New tag"
 msgstr ""
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, fuzzy, kde-format
 #| msgid "Bitrate"
 msgid "No audio device found"
 msgstr "बिटदर"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, fuzzy, kde-format
 msgid "Error accessing %1"
 msgstr "संग्रह करत आहे"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, fuzzy, kde-format
 msgid "Monitoring through %1"
 msgstr "मॉनिटर %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+msgid "Cannot record to %1: %2"
+msgstr "फाईल उघडतेवेळी त्रुटी"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
 "end."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr ""
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, fuzzy, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "कॅपचर: %1"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+msgid "A file is already open"
+msgstr "फाईल विस्तारण"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgid "Unsupported audio format"
+msgstr "संयोजना"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+msgid "%1 already exists"
+msgstr "फाईल विस्तारण"
 
 #: src/core.cpp:176
 #, kde-format
@@ -37390,11 +37416,6 @@ msgstr "आकार बदला"
 #| msgid "Close"
 msgid "Close %1"
 msgstr "बंद करा"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr ""
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, fuzzy, kde-format

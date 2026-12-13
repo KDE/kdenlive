@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2023-07-14 22:01+0100\n"
 "Last-Translator: Jose Jorge <jjorge@free.fr>\n"
 "Language-Team: português <pt@li.org>\n"
@@ -24258,30 +24258,36 @@ msgstr "Adicionar uma Marca"
 msgid "New tag"
 msgstr "Nova marca"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, fuzzy, kde-format
 #| msgid "No audio track found"
 msgid "No audio device found"
 msgstr "Nenhuma faixa de áudio encontrada"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "A processar a %1"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "Monitor %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "Não é possível ler a pasta %1"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -24290,12 +24296,36 @@ msgstr ""
 "A monitorizar o áudio. Carregue em <b>Espaço</b> para iniciar/pausar a "
 "gravação e em <b>Esc</b>  para terminar."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, fuzzy, kde-format
+#| msgid "Enable edit mode in monitor to edit effect"
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "Activar o modo de edição no monitor para editar o efeito"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, fuzzy, kde-format
 #| msgid "Capture"
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "Captura"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "O ficheiro já existe"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "Formato de vídeo não suportado: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "O ficheiro já existe"
 
 #: src/core.cpp:176
 #, kde-format
@@ -39125,12 +39155,6 @@ msgstr "Dimensionar"
 #| msgid "Close"
 msgid "Close %1"
 msgstr "Fechar"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, fuzzy, kde-format
-#| msgid "Enable edit mode in monitor to edit effect"
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "Activar o modo de edição no monitor para editar o efeito"
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, fuzzy, kde-format

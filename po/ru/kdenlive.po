@@ -20,8 +20,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 07:48+0200\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -24294,27 +24294,33 @@ msgstr "Добавить метку"
 msgid "New tag"
 msgstr "Новая метка"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "Звуковые устройства не найдены"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "Формат записи скорректирован до %1 каналов, %2 Гц."
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
 msgstr "Ошибка при обращении к «%1»"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "Слежение через %1"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "Не удалось прочитать папку «%1»"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -24323,11 +24329,34 @@ msgstr ""
 "Слежение за звуковым сигналом. Нажмите клавишу <b>пробел</b> для начала/"
 "приостановки записи, <b>Esc</b> для завершения."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "Включите слежение за звуком от микшера для записи"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "запись"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "Файл уже существует"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "Неподдерживаемый формат видео: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "Файл уже существует"
 
 #: src/core.cpp:176
 #, kde-format
@@ -29540,10 +29569,9 @@ msgid "Flip"
 msgstr "Отражение"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#, fuzzy, kde-format
-#| msgid "Please configure the SAM2 plugin"
+#, kde-format
 msgid "Please configure the object detection plugin"
-msgstr "Настройте модуль расширения SAM2"
+msgstr "Настройте модуль обнаружения объектов"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
 #, kde-format
@@ -29558,13 +29586,12 @@ msgstr "Произошёл сбой модуля маски"
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
 msgid "The object detection plugin needs to be installed"
-msgstr ""
+msgstr "Необходимо установить модуль обнаружения объектов"
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgid "Configure…"
-msgstr "Настроить"
+msgstr "Настроить…"
 
 #: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
@@ -38834,11 +38861,6 @@ msgstr "Не изменять размер"
 #, kde-format
 msgid "Close %1"
 msgstr "Закрыть %1"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "Включите слежение за звуком от микшера для записи"
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format

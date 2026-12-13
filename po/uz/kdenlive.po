@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
 "PO-Revision-Date: 2026-12-03 12:55+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -8007,6 +8007,8 @@ msgid ""
 "You can also enter <i>strftime</i> parameters to customize the output, like: "
 "#createdate %H:%M %D#"
 msgstr ""
+"Çiqişni moslaş uçun <i>strftime</i> parametrlarini ham kiritişingiz mumkin, "
+"masalan: #createdate %H:%M %D#"
 
 #: data/effects/dynamictext.xml:93
 #, kde-format
@@ -8015,6 +8017,9 @@ msgid ""
 "date (local),Source frame rate,Source codec,Source bit rate,Source width,"
 "Source height,Source comment"
 msgstr ""
+"Vaqt kodi,Kadr raqami,Fayl nomi,Asosiy nom,Yaratilgan sana,Fayl sanasi (GMT),"
+"Fayl sanasi (mahalliy),Manba kadr tezligi,Manba kodeki,Manba bit tezligi,"
+"Manba eni,Manba böyi,Manba izohi"
 
 #: data/effects/dynamictext.xml:185
 #, kde-format
@@ -8023,6 +8028,9 @@ msgid ""
 "File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
 "rate,Source width,Source height,Source comment"
 msgstr ""
+"Vaqt kodi,Kadr raqami,Kadr raqami + 1,Fayl nomi,Asosiy nom,Yaratilgan sana,"
+"Fayl sanasi (GMT),Fayl sanasi (mahalliy),Manba kadr tezligi,Manba kodeki,"
+"Manba bit tezligi,Manba eni,Manba böyi,Manba izohi"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -23998,27 +24006,33 @@ msgstr "Teg qöşiş"
 msgid "New tag"
 msgstr "Yangi teg"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "Audio qurilma topilmadi"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "Yoziş formati %1 kanal, %2Hz ga sozlandi."
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
 msgstr "%1 ga kirişda xatolik"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "%1 orqali kuzatiş"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "%1 jildini öqib bölmadi"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -24027,11 +24041,34 @@ msgstr ""
 "Audio kuzatilmoqda. Yozişni boşlaş/toxtatib turiş uçun <b>Probel</b>, "
 "tugatiş uçun <b>Esc</b> ni bosing."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "Yozib oliş uçun Mikşerdan audio kuzatuvi yoqilsin"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "yozuv"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "Fayl allaqaçon mavjud"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "Qöllab-quvvatlanmaydigan video formati: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "Fayl allaqaçon mavjud"
 
 #: src/core.cpp:176
 #, kde-format
@@ -24097,16 +24134,21 @@ msgid ""
 "applications. You can disable the file descriptors check from Kdenlive's "
 "settings, in the environment page."
 msgstr ""
+"Tizimingizda fayl deskriptorlari tugab bormoqda (%1 ta mavjud). Bu "
+"dasturning qulaşiga olib kelişi mumkin. Resurslarni tejash uçun barça fayl "
+"monitoringi töxtatildi. Tizimdagi çeklovni oşiriş mumkinligini tekşiring "
+"yoki boşqa ilovalarni yoping. Fayl deskriptorlari tekşiruvini Kdenlive "
+"sozlamalarining muhit sahifasidan öçirişingiz mumkin."
 
 #: src/core.cpp:543 src/core.cpp:558
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
-msgstr ""
+msgstr "Tizim resurslari kam, fayl monitoringi öçirilmoqda (%1)."
 
 #: src/core.cpp:563 src/core.cpp:569
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
-msgstr ""
+msgstr "Resurslar joyida, fayl monitoringi qayta işga tuşirilmoqda"
 
 #: src/core.cpp:886
 #, kde-format
@@ -29183,10 +29225,9 @@ msgid "Flip"
 msgstr "Vertikal aks ettiriş"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#, fuzzy, kde-format
-#| msgid "Please configure the SAM2 plugin"
+#, kde-format
 msgid "Please configure the object detection plugin"
-msgstr "Iltimos, SAM2 plaginini sozlang"
+msgstr "Iltimos, obyektlarni aniqlaş plaginini sozlang"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
 #, kde-format
@@ -29201,13 +29242,12 @@ msgstr "Niqob plagini avariyaviy yakunlandi"
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
 msgid "The object detection plugin needs to be installed"
-msgstr ""
+msgstr "Obyektlarni aniqlaş plagini örnatilişi kerak"
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgid "Configure…"
-msgstr "Sozlaş"
+msgstr "Sozlaş…"
 
 #: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
@@ -30379,11 +30419,10 @@ msgid "Core team member, expert advice, testing"
 msgstr "Asosiy jamoa aʼzosi, ekspert maslahati, sinov"
 
 #: src/main.cpp:317
-#, fuzzy, kde-format
-#| msgid "Save animation as"
+#, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
-msgstr "Animatsiyani quyidagiça saqlaş"
+msgstr "KDE tarjima jamoalari"
 
 #: src/main.cpp:322
 #, kde-format
@@ -38379,11 +38418,6 @@ msgstr "Ölçamini özgartirmaslik"
 msgid "Close %1"
 msgstr "%1 ni yopiş"
 
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "Yozib oliş uçun Mikşerdan audio kuzatuvi yoqilsin"
-
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
 msgid "Rename Sequence"
@@ -40433,10 +40467,9 @@ msgstr "Ijro va renderlaş paytida uyqu rejimining oldini oliş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/ui/configenv_ui.ui:532
-#, fuzzy, kde-format
-#| msgid "Online Resources"
+#, kde-format
 msgid "System Resources"
-msgstr "Onlayn manbalar"
+msgstr "Tizim resurslari"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:538
@@ -40461,16 +40494,15 @@ msgstr " MB"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
 #: src/ui/configenv_ui.ui:590
-#, fuzzy, kde-format
-#| msgid "Job description"
+#, kde-format
 msgid " descriptors"
-msgstr "Vazifa tavsifi"
+msgstr " ta deskriptor"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configenv_ui.ui:603
 #, kde-format
 msgid "Warn on low file descriptors availability:"
-msgstr ""
+msgstr "Fayl deskriptorlari kam qolganda ogohlantiriş:"
 
 #. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
 #: src/ui/configenv_ui.ui:623
@@ -40481,6 +40513,10 @@ msgid ""
 "no descriptor is available, Kdenlive might crash. Disable the check by "
 "setting the value to zero."
 msgstr ""
+"Fayl deskriptorlari — bu kompyuteringizda bir vaqtning özida oçilişi mumkin "
+"bölgan maksimal fayllar sonini belgilaydigan tizim sozlamasidir. Agar juda "
+"köp fayl oçilsa va deskriptor qolmasa, Kdenlive qulab tuşişi mumkin. "
+"Tekşiruvni öçiriş uçun qiymatni nolga qöying."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27

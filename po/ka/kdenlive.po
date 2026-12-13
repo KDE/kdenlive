@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-11 06:05+0100\n"
+"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"PO-Revision-Date: 2026-12-12 07:08+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -23176,27 +23176,33 @@ msgstr "ჭდის დამატება"
 msgid "New tag"
 msgstr "ახალი ჭდე"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "აუდიომოწყობილობები აღმოჩენილი არაა"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "ჩაწერის ფორმატი გასწორდა %1 არხზე, %2 ჰც."
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
 msgstr "%1-სთან წვდომის შეცდომა"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "მონიტორინგი %1-ის გავლით"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "საქაღალდის (%1) წაკითხვის შეცდომა"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23205,11 +23211,34 @@ msgstr ""
 "ხმის მონიტორინგი. დააწექით ღილაკს <b>Space</b> ჩაწერის გასაშვებად/"
 "შესაჩერებლად, <b>Esc</b> კი - დასასრულებლად."
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:436
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "ჩასაწერად მიქსერიდან აუდიოს მონიტორინგი ჩართეთ"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
 msgstr "გადაღება"
+
+#: src/capture/wavfilewriter.cpp:54
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "A file is already open"
+msgstr "ფაილი უკვე არსებობს"
+
+#: src/capture/wavfilewriter.cpp:61
+#, fuzzy, kde-format
+#| msgid "Unsupported video format: %1"
+msgid "Unsupported audio format"
+msgstr "მხარდაუჭერელი ვიდეოფორმატი: %1"
+
+#: src/capture/wavfilewriter.cpp:193
+#, fuzzy, kde-format
+#| msgid "File already exists"
+msgid "%1 already exists"
+msgstr "ფაილი უკვე არსებობს"
 
 #: src/core.cpp:176
 #, kde-format
@@ -23279,12 +23308,12 @@ msgstr ""
 #: src/core.cpp:543 src/core.cpp:558
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
-msgstr ""
+msgstr "სისტემის რესურსები საკმარისი არაა. ფაილის მონიტორინგი გაითიშება (%1)."
 
 #: src/core.cpp:563 src/core.cpp:569
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
-msgstr ""
+msgstr "რესურსები საკმარისია. ფაილების მონიტორინგი თავიდან დაიწყება"
 
 #: src/core.cpp:886
 #, kde-format
@@ -28354,7 +28383,7 @@ msgstr "ნიღბის დამატება ჩავარდა"
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
 msgid "The object detection plugin needs to be installed"
-msgstr ""
+msgstr "საჭიროა ობიექტის აღმოჩენის დამატების დაყენება"
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
@@ -37500,11 +37529,6 @@ msgstr "არ შეცვალო ზომა"
 #, kde-format
 msgid "Close %1"
 msgstr "%1-ის დახურვა"
-
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "ჩასაწერად მიქსერიდან აუდიოს მონიტორინგი ჩართეთ"
 
 #: src/timeline2/view/timelinetabs.cpp:598
 #, kde-format
