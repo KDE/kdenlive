@@ -1962,6 +1962,32 @@ TEST_CASE("Advanced trimming operations: Ripple", "[TrimmingRipple]")
         stateC();
     }
 
+    // BUG 472353: with snapping, extending a clip by one frame snapped back to the start of the next clip
+    SECTION("Ripple resize longer by one frame with snapping")
+    {
+        REQUIRE(timeline->requestClipMove(cid1, tid1, 0));
+        int l1 = timeline->getClipPlaytime(cid1);
+        // make room to extend cid1, and put cid2 right after it
+        REQUIRE(timeline->requestItemResize(cid1, l1 - 10, true) == l1 - 10);
+        REQUIRE(timeline->requestClipMove(cid2, tid1, l1 - 10));
+
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 9, true, true, false, 5) == l1 - 9);
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPlaytime(cid1) == l1 - 9);
+        REQUIRE(timeline->getClipPosition(cid2) == l1 - 9);
+
+        // and one more frame
+        REQUIRE(timeline->requestItemRippleResize(timeline, cid1, l1 - 8, true, true, false, 5) == l1 - 8);
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPlaytime(cid1) == l1 - 8);
+        REQUIRE(timeline->getClipPosition(cid2) == l1 - 8);
+
+        undoStack->undo();
+        REQUIRE(timeline->checkConsistency());
+        REQUIRE(timeline->getClipPlaytime(cid1) == l1 - 9);
+        REQUIRE(timeline->getClipPosition(cid2) == l1 - 9);
+    }
+
     // BUG 526272: rippling clips moves the following clips of the track, their group partners on other tracks must follow
     SECTION("Ripple resize moves grouped clips on other tracks")
     {
