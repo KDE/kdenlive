@@ -27,13 +27,18 @@
         <name>Use Threshold</name>
         <comment>Whether to apply a threshold filter to the luma or alpha or not. If not, luma or alpha value of the resource (File) is copied to the alpha channel.</comment>
     </parameter>
+    <parameter type="list" name="alpha_operation" default="overwrite" paramlist="overwrite;maximum;minimum;add;subtract">
+        <name>Alpha Operation</name>
+        <comment>How to combine the alpha channel of the mask with the alpha channel of the clip. Only used when Use Threshold is off.</comment>
+        <paramlistdisplay>Overwrite,Maximum,Minimum,Add,Subtract</paramlistdisplay>
+    </parameter>
     <parameter type="position" name="in" default="%in" min="0" max="1000000">
         <name>Offset</name>
-        <comment>Start position for the mask file.</comment>
+        <comment>Clip position where the mask starts. The effect is not applied before it, and a video mask plays from its first frame at this position.</comment>
     </parameter>
     <parameter type="position" name="out" default="-1" min="-1" max="1000000">
         <name>Out</name>
-        <comment>End position for the mask file.</comment>
+        <comment>Clip position where the mask ends, counted back from the end of the clip. The effect is not applied after it.</comment>
     </parameter>
     <parameter type="fixed" name="audio_match" default="0" />
 </effect>
