@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -21332,7 +21332,7 @@ msgid "Cannot set rating on this item"
 msgstr ""
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Add Clip"
 msgstr ""
@@ -36111,7 +36111,17 @@ msgstr ""
 msgid "No Thumbnails"
 msgstr ""
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, kde-format
+msgid "Apply to All Video Tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
 msgid "No available stream"
 msgstr ""

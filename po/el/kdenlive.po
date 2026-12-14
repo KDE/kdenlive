@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2024-09-22 14:33+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -22849,7 +22849,7 @@ msgid "Cannot set rating on this item"
 msgstr "Αδυναμία επεξεργασίας της διάρκειας πολλαπλών αντικειμένων"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Add Clip"
 msgstr "Προσθήκη κλιπ"
@@ -38958,7 +38958,18 @@ msgstr " καρέ"
 msgid "No Thumbnails"
 msgstr "Εμφάνιση μικρογραφιών"
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, fuzzy, kde-format
+#| msgid "Split Audio"
+msgid "Apply to All Video Tracks"
+msgstr "Διαχωρισμός κομματιού ήχου"
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, fuzzy, kde-format
 #| msgid " frames"
 msgid "No available stream"

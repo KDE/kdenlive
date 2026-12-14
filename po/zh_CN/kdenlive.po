@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -22274,7 +22274,7 @@ msgid "Cannot set rating on this item"
 msgstr "无法设置此项目的评分"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Add Clip"
 msgstr "添加片段"
@@ -37443,7 +37443,18 @@ msgstr "所有帧"
 msgid "No Thumbnails"
 msgstr "无缩略图"
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, fuzzy, kde-format
+#| msgid "Split Audio Tracks"
+msgid "Apply to All Video Tracks"
+msgstr "拆分音频轨道"
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
 msgid "No available stream"
 msgstr "没有可用的流"

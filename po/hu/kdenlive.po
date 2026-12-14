@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2026-06-16 22:40+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -23182,7 +23182,7 @@ msgid "Cannot set rating on this item"
 msgstr "Többszörös elem időtartama nem szerkeszthető"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, fuzzy, kde-format
 #| msgid "Add clip"
 #| msgid_plural "Add clips"
@@ -39596,7 +39596,18 @@ msgstr " képkocka"
 msgid "No Thumbnails"
 msgstr "Bélyegképek megjelenítése"
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, fuzzy, kde-format
+#| msgid "Audio Tracks"
+msgid "Apply to All Video Tracks"
+msgstr "Hangsávok "
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, fuzzy, kde-format
 #| msgid "Razor all tracks"
 msgid "No available stream"

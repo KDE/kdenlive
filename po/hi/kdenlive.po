@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2024-12-15 19:32+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -23186,7 +23186,7 @@ msgid "Cannot set rating on this item"
 msgstr "इस आइटम पर रेटिंग सेट नहीं की जा सकती"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Add Clip"
 msgstr "क्लिप जोड़ें"
@@ -38939,7 +38939,18 @@ msgstr "सभी फ़्रेम"
 msgid "No Thumbnails"
 msgstr "कोई थंबनेल नहीं"
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, fuzzy, kde-format
+#| msgid "Split Audio Tracks"
+msgid "Apply to All Video Tracks"
+msgstr "ऑडियो ट्रैक विभाजित करें"
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
 msgid "No available stream"
 msgstr "कोई स्ट्रीम उपलब्ध नहीं है"

@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:12+0000\n"
-"PO-Revision-Date: 2026-12-11 13:55+0200\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"PO-Revision-Date: 2026-12-13 13:31+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23096,7 +23096,7 @@ msgid "Cannot set rating on this item"
 msgstr "Неможливо встановити оцінку для цього запису"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Add Clip"
 msgstr "Додати кліп"
@@ -24204,10 +24204,9 @@ msgid "Monitoring through %1"
 msgstr "Спостереження за допомогою %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Не вдалося прочитати теку %1"
+msgstr "Не вдалося записати до %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -24230,22 +24229,19 @@ msgid "capture"
 msgstr "захоплення"
 
 #: src/capture/wavfilewriter.cpp:54
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "A file is already open"
-msgstr "Файл з такою назвою вже існує"
+msgstr "Файл вже відкрито"
 
 #: src/capture/wavfilewriter.cpp:61
-#, fuzzy, kde-format
-#| msgid "Unsupported video format: %1"
+#, kde-format
 msgid "Unsupported audio format"
-msgstr "Непідтримуваний формат відео: %1"
+msgstr "Непідтримуваний формат звукових даних"
 
 #: src/capture/wavfilewriter.cpp:193
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "%1 already exists"
-msgstr "Файл з такою назвою вже існує"
+msgstr "%1 вже існує"
 
 #: src/core.cpp:176
 #, kde-format
@@ -38842,7 +38838,18 @@ msgstr "Усі кадри"
 msgid "No Thumbnails"
 msgstr "Без мініатюр"
 
-#: src/timeline2/view/timelinewidget.cpp:446
+#: src/timeline2/view/timelinewidget.cpp:240
+#, fuzzy, kde-format
+#| msgid "Split Audio Tracks"
+msgid "Apply to All Video Tracks"
+msgstr "Відділити звукові доріжки"
+
+#: src/timeline2/view/timelinewidget.cpp:241
+#, kde-format
+msgid "Use the thumbnails display of this track on all video tracks"
+msgstr ""
+
+#: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
 msgid "No available stream"
 msgstr "Немає доступних потоків"
