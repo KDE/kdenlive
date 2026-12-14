@@ -125,7 +125,7 @@ static QRect ratingPaintRect(const QStyleOptionViewItem &option)
     return QRect(option.rect.left() + (option.rect.width() - width) / 2, option.rect.top(), width, option.rect.height());
 }
 
-static bool g_headerBusy = false; // true while our own code resizes sections
+static bool g_headerBusy = false;        // true while our own code resizes sections
 static bool g_binHandleResizing = false; // true while multi-column sequential resize is in progress
 static bool g_binUserResizing = false;
 

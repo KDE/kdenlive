@@ -4271,7 +4271,26 @@ int TimelineModel::requestItemRippleResize(const std::shared_ptr<TimelineItemMod
         in = qMax(0, getItemPosition(itemId));
         out += in;
         // m_snaps->addPoint(cursorPos);
-        int proposed_size = m_snaps->proposeSize(in, out, getBoundaries(itemId), size, true, snapDistance);
+        // The clips after the resized one are moved by the ripple, so they can't be snap targets.
+        // Otherwise the start of the next clip, at the end of the resized one, makes it snap back
+        // to its original size when extending it by one frame.
+        std::vector<int> boundaries = getBoundaries(itemId);
+        if (tid > -1) {
+            // getBoundaries() already contains the items of the group
+            std::unordered_set<int> groupItems = {itemId};
+            if (m_groups->isInGroup(itemId)) {
+                groupItems = m_groups->getLeaves(m_groups->getRootId(itemId));
+            }
+            const std::unordered_set<int> movedItems = getItemsInRange(tid, out, -1, false);
+            for (int id : movedItems) {
+                if (groupItems.count(id) == 0) {
+                    const int pos = getItemPosition(id);
+                    boundaries.push_back(pos);
+                    boundaries.push_back(pos + getItemPlaytime(id));
+                }
+            }
+        }
+        int proposed_size = m_snaps->proposeSize(in, out, boundaries, size, true, snapDistance);
         // m_snaps->removePoint(cursorPos);
         if (proposed_size > -1) {
             size = proposed_size;
