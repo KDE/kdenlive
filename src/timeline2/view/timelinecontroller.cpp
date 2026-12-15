@@ -805,6 +805,13 @@ void TimelineController::deleteSelectedClips()
             std::function<bool(void)> undo = []() { return true; };
             std::function<bool(void)> redo = []() { return true; };
             for (auto &s : sel) {
+                if (!m_model->isClip(s)) {
+                    if (m_model->isItem(s)) {
+                        m_model->extractItemFromGroup(s, undo, redo, true);
+                        m_model->requestItemDeletion(s, undo, redo);
+                    }
+                    continue;
+                }
                 // Remove item from group
                 int clipToUngroup = s;
                 std::unordered_set<int> clipsToRegroup = m_model->m_groups->getLeaves(m_model->m_groups->getRootId(s));
@@ -826,7 +833,14 @@ void TimelineController::deleteSelectedClips()
             }
             pCore->pushUndo(undo, redo, i18n("Extract zone"));
         } else {
-            extract(*sel.begin());
+            auto clipIt = std::find_if(sel.begin(), sel.end(), [this](int id) { return m_model->isClip(id); });
+            if (clipIt != sel.end()) {
+                // We have at least one clip, trigger extraction
+                extract(*clipIt);
+            } else {
+                // No clip in selection, perform simple deletion
+                m_model->requestItemDeletion(*sel.begin());
+            }
         }
     } else {
         m_model->requestItemDeletion(*sel.begin());
@@ -3604,6 +3618,9 @@ void TimelineController::extract(int clipId, bool singleSelectionMode)
                         newOut -= cMixData.second.mixOffset;
                     }
                     TimelineFunctions::extractZoneWithUndo(m_model, {tk}, QPoint(newIn, newOut), false, clipToUngroup, clipsToRegroup, undo, redo);
+                } else if (m_model->isItem(current_id)) {
+                    m_model->extractItemFromGroup(current_id, undo, redo, true);
+                    m_model->requestItemDeletion(current_id, undo, redo);
                 }
             }
         }
