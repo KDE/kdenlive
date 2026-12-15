@@ -929,6 +929,9 @@ public:
     TimelineMode::EditMode editMode() const;
     Q_INVOKABLE bool normalEdit() const;
 
+    /** @brief MLT needs an avformat cache size >= number of possible tracks, update accordingly. */
+    void updateAVCache();
+
     /** @brief Returns the effectstack of a given clip. */
     std::shared_ptr<EffectStackModel> getClipEffectStack(int itemId);
     std::shared_ptr<EffectStackModel> getTrackEffectStackModel(int trackId);

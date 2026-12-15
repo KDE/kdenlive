@@ -516,7 +516,9 @@ void Core::initGUI(const QString &MltPath, const QUrl &Url, const QStringList &c
             }
             int max = 0;
             int available = FileDesc::checkAvailableFileDescriptors(&max);
-            qDebug() << "---------------------\nGOT AVAILABLE DESC: " << available << " / " << max << "\n------------------------------";
+            /*int avcache = mlt_service_cache_get_size(nullptr, "producer_avformat");
+            qDebug() << "---------------------\nGOT AVAILABLE DESC: " << available << " / " << max << ", AVCACHE: " << avcache
+                     << "\n------------------------------";*/
             if (max == 0) {
                 // no valid data, disable descriptors check
                 timer->stop();
