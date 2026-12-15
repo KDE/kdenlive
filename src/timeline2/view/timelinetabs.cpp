@@ -375,6 +375,7 @@ void TimelineTabs::connectTimeline(TimelineWidget *timeline)
     timeline->setEnabled(true);
     timeline->setMouseTracking(true);
     timeline->focusTimeline();
+    timeline->model()->updateAVCache();
 }
 
 void TimelineTabs::disconnectTimeline(TimelineWidget *timeline)
