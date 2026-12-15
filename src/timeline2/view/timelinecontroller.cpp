@@ -3602,6 +3602,7 @@ void TimelineController::extract(int clipId, bool singleSelectionMode)
         std::function<bool(void)> redo = []() { return true; };
         if (m_model->isGroup(targetRoot)) {
             std::unordered_set<int> sub = m_model->m_groups->getLeaves(targetRoot);
+            m_model->requestClearSelection();
             // Create one command per clip
             for (int current_id : sub) {
                 if (m_model->isClip(current_id)) {
