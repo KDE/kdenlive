@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 07:46+0200\n"
+"PO-Revision-Date: 2026-12-14 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -38909,15 +38909,14 @@ msgid "No Thumbnails"
 msgstr "Без миниатюр"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Отделить звуковые дорожки"
+msgstr "Применить ко всем видеодорожкам"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
-msgstr ""
+msgstr "Использовать способ показа миниатюр этой дорожки для всех видеодорожек"
 
 #: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-12-12 07:08+0100\n"
+"PO-Revision-Date: 2026-12-14 07:00+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -23197,10 +23197,9 @@ msgid "Monitoring through %1"
 msgstr "მონიტორინგი %1-ის გავლით"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "საქაღალდის (%1) წაკითხვის შეცდომა"
+msgstr "%1-ში ჩაწერა შეუძლებელია: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -23223,22 +23222,19 @@ msgid "capture"
 msgstr "გადაღება"
 
 #: src/capture/wavfilewriter.cpp:54
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "A file is already open"
-msgstr "ფაილი უკვე არსებობს"
+msgstr "ფაილი უკვე ღიაა"
 
 #: src/capture/wavfilewriter.cpp:61
-#, fuzzy, kde-format
-#| msgid "Unsupported video format: %1"
+#, kde-format
 msgid "Unsupported audio format"
-msgstr "მხარდაუჭერელი ვიდეოფორმატი: %1"
+msgstr "მხარდაუჭერელი ხმის ფორმატი"
 
 #: src/capture/wavfilewriter.cpp:193
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "%1 already exists"
-msgstr "ფაილი უკვე არსებობს"
+msgstr "%1 უკვე არსებობს"
 
 #: src/core.cpp:176
 #, kde-format
@@ -37581,10 +37577,9 @@ msgid "No Thumbnails"
 msgstr "მინიატურების გარეშე"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "აუდიობილიკების გაყოფა"
+msgstr "გადატარება ყველა ვიდეობილიკზე"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format

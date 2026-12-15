@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-12-11 09:21+0100\n"
+"PO-Revision-Date: 2026-12-14 12:40+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -24161,10 +24161,9 @@ msgid "Monitoring through %1"
 msgstr "Наблюдение на входа от %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Няма възможност за четене на папката %1"
+msgstr "Не може да се запише в %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -24187,22 +24186,19 @@ msgid "capture"
 msgstr "запис"
 
 #: src/capture/wavfilewriter.cpp:54
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "A file is already open"
-msgstr "Файлът вече съществува"
+msgstr "Вече има отворен файл"
 
 #: src/capture/wavfilewriter.cpp:61
-#, fuzzy, kde-format
-#| msgid "Unsupported video format: %1"
+#, kde-format
 msgid "Unsupported audio format"
-msgstr "Неподдържан видео формат: %1"
+msgstr "Неподдържан аудио формат"
 
 #: src/capture/wavfilewriter.cpp:193
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "%1 already exists"
-msgstr "Файлът вече съществува"
+msgstr "%1 вече съществува"
 
 #: src/core.cpp:176
 #, kde-format
@@ -38709,15 +38705,14 @@ msgid "No Thumbnails"
 msgstr "Без миниатюри"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Разделяне на звуковите пътеки"
+msgstr "Прилагане за всички видео пътеки"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
-msgstr ""
+msgstr "Прилагане на миниатюрите от тази пътека за всички видеопътеки"
 
 #: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format

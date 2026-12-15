@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 05:33-0300\n"
+"PO-Revision-Date: 2026-12-14 14:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -27406,7 +27406,7 @@ msgstr "Entrelaçado"
 #: src/dialogs/Splash.qml:1028
 #, kde-format
 msgid "Video Tracks"
-msgstr "Faixas de vídeo"
+msgstr "Trilhas de vídeo"
 
 #: src/dialogs/Splash.qml:1037
 #, kde-format
@@ -37709,10 +37709,10 @@ msgid "The video track needs %1 additional track before creating mirror track."
 msgid_plural ""
 "The video track needs %1 additional tracks before creating mirror track."
 msgstr[0] ""
-"A faixa de vídeo precisa de %1 faixa adicional antes de criar a faixa "
+"A trilha de vídeo precisa de %1 trilha adicional antes de criar a trilha "
 "espelhada."
 msgstr[1] ""
-"A faixa de vídeo precisa de %1 faixas adicionais antes de criar a faixa "
+"A trilha de vídeo precisa de %1 trilhas adicionais antes de criar a trilha "
 "espelhada."
 
 #: src/timeline2/view/dialogs/autotrackcreationdialog.cpp:25
@@ -38668,15 +38668,14 @@ msgid "No Thumbnails"
 msgstr "Sem miniaturas"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Dividir faixas de áudio"
+msgstr "Aplicar a todas as trilhas de vídeo"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
-msgstr ""
+msgstr "Use a exibição de miniaturas desta trilha em todas as trilhas de vídeo"
 
 #: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
@@ -39689,8 +39688,8 @@ msgstr "Faixas de áudio faltando"
 #, kde-format
 msgid "This video track has missing audio tracks before creating mirror track."
 msgstr ""
-"Esta faixa de vídeo possui faixas de áudio ausentes antes da criação da "
-"faixa espelhada."
+"Esta trilha de vídeo possui trilhas de áudio ausentes antes da criação da "
+"trilha espelhada."
 
 #. i18n: ectx: property (text), widget (QLabel, infoLabel)
 #: src/ui/autotrackcreationdialog_ui.ui:37

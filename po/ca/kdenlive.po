@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 10:41+0100\n"
+"PO-Revision-Date: 2026-12-14 10:05+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -38847,15 +38847,16 @@ msgid "No Thumbnails"
 msgstr "Sense miniatures"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Divideix les pistes d'àudio"
+msgstr "Aplica a totes les pistes de vídeo"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
 msgstr ""
+"Usa la visualització de miniatures d'aquesta pista en totes les pistes de "
+"vídeo"
 
 #: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format

@@ -24027,10 +24027,9 @@ msgid "Monitoring through %1"
 msgstr "%1 orqali kuzatiş"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "%1 jildini öqib bölmadi"
+msgstr "%1 manziliga yozib bölmadi: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -24053,22 +24052,19 @@ msgid "capture"
 msgstr "yozuv"
 
 #: src/capture/wavfilewriter.cpp:54
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "A file is already open"
-msgstr "Fayl allaqaçon mavjud"
+msgstr "Fayl allaqaçon oçiq"
 
 #: src/capture/wavfilewriter.cpp:61
-#, fuzzy, kde-format
-#| msgid "Unsupported video format: %1"
+#, kde-format
 msgid "Unsupported audio format"
-msgstr "Qöllab-quvvatlanmaydigan video formati: %1"
+msgstr "Qöllab-quvvatlanmaydigan audio formati"
 
 #: src/capture/wavfilewriter.cpp:193
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "%1 already exists"
-msgstr "Fayl allaqaçon mavjud"
+msgstr "%1 allaqaçon mavjud"
 
 #: src/core.cpp:176
 #, kde-format
@@ -38469,15 +38465,14 @@ msgid "No Thumbnails"
 msgstr "Eskizlarsiz"
 
 #: src/timeline2/view/timelinewidget.cpp:240
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Audio treklarni ajratiş"
+msgstr "Barça video treklarga qöllaş"
 
 #: src/timeline2/view/timelinewidget.cpp:241
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
-msgstr ""
+msgstr "Uşbu trekning miniatyuralar körinişini barça video treklarda işlatiş"
 
 #: src/timeline2/view/timelinewidget.cpp:462
 #, kde-format
