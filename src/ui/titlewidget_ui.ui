@@ -839,7 +839,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
                    <item row="5" column="0" colspan="7">
                     <widget class="QGroupBox" name="shadowBox">
                      <property name="title">
-                      <string>Sha&amp;dow</string>
+                      <string>Shadow</string>
                      </property>
                      <property name="checkable">
                       <bool>true</bool>
@@ -1001,7 +1001,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
                       </sizepolicy>
                      </property>
                      <property name="text">
-                      <string>Sol&amp;id color:</string>
+                      <string>Solid color:</string>
                      </property>
                      <property name="checked">
                       <bool>true</bool>
@@ -1031,7 +1031,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
                    <item row="9" column="0" colspan="7">
                     <widget class="QGroupBox" name="typewriterBox">
                      <property name="title">
-                      <string>&amp;Typewriter effect</string>
+                      <string>Typewriter effect</string>
                      </property>
                      <property name="checkable">
                       <bool>true</bool>
