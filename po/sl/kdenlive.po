@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-11-12 10:29+0100\n"
+"PO-Revision-Date: 2026-12-14 14:29+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -8215,14 +8215,16 @@ msgstr "Zapolni s sliko ali črnino"
 #: data/effects/frei0r/frei0r_3dperspective.xml:4
 #, kde-format
 msgid "3D Perspective"
-msgstr ""
+msgstr "3D-perspektiva"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:5
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Simulated 3D plane rotation with adjustable perspective strength, like a "
 "fake-3D camera transform."
 msgstr ""
+"Simulirano sukanje ravnin 3D s prilagodljivo jakostjo perspektive, podobno "
+"kot lažna 3D-transformacija kamere."
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:8
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:8
@@ -8233,10 +8235,9 @@ msgid "Yaw"
 msgstr "Odklon"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:9
-#, fuzzy, kde-format
-#| msgid "Angle of rotation along the Z axis"
+#, kde-format
 msgid "Amount of rotation around Z axis (pointing up)"
-msgstr "Kot vrtenja vzdolž osi Z"
+msgstr "Količina vrtenja okoli osi Z (usmerjeno navzgor)"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:12
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:13
@@ -8249,7 +8250,7 @@ msgstr "Nagib"
 #: data/effects/frei0r/frei0r_3dperspective.xml:13
 #, kde-format
 msgid "Amount of rotation around y axis (pointing right)"
-msgstr ""
+msgstr "Količina vrtenja okoli osi Y (usmerjeno desno)"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:16
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:18
@@ -8262,49 +8263,42 @@ msgstr "Kotaljenje"
 #: data/effects/frei0r/frei0r_3dperspective.xml:17
 #, kde-format
 msgid "Amount of rotation around X axis (pointing into the screen)"
-msgstr ""
+msgstr "Količina vrtenja okoli osi X (usmerjeno proti zaslonu)"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:20
 #, kde-format
 msgid "Perspective"
-msgstr ""
+msgstr "Perspektiva"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:21
-#, fuzzy, kde-format
-#| msgid "Amount of spatial filtering"
+#, kde-format
 msgid "Amount of perspective distortion"
-msgstr "Količina prostorskega filtriranja"
+msgstr "Količina popačenja perspektive"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:25
 #, no-c-format, kde-format
 msgid "Amount of zoom (max 400%)"
-msgstr ""
+msgstr "Količina povečave (največ 400 %)"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:28
-#, fuzzy, kde-format
-#| msgctxt "Luma transition name"
-#| msgid "Bar Horizontal"
+#, kde-format
 msgid "Pan horizontal"
-msgstr "Stolpec, vodoravno"
+msgstr "Zasuk, vodoraven"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:29
-#, fuzzy, kde-format
-#| msgid "Horizontal Alignment"
+#, kde-format
 msgid "Horizontal displacement"
-msgstr "Vodoravna poravnava"
+msgstr "Vodoravna razmestitev"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:32
-#, fuzzy, kde-format
-#| msgctxt "Luma transition name"
-#| msgid "Bar Vertical"
+#, kde-format
 msgid "Pan vertical"
-msgstr "Stolpec, navpično"
+msgstr "Zasuk, navpičen"
 
 #: data/effects/frei0r/frei0r_3dperspective.xml:33
-#, fuzzy, kde-format
-#| msgid "Vertical Alignment"
+#, kde-format
 msgid "Vertical displacement"
-msgstr "Navpična poravnava"
+msgstr "Navpična razmestitev"
 
 #: data/effects/frei0r/frei0r_aech0r.xml:4
 #, kde-format
@@ -11128,27 +11122,24 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_flarefx.xml:9
-#, fuzzy, kde-format
-#| msgid "The relative horizontal position of the shadow"
+#, kde-format
 msgid "Horizontal position of the light source"
-msgstr "Relativni vodoravni položaj sence"
+msgstr "Vodoravni položaj vira svetlobe"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:13
-#, fuzzy, kde-format
-#| msgid "The relative vertical position of the shadow"
+#, kde-format
 msgid "Vertical position of the light source"
-msgstr "Relativni navpični položaj sence"
+msgstr "Navpični položaj vira svetlobe"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:17
-#, kde-format
+#, fuzzy, kde-format
 msgid "Overall opacity/intensity of the flare overlay"
-msgstr ""
+msgstr "Splošna prekrivnost/intenzivnost prekrivnosti odbleska"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:21
-#, fuzzy, kde-format
-#| msgid "Width of the linear area"
+#, kde-format
 msgid "Size of the flare"
-msgstr "Širina linearnega območja"
+msgstr "Velikost odbleska"
 
 #: data/effects/frei0r/frei0r_flarefx.xml:24
 #: data/effects/ladspa/ladspa_phaser.xml:17
@@ -11164,10 +11155,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_flarefx.xml:29
-#, fuzzy, kde-format
-#| msgid "The color of the waveform."
+#, kde-format
 msgid "Tint color of the flare"
-msgstr "Barva valovne oblike."
+msgstr "Obarvanost odbleska"
 
 #: data/effects/frei0r/frei0r_flippo.xml:4
 #, kde-format
@@ -11284,25 +11274,24 @@ msgstr "Ustvari glamurozno žarenje"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:4
 #, fuzzy, kde-format
-#| msgid "Favorite Effects"
 msgid "Harris Shutter Effect"
-msgstr "Priljubljeni učinki"
+msgstr "Harrisov učinek zaklepa"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:5
-#, kde-format
+#, fuzzy, kde-format
 msgid "Creates the Harris shutter effect: dynamic RGB split with a delay."
 msgstr ""
+"Ustvari Harrisov učinek zaklepa: dinamično delitev RGB s časovnim zamikom."
 
 #: data/effects/frei0r/frei0r_harris0r.xml:9
-#, kde-format
+#, fuzzy, kde-format
 msgid "Harris shutter color filtering delay"
-msgstr ""
+msgstr "Harrisova zamuda filtriranja barve na zaklepu"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:12
-#, fuzzy, kde-format
-#| msgid "Simple Editor"
+#, kde-format
 msgid "Simple"
-msgstr "Enostaven urejevalnik"
+msgstr "Enostavno"
 
 #: data/effects/frei0r/frei0r_harris0r.xml:14
 #, kde-format
@@ -12552,9 +12541,8 @@ msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:4
 #, fuzzy, kde-format
-#| msgid "Grain Extract"
 msgid "Motion Extraction"
-msgstr "Izlušči zrnatost"
+msgstr "Izvlečenje gibanja/Izlušči gibanje"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:5
 #, kde-format
@@ -12564,10 +12552,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:9
-#, fuzzy, kde-format
-#| msgid "Select font"
+#, kde-format
 msgid "Select mode"
-msgstr "Izberite pisavo"
+msgstr "Izberite način"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:10
 #, kde-format
@@ -12575,10 +12562,9 @@ msgid "Negative overlay,Absolute difference,Motion mask"
 msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:13
-#, fuzzy, kde-format
-#| msgid "Time offset:"
+#, kde-format
 msgid "Time Offset"
-msgstr "Časovni zamik:"
+msgstr "Časovni zamik"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:15
 #, kde-format
@@ -12586,6 +12572,8 @@ msgid ""
 "Time offset in seconds (0-2).<br>\n"
 "        Limited to 128 frames / 1 GiB of history; 0 = previous frame"
 msgstr ""
+"Časovni zamik v sekundah (0-2).<br>\n"
+"        Omejeno na 128 sličic / 1 GiB zgodovine; 0 = predhodna sličica"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:20
 #, kde-format
@@ -12595,10 +12583,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:24
-#, fuzzy, kde-format
-#| msgid "Align to Reference"
+#, kde-format
 msgid "Amplification of the differences"
-msgstr "Poravnaj na referenco"
+msgstr "Ojačitev razlik"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:29
 #, kde-format
@@ -13305,10 +13292,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:8
-#, fuzzy, kde-format
-#| msgid "Scripts"
+#, kde-format
 msgid "Script File"
-msgstr "Skripti"
+msgstr "Datoteka skripta"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:9
 #, kde-format
@@ -13328,16 +13314,14 @@ msgid "Flip Video Y"
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:17
-#, fuzzy, kde-format
-#| msgid "Align item vertically."
+#, kde-format
 msgid "Flip input video vertically."
-msgstr "Poravnaj predmet navpično."
+msgstr "Navpično obrnite vhodni video."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:20
 #, fuzzy, kde-format
-#| msgid "Shape Alpha"
 msgid "Use Shader Alpha"
-msgstr "Oblikuj alfo"
+msgstr "Uporabi alfo senčilnika/Uporabi senčilnik alfe"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:21
 #, kde-format
@@ -13346,42 +13330,39 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:24
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "iChannel0"
-msgstr "Kanal"
+msgstr "iKanal0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:25
 #: data/effects/frei0r/frei0r_shadert0y.xml:29
 #: data/effects/frei0r/frei0r_shadert0y.xml:33
 #: data/effects/frei0r/frei0r_shadert0y.xml:37
-#, kde-format
+#, fuzzy, kde-format
 msgid "None,Current Clip,File 0,File 1,File 2,File 3,Video Alpha"
 msgstr ""
+"Brez,Trenutni posnetek, Datoteka 0,Datoteka 1,Datoteka 2,Datoteka 3,Alfa "
+"videa"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:28
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "iChannel1"
-msgstr "Kanal"
+msgstr "iKanal1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:32
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "iChannel2"
-msgstr "Kanal"
+msgstr "iKanal2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:36
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "iChannel3"
-msgstr "Kanal"
+msgstr "iKanal3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:41
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 0"
-msgstr "Datoteka"
+msgstr "Datoteka 0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:42
 #, kde-format
@@ -13390,10 +13371,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:46
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 1"
-msgstr "Datoteka"
+msgstr "Datoteka 1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:47
 #, kde-format
@@ -13402,10 +13382,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:51
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 2"
-msgstr "Datoteka"
+msgstr "Datoteka 2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:52
 #, kde-format
@@ -13414,10 +13393,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:56
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 3"
-msgstr "Datoteka"
+msgstr "Datoteka 3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:57
 #, kde-format
@@ -13426,130 +13404,146 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:60
-#, fuzzy, kde-format
-#| msgid "Mouse cursor:"
+#, kde-format
 msgid "Mouse X"
-msgstr "Kazalec miške:"
+msgstr "Miška X"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:61
 #, kde-format
 msgid "Normalized mouse X. 0 = left."
-msgstr ""
+msgstr "Normaliziran X miške. 0 = levo."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:64
-#, fuzzy, kde-format
-#| msgid "Mouse cursor:"
+#, kde-format
 msgid "Mouse Y"
-msgstr "Kazalec miške:"
+msgstr "Miška Y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:65
 #, kde-format
 msgid "Normalized mouse Y. 0 = bottom."
-msgstr ""
+msgstr "Normaliziran Y miške. 0 = dno."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:68
-#, fuzzy, kde-format
-#| msgid "Border Width"
+#, kde-format
 msgid "Render Width"
-msgstr "Širina robov"
+msgstr "Širina izrisa"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:69
 #, kde-format
 msgid ""
 "Internal shader render width (horizontal). 0 = use incoming frame width."
 msgstr ""
+"Širina (vodoravna) izrisa notranjega senčilnika. 0 = uporabi širino dohodne "
+"sličice."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:72
-#, fuzzy, kde-format
-#| msgid "Rendering"
+#, kde-format
 msgid "Render Height"
-msgstr "Izrisovanje"
+msgstr "Višina izrisa"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:73
 #, kde-format
 msgid ""
 "Internal shader render height (vertical). 0 = use incoming frame height."
 msgstr ""
+"Višina (navpična) izrisa notranjega senčilnika. 0 = uporabi višino dohodne "
+"sličice."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:76
 #, kde-format
 msgid "iParam0"
-msgstr ""
+msgstr "iParam0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:77
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam0. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam0. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:80
 #, kde-format
 msgid "iParam1"
-msgstr ""
+msgstr "iParam1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:81
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam1. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam1. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:84
 #, kde-format
 msgid "iParam2"
-msgstr ""
+msgstr "iParam2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:85
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam2. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam2. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:88
 #, kde-format
 msgid "iParam3"
-msgstr ""
+msgstr "iParam3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:89
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam3. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam3. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:92
 #, kde-format
 msgid "iParam4"
-msgstr ""
+msgstr "iParam4"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:93
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam4. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam4. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:96
 #, kde-format
 msgid "iParam5"
-msgstr ""
+msgstr "iParam5"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:97
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam5. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam5. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:100
 #, kde-format
 msgid "iParam6"
-msgstr ""
+msgstr "iParam6"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:101
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam6. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam6. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:104
 #, kde-format
 msgid "iParam7"
-msgstr ""
+msgstr "iParam7"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:105
-#, kde-format
+#, fuzzy, kde-format
 msgid "Shader uniform iParam7. Can be keyframed."
 msgstr ""
+"Uniformni parameter senčilnika iParam7. Možno ga je oblikovati s ključnimi "
+"sličicami."
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:4
 #, kde-format
@@ -13678,10 +13672,9 @@ msgid "Vertical"
 msgstr "Navpično"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:20
-#, fuzzy, kde-format
-#| msgid "Use cos instead of linear"
+#, kde-format
 msgid "Sample a column instead of a row"
-msgstr "Uporabi kosinus namesto linearnega"
+msgstr "Vzorči stolpec namesto vrstice"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:25
 #, kde-format
@@ -13705,10 +13698,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:38
-#, fuzzy, kde-format
-#| msgid "Fades:"
+#, kde-format
 msgid "Fade"
-msgstr "Pojemanja:"
+msgstr "Pojemanje"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:40
 #, kde-format
@@ -14156,20 +14148,19 @@ msgid "Softness"
 msgstr "Mehkoba"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:4
-#, kde-format
+#, fuzzy, kde-format
 msgid "Whirl and Pinch"
-msgstr ""
+msgstr "Vrtinči in odščipni"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:5
-#, fuzzy, kde-format
-#| msgid "Creates a hand-drawn wobble effect"
+#, kde-format
 msgid "Creates a whirl and pinch effect."
-msgstr "Ustvari ročno narisan učinek drhtenja"
+msgstr "Ustvari učinek vrtičnenja in ščipanja."
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:8
-#, kde-format
+#, fuzzy, kde-format
 msgid "Whirl"
-msgstr ""
+msgstr "Vrtiničenje"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:9
 #, kde-format
@@ -14177,11 +14168,13 @@ msgid ""
 "Amount of whirl. 0 means -720 degrees, 0.5 is neutral (no whirl), 1 means "
 "+720 degrees."
 msgstr ""
+"Količina vrtinčenja. 0 pomeni -720 stopinj, 0,5 je nevtralno (brez "
+"vrtinčenja), 1 pomeni +720 stopinj."
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:12
-#, kde-format
+#, fuzzy, kde-format
 msgid "Pinch"
-msgstr ""
+msgstr "Odščip"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:13
 #, kde-format
@@ -14189,35 +14182,33 @@ msgid ""
 "Amount of pinching. 0 means pinch out, 0.5 is neutral (no pinch), 1 means "
 "pinch in."
 msgstr ""
+"Količina odščipa. 0 pomeni odščip navzven, 0,5 je nevtralno (brez odščipa), "
+"1 pomeni odščip navznoter."
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:17
 #, kde-format
 msgid "Radius. 1 means the entire frame is affected."
-msgstr ""
+msgstr "Polmer. 1 pomeni, da je prizadeta celotna sličica."
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:20
-#, fuzzy, kde-format
-#| msgid "Center"
+#, kde-format
 msgid "Center X"
-msgstr "Na sredini"
+msgstr "Središče X"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:21
-#, fuzzy, kde-format
-#| msgid "Initial Horizontal Position"
+#, kde-format
 msgid "Horizontal position"
-msgstr "Začetni vodoravni položaj"
+msgstr "Vodoravni položaj"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:24
-#, fuzzy, kde-format
-#| msgid "Center"
+#, kde-format
 msgid "Center Y"
-msgstr "Na sredini"
+msgstr "Središče Y"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:25
-#, fuzzy, kde-format
-#| msgid "Initial Vertical Position"
+#, kde-format
 msgid "Vertical position"
-msgstr "Začetni navpični položaj"
+msgstr "Navpični položaj"
 
 #: data/effects/frei0r/mask_start_frei0r_alphaspot.xml:4
 #, kde-format
@@ -22667,6 +22658,9 @@ msgid ""
 "\n"
 "Do you want to cancel all pending replace actions?\n"
 msgstr ""
+"Izbrali ste več posnetkov za zamenjavo.\n"
+"\n"
+"Ali želite preklicati vsa dejanja zamenjave na čakanju?\n"
 
 #: src/bin/bin.cpp:2877 src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
@@ -22676,7 +22670,7 @@ msgstr "Ne"
 #: src/bin/bin.cpp:2877
 #, kde-format
 msgid "Yes, cancel all actions"
-msgstr ""
+msgstr "Da, prekliči vsa dejanja"
 
 #: src/bin/bin.cpp:2925
 #, kde-format
@@ -25867,10 +25861,9 @@ msgid "Project Defaults"
 msgstr "Privzete vrednosti projekta"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:354
-#, fuzzy, kde-format
-#| msgid "Colors and Markers"
+#, kde-format
 msgid "Colors and Grid"
-msgstr "Barve in označevalniki"
+msgstr "Barve in mreža"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:383
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:429
@@ -28632,10 +28625,9 @@ msgid ""
 msgstr ""
 
 #: src/doc/kdenlivedoc.cpp:1984
-#, fuzzy, kde-format
-#| msgid "Abort rendering"
+#, kde-format
 msgid "Abort Loading"
-msgstr "Prekini izrisovanje"
+msgstr "Prekini nalaganje"
 
 #: src/doc/kdenlivedoc.cpp:2011
 #, kde-format
@@ -28669,7 +28661,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
-msgstr ""
+msgstr "Video profil projekta je okvarjen, uporabljen bo privzeti"
 
 #: src/doc/kdenlivedoc.cpp:2227
 #, kde-format
@@ -29261,10 +29253,9 @@ msgid "User Files"
 msgstr "Uporabniške datoteke"
 
 #: src/filefilter.cpp:135
-#, fuzzy, kde-format
-#| msgid "Kdenlive title"
+#, kde-format
 msgid "Kdenlive Files"
-msgstr "Naslov Kdenlive"
+msgstr "Datoteke Kdenlive"
 
 #: src/filefilter.cpp:137
 #, kde-format
@@ -34303,7 +34294,7 @@ msgstr ""
 #: src/project/dialogs/archivewidget.cpp:415
 #, kde-format
 msgid "Archive contains an unsafe path or symbolic link"
-msgstr ""
+msgstr "Arhiv vsebuje ne varno pot ali simbolično povezavo"
 
 #: src/project/dialogs/archivewidget.cpp:439
 #, kde-format
@@ -34419,12 +34410,12 @@ msgstr "Pri arhiviranju projekta je prišlo do napake: %1"
 #, kde-format
 msgid ""
 "Extraction destination must be a directory and must not be a symbolic link"
-msgstr ""
+msgstr "Cilj izvlečenja mora biti mapa in ne sme biti simbolična povezava"
 
 #: src/project/dialogs/archivewidget.cpp:1378
 #, kde-format
 msgid "Extraction destination must be empty"
-msgstr ""
+msgstr "Cilj izvlečenja mora biti prazen"
 
 #: src/project/dialogs/archivewidget.cpp:1388
 #, kde-format
@@ -34460,40 +34451,34 @@ msgid "Showing backup files for %1"
 msgstr "Prikazane so varnostne kopije za %1"
 
 #: src/project/dialogs/guidecategories.cpp:31
-#, fuzzy, kde-format
-#| msgid "Project Bins"
+#, kde-format
 msgid "Project Bin Tags"
-msgstr "Projektne posode"
+msgstr "Značke projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:34
-#, fuzzy, kde-format
-#| msgid "Delete Track"
+#, kde-format
 msgid "Delete Tag"
-msgstr "Izbriši stezo"
+msgstr "Izbriši značko"
 
 #: src/project/dialogs/guidecategories.cpp:36
-#, fuzzy, kde-format
-#| msgid "Add to Project Bin"
+#, kde-format
 msgid "Add a Project Bin tag"
-msgstr "Dodaj v projektno posodo"
+msgstr "Dodaj značko projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:37
-#, fuzzy, kde-format
-#| msgid "No clip selected in project bin"
+#, kde-format
 msgid "Edit the selected Project Bin tag"
-msgstr "V projektni posodi ni nobenega posnetka"
+msgstr "Uredi izbrano značko projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:38
-#, fuzzy, kde-format
-#| msgid "Delete selected text"
+#, kde-format
 msgid "Delete the selected Project Bin tag"
-msgstr "Briši izbrano besedilo"
+msgstr "Izbriši izbrano značko projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:52
-#, fuzzy, kde-format
-#| msgid "Add to Project Bin"
+#, kde-format
 msgid "Edit Project Bin Tag"
-msgstr "Dodaj v projektno posodo"
+msgstr "Uredi značko projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:52
 #, kde-format
@@ -34506,16 +34491,14 @@ msgid "This color is already used in another category"
 msgstr "Ta barva se že uporablja v drugi kategoriji"
 
 #: src/project/dialogs/guidecategories.cpp:158
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom Tag"
-msgstr "Po meri"
+msgstr "Značka po meri"
 
 #: src/project/dialogs/guidecategories.cpp:170
-#, fuzzy, kde-format
-#| msgid "Automatic (%1)"
+#, kde-format
 msgid "Custom Tag (%1)"
-msgstr "Samodejno (%1)"
+msgstr "Značka po meri (%1)"
 
 #: src/project/dialogs/guidecategories.cpp:173
 #, kde-format
@@ -34523,10 +34506,9 @@ msgid "Category %1"
 msgstr "Kategorija %1"
 
 #: src/project/dialogs/guidecategories.cpp:194
-#, fuzzy, kde-format
-#| msgid "Project Bin %1"
+#, kde-format
 msgid "Delete Project Bin Tag"
-msgstr "Projektna posoda %1"
+msgstr "Izbriši značko projektne posode"
 
 #: src/project/dialogs/guidecategories.cpp:194
 #, kde-format
@@ -40258,13 +40240,13 @@ msgstr "Prepreči spanje med predvajanjem in izrisovanjem"
 #, kde-format
 msgid "Warn when free memory during rendering is below:"
 msgstr ""
+"Opozori, ko velikost nezasedenega pomnilnika med izrisovanjem pade pod:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_lowMemoryThreshold)
 #: src/ui/configenv_ui.ui:141
-#, fuzzy, kde-format
-#| msgid " MiB"
+#, kde-format
 msgid " MB"
-msgstr " Mib"
+msgstr " MB"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:172
@@ -40846,10 +40828,9 @@ msgstr "Posredni"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_markers)
 #: src/ui/configprojectdefaults_ui.ui:53
-#, fuzzy, kde-format
-#| msgid "Markers Categories"
+#, kde-format
 msgid "Markers and Tags"
-msgstr "Kategorije označevalnikov"
+msgstr "Označevalniki in značke"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableproxy)
 #: src/ui/configproxy_ui.ui:21
@@ -44120,15 +44101,3 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1u"
-
-#~ msgid "Capture is not yet available on Mac OS X."
-#~ msgstr "Na Mac OS X zajem še ni podprt."
-
-#~ msgid "Default capture device"
-#~ msgstr "Privzeta naprava za zajem"
-
-#~ msgid "Screen grab"
-#~ msgstr "Zajem zaslona"
-
-#~ msgid ":data/kdenlive_renderprofiles.knsrc"
-#~ msgstr ":data/kdenlive_renderprofiles.knsrc"
