@@ -64,6 +64,8 @@ public Q_SLOTS:
     void updateEffectFavorites();
     /** @brief Favorite transitions have changed, reload model for context menu */
     void updateTransitionFavorites();
+    /** @brief Selected track changed, update transitions menu accordingly */
+    void updateTransitionsType(bool isAudio);
     /** @brief Bin clip drag ended, make sure we correctly processed the drop */
     void endDrag();
     /** @brief Start an audio recording on track tid*/
@@ -103,6 +105,7 @@ private:
     QMenu *m_favCompositions;
     QAction *m_editGuideAcion;
     QMenu *m_timelineSubtitleClipMenu;
+    bool m_clickedTrackIsAudio{false};
     static const int comboScale[];
     std::unique_ptr<QSortFilterProxyModel> m_sortModel;
     /** @brief Keep last scale before fit to restore it on second click */

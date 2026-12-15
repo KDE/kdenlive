@@ -46,6 +46,9 @@ public:
     /** @brief Ensure favorite transitions really exist */
     void checkFavorites();
 
+    /** @brief Get a list of audio assets */
+    const QMap<QString, QString> getAudioTransitions() const;
+
 protected:
     // Constructor is protected because class is a Singleton
     TransitionsRepository();

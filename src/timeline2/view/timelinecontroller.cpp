@@ -565,6 +565,17 @@ void TimelineController::insertNewMix(int tid, int position, const QString &tran
 
 int TimelineController::insertNewCompositionAtPos(int tid, int position, const QString &transitionId)
 {
+    if (!m_model->isTrack(tid) || position < 0) {
+        return -1;
+    }
+    if (m_model->getTrackById_const(tid)->isAudioTrack() != TransitionsRepository::get()->isAudio(transitionId)) {
+        if (m_model->getTrackById_const(tid)->isAudioTrack()) {
+            pCore->displayMessage(i18n("Cannot add a video compositon on this track"), ErrorMessage, 500);
+        } else {
+            pCore->displayMessage(i18n("Cannot add an audio compositon on this track"), ErrorMessage, 500);
+        }
+        return -1;
+    }
     int topCid = m_model->getTrackById_const(tid)->getClipByStartPosition(position);
     if (topCid > 0) {
         return addCompositionToClip(transitionId, topCid, 0);

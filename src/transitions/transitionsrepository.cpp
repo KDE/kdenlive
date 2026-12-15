@@ -241,3 +241,14 @@ const QString TransitionsRepository::getCompositingTransition()
     qWarning() << "no compositing found";
     return QString();
 }
+
+const QMap<QString, QString> TransitionsRepository::getAudioTransitions() const
+{
+    QMap<QString, QString> audioAssets;
+    for (const auto &i : m_assets) {
+        if (i.second.type == AssetListType::AssetType::AudioComposition || i.second.type == AssetListType::AssetType::AudioTransition) {
+            audioAssets.insert(i.second.name, i.second.id);
+        }
+    }
+    return audioAssets;
+}
