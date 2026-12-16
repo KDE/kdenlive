@@ -553,6 +553,10 @@ void SubtitleEdit::setActiveSubtitle(int id)
         // Nothing to do
         return;
     }
+    if (id > -1 && !m_model->hasSubtitle(id)) {
+        // We requested a missing subtitle, should not happen
+        id = -1;
+    }
     m_activeSub = id;
     buttonApply->setEnabled(false);
     buttonCut->setEnabled(false);
