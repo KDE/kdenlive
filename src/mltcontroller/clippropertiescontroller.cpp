@@ -57,6 +57,10 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include <QtConcurrent/QtConcurrentRun>
 #include <QtMath>
 
+extern "C" {
+#include <libavutil/pixdesc.h>
+}
+
 PropertiesDelegate::PropertiesDelegate(QObject *parent)
     : QStyledItemDelegate(parent)
 {
@@ -1394,6 +1398,15 @@ QList<QStringList> ClipPropertiesController::getVideoProperties(int streamIndex)
     }
 
     property = codecInfo + QStringLiteral("pix_fmt");
+
+    // Color depth
+    const char *pixFmtName = m_sourceProperties->get(property.toUtf8().constData());
+    const AVPixFmtDescriptor *pixFmtDesc = pixFmtName ? av_pix_fmt_desc_get(av_get_pix_fmt(pixFmtName)) : nullptr;
+    if (pixFmtDesc && pixFmtDesc->nb_components > 0) {
+        if (pixFmtDesc->comp[0].depth > 0) {
+            propertyMap.append({i18n("Color depth:"), i18n("%1-bit", pixFmtDesc->comp[0].depth)});
+        }
+    }
 
     // Pixel format
     propertyMap.append({i18n("Pixel format:"), m_sourceProperties->get(property.toUtf8().constData())});
