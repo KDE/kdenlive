@@ -2489,8 +2489,10 @@ void TimelineController::addEffectToCurrentClip(const QStringList &effectData)
         if (effectData.count() >= 4) {
             QString effectString = effectData.at(1) + QStringLiteral("-") + effectData.at(2) + QStringLiteral("-") + effectData.at(3);
             m_model->copyClipEffect(activeClips.first(), effectString);
-        } else {
-            m_model->addClipEffect(activeClips.first(), effectData.constFirst());
+        } else if (!m_model->addClipEffect(activeClips.first(), effectData.constFirst()).isEmpty()) {
+            // Effect dropped from the effects list: select the clip and open its effect stack, like a drop on the timeline clip
+            m_model->requestAddToSelection(activeClips.first(), true);
+            showAsset(activeClips.first());
         }
     }
 }
