@@ -206,8 +206,8 @@ void KeyframeCurveEditor::mousePressEvent(QMouseEvent *event)
     }
     m_clickKeyframe = m_model->getPosAtIndex(m_currentPointIndex).frames(pCore->getCurrentFps());
     m_clickValue = m_model->getInterpolatedValue(m_clickKeyframe, m_paramindex);
-    m_model->setSelectedKeyframes({m_clickKeyframe});
-    m_model->setActiveKeyframe(m_clickKeyframe);
+    m_model->setSelectedKeyframes({m_currentPointIndex});
+    m_model->setActiveKeyframe(m_currentPointIndex);
     BPoint point = m_curve.getPoint(m_currentPointIndex);
 
     m_grabPOriginal = point;
