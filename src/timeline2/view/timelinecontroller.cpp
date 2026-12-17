@@ -570,9 +570,9 @@ int TimelineController::insertNewCompositionAtPos(int tid, int position, const Q
     }
     if (m_model->getTrackById_const(tid)->isAudioTrack() != TransitionsRepository::get()->isAudio(transitionId)) {
         if (m_model->getTrackById_const(tid)->isAudioTrack()) {
-            pCore->displayMessage(i18n("Cannot add a video compositon on this track"), ErrorMessage, 500);
+            pCore->displayMessage(i18n("Cannot add a video composition on this track"), ErrorMessage, 500);
         } else {
-            pCore->displayMessage(i18n("Cannot add an audio compositon on this track"), ErrorMessage, 500);
+            pCore->displayMessage(i18n("Cannot add an audio composition on this track"), ErrorMessage, 500);
         }
         return -1;
     }
