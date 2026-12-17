@@ -211,9 +211,11 @@ while 1:
     line = sys.stdin.readline().rstrip()
     if line.startswith("edit="):
         inArgs = parser.parse_args(line[5:].split())
-        borders = int(args.border)
-        mask_color = process_list(args.color)
-        border_color = process_list(args.bordercolor)
+        borders = int(inArgs.border)
+        mask_color = process_list(inArgs.color)
+        border_color = process_list(inArgs.bordercolor)
+        if preview_frame >= 0 and (preview_frame in points or preview_frame in box):
+            generate_preview(predictor)
         continue
 
     if line.startswith("preview="):
