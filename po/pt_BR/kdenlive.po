@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:02+0000\n"
-"PO-Revision-Date: 2026-12-14 14:44-0300\n"
+"PO-Revision-Date: 2026-12-16 14:56-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -20362,7 +20362,7 @@ msgstr ""
 #: data/transitions/autoduck.xml:8
 #, kde-format
 msgid "Ducking Threshold"
-msgstr "Limiar da ducking"
+msgstr "Limiar do ducking"
 
 #: data/transitions/autoduck.xml:11
 #, kde-format
@@ -43966,17 +43966,15 @@ msgstr "&Degradê:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, plain_color)
 #: src/ui/titlewidget_ui.ui:1004
-#, fuzzy, kde-format
-#| msgid "So&lid color:"
+#, kde-format
 msgid "Solid color:"
-msgstr "Cor só&lida:"
+msgstr "Cor sólida:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, typewriterBox)
 #: src/ui/titlewidget_ui.ui:1034
-#, fuzzy, kde-format
-#| msgid "&Typewriter effect"
+#, kde-format
 msgid "Typewriter effect"
-msgstr "Efei&to máquina-de-escrever "
+msgstr "Efeito máquina-de-escrever"
 
 #. i18n: ectx: property (text), widget (QLabel, label_variation)
 #: src/ui/titlewidget_ui.ui:1046
