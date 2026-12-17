@@ -88,6 +88,7 @@ void TimelineWidget::updateTransitionFavorites()
         QAction *ac = m_favCompositions->addAction(i.key());
         ac->setData(i.value());
     }
+    m_clickedTrackIsAudio = false;
 }
 
 void TimelineWidget::updateTransitionsType(bool isAudio)
