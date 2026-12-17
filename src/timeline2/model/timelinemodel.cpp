@@ -6878,7 +6878,9 @@ void TimelineModel::checkRefresh(int start, int end)
         return;
     }
     int currentPos = tractor()->position();
-    if (currentPos >= start && currentPos < end) {
+    // Check if we are less than 25 frames from playback position
+    // to ensure cached frames are discarded
+    if (start - currentPos <= 25 && currentPos < end) {
         Q_EMIT requestMonitorRefresh();
     }
 }

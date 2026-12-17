@@ -374,6 +374,10 @@ void VideoWidget::requestRefresh(bool slowRefresh)
         m_refreshTimer.start(slowRefresh ? 200 : 10);
     } else if (m_producer && qFuzzyIsNull(m_producer->get_speed())) {
         m_consumer->set("scrub_audio", 0);
+        if (m_consumer->get_int("_paused_prefill_ready")) {
+            // Discard cached images for faster playback
+            m_consumer->purge();
+        }
         m_refreshTimer.start(slowRefresh ? 200 : 10);
     }
 }
@@ -898,8 +902,10 @@ int VideoWidget::reconfigure()
 #endif
         */
         int fps = qRound(pCore->getCurrentFps());
-        m_consumer->set("buffer", qMax(25, fps));
+        int buffer = qMax(25, fps);
+        m_consumer->set("buffer", buffer);
         m_consumer->set("prefill", 6);
+        m_consumer->set("paused_prefill", buffer);
         m_consumer->set("drop_max", fps / 4);
         m_consumer->set("scrub_audio", KdenliveSettings::audio_scrub());
         switch (pCore->getProjectProfile().colorspace()) {
