@@ -20,6 +20,7 @@ import 'TimelineLogic.js' as Logic
 
 Rectangle {
     id: clipRoot
+    radius: 6
     SystemPalette { id: activePalette }
     FontMetrics {
         id: fontMetrics
@@ -106,7 +107,7 @@ Rectangle {
     property int draggedX: x
     property double xIntegerOffset: 0
     readonly property bool isLocked: parentTrack && parentTrack.isLocked === true
-    property color borderColor: "#000000"
+    property color borderColor: Qt.lighter(getColor(), 1.3)
     property bool isComposition: false
     property int beforeTrimDuration: clipDuration
     readonly property int slipOffset: boundValue(outPoint - maxDuration + 1, trimmingOffset, inPoint)
@@ -514,6 +515,8 @@ Rectangle {
             // Border rectangle
             color: 'transparent'
             id: itemBorder
+            radius: 6
+            z: 10
             property int handleWidth: Math.max(2, Math.ceil(K.UiUtils.baseSizeMedium / 4))
             anchors.fill: parent
             border.color: {
@@ -1820,7 +1823,8 @@ Rectangle {
                 name: 'normal'
                 when: clipRoot.selected === false
                 PropertyChanges {
-                    clipRoot.color: Qt.darker(getColor(), 1.5)
+                    //clipRoot.color: Qt.darker(getColor(), 1.5)
+                    clipRoot.color: getColor()
                     clipRoot.z: 0
                 }
             },

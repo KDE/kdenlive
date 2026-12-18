@@ -5,13 +5,15 @@
 
 pragma ComponentBehavior: Bound
 
-import QtQuick 2.15
+import QtQuick
+import QtQuick.Effects
 
 import org.kde.kdenlive as K
 
 Row {
     id: thumbRow
     anchors.fill: parent
+    anchors.margins: 0.5
 
     clip: true
     // On Qt 6.10.x, using Clip type creates a dependency loop between Clip and ClipThumbs.
@@ -22,7 +24,7 @@ Row {
     required property real timeScale
     required property int timelineScrollViewWidth
     readonly property bool fixedThumbs: parentClip.itemType === K.ClipType.Image || parentClip.itemType === K.ClipType.Text || parentClip.itemType === K.ClipType.TextTemplate
-    readonly property int thumbWidth: parent.height * K.Core.getCurrentDar()
+    readonly property int thumbWidth: height * K.Core.getCurrentDar()
     readonly property bool enableCache: parentClip.itemType === K.ClipType.Video || parentClip.itemType === K.ClipType.AV
 
     Repeater {
@@ -63,50 +65,64 @@ Row {
                                                   ? Math.round(thumbRow.parentClip.outPoint * thumbRow.parentClip.speed)
                                                   : Math.round((thumbRow.parentClip.maxDuration - thumbRow.parentClip.outPoint) * -thumbRow.parentClip.speed - 1)
 
-        Image {
-            id: thumbImage
+        Item {
+            id: thumbRoot
             required property int index
             width: thumbRepeater.imageWidth
             height: thumbRow.height
-            fillMode: Image.PreserveAspectFit
-            asynchronous: true
-            cache: thumbRow.enableCache
-            //sourceSize.width: width
-            //sourceSize.height: height
-            readonly property string thumbPath: thumbRow.parentClip.baseThumbPath + currentThumbFrame
-            property int currentThumbFrame: thumbRow.fixedThumbs
+            property bool rightAlign: thumbRepeater.count == 2 && thumbRoot.index == 1
+            Image {
+                id: thumbImage
+                height: parent.height
+                width: thumbRow.thumbWidth
+                fillMode: Image.PreserveAspectFit
+                anchors.left: thumbRoot.rightAlign ? undefined : parent.left
+                anchors.right: thumbRoot.rightAlign ? parent.right : undefined
+                asynchronous: true
+                cache: thumbRow.enableCache
+                //sourceSize.width: width
+                //sourceSize.height: height
+                readonly property string thumbPath: thumbRow.parentClip.baseThumbPath + currentThumbFrame
+                property int currentThumbFrame: thumbRow.fixedThumbs
                                        ? 0
                                        : thumbRepeater.count < 3
-                                         ? (index === 0 ? thumbRepeater.thumbStartFrame : thumbRepeater.thumbEndFrame)
-                                         : Math.floor((thumbRow.parentClip.inPoint + Math.round(index * width / thumbRow.timeScale))* thumbRow.parentClip.speed)
-            horizontalAlignment: thumbRepeater.count < 3
-                                 ? (index === 0 ? Image.AlignLeft : Image.AlignRight)
+                                         ? (thumbRoot.index === 0 ? thumbRepeater.thumbStartFrame : thumbRepeater.thumbEndFrame)
+                                         : Math.floor((thumbRow.parentClip.inPoint + Math.round(thumbRoot.index * width / thumbRow.timeScale))* thumbRow.parentClip.speed)
+                horizontalAlignment: thumbRepeater.count < 3
+                                 ? (thumbRoot.index === 0 ? Image.AlignLeft : Image.AlignRight)
                                  : Image.AlignLeft
-            source: thumbRepeater.count < 3 ? thumbPath
-                                            : (index * width < thumbRow.parentClip.scrollStart - width || index * width > thumbRow.parentClip.scrollStart + thumbRow.timelineScrollViewWidth) ? '' : thumbPath
-            onStatusChanged: {
-                if (status === Image.Ready && (index === 0  || index === thumbRepeater.count - 1)) {
-                    thumbPlaceholder.source = source
+                source: thumbRepeater.count < 3 ? thumbPath
+                                            : (thumbRoot.index * width < thumbRow.parentClip.scrollStart - width || thumbRoot.index * width > thumbRow.parentClip.scrollStart + thumbRow.timelineScrollViewWidth) ? '' : thumbPath
+                onStatusChanged: {
+                    if (status === Image.Ready && (thumbRoot.index === 0  || thumbRoot.index === thumbRepeater.count - 1)) {
+                        thumbPlaceholder.source = source
+                    }
                 }
+                visible: false
             }
             Image {
                 id: thumbPlaceholder
-                visible: parent.status != Image.Ready && (thumbImage.index === 0  || thumbImage.index === thumbRepeater.count - 1)
-                anchors.left: parent.left
-                anchors.leftMargin: thumbImage.index < thumbRepeater.count - 1 ? 0 : parent.width - thumbRow.thumbWidth - 1
-                width: parent.width
-                height: parent.height
-                horizontalAlignment: Image.AlignLeft
+                anchors.fill: thumbImage
                 fillMode: Image.PreserveAspectFit
                 asynchronous: true
+                visible: false
             }
             Rectangle {
-                visible: thumbRepeater.count < 3
-                anchors.left: parent.left
-                anchors.leftMargin: thumbImage.index === 0 ? thumbRow.thumbWidth: parent.width - thumbRow.thumbWidth - 1
-                color: thumbRow.parentClip.color.darker()
-                width: 2
-                height: parent.height
+                id: maskRect
+                anchors.fill: thumbImage
+                visible: false
+                layer.enabled: true
+                layer.smooth: true
+                radius: 6
+            }
+
+            MultiEffect {
+                anchors.fill: thumbImage
+                source: thumbImage.status == Image.Ready || (thumbRoot.index > 0 && thumbRoot.index < thumbRepeater.count - 1) ? thumbImage : thumbPlaceholder
+                maskEnabled: true
+                maskSource: maskRect
+                maskThresholdMin: 0.5
+                maskSpreadAtMin: 1.0
             }
         }
     }
