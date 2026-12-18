@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:02+0000\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
 "PO-Revision-Date: 2026-11-20 11:00+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -882,7 +882,7 @@ msgstr "רוחב מסנן"
 #: data/effects/avfilter/avfilter_lowshelf.xml:28
 #: data/effects/avfilter/avfilter_sofalizer.xml:34
 #: data/effects/sox/sox_gain.xml:11
-#: src/mltcontroller/clippropertiescontroller.cpp:976
+#: src/mltcontroller/clippropertiescontroller.cpp:980
 #, kde-format
 msgid "Normalize"
 msgstr "נרמול"
@@ -3276,7 +3276,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bluescreen0r.xml:11
 #: data/effects/frei0r/frei0r_camerashake.xml:37
 #: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
+#: src/mltcontroller/clippropertiescontroller.cpp:662
 #, kde-format
 msgid "Color"
 msgstr "צבע"
@@ -7256,7 +7256,7 @@ msgstr "אל"
 
 #: data/effects/channelcopy.xml:16 data/effects/copychannelstostereo.xml:16
 #: data/effects/swapchannels.xml:4
-#: src/mltcontroller/clippropertiescontroller.cpp:994
+#: src/mltcontroller/clippropertiescontroller.cpp:998
 #, kde-format
 msgid "Swap channels"
 msgstr "החלפת ערוצים"
@@ -21195,7 +21195,7 @@ msgstr "אין שמע"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
 #: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
+#: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
 msgstr "דציבלים"
@@ -21723,7 +21723,7 @@ msgid ""
 "Do you want to cancel all pending replace actions?\n"
 msgstr ""
 
-#: src/bin/bin.cpp:2877 src/mltcontroller/clippropertiescontroller.cpp:1407
+#: src/bin/bin.cpp:2877 src/mltcontroller/clippropertiescontroller.cpp:1420
 #, kde-format
 msgid "No"
 msgstr "לא"
@@ -21861,7 +21861,7 @@ msgstr "השתקת וידאו"
 msgid "Audio"
 msgstr "שמע"
 
-#: src/bin/bin.cpp:3384 src/mltcontroller/clippropertiescontroller.cpp:391
+#: src/bin/bin.cpp:3384 src/mltcontroller/clippropertiescontroller.cpp:395
 #, kde-format
 msgid "Image"
 msgstr "תמונה"
@@ -22048,7 +22048,7 @@ msgstr "שכפול סרטון"
 msgid "Clip Properties"
 msgstr "מאפייני סרטון"
 
-#: src/bin/bin.cpp:4810 src/mltcontroller/clippropertiescontroller.cpp:621
+#: src/bin/bin.cpp:4810 src/mltcontroller/clippropertiescontroller.cpp:625
 #, kde-format
 msgid "Edit Clip"
 msgstr "עריכת סרטון"
@@ -22104,7 +22104,7 @@ msgid "No valid clip to insert"
 msgstr "אין סרטון תקף להוספה"
 
 #: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1908
-#: src/timeline2/view/timelinecontroller.cpp:4074
+#: src/timeline2/view/timelinecontroller.cpp:4076
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "נא לבחור סרטון כדי להחיל אפקט"
@@ -22345,7 +22345,7 @@ msgstr ""
 "תזרימים נוספים לסרטון\n"
 "%1"
 
-#: src/bin/bin.cpp:7218 src/mltcontroller/clippropertiescontroller.cpp:735
+#: src/bin/bin.cpp:7218 src/mltcontroller/clippropertiescontroller.cpp:739
 #, kde-format
 msgid "Video stream %1"
 msgstr "תזרים וידאו %1"
@@ -22498,7 +22498,7 @@ msgstr[3] "הוספת סרטונים"
 #. i18n: ectx: property (text), widget (QLabel, duration_label)
 #. i18n: ectx: property (text), widget (QLabel, clip_filesize_2)
 #: src/bin/generators/generators.cpp:56
-#: src/mltcontroller/clippropertiescontroller.cpp:632
+#: src/mltcontroller/clippropertiescontroller.cpp:636
 #: src/transitions/view/mixstackview.cpp:88 src/ui/clipdurationdialog_ui.ui:91
 #: src/ui/colorclip_ui.ui:41 src/ui/editsub_ui.ui:106
 #: src/ui/qtextclip_ui.ui:198 src/ui/spacerdialog_ui.ui:37
@@ -22710,21 +22710,21 @@ msgid "Edit global subtitle style"
 msgstr "עריכת סגנון כתוביות מקיף"
 
 #: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1645 src/bin/model/subtitlemodel.cpp:2249
-#: src/bin/model/subtitlemodel.cpp:2316 src/bin/model/subtitlemodel.cpp:2349
-#: src/bin/model/subtitlemodel.cpp:2382 src/bin/model/subtitlemodel.cpp:2415
-#: src/bin/model/subtitlemodel.cpp:2448
+#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
+#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
+#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
+#: src/bin/model/subtitlemodel.cpp:2452
 #, kde-format
 msgid "Edit subtitle"
 msgstr "עריכת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1744
+#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "גזירת סרטון"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1668
+#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
@@ -22749,44 +22749,50 @@ msgstr ""
 "הקובץ %1 קיים.\n"
 "לדרוס אותו?"
 
-#: src/bin/model/subtitlemodel.cpp:1680 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1318
+#, fuzzy, kde-format
+#| msgid "Could not create temporary subtitle file"
+msgid "Could not write to subtitles file: %1"
+msgstr "לא ניתן ליצור קובץ כתוביות זמני"
+
+#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "הוספת טקסט"
 
-#: src/bin/model/subtitlemodel.cpp:1705 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "הוספת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1768 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "מחיקת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1840
+#: src/bin/model/subtitlemodel.cpp:1844
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "מחיקת שכבת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1867
+#: src/bin/model/subtitlemodel.cpp:1871
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "יצירת שכבת כתוביות"
 
-#: src/bin/model/subtitlemodel.cpp:1979 src/bin/model/subtitlemodel.cpp:1982
+#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "כתובית %1"
 
-#: src/bin/model/subtitlemodel.cpp:2093
+#: src/bin/model/subtitlemodel.cpp:2097
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "לא ניתן ליצור יותר מ־%1 שכבות בכתוביות."
 
-#: src/bin/model/subtitlemodel.cpp:2285
+#: src/bin/model/subtitlemodel.cpp:2289
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "הקצאת סגנון חדש לכתוביות."
@@ -23880,8 +23886,8 @@ msgstr "ייצוא נתוני סמנים"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6015
-#: src/timeline2/view/timelinecontroller.cpp:6020
+#: src/timeline2/view/timelinecontroller.cpp:6017
+#: src/timeline2/view/timelinecontroller.cpp:6022
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -24419,16 +24425,16 @@ msgstr "YADIF (טוב יותר)"
 msgid "BWDIF (best)"
 msgstr "BWDIF (הטוב ביותר)"
 
-#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1564
-#: src/dialogs/subtitleedit.cpp:1581 src/dialogs/subtitleedit.cpp:1595
-#: src/dialogs/subtitleedit.cpp:1635 src/project/dialogs/slideshowclip.cpp:59
+#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1568
+#: src/dialogs/subtitleedit.cpp:1585 src/dialogs/subtitleedit.cpp:1599
+#: src/dialogs/subtitleedit.cpp:1639 src/project/dialogs/slideshowclip.cpp:59
 #, kde-format
 msgid "None"
 msgstr "כלום"
 
 #: src/dialogs/renderwidget.cpp:412
-#: src/mltcontroller/clippropertiescontroller.cpp:1415
-#: src/mltcontroller/clippropertiescontroller.cpp:1457
+#: src/mltcontroller/clippropertiescontroller.cpp:1428
+#: src/mltcontroller/clippropertiescontroller.cpp:1470
 #, kde-format
 msgid "Timecode"
 msgstr "קוד זמן"
@@ -25060,7 +25066,7 @@ msgstr ""
 #. i18n: ectx: Menu (transcoders)
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:692
 #: src/dialogs/timeremap.cpp:1693 src/kdenliveui.rc:81
-#: src/mltcontroller/clippropertiescontroller.cpp:796
+#: src/mltcontroller/clippropertiescontroller.cpp:800
 #: src/project/transcodeseek.cpp:51 src/project/transcodeseek.cpp:64
 #, kde-format
 msgid "Transcode"
@@ -26262,8 +26268,8 @@ msgstr "קצב תמוניות"
 #. i18n: ectx: property (text), item, widget (QComboBox, scanning)
 #. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
 #: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/mltcontroller/clippropertiescontroller.cpp:694
+#: src/mltcontroller/clippropertiescontroller.cpp:1384
 #: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
 #: src/ui/profiledialog_ui.ui:103
 #, kde-format
@@ -26529,36 +26535,36 @@ msgstr "איפוס כל העיצוב המותאם"
 msgid "Simple Editor"
 msgstr "עורך פשוט"
 
-#: src/dialogs/subtitleedit.cpp:618
+#: src/dialogs/subtitleedit.cpp:622
 #, kde-format
 msgid "Manage Styles…"
 msgstr "ניהול סגנונות…"
 
-#: src/dialogs/subtitleedit.cpp:773 src/dialogs/subtitleedit.cpp:796
-#: src/dialogs/subtitleedit.cpp:798
+#: src/dialogs/subtitleedit.cpp:777 src/dialogs/subtitleedit.cpp:800
+#: src/dialogs/subtitleedit.cpp:802
 #, kde-format
 msgid "Cursor: %1, total: <b>%2</b>"
 msgstr "סמן: %1, סך הכול: <b>%2</b>"
 
-#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
+#: src/dialogs/subtitleedit.cpp:1697 src/dialogs/subtitleedit.cpp:1711
 #, kde-format
 msgid "Set Position X"
 msgstr "הגדרת מקום ב־X"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: src/dialogs/subtitleedit.cpp:1693 src/dialogs/subtitleedit.cpp:1707
+#: src/dialogs/subtitleedit.cpp:1697 src/dialogs/subtitleedit.cpp:1711
 #: src/ui/titlewidget_ui.ui:535
 #, kde-format
 msgid "X:"
 msgstr "X:"
 
-#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
+#: src/dialogs/subtitleedit.cpp:1699 src/dialogs/subtitleedit.cpp:1713
 #, kde-format
 msgid "Set Position Y"
 msgstr "הגדרת מקום ב־Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: src/dialogs/subtitleedit.cpp:1695 src/dialogs/subtitleedit.cpp:1709
+#: src/dialogs/subtitleedit.cpp:1699 src/dialogs/subtitleedit.cpp:1713
 #: src/ui/titlewidget_ui.ui:558
 #, kde-format
 msgid "Y:"
@@ -27263,7 +27269,7 @@ msgid "Asset file"
 msgstr "קובץ נכס"
 
 #: src/doc/documentchecker.cpp:2036
-#: src/mltcontroller/clippropertiescontroller.cpp:680
+#: src/mltcontroller/clippropertiescontroller.cpp:684
 #, kde-format
 msgid "Proxy clip"
 msgstr "סרטון תיווך"
@@ -28104,13 +28110,13 @@ msgid "Exporting…"
 msgstr "מתבצע ייצוא…"
 
 #: src/effects/effectstack/view/effectstackview.cpp:693
-#: src/timeline2/view/timelinecontroller.cpp:3920
+#: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "הפעלת ערמת אפקטים"
 
 #: src/effects/effectstack/view/effectstackview.cpp:693
-#: src/timeline2/view/timelinecontroller.cpp:3920
+#: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "השבתת ערמת אפקט"
@@ -29667,7 +29673,7 @@ msgstr "התחלתם כעת"
 msgid "Delete them"
 msgstr "מחיקתם"
 
-#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2568
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2570
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "בחירת סרטון להשוואת האפקט"
@@ -29802,14 +29808,14 @@ msgid "Marker category does not exist"
 msgstr "קטגוריית הסמנים לא קיימת"
 
 #: src/mainwindow.cpp:2072 src/timeline2/model/timelinefunctions.cpp:895
-#: src/timeline2/view/timelinecontroller.cpp:3751
+#: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Overwrite zone"
 msgstr "שכתוב קטע"
 
 #: src/mainwindow.cpp:2074 src/mainwindow.cpp:2093
 #: src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3753
+#: src/timeline2/view/timelinecontroller.cpp:3755
 #, kde-format
 msgid "Could not insert zone"
 msgstr "לא ניתן להוסיף קטע"
@@ -29820,7 +29826,7 @@ msgid "No clip selected in project bin"
 msgstr "לא נבחר אף סרטון בסל המיזם"
 
 #: src/mainwindow.cpp:2091 src/timeline2/model/timelinefunctions.cpp:895
-#: src/timeline2/view/timelinecontroller.cpp:3751
+#: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Insert zone"
 msgstr "הוספת קטע"
@@ -31180,7 +31186,7 @@ msgid "Fit all Tracks in View"
 msgstr "התאמת כל הרצועות לתצוגה"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5740
+#: src/timeline2/view/timelinecontroller.cpp:5742
 #, kde-format
 msgid "Sequence effects"
 msgstr "אפקטים על רצפים"
@@ -31436,20 +31442,20 @@ msgstr "התוכנית melt שנחוצה לתיצוג לא נמצאת (חלק מ
 msgid "Cannot find your MLT profiles, please give the path"
 msgstr "פרופילי ה־MLT שלך לא נמצאו, נא לספק את הנתיב"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:165
-#: src/mltcontroller/clippropertiescontroller.cpp:1386
-#: src/mltcontroller/clippropertiescontroller.cpp:1448
+#: src/mltcontroller/clippropertiescontroller.cpp:169
+#: src/mltcontroller/clippropertiescontroller.cpp:1390
+#: src/mltcontroller/clippropertiescontroller.cpp:1461
 #, kde-format
 msgctxt "Kilobytes per seconds"
 msgid "kb/s"
 msgstr "קסל״ש"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:237
+#: src/mltcontroller/clippropertiescontroller.cpp:241
 #, kde-format
 msgid "File info"
 msgstr "פרטי קובץ"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:238
+#: src/mltcontroller/clippropertiescontroller.cpp:242
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Displays detailed information about the file."
@@ -31457,95 +31463,95 @@ msgstr "הצגת מידע מפורט על הקובץ."
 
 #. i18n: ectx: property (title), widget (QGroupBox, properties)
 #. i18n: ectx: attribute (title), widget (QWidget, tab_properties)
-#: src/mltcontroller/clippropertiescontroller.cpp:240
+#: src/mltcontroller/clippropertiescontroller.cpp:244
 #: src/ui/profiledialog_ui.ui:60 src/ui/titlewidget_ui.ui:769
 #, kde-format
 msgid "Properties"
 msgstr "מאפיינים"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:241
+#: src/mltcontroller/clippropertiescontroller.cpp:245
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Displays detailed information about the video data/codec."
 msgstr "הצגת מידע מפורט על המפענח/נתונים של הווידאו."
 
-#: src/mltcontroller/clippropertiescontroller.cpp:243
+#: src/mltcontroller/clippropertiescontroller.cpp:247
 #, kde-format
 msgid "Audio Properties"
 msgstr "מאפייני שמע"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:244
+#: src/mltcontroller/clippropertiescontroller.cpp:248
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Displays detailed information about the audio streams/data/codec."
 msgstr "הצגת מידע מפורט על התזרימים/נתונים/מפענח של השמע."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: src/mltcontroller/clippropertiescontroller.cpp:246
+#: src/mltcontroller/clippropertiescontroller.cpp:250
 #: src/project/dialogs/projectsettings.cpp:872 src/ui/projectsettings_ui.ui:603
 #, kde-format
 msgid "Metadata"
 msgstr "נתוני־על"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:248
+#: src/mltcontroller/clippropertiescontroller.cpp:252
 #, kde-format
 msgid "Analysis"
 msgstr "אבחון"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:249
+#: src/mltcontroller/clippropertiescontroller.cpp:253
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Displays analysis data."
 msgstr "מציג נתוני אבחון."
 
-#: src/mltcontroller/clippropertiescontroller.cpp:429
+#: src/mltcontroller/clippropertiescontroller.cpp:433
 #, kde-format
 msgid "Delete proxy file"
 msgstr "מחיקת קובץ תיווך"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:436
+#: src/mltcontroller/clippropertiescontroller.cpp:440
 #, kde-format
 msgid "Proxy options"
 msgstr "אפשרויות תיווך"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:441
+#: src/mltcontroller/clippropertiescontroller.cpp:445
 #, kde-format
 msgid "Open folder…"
 msgstr "פתיחת תיקייה…"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:447
+#: src/mltcontroller/clippropertiescontroller.cpp:451
 #, kde-format
 msgid "Play proxy clip"
 msgstr "ניגון קובץ תיווך"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:453
+#: src/mltcontroller/clippropertiescontroller.cpp:457
 #, kde-format
 msgid "Copy file location to clipboard"
 msgstr "העתקת מקום הקובץ ללוח הגזירים"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:602
+#: src/mltcontroller/clippropertiescontroller.cpp:606
 #, kde-format
 msgid "Apply"
 msgstr "החלה"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:627
+#: src/mltcontroller/clippropertiescontroller.cpp:631
 #, kde-format
 msgid "Timecode Offset:"
 msgstr "הפרש קוד זמן:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:640
+#: src/mltcontroller/clippropertiescontroller.cpp:644
 #, kde-format
 msgid "Disable autorotate"
 msgstr "השבתת הטיה אוטומטית"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:651
+#: src/mltcontroller/clippropertiescontroller.cpp:655
 #, kde-format
 msgid "Enter template text here"
 msgstr "נא למלא טקסט תבנית כאן"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
-#: src/mltcontroller/clippropertiescontroller.cpp:674
-#: src/mltcontroller/clippropertiescontroller.cpp:1364
+#: src/mltcontroller/clippropertiescontroller.cpp:678
+#: src/mltcontroller/clippropertiescontroller.cpp:1368
 #: src/ui/profiledialog_ui.ui:343
 #, kde-format
 msgid "Pixel aspect ratio:"
@@ -31553,9 +31559,9 @@ msgstr "יחס מימדים בפיקסלים:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QLabel, label_18)
-#: src/mltcontroller/clippropertiescontroller.cpp:686
-#: src/mltcontroller/clippropertiescontroller.cpp:1370
-#: src/mltcontroller/clippropertiescontroller.cpp:1375
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1374
+#: src/mltcontroller/clippropertiescontroller.cpp:1379
 #: src/ui/configcapture_ui.ui:375 src/ui/profiledialog_ui.ui:287
 #, kde-format
 msgid "Frame rate:"
@@ -31563,8 +31569,8 @@ msgstr "‫קצב תמוניות:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, scanning)
 #. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/mltcontroller/clippropertiescontroller.cpp:694
+#: src/mltcontroller/clippropertiescontroller.cpp:1384
 #: src/project/dialogs/profilewidget.cpp:264 src/ui/editrenderpreset_ui.ui:220
 #: src/ui/profiledialog_ui.ui:108
 #, kde-format
@@ -31573,305 +31579,316 @@ msgstr "מדורג"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scanning)
 #. i18n: ectx: property (text), widget (QCheckBox, cScanning)
-#: src/mltcontroller/clippropertiescontroller.cpp:691
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/mltcontroller/clippropertiescontroller.cpp:695
+#: src/mltcontroller/clippropertiescontroller.cpp:1384
 #: src/ui/editrenderpreset_ui.ui:508 src/ui/profiledialog_ui.ui:197
 #, kde-format
 msgid "Scanning:"
 msgstr "סריקה:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:695
+#: src/mltcontroller/clippropertiescontroller.cpp:699
 #, kde-format
 msgid "Bottom First"
 msgstr "התחתונים תחילה"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:695
+#: src/mltcontroller/clippropertiescontroller.cpp:699
 #, kde-format
 msgid "Top First"
 msgstr "העליונים תחילה"
 
 #. i18n: ectx: property (text), widget (QLabel, label_field_order)
-#: src/mltcontroller/clippropertiescontroller.cpp:696
+#: src/mltcontroller/clippropertiescontroller.cpp:700
 #: src/ui/profiledialog_ui.ui:217
 #, kde-format
 msgid "Field order:"
 msgstr "סדר שדות:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:707
+#: src/mltcontroller/clippropertiescontroller.cpp:711
 #, kde-format
 msgid "%1 (default)"
 msgstr "%1 (ברירת מחדל)"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:712
+#: src/mltcontroller/clippropertiescontroller.cpp:716
 #, kde-format
 msgid "Rotate:"
 msgstr "סיבוב:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:723
+#: src/mltcontroller/clippropertiescontroller.cpp:727
 #, kde-format
 msgid "Disable video"
 msgstr "השבתת וידאו"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:723
+#: src/mltcontroller/clippropertiescontroller.cpp:727
 #, kde-format
 msgid "Enable video"
 msgstr "הפעלת וידאו"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:731
+#: src/mltcontroller/clippropertiescontroller.cpp:735
 #, kde-format
 msgid "Video stream"
 msgstr "תזרים וידאו"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:784
+#: src/mltcontroller/clippropertiescontroller.cpp:788
 #, kde-format
 msgid "Color space:"
 msgstr "מרחב צבעים:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:788
+#: src/mltcontroller/clippropertiescontroller.cpp:792
 #, kde-format
 msgid "Broadcast limited (MPEG)"
 msgstr "מוגבל לשידור (MPEG)"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:788
+#: src/mltcontroller/clippropertiescontroller.cpp:792
 #, kde-format
 msgid "Full (JPEG)"
 msgstr "מלא (JPEG)"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:790
+#: src/mltcontroller/clippropertiescontroller.cpp:794
 #, kde-format
 msgid "Color range:"
 msgstr "טווח צבעים:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:795
+#: src/mltcontroller/clippropertiescontroller.cpp:799
 #, kde-format
 msgid "File uses a variable frame rate, not recommended"
 msgstr "הקובץ משתמש בקצב תמוניות משתנה, לא מומלץ"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:835
+#: src/mltcontroller/clippropertiescontroller.cpp:839
 #, kde-format
 msgid "Disable audio"
 msgstr "השבתת שמע"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:835
+#: src/mltcontroller/clippropertiescontroller.cpp:839
 #, kde-format
 msgid "Enable audio"
 msgstr "הפעלת שמע"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:843
+#: src/mltcontroller/clippropertiescontroller.cpp:847
 #: src/monitor/monitor.cpp:303
 #, kde-format
 msgid "Audio streams"
 msgstr "תזרימי שמע"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:865
+#: src/mltcontroller/clippropertiescontroller.cpp:869
 #: src/monitor/monitor.cpp:2256
 #, kde-format
 msgid "Merge all streams"
 msgstr "מיזוג כל התזרימים"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:1016
 #, kde-format
 msgid "Copy channel:"
 msgstr "העתקת ערוץ:"
 
 #. i18n: ectx: property (text), widget (QLabel, aspect_den)
 #. i18n: ectx: property (text), widget (QTreeWidget, metadata_list)
-#: src/mltcontroller/clippropertiescontroller.cpp:1013
+#: src/mltcontroller/clippropertiescontroller.cpp:1017
 #: src/ui/profiledialog_ui.ui:267 src/ui/projectsettings_ui.ui:625
 #, kde-format
 msgid "1"
 msgstr "1"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, metadata_list)
-#: src/mltcontroller/clippropertiescontroller.cpp:1014
+#: src/mltcontroller/clippropertiescontroller.cpp:1018
 #: src/ui/projectsettings_ui.ui:630
 #, kde-format
 msgid "2"
 msgstr "2"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1043
+#: src/mltcontroller/clippropertiescontroller.cpp:1047
 #, kde-format
 msgid "Gain:"
 msgstr "שבח:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1070
+#: src/mltcontroller/clippropertiescontroller.cpp:1074
 #, kde-format
 msgid "Audio sync:"
 msgstr "סנכרון שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1072
+#: src/mltcontroller/clippropertiescontroller.cpp:1076
 #, kde-format
 msgid "ms"
 msgstr "מ״ש"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1121
+#: src/mltcontroller/clippropertiescontroller.cpp:1125
 #, kde-format
 msgid "Analysis data"
 msgstr "נתוני אבחון"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1124
+#: src/mltcontroller/clippropertiescontroller.cpp:1128
 #, kde-format
 msgid "Delete analysis"
 msgstr "מחיקת אבחון"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1125
+#: src/mltcontroller/clippropertiescontroller.cpp:1129
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Deletes the data set(s)."
 msgstr "מוחק את ערכות הנתונים."
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1126
+#: src/mltcontroller/clippropertiescontroller.cpp:1130
 #, kde-format
 msgid "Export analysis…"
 msgstr "ייצוא אבחון…"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1127
+#: src/mltcontroller/clippropertiescontroller.cpp:1131
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Opens a file dialog window to export/save the analysis data."
 msgstr "פותח חלונית קבצים כדי לייצא/לשמור את נתוני האבחון."
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1128
+#: src/mltcontroller/clippropertiescontroller.cpp:1132
 #, kde-format
 msgid "Import analysis…"
 msgstr "ייבוא אבחון…"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1129
+#: src/mltcontroller/clippropertiescontroller.cpp:1133
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Opens a file dialog window to import/load analysis data."
 msgstr "פותח חלונית קובץ כדי לייבא/לטעון נתוני אבחון."
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1199
-#: src/mltcontroller/clippropertiescontroller.cpp:1569
+#: src/mltcontroller/clippropertiescontroller.cpp:1203
+#: src/mltcontroller/clippropertiescontroller.cpp:1582
 #, kde-format
 msgid "Tracks:"
 msgstr "רצועות:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1351
+#: src/mltcontroller/clippropertiescontroller.cpp:1355
 #, kde-format
 msgid "Frame size:"
 msgstr "גודל מסגרת:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1386
+#: src/mltcontroller/clippropertiescontroller.cpp:1390
 #, kde-format
 msgid "Video bitrate:"
 msgstr "קצב סיביות וידאו:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1393
+#: src/mltcontroller/clippropertiescontroller.cpp:1397
 #, kde-format
 msgid "Video codec:"
 msgstr "מפענח וידאו:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1399
+#: src/mltcontroller/clippropertiescontroller.cpp:1407
+#, fuzzy, kde-format
+#| msgid "Color Model"
+msgid "Color depth:"
+msgstr "דגם צבע"
+
+#: src/mltcontroller/clippropertiescontroller.cpp:1407
+#, kde-format
+msgid "%1-bit"
+msgstr ""
+
+#: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
 msgid "Pixel format:"
 msgstr "תצורת פיקסלים:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: src/mltcontroller/clippropertiescontroller.cpp:1403
+#: src/mltcontroller/clippropertiescontroller.cpp:1416
 #: src/ui/profiledialog_ui.ui:323
 #, kde-format
 msgid "Colorspace:"
 msgstr "מרחב צבעים:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1407
+#: src/mltcontroller/clippropertiescontroller.cpp:1420
 #, kde-format
 msgid "B frames:"
 msgstr "תמוניות B:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1407
+#: src/mltcontroller/clippropertiescontroller.cpp:1420
 #, kde-format
 msgid "Yes"
 msgstr "כן"
 
 #. i18n: ectx: property (text), widget (QLabel, label_audio_channels)
-#: src/mltcontroller/clippropertiescontroller.cpp:1430
+#: src/mltcontroller/clippropertiescontroller.cpp:1443
 #: src/ui/configproject_ui.ui:107 src/ui/projectsettings_ui.ui:159
 #, kde-format
 msgid "Audio channels:"
 msgstr "ערוצי שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1435
+#: src/mltcontroller/clippropertiescontroller.cpp:1448
 #, kde-format
 msgid "Audio frequency:"
 msgstr "תדירות שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1435
+#: src/mltcontroller/clippropertiescontroller.cpp:1448
 #, kde-format
 msgctxt "Herz"
 msgid "Hz"
 msgstr "הרץ"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1441
+#: src/mltcontroller/clippropertiescontroller.cpp:1454
 #, kde-format
 msgid "Audio codec:"
 msgstr "מפענח שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1448
+#: src/mltcontroller/clippropertiescontroller.cpp:1461
 #, kde-format
 msgid "Audio bitrate:"
 msgstr "קצב סיביות שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1473
+#: src/mltcontroller/clippropertiescontroller.cpp:1486
 #, kde-format
 msgid "File size:"
 msgstr "גודל קובץ:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1499
+#: src/mltcontroller/clippropertiescontroller.cpp:1512
 #, kde-format
 msgid "Image size:"
 msgstr "גודל תמונה:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1502
+#: src/mltcontroller/clippropertiescontroller.cpp:1515
 #, kde-format
 msgid "Image duration:"
 msgstr "משך תמונה:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1509
+#: src/mltcontroller/clippropertiescontroller.cpp:1522
 #, kde-format
 msgid "Image count:"
 msgstr "כמות תמונות:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1548
+#: src/mltcontroller/clippropertiescontroller.cpp:1561
 #, kde-format
 msgid "Video streams:"
 msgstr "תזרימי וידאו:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1556
+#: src/mltcontroller/clippropertiescontroller.cpp:1569
 #, kde-format
 msgid "Audio streams:"
 msgstr "תזרימי שמע:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1561
+#: src/mltcontroller/clippropertiescontroller.cpp:1574
 #, kde-format
 msgid "Subtitle streams:"
 msgstr "תזרימי כתוביות:"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1750
+#: src/mltcontroller/clippropertiescontroller.cpp:1763
 #, kde-format
 msgid "Exif"
 msgstr "Exif"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1777
+#: src/mltcontroller/clippropertiescontroller.cpp:1790
 #, kde-format
 msgid "Magic Lantern"
 msgstr "עששית הקסם"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1818
+#: src/mltcontroller/clippropertiescontroller.cpp:1831
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Analysis Data"
 msgstr "שמירת נתוני אבחון"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1819
 #: src/mltcontroller/clippropertiescontroller.cpp:1832
+#: src/mltcontroller/clippropertiescontroller.cpp:1845
 #: src/project/dialogs/projectsettings.cpp:810
 #, kde-format
 msgid "Text File (*.txt)"
 msgstr "קובץ טקסט (‎*.txt)"
 
-#: src/mltcontroller/clippropertiescontroller.cpp:1831
+#: src/mltcontroller/clippropertiescontroller.cpp:1844
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Analysis Data"
@@ -32146,7 +32163,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "לא ניתן לקבל את המפיק לצד הסרטונים"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6539
+#: src/timeline2/view/timelinecontroller.cpp:6541
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "לא הוגדר אזור תקף. נא להגדיר נקודות כניסה/יציאה קודם."
@@ -32157,13 +32174,13 @@ msgid "Create Range Marker from Zone"
 msgstr "יצירת סמן טווח מאזור"
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6554
+#: src/timeline2/view/timelinecontroller.cpp:6556
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "נוצר סמן טווח מאזור"
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6557
+#: src/timeline2/view/timelinecontroller.cpp:6559
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "יצירת סמן טווח מאזור נכשלה"
@@ -32310,7 +32327,7 @@ msgid "Go to Zone End"
 msgstr "מעבר לסוף הקטע"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6546
+#: src/timeline2/view/timelinecontroller.cpp:6548
 #, kde-format
 msgid "Zone marker"
 msgstr "סמן אזור"
@@ -32381,17 +32398,17 @@ msgstr "יש להדר את MLT עם libfftw3 כדי לאפשר מנעד שמע"
 msgid "Enable Audio Spectrum"
 msgstr "הפעלת מנעד שמע"
 
-#: src/monitor/videowidget.cpp:1237
+#: src/monitor/videowidget.cpp:1243
 #, kde-format
 msgid "Select a zone to play"
 msgstr "נא לבחור קטע לנגינה"
 
-#: src/monitor/videowidget.cpp:1246
+#: src/monitor/videowidget.cpp:1252
 #, kde-format
 msgid "Select a clip to play"
 msgstr "נא לבחור סרטון לנגינה"
 
-#: src/monitor/videowidget.cpp:1352
+#: src/monitor/videowidget.cpp:1358
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -33695,7 +33712,7 @@ msgid "Select some timecodes to reassign"
 msgstr "נא לבחור קודים של זמן כדי להקצות מחדש"
 
 #: src/project/dialogs/noteswidget.cpp:259
-#: src/timeline2/view/timelinecontroller.cpp:4717
+#: src/timeline2/view/timelinecontroller.cpp:4719
 #, kde-format
 msgid "No clip selected in timeline"
 msgstr "לא נבחר סרטון בציר הזמן"
@@ -35810,15 +35827,15 @@ msgid "Remove space"
 msgstr "הסרת רווח"
 
 #: src/timeline2/model/timelinefunctions.cpp:860
-#: src/timeline2/view/timelinecontroller.cpp:3552
+#: src/timeline2/view/timelinecontroller.cpp:3554
 #, kde-format
 msgid "Lift zone"
 msgstr "הגבהת קטע"
 
 #: src/timeline2/model/timelinefunctions.cpp:860
 #: src/timeline2/view/timelinecontroller.cpp:835
-#: src/timeline2/view/timelinecontroller.cpp:3552
-#: src/timeline2/view/timelinecontroller.cpp:3629
+#: src/timeline2/view/timelinecontroller.cpp:3554
+#: src/timeline2/view/timelinecontroller.cpp:3631
 #, kde-format
 msgid "Extract zone"
 msgstr "חילוץ קטע"
@@ -35838,23 +35855,23 @@ msgstr "נא להפעיל רצועה לחיצה על תווית הרצועה"
 #: src/timeline2/view/timelinecontroller.cpp:1574
 #: src/timeline2/view/timelinecontroller.cpp:1599
 #: src/timeline2/view/timelinecontroller.cpp:1655
-#: src/timeline2/view/timelinecontroller.cpp:2767
-#: src/timeline2/view/timelinecontroller.cpp:3570
-#: src/timeline2/view/timelinecontroller.cpp:3638
-#: src/timeline2/view/timelinecontroller.cpp:3882
-#: src/timeline2/view/timelinecontroller.cpp:3928
-#: src/timeline2/view/timelinecontroller.cpp:3974
-#: src/timeline2/view/timelinecontroller.cpp:3981
-#: src/timeline2/view/timelinecontroller.cpp:4009
-#: src/timeline2/view/timelinecontroller.cpp:4083
-#: src/timeline2/view/timelinecontroller.cpp:4100
-#: src/timeline2/view/timelinecontroller.cpp:4362
-#: src/timeline2/view/timelinecontroller.cpp:4377
-#: src/timeline2/view/timelinecontroller.cpp:4402
-#: src/timeline2/view/timelinecontroller.cpp:4417
-#: src/timeline2/view/timelinecontroller.cpp:4471
-#: src/timeline2/view/timelinecontroller.cpp:4524
-#: src/timeline2/view/timelinecontroller.cpp:4547
+#: src/timeline2/view/timelinecontroller.cpp:2769
+#: src/timeline2/view/timelinecontroller.cpp:3572
+#: src/timeline2/view/timelinecontroller.cpp:3640
+#: src/timeline2/view/timelinecontroller.cpp:3884
+#: src/timeline2/view/timelinecontroller.cpp:3930
+#: src/timeline2/view/timelinecontroller.cpp:3976
+#: src/timeline2/view/timelinecontroller.cpp:3983
+#: src/timeline2/view/timelinecontroller.cpp:4011
+#: src/timeline2/view/timelinecontroller.cpp:4085
+#: src/timeline2/view/timelinecontroller.cpp:4102
+#: src/timeline2/view/timelinecontroller.cpp:4364
+#: src/timeline2/view/timelinecontroller.cpp:4379
+#: src/timeline2/view/timelinecontroller.cpp:4404
+#: src/timeline2/view/timelinecontroller.cpp:4419
+#: src/timeline2/view/timelinecontroller.cpp:4473
+#: src/timeline2/view/timelinecontroller.cpp:4526
+#: src/timeline2/view/timelinecontroller.cpp:4549
 #, kde-format
 msgid "No clip selected"
 msgstr "לא נבחרו סרטונים"
@@ -36147,7 +36164,7 @@ msgstr "העברת סרטון"
 #: src/timeline2/model/timelinemodel.cpp:2273
 #: src/timeline2/model/timelinemodel.cpp:2286
 #: src/timeline2/model/timelinemodel.cpp:2294
-#: src/timeline2/view/timelinecontroller.cpp:3959
+#: src/timeline2/view/timelinecontroller.cpp:3961
 #, kde-format
 msgid "No available track for insert operation"
 msgstr "אין רצועה זמינה לפעולת ההוספה"
@@ -36205,7 +36222,7 @@ msgstr "מחיקת תרכובת"
 
 #: src/timeline2/model/timelinemodel.cpp:2867
 #: src/timeline2/model/timelinemodel.cpp:3141
-#: src/timeline2/view/timelinecontroller.cpp:5035
+#: src/timeline2/view/timelinecontroller.cpp:5037
 #, kde-format
 msgid "Move group"
 msgstr "העברת קבוצה"
@@ -36352,59 +36369,59 @@ msgstr "הוספת תרכובת"
 msgid "Move composition"
 msgstr "העברת תרכובת"
 
-#: src/timeline2/model/timelinemodel.cpp:7184
+#: src/timeline2/model/timelinemodel.cpp:7186
 #, kde-format
 msgid "Enable time remap"
 msgstr "הפעלת מיפוי זמן מחדש"
 
-#: src/timeline2/model/timelinemodel.cpp:7262
+#: src/timeline2/model/timelinemodel.cpp:7264
 #, kde-format
 msgid "Change speed failed"
 msgstr "שינוי המהירות נכשלה"
 
-#: src/timeline2/model/timelinemodel.cpp:7272
-#: src/timeline2/view/timelinecontroller.cpp:3470
+#: src/timeline2/model/timelinemodel.cpp:7274
+#: src/timeline2/view/timelinecontroller.cpp:3472
 #, kde-format
 msgid "Change clip speed"
 msgstr "שינוי מהירות הסרטון"
 
-#: src/timeline2/model/timelinemodel.cpp:7727
+#: src/timeline2/model/timelinemodel.cpp:7729
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Lock track"
 msgstr "נעילת רצועה"
 
-#: src/timeline2/model/timelinemodel.cpp:7732
+#: src/timeline2/model/timelinemodel.cpp:7734
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Unlock track"
 msgstr "ביטול נעילת רצועה"
 
-#: src/timeline2/model/timelinemodel.cpp:7766
-#: src/timeline2/model/timelinemodel.cpp:7828
+#: src/timeline2/model/timelinemodel.cpp:7768
+#: src/timeline2/model/timelinemodel.cpp:7830
 #, kde-format
 msgid "Change composition"
 msgstr "שינוי תרכובת"
 
-#: src/timeline2/model/timelinemodel.cpp:7780
+#: src/timeline2/model/timelinemodel.cpp:7782
 #, kde-format
 msgid "Cannot operate on grouped composition, please ungroup"
 msgstr "לא ניתן לתפעל תרכובת מקובצת, נא לפרק"
 
-#: src/timeline2/model/timelinemodel.cpp:7857
-#: src/timeline2/model/timelinemodel.cpp:8073
+#: src/timeline2/model/timelinemodel.cpp:7859
+#: src/timeline2/model/timelinemodel.cpp:8075
 #, kde-format
 msgid "Resize mix"
 msgstr "שינוי גודל ערבוב"
 
-#: src/timeline2/model/timelinemodel.cpp:8013
+#: src/timeline2/model/timelinemodel.cpp:8015
 #, kde-format
 msgid "Cannot resize mix"
 msgstr "לא ניתן לשנות גודל ערבוב"
 
-#: src/timeline2/model/timelinemodel.cpp:8191
+#: src/timeline2/model/timelinemodel.cpp:8193
 #, kde-format
 msgid "Error initializing timeline preview"
 msgstr "שגיאה בהתחלת תצוגה מקדימה לציר הזמן"
@@ -36896,7 +36913,7 @@ msgid "Could not duplicate clip"
 msgstr "לא ניתן לשכפל סרטון"
 
 #: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5903
+#: src/timeline2/view/timelinecontroller.cpp:5905
 #, kde-format
 msgid "Could not insert track"
 msgstr "לא ניתן להוסיף רצועה"
@@ -36936,162 +36953,162 @@ msgstr "לא נבחר אף פריט בציר הזמן"
 msgid "No clip to cut"
 msgstr "אין סרטון לגזירה"
 
-#: src/timeline2/view/timelinecontroller.cpp:2686
+#: src/timeline2/view/timelinecontroller.cpp:2688
 #, kde-format
 msgid "In:%1, Out:%2 (%3%4)"
 msgstr "פנימה:%1, החוצה:%2 (%3%4)"
 
-#: src/timeline2/view/timelinecontroller.cpp:2774
+#: src/timeline2/view/timelinecontroller.cpp:2776
 #, kde-format
 msgid "Slip can only be performed on video, audio or animation clips"
 msgstr "אפשר לבצע החלקה רק על סרטוני וידאו, שמע או הנפשה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3181
+#: src/timeline2/view/timelinecontroller.cpp:3183
 #, kde-format
 msgid "No clips found to insert space"
 msgstr "לא נמצאו סרטונים למרווח להוספה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3199
+#: src/timeline2/view/timelinecontroller.cpp:3201
 #, kde-format
 msgid "Cannot remove space at given position"
 msgstr "לא ניתן להסיר רווח במקום הנתון"
 
-#: src/timeline2/view/timelinecontroller.cpp:3213
+#: src/timeline2/view/timelinecontroller.cpp:3215
 #, kde-format
 msgid "Cannot remove all spaces"
 msgstr "לא ניתן להסיר את כל הרווחים"
 
-#: src/timeline2/view/timelinecontroller.cpp:3227
+#: src/timeline2/view/timelinecontroller.cpp:3229
 #, kde-format
 msgid "Cannot remove all clips"
 msgstr "לא ניתן להסיר את כל הסרטונים"
 
-#: src/timeline2/view/timelinecontroller.cpp:3235
+#: src/timeline2/view/timelinecontroller.cpp:3237
 #, kde-format
 msgid "Select an audio track to activate solo mode"
 msgstr "נא לבחור רצועת שמע כדי להפעיל מצב יחידני"
 
-#: src/timeline2/view/timelinecontroller.cpp:3287
-#: src/timeline2/view/timelinecontroller.cpp:3292
-#: src/timeline2/view/timelinecontroller.cpp:3318
-#: src/timeline2/view/timelinecontroller.cpp:3323
+#: src/timeline2/view/timelinecontroller.cpp:3289
+#: src/timeline2/view/timelinecontroller.cpp:3294
+#: src/timeline2/view/timelinecontroller.cpp:3320
+#: src/timeline2/view/timelinecontroller.cpp:3325
 #, kde-format
 msgid "No item to edit"
 msgstr "אין פריט לעריכה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3329
-#: src/timeline2/view/timelinecontroller.cpp:3466
+#: src/timeline2/view/timelinecontroller.cpp:3331
+#: src/timeline2/view/timelinecontroller.cpp:3468
 #, kde-format
 msgid "Cannot change speed of item(s)"
 msgstr "לא ניתן לשנות את מהירות הפריטים"
 
-#: src/timeline2/view/timelinecontroller.cpp:3526
-#: src/timeline2/view/timelinecontroller.cpp:6168
+#: src/timeline2/view/timelinecontroller.cpp:3528
+#: src/timeline2/view/timelinecontroller.cpp:6170
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "נא להפעיל את הרצועה לפעולה הזאת על ידי לחיצה על התווית שלה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3796
+#: src/timeline2/view/timelinecontroller.cpp:3798
 #, kde-format
 msgid "Please select a target track by clicking on a track's target zone"
 msgstr "נא לבחור רצועת יעד בלחיצה על קטע היעד של הרצועה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3823
+#: src/timeline2/view/timelinecontroller.cpp:3825
 #, kde-format
 msgid "Clip not found in project bin"
 msgstr "הסרטון לא נמצא בסל המיזם"
 
-#: src/timeline2/view/timelinecontroller.cpp:3831
+#: src/timeline2/view/timelinecontroller.cpp:3833
 #, kde-format
 msgid "No timecode metadata found in clip"
 msgstr "לא נמצאו נתוני על של קוד זמן בסרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:3837
+#: src/timeline2/view/timelinecontroller.cpp:3839
 #, kde-format
 msgid "Please select a target track"
 msgstr "נא לבחור רצועת יעד"
 
-#: src/timeline2/view/timelinecontroller.cpp:3843
+#: src/timeline2/view/timelinecontroller.cpp:3845
 #, kde-format
 msgid "Failed to insert clip at %1 on track %2"
 msgstr "הוספת הסרטון בנקודה %1 ברצועה %2 נכשלה"
 
-#: src/timeline2/view/timelinecontroller.cpp:3894
+#: src/timeline2/view/timelinecontroller.cpp:3896
 #, kde-format
 msgid "Select a favorite composition"
 msgstr "נא לבחור תרכובת מועדפת"
 
-#: src/timeline2/view/timelinecontroller.cpp:3965
+#: src/timeline2/view/timelinecontroller.cpp:3967
 #, kde-format
 msgid "No clip found to perform AV split operation"
 msgstr "לא נמצאו סרטונים לביצוע פעולות חיתוך שמע/וידאו"
 
-#: src/timeline2/view/timelinecontroller.cpp:3993
-#: src/timeline2/view/timelinecontroller.cpp:4061
-#: src/timeline2/view/timelinecontroller.cpp:4117
+#: src/timeline2/view/timelinecontroller.cpp:3995
+#: src/timeline2/view/timelinecontroller.cpp:4063
+#: src/timeline2/view/timelinecontroller.cpp:4119
 #, kde-format
 msgid "Cannot move clip to frame %1."
 msgstr "לא ניתן להעביר סרטון לתמונית %1."
 
-#: src/timeline2/view/timelinecontroller.cpp:4014
+#: src/timeline2/view/timelinecontroller.cpp:4016
 #, kde-format
 msgid "Set audio reference before attempting to align"
 msgstr "הגדרת סימוכין לשמע לפני ניסיון היישור"
 
-#: src/timeline2/view/timelinecontroller.cpp:4088
-#: src/timeline2/view/timelinecontroller.cpp:4110
+#: src/timeline2/view/timelinecontroller.cpp:4090
+#: src/timeline2/view/timelinecontroller.cpp:4112
 #, kde-format
 msgid "No timecode for clip"
 msgstr "אין קוד זמן לסרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:4105
+#: src/timeline2/view/timelinecontroller.cpp:4107
 #, kde-format
 msgid "Set timecode reference before attempting to align"
 msgstr "הגדרת סימוכין לקוד זמן לפני ניסיון היישור"
 
-#: src/timeline2/view/timelinecontroller.cpp:4226
+#: src/timeline2/view/timelinecontroller.cpp:4228
 #, kde-format
 msgid "All streams already assigned, deselect another audio target first"
 msgstr "כל התזרימים כבר מוקצים, יש לבטל בחירה של יעד שמע אחר קודם"
 
-#: src/timeline2/view/timelinecontroller.cpp:4385
+#: src/timeline2/view/timelinecontroller.cpp:4387
 #, kde-format
 msgid "Delete effects"
 msgstr "מחיקת אפקטים"
 
-#: src/timeline2/view/timelinecontroller.cpp:4423
-#: src/timeline2/view/timelinecontroller.cpp:4429
-#: src/timeline2/view/timelinecontroller.cpp:4435
+#: src/timeline2/view/timelinecontroller.cpp:4425
+#: src/timeline2/view/timelinecontroller.cpp:4431
+#: src/timeline2/view/timelinecontroller.cpp:4437
 #, kde-format
 msgid "No information in clipboard"
 msgstr "אין מידע בלוח הגזירים"
 
-#: src/timeline2/view/timelinecontroller.cpp:4460
+#: src/timeline2/view/timelinecontroller.cpp:4462
 #, kde-format
 msgid "Paste effects"
 msgstr "הדבקת אפקטים"
 
-#: src/timeline2/view/timelinecontroller.cpp:4462
+#: src/timeline2/view/timelinecontroller.cpp:4464
 #, kde-format
 msgid "Cannot paste effect on selected clip"
 msgstr "לא ניתן להדביק את האפקט בסרטון הנבחר"
 
-#: src/timeline2/view/timelinecontroller.cpp:4509
+#: src/timeline2/view/timelinecontroller.cpp:4511
 #, kde-format
 msgid "Open sequence"
 msgstr "פתיחת רצף"
 
-#: src/timeline2/view/timelinecontroller.cpp:4531
+#: src/timeline2/view/timelinecontroller.cpp:4533
 #, kde-format
 msgid "Item is not a title clip"
 msgstr "הפריט אינו סרטון כותר"
 
-#: src/timeline2/view/timelinecontroller.cpp:4623
+#: src/timeline2/view/timelinecontroller.cpp:4625
 #, kde-format
 msgid "%1 items selected (%2) |"
 msgstr "%1 פריטים נבחרו (%2) |"
 
-#: src/timeline2/view/timelinecontroller.cpp:4733
+#: src/timeline2/view/timelinecontroller.cpp:4735
 #, kde-format
 msgid ""
 "No replacement clip selected in project bin. Select a clip in the bin and "
@@ -37100,29 +37117,29 @@ msgstr ""
 "לא נבחר סרטון חלופי בסל המיזם. יש לבחור סרטון בסל ולנסות את הפעולה הזאת שוב "
 "או לייבא סרטון חדש."
 
-#: src/timeline2/view/timelinecontroller.cpp:4734
-#: src/timeline2/view/timelinecontroller.cpp:4790
+#: src/timeline2/view/timelinecontroller.cpp:4736
+#: src/timeline2/view/timelinecontroller.cpp:4792
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "החלפת סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:4734
+#: src/timeline2/view/timelinecontroller.cpp:4736
 #, kde-format
 msgid "Import New Clip"
 msgstr "ייבוא סרטון חדש"
 
-#: src/timeline2/view/timelinecontroller.cpp:4777
+#: src/timeline2/view/timelinecontroller.cpp:4779
 #, kde-format
 msgid "Incompatible clip types for replacement"
 msgstr "סוגי סרטונים לא תואמים להחלפה"
 
-#: src/timeline2/view/timelinecontroller.cpp:4784
+#: src/timeline2/view/timelinecontroller.cpp:4786
 #, kde-format
 msgid "Replace clip <b>%1</b> with <b>%2</b>?"
 msgstr "להחליף את הסרטון <b>%1</b> ב־<b>%2</b>?"
 
-#: src/timeline2/view/timelinecontroller.cpp:4787
+#: src/timeline2/view/timelinecontroller.cpp:4789
 #, kde-format
 msgid "Replace <b>%1</b> clip with <b>%2</b>?"
 msgid_plural "Replace <b>%1</b> clips with <b>%2</b>?"
@@ -37131,22 +37148,22 @@ msgstr[1] "להחליף <b>שני</b> סרטונים ב־<b>%2</b>?"
 msgstr[2] "להחליף <b>%1</b> סרטונים ב־<b>%2</b>?"
 msgstr[3] "להחליף <b>%1</b> סרטונים ב־<b>%2</b>?"
 
-#: src/timeline2/view/timelinecontroller.cpp:4790
+#: src/timeline2/view/timelinecontroller.cpp:4792
 #, kde-format
 msgid "Replace Clip"
 msgstr "החלפת סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:5014
+#: src/timeline2/view/timelinecontroller.cpp:5016
 #, kde-format
 msgid "Move item"
 msgstr "העברת פריט"
 
-#: src/timeline2/view/timelinecontroller.cpp:5589
+#: src/timeline2/view/timelinecontroller.cpp:5591
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "בלתי אפשרי ללכוד ברצועה נעולה"
 
-#: src/timeline2/view/timelinecontroller.cpp:5600
+#: src/timeline2/view/timelinecontroller.cpp:5602
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -37155,22 +37172,22 @@ msgstr ""
 "אי אפשר לצלם לכאן: הצילום עלול לדרוס סרטונים. נא להסיר את הסרטונים אחרי "
 "הנקודה הנוכחית או לבחור ברצועה אחרת"
 
-#: src/timeline2/view/timelinecontroller.cpp:5694
+#: src/timeline2/view/timelinecontroller.cpp:5696
 #, kde-format
 msgid "Record audio"
 msgstr "הקלטת שמע"
 
-#: src/timeline2/view/timelinecontroller.cpp:5843
+#: src/timeline2/view/timelinecontroller.cpp:5845
 #, kde-format
 msgid "Expand clip"
 msgstr "הרחבת סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:5846
+#: src/timeline2/view/timelinecontroller.cpp:5848
 #, kde-format
 msgid "Could not expand clip"
 msgstr "לא ניתן להרחיב סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:5901
+#: src/timeline2/view/timelinecontroller.cpp:5903
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -37179,22 +37196,22 @@ msgstr[1] "הוספת רצועות"
 msgstr[2] "הוספת רצועות"
 msgstr[3] "הוספת רצועות"
 
-#: src/timeline2/view/timelinecontroller.cpp:5969
+#: src/timeline2/view/timelinecontroller.cpp:5971
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "אין כתוביות במיזם הנוכחי. אי אפשר לייצא."
 
-#: src/timeline2/view/timelinecontroller.cpp:5980
+#: src/timeline2/view/timelinecontroller.cpp:5982
 #, kde-format
 msgid "Export subtitle file"
 msgstr "ייצוא קובץ כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:5981
+#: src/timeline2/view/timelinecontroller.cpp:5983
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "קובץ Sub Station Alpha v4.00+‎‏ (‎*.ass);;קובץ כתוביות SubRip‏ (‎*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:5995
+#: src/timeline2/view/timelinecontroller.cpp:5997
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -37206,12 +37223,12 @@ msgstr ""
 "את אותו מקום ההתחלה, רק הכתובית מהשכבה הנמוכה יותר תישמר. עלול לגרום לאובדן "
 "של חלק מהכתוביות בקובץ מיוצא. להמשיך?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6000
+#: src/timeline2/view/timelinecontroller.cpp:6002
 #, kde-format
 msgid "Warning"
 msgstr "אזהרה"
 
-#: src/timeline2/view/timelinecontroller.cpp:6038
+#: src/timeline2/view/timelinecontroller.cpp:6040
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -37219,40 +37236,40 @@ msgid ""
 msgstr ""
 "המסנן avfilter.subtitles נחוץ אך לא נמצא. יכולת הכתוביות לא תעבוד כמצופה."
 
-#: src/timeline2/view/timelinecontroller.cpp:6055
+#: src/timeline2/view/timelinecontroller.cpp:6057
 #, kde-format
 msgid "Show subtitle track"
 msgstr "הצגת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6055
+#: src/timeline2/view/timelinecontroller.cpp:6057
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "הסתרת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6078
+#: src/timeline2/view/timelinecontroller.cpp:6080
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "שחרור רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6078
+#: src/timeline2/view/timelinecontroller.cpp:6080
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "נעילת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6245
-#: src/timeline2/view/timelinecontroller.cpp:6254
+#: src/timeline2/view/timelinecontroller.cpp:6247
+#: src/timeline2/view/timelinecontroller.cpp:6256
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6256
+#: src/timeline2/view/timelinecontroller.cpp:6258
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "ניהול כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6487
+#: src/timeline2/view/timelinecontroller.cpp:6489
 #, kde-format
 msgid "No range guide found at position"
 msgstr "לא נמצאה הנחיית טווח במקום הזה"
