@@ -268,6 +268,7 @@ void MixerWidget::setupFilters(Mlt::Tractor *service)
             // Update track id
             const QByteArray trackAudioKey = QStringLiteral("meta.audio.track.%1.audio_level.").arg(m_tid).toLatin1();
             m_monitorFilter->set("prefix", trackAudioKey.constData());
+            m_monitorFilter->set("dbpeak", 0);
         } else if (filterService == QLatin1String("volume")) {
             m_levelFilter = fl;
             double volume = m_levelFilter->get_double("level");
