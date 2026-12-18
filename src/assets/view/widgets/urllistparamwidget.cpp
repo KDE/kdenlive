@@ -56,13 +56,6 @@ UrlListParamWidget::UrlListParamWidget(std::shared_ptr<AssetParameterModel> mode
             m_listType = MASKLIST;
         }
     }
-    if (m_listType == MASKLIST) {
-        m_maskButton->setIcon(QIcon::fromTheme(QStringLiteral("path-mask-edit")));
-        m_maskButton->setToolTip(i18n("Create or edit a mask for this clip"));
-        connect(m_maskButton, &QToolButton::clicked, this, [this]() { Q_EMIT pCore->switchMaskPanel(true); });
-    } else {
-        m_maskButton->hide();
-    }
     UrlListParamWidget::slotRefresh();
 
     // Q_EMIT the signal of the base class when appropriate
@@ -420,10 +413,14 @@ void UrlListParamWidget::openFile()
         path = KRecentDirs::dir(QStringLiteral(":KdenliveUrlLutParamFolder"));
         break;
     case MASKLIST: {
-        bool ok;
-        QDir dir = pCore->currentDoc()->getCacheDir(CacheMask, &ok);
-        if (ok) {
-            path = dir.absolutePath();
+        path = KRecentDirs::dir(QStringLiteral(":KdenliveUrlMaskParamFolder"));
+        // KRecentDirs returns the Documents folder until a folder was stored, start in the project masks folder instead
+        if (path.isEmpty() || path == QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation)) {
+            bool ok;
+            QDir dir = pCore->currentDoc()->getCacheDir(CacheMask, &ok);
+            if (ok) {
+                path = dir.absolutePath();
+            }
         }
         break;
     }
@@ -442,6 +439,8 @@ void UrlListParamWidget::openFile()
     if (!urlString.isEmpty()) {
         if (m_listType == LUTLIST) {
             KRecentDirs::add(QStringLiteral(":KdenliveUrlLutParamFolder"), QFileInfo(urlString).absolutePath());
+        } else if (m_listType == MASKLIST) {
+            KRecentDirs::add(QStringLiteral(":KdenliveUrlMaskParamFolder"), QFileInfo(urlString).absolutePath());
         } else if (m_listType == LUMALIST || m_listType == OTHERLIST) {
             KRecentDirs::add(QStringLiteral(":KdenliveUrlListParamFolder"), QFileInfo(urlString).absolutePath());
         }

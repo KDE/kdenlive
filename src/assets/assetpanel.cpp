@@ -94,7 +94,7 @@ AssetPanel::AssetPanel(QWidget *parent)
     m_applyEffectGroups->menuAction()->setVisible(false);
 
     m_showMaskPanel = new QAction(QIcon::fromTheme(QStringLiteral("path-mask-edit")), QString(), this);
-    m_showMaskPanel->setToolTip(i18n("Create an object mask"));
+    m_showMaskPanel->setToolTip(i18n("Manage object masks for this clip"));
     m_showMaskPanel->setCheckable(true);
     connect(pCore.get(), &Core::switchMaskPanel, this, [this](bool show) {
         m_showMaskPanel->setChecked(show);
