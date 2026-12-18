@@ -334,6 +334,8 @@ bool TimelineFunctions::requestClipCut(const std::shared_ptr<TimelineItemModel> 
             subLayerToSelect = timeline->getSubtitleLayer(clipId);
         }
     }
+    // Immediatly clear asset panelto prevent concurrency issues
+    pCore->clearAssetPanel(clipId);
     // We need to call clearSelection before attempting the split or the group split will be corrupted by the selection group (no undo support)
     timeline->requestClearSelection();
 

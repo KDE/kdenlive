@@ -382,6 +382,9 @@ void EffectStackView::changeEnabledState()
 void EffectStackView::loadEffects()
 {
     QMutexLocker lock(&m_mutex);
+    if (!m_model) {
+        return;
+    }
     m_model->plugBuiltinEffects();
     int max = m_model->rowCount();
     m_effectsLoaded = false;
