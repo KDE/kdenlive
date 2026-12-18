@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-12-14 14:44-0300\n"
+"PO-Revision-Date: 2026-12-17 07:53-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -35988,7 +35988,7 @@ msgstr "Baixar modelo"
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:137
 #, kde-format
 msgid "Abort downloads"
-msgstr "Abortar downloads"
+msgstr "Cancelar downloads"
 
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:142
 #, kde-format
