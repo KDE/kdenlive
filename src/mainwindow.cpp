@@ -1514,7 +1514,10 @@ void MainWindow::connectDocument()
         }
     }
 
-    m_buttonSelectTool->setChecked(true);
+    if (!m_buttonSelectTool->isChecked()) {
+        // Ensure selection tool is active on document opening
+        m_buttonSelectTool->trigger();
+    }
     connect(m_projectMonitorDock, &KDDockWidgets::QtWidgets::DockWidget::isOpenChanged, m_projectMonitor, &Monitor::slotRefreshMonitor, Qt::UniqueConnection);
     connect(m_clipMonitorDock, &KDDockWidgets::QtWidgets::DockWidget::isOpenChanged, m_clipMonitor, &Monitor::slotRefreshMonitor, Qt::UniqueConnection);
     // Initialize audio mixer
