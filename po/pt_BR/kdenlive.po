@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 07:51-0300\n"
+"POT-Creation-Date: 2026-12-19 00:59+0000\n"
+"PO-Revision-Date: 2026-12-18 08:43-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -22282,7 +22282,7 @@ msgid "No audio"
 msgstr "Sem áudio"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -23396,7 +23396,7 @@ msgstr ""
 "Seu projeto precisa de mais faixas de áudio para lidar com todos os fluxos. "
 "Adicionar %1 faixas de áudio?"
 
-#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1808
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1811
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Não foi encontrado clipe para adicionar marcador"
@@ -23494,7 +23494,7 @@ msgstr "Excluir efeito %1"
 msgid "Project Bin"
 msgstr "Biblioteca multimídia"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3863
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Biblioteca multimídia %1"
@@ -23844,7 +23844,7 @@ msgstr "Mover legenda"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:783
+#: src/effects/effectstack/view/effectstackview.cpp:786
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -23856,10 +23856,9 @@ msgstr ""
 "Deseja sobrescrevê-lo?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Não foi possível criar o arquivo temporário de legenda"
+msgstr "Não foi possível gravar no arquivo de legendas: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -23994,7 +23993,7 @@ msgstr "Inválido"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1580
+#: src/timeline2/model/timelinefunctions.cpp:1582
 #, kde-format
 msgid "File already exists"
 msgstr "Arquivo já existe"
@@ -24996,7 +24995,7 @@ msgstr "Exportar dados dos marcadores"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:818
+#: src/effects/effectstack/view/effectstackview.cpp:821
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -28617,7 +28616,7 @@ msgid ""
 msgstr ""
 "O arquivo de legendas:<br/>%1<br/> já existe. Você deseja sobrescrevê-lo?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2423
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2426
 #, kde-format
 msgid "Overwrite"
 msgstr "Sobrescrever"
@@ -29285,8 +29284,8 @@ msgid "No name provided, effect not saved."
 msgstr "Nenhum nome fornecido, efeito não foi salvo."
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:1052
+#: src/effects/effectstack/view/effectstackview.cpp:968
+#: src/effects/effectstack/view/effectstackview.cpp:1055
 #, kde-format
 msgid "Remove Background"
 msgstr "Remover o plano de fundo"
@@ -29296,47 +29295,47 @@ msgstr "Remover o plano de fundo"
 msgid "Exporting…"
 msgstr "Exportando…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "Ativar pilha de efeitos"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "Desativar pilha de efeitos"
 
-#: src/effects/effectstack/view/effectstackview.cpp:732
+#: src/effects/effectstack/view/effectstackview.cpp:735
 #, kde-format
 msgid "No effect selected."
 msgstr "Nenhum efeito selecionado."
 
-#: src/effects/effectstack/view/effectstackview.cpp:746
+#: src/effects/effectstack/view/effectstackview.cpp:749
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Salvar conjunto de efeitos atual"
 
-#: src/effects/effectstack/view/effectstackview.cpp:751
+#: src/effects/effectstack/view/effectstackview.cpp:754
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "Nome do conjunto de efeitos:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:755
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Descrição:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:764
+#: src/effects/effectstack/view/effectstackview.cpp:767
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "Nenhum nome fornecido, pilha de efeitos não foi salva."
 
-#: src/effects/effectstack/view/effectstackview.cpp:771
+#: src/effects/effectstack/view/effectstackview.cpp:774
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29345,28 +29344,28 @@ msgstr ""
 "Nenhuma descrição fornecida.\n"
 "Salvar efeito sem descrição?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:962
-#: src/effects/effectstack/view/effectstackview.cpp:988
+#: src/effects/effectstack/view/effectstackview.cpp:965
+#: src/effects/effectstack/view/effectstackview.cpp:991
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "Cancelar a criação da máscara"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1035
+#: src/effects/effectstack/view/effectstackview.cpp:1038
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "Inverter na horizontal"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1044
 #, kde-format
 msgid "Vertical Flip"
 msgstr "Inverter na vertical"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1053
+#: src/effects/effectstack/view/effectstackview.cpp:1056
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "Remove o plano de fundo usando um modelo de IA"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
+#: src/effects/effectstack/view/effectstackview.cpp:1069
 #, kde-format
 msgid "Flip"
 msgstr "Inverter"
@@ -29851,7 +29850,7 @@ msgid "Generators"
 msgstr "Geradores"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2763
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2766
 #, kde-format
 msgid "Extract Audio"
 msgstr "Extrair áudio"
@@ -30961,18 +30960,18 @@ msgstr "Isto irá remover todos os clipes não utilizados do seu projeto."
 msgid "Clean up project"
 msgstr "Limpar projeto"
 
-#: src/mainwindow.cpp:1530
+#: src/mainwindow.cpp:1533
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr "Baixe novos esquemas de teclado…"
 
-#: src/mainwindow.cpp:1574
+#: src/mainwindow.cpp:1577
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Geral"
 
-#: src/mainwindow.cpp:1653
+#: src/mainwindow.cpp:1656
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -30981,28 +30980,28 @@ msgstr ""
 "Isso excluirá o arquivo de configuração do Kdenlive e reiniciará o "
 "aplicativo. Você quer prosseguir?"
 
-#: src/mainwindow.cpp:1654
+#: src/mainwindow.cpp:1657
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Restaurar configuração"
 
-#: src/mainwindow.cpp:1826 src/mainwindow.cpp:1853
+#: src/mainwindow.cpp:1829 src/mainwindow.cpp:1856
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Não foi encontrado clipe para remover marcador"
 
-#: src/mainwindow.cpp:1836 src/mainwindow.cpp:1892
+#: src/mainwindow.cpp:1839 src/mainwindow.cpp:1895
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Sem marcador no cursor de tempo"
 
-#: src/mainwindow.cpp:1858 src/mainwindow.cpp:1868
+#: src/mainwindow.cpp:1861 src/mainwindow.cpp:1871
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Ocorreu um erro ao excluir os marcadores"
 
-#: src/mainwindow.cpp:1885 src/timeline2/view/timelinecontroller.cpp:1482
+#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1482
 #: src/timeline2/view/timelinecontroller.cpp:1490
 #: src/timeline2/view/timelinecontroller.cpp:1511
 #: src/timeline2/view/timelinecontroller.cpp:1551
@@ -31012,46 +31011,46 @@ msgstr "Ocorreu um erro ao excluir os marcadores"
 msgid "Cannot find clip to edit marker"
 msgstr "Não é possível encontrar o clipe para editar o marcador"
 
-#: src/mainwindow.cpp:1937
+#: src/mainwindow.cpp:1940
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "A categoria de marcadores não existe"
 
-#: src/mainwindow.cpp:2072 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2075 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Área de substituição"
 
-#: src/mainwindow.cpp:2074 src/mainwindow.cpp:2093
-#: src/timeline2/model/timelinefunctions.cpp:897
+#: src/mainwindow.cpp:2077 src/mainwindow.cpp:2096
+#: src/timeline2/model/timelinefunctions.cpp:899
 #: src/timeline2/view/timelinecontroller.cpp:3755
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Não foi possível inserir a área"
 
-#: src/mainwindow.cpp:2084
+#: src/mainwindow.cpp:2087
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "Nenhum clipe selecionado na biblioteca multimídia"
 
-#: src/mainwindow.cpp:2091 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2094 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Insert zone"
 msgstr "Área de inserção"
 
-#: src/mainwindow.cpp:2158
+#: src/mainwindow.cpp:2161
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Não foi possível adicionar efeito ao item ativo"
 
-#: src/mainwindow.cpp:2220
+#: src/mainwindow.cpp:2223
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Nível de ampliação: %1/%2"
 
-#: src/mainwindow.cpp:2373
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31067,7 +31066,7 @@ msgstr ""
 "shortcut> para deslocar, <shortcut>passar o cursor com Shift</shortcut> para "
 "percorrer o conteúdo"
 
-#: src/mainwindow.cpp:2377
+#: src/mainwindow.cpp:2380
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31083,24 +31082,24 @@ msgstr ""
 "shortcut> para deslocar, <shortcut>passar o cursor com Shift</shortcut> para "
 "percorrer o conteúdo"
 
-#: src/mainwindow.cpp:2381
+#: src/mainwindow.cpp:2384
 #, kde-format
 msgid "Select"
 msgstr "Selecionar"
 
-#: src/mainwindow.cpp:2383
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<b>Shift</b> para ver prévia do quadro cortado"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2384 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2387 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Navalha"
 
-#: src/mainwindow.cpp:2388
+#: src/mainwindow.cpp:2391
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31111,12 +31110,12 @@ msgstr ""
 "<shortcut>Shift</shortcut> para também mover guias. Você pode combinar ambos "
 "modificadores."
 
-#: src/mainwindow.cpp:2389
+#: src/mainwindow.cpp:2392
 #, kde-format
 msgid "Spacer"
 msgstr "Espaçador"
 
-#: src/mainwindow.cpp:2391
+#: src/mainwindow.cpp:2394
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31126,13 +31125,13 @@ msgstr ""
 "<shortcut>Clique</shortcut> em um item para deslizar, <shortcut>Shift + "
 "clique do mouse</shortcut> para seleção múltipla"
 
-#: src/mainwindow.cpp:2392
+#: src/mainwindow.cpp:2395
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Deslizar"
 
-#: src/mainwindow.cpp:2397
+#: src/mainwindow.cpp:2400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31146,13 +31145,13 @@ msgstr ""
 "item em um grupo, e <shortcut>arraste pressionando Ctrl</shortcut> para "
 "deslocar"
 
-#: src/mainwindow.cpp:2399
+#: src/mainwindow.cpp:2402
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Cascata"
 
-#: src/mainwindow.cpp:2405
+#: src/mainwindow.cpp:2408
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31162,109 +31161,109 @@ msgstr ""
 "<shortcut>Clique</shortcut> em uma visualização de trilha no monitor do "
 "projeto para realizar um levantamento de todas as trilhas, exceto uma ativa"
 
-#: src/mainwindow.cpp:2406 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2409 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Multicâmera"
 
-#: src/mainwindow.cpp:2421
+#: src/mainwindow.cpp:2424
 #, kde-format
 msgid "Insert"
 msgstr "Inserir"
 
-#: src/mainwindow.cpp:2653 src/mainwindow.cpp:2655
+#: src/mainwindow.cpp:2656 src/mainwindow.cpp:2658
 #, kde-format
 msgid "Scopes"
 msgstr "Escopos"
 
-#: src/mainwindow.cpp:2660
+#: src/mainwindow.cpp:2663
 #, kde-format
 msgid "Project Bins"
 msgstr "Bibliotecas multimídia"
 
-#: src/mainwindow.cpp:2737
+#: src/mainwindow.cpp:2740
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Tarefas do clipe"
 
-#: src/mainwindow.cpp:2756
+#: src/mainwindow.cpp:2759
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Configurar tarefas de clipe…"
 
-#: src/mainwindow.cpp:2762
+#: src/mainwindow.cpp:2765
 #, kde-format
 msgid "Transcoders"
 msgstr "Conversores"
 
-#: src/mainwindow.cpp:2829
+#: src/mainwindow.cpp:2832
 #, kde-format
 msgid "-merged"
 msgstr "-mesclados"
 
-#: src/mainwindow.cpp:2832
+#: src/mainwindow.cpp:2835
 #, kde-format
 msgid "-stream-%1"
 msgstr "-fluxo-%1"
 
-#: src/mainwindow.cpp:2865 src/mainwindow.cpp:3203
+#: src/mainwindow.cpp:2868 src/mainwindow.cpp:3206
 #, kde-format
 msgid "Interface"
 msgstr "Interface"
 
-#: src/mainwindow.cpp:2936
+#: src/mainwindow.cpp:2939
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Arquivos a transcodificar"
 
-#: src/mainwindow.cpp:3110
+#: src/mainwindow.cpp:3113
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Não foi possível salvar o arquivo do projeto para arquivamento."
 
-#: src/mainwindow.cpp:3118
+#: src/mainwindow.cpp:3121
 #, kde-format
 msgid "Archiving project"
 msgstr "Arquivando o projeto"
 
-#: src/mainwindow.cpp:3217
+#: src/mainwindow.cpp:3220
 #, kde-format
 msgid "Raise %1"
 msgstr "Elevar %1"
 
-#: src/mainwindow.cpp:3288
+#: src/mainwindow.cpp:3291
 #, kde-format
 msgid "Icon Size"
 msgstr "Tamanho do ícone"
 
-#: src/mainwindow.cpp:3292
+#: src/mainwindow.cpp:3295
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "Padrão"
 
-#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
+#: src/mainwindow.cpp:3316 src/mainwindow.cpp:3344
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Pequeno (%1x%2)"
 
-#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
+#: src/mainwindow.cpp:3318 src/mainwindow.cpp:3346
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Médio (%1x%2)"
 
-#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
+#: src/mainwindow.cpp:3320 src/mainwindow.cpp:3348
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Grande (%1x%2)"
 
-#: src/mainwindow.cpp:3319 src/mainwindow.cpp:3347
+#: src/mainwindow.cpp:3322 src/mainwindow.cpp:3350
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Enorme (%1x%2)"
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
@@ -31273,22 +31272,22 @@ msgstr ""
 "Isso ocultará a barra de menu completamente. Você pode mostrá-la novamente "
 "digitando Ctrl+M."
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Ocultar barra de menus"
 
-#: src/mainwindow.cpp:4040
+#: src/mainwindow.cpp:4043
 #, kde-format
 msgid "Go to download page"
 msgstr "Ir à página de download"
 
-#: src/mainwindow.cpp:4046
+#: src/mainwindow.cpp:4049
 #, kde-format
 msgid "Never check again"
 msgstr "Nunca verificar de novo"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31297,7 +31296,7 @@ msgstr ""
 "Sua versão do Kdenlive é mais antiga que 1 ano. Procurar atualizações é "
 "fortemente recomendado"
 
-#: src/mainwindow.cpp:4053
+#: src/mainwindow.cpp:4056
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31305,7 +31304,7 @@ msgstr ""
 "Sua versão do Kdenlive é mais antiga que 6 meses. Procurar atualizações é "
 "recomendado"
 
-#: src/mainwindow.cpp:4095
+#: src/mainwindow.cpp:4098
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Verificando o tamanho dos dados em cache"
@@ -32214,7 +32213,7 @@ msgid "Edit Marker…"
 msgstr "Editar marcador…"
 
 #: src/mainwindow_actions.cpp:914
-#: src/timeline2/model/timelinefunctions.cpp:1336
+#: src/timeline2/model/timelinefunctions.cpp:1338
 #, kde-format
 msgid "Restore Audio"
 msgstr "Restaurar áudio"
@@ -33005,15 +33004,14 @@ msgid "Video codec:"
 msgstr "Codec de vídeo:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color depth:"
-msgstr "Modelo de cores"
+msgstr "Profundidade de cor:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1 bits"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -37084,52 +37082,52 @@ msgstr "Clipe %1 reparado marcado sem vídeo na faixa "
 msgid "Insert Clips"
 msgstr "Inserir clipes"
 
-#: src/timeline2/model/timelinefunctions.cpp:358
+#: src/timeline2/model/timelinefunctions.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot cut overlapping subtitles"
 msgstr "Não é possível recortar legendas sobrepostas"
 
-#: src/timeline2/model/timelinefunctions.cpp:446
-#: src/timeline2/model/timelinefunctions.cpp:466
+#: src/timeline2/model/timelinefunctions.cpp:448
+#: src/timeline2/model/timelinefunctions.cpp:468
 #, kde-format
 msgid "Failed to cut clip"
 msgstr "Falha ao cortar o clipe"
 
-#: src/timeline2/model/timelinefunctions.cpp:457
+#: src/timeline2/model/timelinefunctions.cpp:459
 #, kde-format
 msgid "All tracks are locked"
 msgstr "Todas as trilhas estão bloqueadas"
 
-#: src/timeline2/model/timelinefunctions.cpp:477
+#: src/timeline2/model/timelinefunctions.cpp:479
 #, kde-format
 msgid "No clips to cut"
 msgstr "Sem clipes para cortar"
 
-#: src/timeline2/model/timelinefunctions.cpp:479
+#: src/timeline2/model/timelinefunctions.cpp:481
 #, kde-format
 msgid "Cut all clips"
 msgstr "Cortar todos os clipes"
 
-#: src/timeline2/model/timelinefunctions.cpp:774
+#: src/timeline2/model/timelinefunctions.cpp:776
 #: src/timeline2/view/timelinecontroller.cpp:1833
 #, kde-format
 msgid "Insert space"
 msgstr "Inserir espaço"
 
-#: src/timeline2/model/timelinefunctions.cpp:776
+#: src/timeline2/model/timelinefunctions.cpp:778
 #: src/timeline2/view/timelinecontroller.cpp:1835
 #, kde-format
 msgid "Remove space"
 msgstr "Remover espaço"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #, kde-format
 msgid "Lift zone"
 msgstr "Área de elevação"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:835
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #: src/timeline2/view/timelinecontroller.cpp:3631
@@ -37137,12 +37135,12 @@ msgstr "Área de elevação"
 msgid "Extract zone"
 msgstr "Extrair área"
 
-#: src/timeline2/model/timelinefunctions.cpp:931
+#: src/timeline2/model/timelinefunctions.cpp:933
 #, kde-format
 msgid "Please activate a track by clicking on a track's label"
 msgstr "Ative uma faixa clicando no rótulo de uma faixa"
 
-#: src/timeline2/model/timelinefunctions.cpp:1080
+#: src/timeline2/model/timelinefunctions.cpp:1082
 #: src/timeline2/view/timelinecontroller.cpp:970
 #: src/timeline2/view/timelinecontroller.cpp:1380
 #: src/timeline2/view/timelinecontroller.cpp:1460
@@ -37173,98 +37171,98 @@ msgstr "Ative uma faixa clicando no rótulo de uma faixa"
 msgid "No clip selected"
 msgstr "Nenhum clipe selecionado"
 
-#: src/timeline2/model/timelinefunctions.cpp:1150
+#: src/timeline2/model/timelinefunctions.cpp:1152
 #, kde-format
 msgid "Cannot move selected group"
 msgstr "Não é possível mover o grupo selecionado"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Enable clips"
 msgstr "Ativar clipes"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Disable clips"
 msgstr "Desativar clipes"
 
-#: src/timeline2/model/timelinefunctions.cpp:1259
+#: src/timeline2/model/timelinefunctions.cpp:1261
 #, kde-format
 msgid "Cannot change clip state"
 msgstr "Não é possível alterar o estado do clipe"
 
-#: src/timeline2/model/timelinefunctions.cpp:1288
+#: src/timeline2/model/timelinefunctions.cpp:1290
 #, kde-format
 msgid "One or more clips do not have audio, or are already audio"
 msgstr "Um ou mais clipes não têm áudio ou já são áudio"
 
-#: src/timeline2/model/timelinefunctions.cpp:1313
-#: src/timeline2/model/timelinefunctions.cpp:1329
+#: src/timeline2/model/timelinefunctions.cpp:1315
+#: src/timeline2/model/timelinefunctions.cpp:1331
 #, kde-format
 msgid "Audio restore failed"
 msgstr "Falha na restauração de áudio"
 
-#: src/timeline2/model/timelinefunctions.cpp:1368
+#: src/timeline2/model/timelinefunctions.cpp:1370
 #, kde-format
 msgid "No available video track for restore operation"
 msgstr "Nenhuma trilha de vídeo disponível para operação de restauração"
 
-#: src/timeline2/model/timelinefunctions.cpp:1376
-#: src/timeline2/model/timelinefunctions.cpp:1389
+#: src/timeline2/model/timelinefunctions.cpp:1378
+#: src/timeline2/model/timelinefunctions.cpp:1391
 #, kde-format
 msgid "Video restore failed"
 msgstr "Falha na restauração do vídeo"
 
-#: src/timeline2/model/timelinefunctions.cpp:1395
+#: src/timeline2/model/timelinefunctions.cpp:1397
 #, kde-format
 msgid "Restore Video"
 msgstr "Restaurar vídeo"
 
-#: src/timeline2/model/timelinefunctions.cpp:1447
+#: src/timeline2/model/timelinefunctions.cpp:1449
 #, kde-format
 msgid "Change Composition Track"
 msgstr "Alterar trilha de composição"
 
-#: src/timeline2/model/timelinefunctions.cpp:1466
+#: src/timeline2/model/timelinefunctions.cpp:1468
 #, kde-format
 msgid "Cannot enable multitrack view on a single track"
 msgstr "Não é possível habilitar a visualização multitrack em uma única trilha"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Adicionar clipe à biblioteca"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Indique um nome para o clipe na Biblioteca"
 
-#: src/timeline2/model/timelinefunctions.cpp:1976
+#: src/timeline2/model/timelinefunctions.cpp:1978
 #, kde-format
 msgid "Paste clips"
 msgstr "Colar clipes"
 
-#: src/timeline2/model/timelinefunctions.cpp:1990
-#: src/timeline2/model/timelinefunctions.cpp:2164
-#: src/timeline2/model/timelinefunctions.cpp:2187
-#: src/timeline2/model/timelinefunctions.cpp:2224
-#: src/timeline2/model/timelinefunctions.cpp:2645
+#: src/timeline2/model/timelinefunctions.cpp:1992
+#: src/timeline2/model/timelinefunctions.cpp:2166
+#: src/timeline2/model/timelinefunctions.cpp:2189
+#: src/timeline2/model/timelinefunctions.cpp:2226
+#: src/timeline2/model/timelinefunctions.cpp:2647
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Não há trilhas suficientes para colar a área de transferência"
 
-#: src/timeline2/model/timelinefunctions.cpp:2059
+#: src/timeline2/model/timelinefunctions.cpp:2061
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Outra operação de colagem está em andamento"
 
-#: src/timeline2/model/timelinefunctions.cpp:2072
+#: src/timeline2/model/timelinefunctions.cpp:2074
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Nenhum dado válido na área de transferência"
 
-#: src/timeline2/model/timelinefunctions.cpp:2110
+#: src/timeline2/model/timelinefunctions.cpp:2112
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -37272,15 +37270,15 @@ msgstr ""
 "Não há trilhas suficientes para colar a área de transferência (requer %1 "
 "áudio, %2 trilhas de vídeo)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2253
-#: src/timeline2/model/timelinefunctions.cpp:2274
-#: src/timeline2/model/timelinefunctions.cpp:2305
-#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2255
+#: src/timeline2/model/timelinefunctions.cpp:2276
+#: src/timeline2/model/timelinefunctions.cpp:2307
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasted clips"
 msgstr "Clipes colados"
 
-#: src/timeline2/model/timelinefunctions.cpp:2294
+#: src/timeline2/model/timelinefunctions.cpp:2296
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37289,67 +37287,67 @@ msgstr ""
 "O projeto de origem tem uma taxa de quadros diferente (%1fps) do seu projeto "
 "atual.<br/>Clipes ou quadros-chave podem estar bagunçados."
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Aviso de colagem"
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Colar"
 
-#: src/timeline2/model/timelinefunctions.cpp:2429
-#: src/timeline2/model/timelinefunctions.cpp:2553
-#: src/timeline2/model/timelinefunctions.cpp:2581
+#: src/timeline2/model/timelinefunctions.cpp:2431
+#: src/timeline2/model/timelinefunctions.cpp:2555
+#: src/timeline2/model/timelinefunctions.cpp:2583
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Não foi possível adicionar o clipe"
 
-#: src/timeline2/model/timelinefunctions.cpp:2637
+#: src/timeline2/model/timelinefunctions.cpp:2639
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Nem todos os clipes foram copiados com sucesso"
 
-#: src/timeline2/model/timelinefunctions.cpp:2693
-#: src/timeline2/model/timelinefunctions.cpp:2874
+#: src/timeline2/model/timelinefunctions.cpp:2695
+#: src/timeline2/model/timelinefunctions.cpp:2876
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Não foi possível colar itens na linha do tempo"
 
-#: src/timeline2/model/timelinefunctions.cpp:2898
+#: src/timeline2/model/timelinefunctions.cpp:2900
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Colar clipes da linha do tempo"
 
-#: src/timeline2/model/timelinefunctions.cpp:3120
+#: src/timeline2/model/timelinefunctions.cpp:3122
 #, kde-format
 msgid "Remove space on track"
 msgstr "Remover espaço na trilha"
 
-#: src/timeline2/model/timelinefunctions.cpp:3156
+#: src/timeline2/model/timelinefunctions.cpp:3158
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Excluir clipes na trilha"
 
-#: src/timeline2/model/timelinefunctions.cpp:3177
+#: src/timeline2/model/timelinefunctions.cpp:3179
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Nenhum clipe encontrado na linha do tempo"
 
-#: src/timeline2/model/timelinefunctions.cpp:3206
+#: src/timeline2/model/timelinefunctions.cpp:3208
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Nenhum lacuna encontrada na linha do tempo"
 
-#: src/timeline2/model/timelinefunctions.cpp:3215
-#: src/timeline2/model/timelinefunctions.cpp:3250
+#: src/timeline2/model/timelinefunctions.cpp:3217
+#: src/timeline2/model/timelinefunctions.cpp:3252
 #, kde-format
 msgid "Gap"
 msgstr "Lacuna"
 
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3245
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Nenhuma lacuna encontrada na trilha selecionada"

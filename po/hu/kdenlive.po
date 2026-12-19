@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"POT-Creation-Date: 2026-12-19 00:59+0000\n"
 "PO-Revision-Date: 2026-06-16 22:40+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -22374,7 +22374,7 @@ msgid "No audio"
 msgstr "Hang kibontása"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, fuzzy, kde-format
 #| msgid "B"
@@ -23570,7 +23570,7 @@ msgid ""
 "tracks ?"
 msgstr ""
 
-#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1808
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1811
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Nem találom a klipet, amihez a jelölőt kellene adni"
@@ -23681,7 +23681,7 @@ msgstr "Effektus törlése"
 msgid "Project Bin"
 msgstr "Projekt"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3863
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
 #, fuzzy, kde-format
 #| msgid "Project"
 msgid "Project Bin %1"
@@ -24074,7 +24074,7 @@ msgstr "Segédpont áthelyezése"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:783
+#: src/effects/effectstack/view/effectstackview.cpp:786
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -24243,7 +24243,7 @@ msgstr "Érvénytelen klip"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1580
+#: src/timeline2/model/timelinefunctions.cpp:1582
 #, fuzzy, kde-format
 #| msgid "Profile already exists"
 msgid "File already exists"
@@ -25279,7 +25279,7 @@ msgstr "Jelölők betöltése"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:818
+#: src/effects/effectstack/view/effectstackview.cpp:821
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -29032,7 +29032,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "A fájl már létezik. Felül kívánja írni a fájlt?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2423
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2426
 #, fuzzy, kde-format
 #| msgid "Overwrite mode"
 msgid "Overwrite"
@@ -29714,8 +29714,8 @@ msgid "No name provided, effect not saved."
 msgstr ""
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:1052
+#: src/effects/effectstack/view/effectstackview.cpp:968
+#: src/effects/effectstack/view/effectstackview.cpp:1055
 #, fuzzy, kde-format
 #| msgid "Move group"
 msgid "Remove Background"
@@ -29727,7 +29727,7 @@ msgstr "Csoport áthelyezése"
 msgid "Exporting…"
 msgstr "Kibontás…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, fuzzy, kde-format
 #| msgid "Enable effect"
@@ -29735,7 +29735,7 @@ msgstr "Kibontás…"
 msgid "Enable Effect Stack"
 msgstr "Effekt engedélyezése"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, fuzzy, kde-format
 #| msgid "Disable effect"
@@ -29743,69 +29743,69 @@ msgstr "Effekt engedélyezése"
 msgid "Disable Effect Stack"
 msgstr "Effekt letiltása"
 
-#: src/effects/effectstack/view/effectstackview.cpp:732
+#: src/effects/effectstack/view/effectstackview.cpp:735
 #, fuzzy, kde-format
 #| msgid "No available clip selected"
 msgid "No effect selected."
 msgstr "Nincs elérhető klip kiválasztva"
 
-#: src/effects/effectstack/view/effectstackview.cpp:746
+#: src/effects/effectstack/view/effectstackview.cpp:749
 #, fuzzy, kde-format
 #| msgid "Effect Stack"
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Effektus verem"
 
-#: src/effects/effectstack/view/effectstackview.cpp:751
+#: src/effects/effectstack/view/effectstackview.cpp:754
 #, fuzzy, kde-format
 #| msgid "Name for saved effect: "
 msgid "Name for saved stack:"
 msgstr "Elmentett effektus neve:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:755
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Leírás:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:764
+#: src/effects/effectstack/view/effectstackview.cpp:767
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:771
+#: src/effects/effectstack/view/effectstackview.cpp:774
 #, kde-format
 msgid ""
 "No description provided. \n"
 "Save effect with no description?"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:962
-#: src/effects/effectstack/view/effectstackview.cpp:988
+#: src/effects/effectstack/view/effectstackview.cpp:965
+#: src/effects/effectstack/view/effectstackview.cpp:991
 #, fuzzy, kde-format
 #| msgid "Exit application"
 msgid "Abort Mask Creation"
 msgstr "Kilépés"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1035
+#: src/effects/effectstack/view/effectstackview.cpp:1038
 #, fuzzy, kde-format
 #| msgid "Horizontal"
 msgid "Horizontal Flip"
 msgstr "Vízszintes"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1044
 #, fuzzy, kde-format
 #| msgid "Vertical"
 msgid "Vertical Flip"
 msgstr "Függőleges"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1053
+#: src/effects/effectstack/view/effectstackview.cpp:1056
 #, kde-format
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
+#: src/effects/effectstack/view/effectstackview.cpp:1069
 #, fuzzy, kde-format
 #| msgid "Flippo"
 msgid "Flip"
@@ -30343,7 +30343,7 @@ msgid "Generators"
 msgstr "Létrehozók"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2763
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2766
 #, kde-format
 msgid "Extract Audio"
 msgstr "Hang kibontása"
@@ -31501,48 +31501,48 @@ msgstr "Ez a művelet eltávolítja az összes nem használt klipet a projektbő
 msgid "Clean up project"
 msgstr "A teljes projekt tisztítása"
 
-#: src/mainwindow.cpp:1530
+#: src/mainwindow.cpp:1533
 #, fuzzy, kde-format
 #| msgid "Download New Title Templates..."
 msgid "Download New Keyboard Schemes…"
 msgstr "Új címsablonok letöltése…"
 
-#: src/mainwindow.cpp:1574
+#: src/mainwindow.cpp:1577
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Általános"
 
-#: src/mainwindow.cpp:1653
+#: src/mainwindow.cpp:1656
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1654
+#: src/mainwindow.cpp:1657
 #, fuzzy, kde-format
 #| msgid "Device configuration"
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Eszközbeállítás"
 
-#: src/mainwindow.cpp:1826 src/mainwindow.cpp:1853
+#: src/mainwindow.cpp:1829 src/mainwindow.cpp:1856
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Nem találom a klipet, amitől a jelölőt el kellene távolítani"
 
-#: src/mainwindow.cpp:1836 src/mainwindow.cpp:1892
+#: src/mainwindow.cpp:1839 src/mainwindow.cpp:1895
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Nem található jelölő kurzornál"
 
-#: src/mainwindow.cpp:1858 src/mainwindow.cpp:1868
+#: src/mainwindow.cpp:1861 src/mainwindow.cpp:1871
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr ""
 
-#: src/mainwindow.cpp:1885 src/timeline2/view/timelinecontroller.cpp:1482
+#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1482
 #: src/timeline2/view/timelinecontroller.cpp:1490
 #: src/timeline2/view/timelinecontroller.cpp:1511
 #: src/timeline2/view/timelinecontroller.cpp:1551
@@ -31553,53 +31553,53 @@ msgstr ""
 msgid "Cannot find clip to edit marker"
 msgstr "Nem találom a klipet, amihez a jelölőt kellene adni"
 
-#: src/mainwindow.cpp:1937
+#: src/mainwindow.cpp:1940
 #, fuzzy, kde-format
 #| msgid "Category"
 msgid "Marker category does not exist"
 msgstr "Kategória"
 
-#: src/mainwindow.cpp:2072 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2075 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, fuzzy, kde-format
 #| msgid "Overwrite mode"
 msgid "Overwrite zone"
 msgstr "Felülírás mód"
 
-#: src/mainwindow.cpp:2074 src/mainwindow.cpp:2093
-#: src/timeline2/model/timelinefunctions.cpp:897
+#: src/mainwindow.cpp:2077 src/mainwindow.cpp:2096
+#: src/timeline2/model/timelinefunctions.cpp:899
 #: src/timeline2/view/timelinecontroller.cpp:3755
 #, fuzzy, kde-format
 #| msgid "Insert mode"
 msgid "Could not insert zone"
 msgstr "Beszúrás üzemmód"
 
-#: src/mainwindow.cpp:2084
+#: src/mainwindow.cpp:2087
 #, fuzzy, kde-format
 #| msgid "No available clip selected"
 msgid "No clip selected in project bin"
 msgstr "Nincs elérhető klip kiválasztva"
 
-#: src/mainwindow.cpp:2091 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2094 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, fuzzy, kde-format
 #| msgid "Insert mode"
 msgid "Insert zone"
 msgstr "Beszúrás üzemmód"
 
-#: src/mainwindow.cpp:2158
+#: src/mainwindow.cpp:2161
 #, fuzzy, kde-format
 #| msgid "Cannot add a video effect to this clip"
 msgid "Cannot add effect to active item"
 msgstr "Videóeffektus nem adható hozzá ehhez a kliphez"
 
-#: src/mainwindow.cpp:2220
+#: src/mainwindow.cpp:2223
 #, fuzzy, kde-format
 #| msgid "Zoom Level: %1/13"
 msgid "Zoom Level: %1/%2"
 msgstr "Nagyítás: %1/13"
 
-#: src/mainwindow.cpp:2373
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31609,7 +31609,7 @@ msgid ""
 "<shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
 
-#: src/mainwindow.cpp:2377
+#: src/mainwindow.cpp:2380
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31619,26 +31619,26 @@ msgid ""
 "shortcut> to pan, <shortcut>Shift hover</shortcut> to scrub"
 msgstr ""
 
-#: src/mainwindow.cpp:2381
+#: src/mainwindow.cpp:2384
 #, fuzzy, kde-format
 #| msgid "Select0r"
 msgid "Select"
 msgstr "Kiválasztó (Select0r)"
 
-#: src/mainwindow.cpp:2383
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2384 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2387 src/ui/configtools_ui.ui:21
 #, fuzzy, kde-format
 #| msgid "Razor tool"
 msgid "Razor"
 msgstr "Vágó eszköz"
 
-#: src/mainwindow.cpp:2388
+#: src/mainwindow.cpp:2391
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31646,13 +31646,13 @@ msgid ""
 "shortcut> to also move guides. You can combine both modifiers."
 msgstr ""
 
-#: src/mainwindow.cpp:2389
+#: src/mainwindow.cpp:2392
 #, fuzzy, kde-format
 #| msgid "Space"
 msgid "Spacer"
 msgstr "Üres hely"
 
-#: src/mainwindow.cpp:2391
+#: src/mainwindow.cpp:2394
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31660,14 +31660,14 @@ msgid ""
 "shortcut> for multiple selection"
 msgstr ""
 
-#: src/mainwindow.cpp:2392
+#: src/mainwindow.cpp:2395
 #, fuzzy, kde-format
 #| msgid "Spacer tool"
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Üres hely eszköz"
 
-#: src/mainwindow.cpp:2397
+#: src/mainwindow.cpp:2400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31676,14 +31676,14 @@ msgid ""
 "select an item in a group, <shortcut>Ctrl drag</shortcut> to pan"
 msgstr ""
 
-#: src/mainwindow.cpp:2399
+#: src/mainwindow.cpp:2402
 #, fuzzy, kde-format
 #| msgid "File extension:"
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Fájlkiterjesztés:"
 
-#: src/mainwindow.cpp:2405
+#: src/mainwindow.cpp:2408
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31691,156 +31691,156 @@ msgid ""
 "a lift of all tracks except active one"
 msgstr ""
 
-#: src/mainwindow.cpp:2406 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2409 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr ""
 
-#: src/mainwindow.cpp:2421
+#: src/mainwindow.cpp:2424
 #, fuzzy, kde-format
 #| msgid "Insertion"
 msgid "Insert"
 msgstr "Beszúrás"
 
-#: src/mainwindow.cpp:2653 src/mainwindow.cpp:2655
+#: src/mainwindow.cpp:2656 src/mainwindow.cpp:2658
 #, kde-format
 msgid "Scopes"
 msgstr ""
 
-#: src/mainwindow.cpp:2660
+#: src/mainwindow.cpp:2663
 #, fuzzy, kde-format
 #| msgid "Project"
 msgid "Project Bins"
 msgstr "Projekt"
 
-#: src/mainwindow.cpp:2737
+#: src/mainwindow.cpp:2740
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Klipfeladatok"
 
-#: src/mainwindow.cpp:2756
+#: src/mainwindow.cpp:2759
 #, fuzzy, kde-format
 #| msgid "Cancel Current Clip Jobs"
 msgid "Configure Clip Jobs…"
 msgstr "Jelenlegi klipfeladatok megszakítása"
 
-#: src/mainwindow.cpp:2762
+#: src/mainwindow.cpp:2765
 #, fuzzy, kde-format
 #| msgid "Transcode"
 msgid "Transcoders"
 msgstr "Átkódolás"
 
-#: src/mainwindow.cpp:2829
+#: src/mainwindow.cpp:2832
 #, fuzzy, kde-format
 #| msgid "Merge"
 msgid "-merged"
 msgstr "Egyesítés"
 
-#: src/mainwindow.cpp:2832
+#: src/mainwindow.cpp:2835
 #, fuzzy, kde-format
 #| msgid "Video stream %1"
 msgid "-stream-%1"
 msgstr "Videofolyam %1"
 
-#: src/mainwindow.cpp:2865 src/mainwindow.cpp:3203
+#: src/mainwindow.cpp:2868 src/mainwindow.cpp:3206
 #, kde-format
 msgid "Interface"
 msgstr "Felület"
 
-#: src/mainwindow.cpp:2936
+#: src/mainwindow.cpp:2939
 #, fuzzy, kde-format
 #| msgid "No clip to transcode"
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Nincs átkódolandó klip"
 
-#: src/mainwindow.cpp:3110
+#: src/mainwindow.cpp:3113
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr ""
 
-#: src/mainwindow.cpp:3118
+#: src/mainwindow.cpp:3121
 #, kde-format
 msgid "Archiving project"
 msgstr "Projekt archiválása"
 
-#: src/mainwindow.cpp:3217
+#: src/mainwindow.cpp:3220
 #, fuzzy, kde-format
 #| msgid "Capture audio"
 msgid "Raise %1"
 msgstr "Hang rögzítése"
 
-#: src/mainwindow.cpp:3288
+#: src/mainwindow.cpp:3291
 #, fuzzy, kde-format
 #| msgid "Font Size"
 msgid "Icon Size"
 msgstr "Betűméret"
 
-#: src/mainwindow.cpp:3292
+#: src/mainwindow.cpp:3295
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "Alapértelmezett"
 
-#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
+#: src/mainwindow.cpp:3316 src/mainwindow.cpp:3344
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
+#: src/mainwindow.cpp:3318 src/mainwindow.cpp:3346
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
+#: src/mainwindow.cpp:3320 src/mainwindow.cpp:3348
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3319 src/mainwindow.cpp:3347
+#: src/mainwindow.cpp:3322 src/mainwindow.cpp:3350
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr ""
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr ""
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, fuzzy, kde-format
 #| msgid "Hide frame"
 msgid "Hide menu bar"
 msgstr "Képkocka elrejtése"
 
-#: src/mainwindow.cpp:4040
+#: src/mainwindow.cpp:4043
 #, kde-format
 msgid "Go to download page"
 msgstr ""
 
-#: src/mainwindow.cpp:4046
+#: src/mainwindow.cpp:4049
 #, fuzzy, kde-format
 #| msgid "Device configuration"
 msgid "Never check again"
 msgstr "Eszközbeállítás"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
 "upgrade"
 msgstr ""
 
-#: src/mainwindow.cpp:4053
+#: src/mainwindow.cpp:4056
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr ""
 
-#: src/mainwindow.cpp:4095
+#: src/mainwindow.cpp:4098
 #, fuzzy, kde-format
 #| msgid "Delete selected clip"
 #| msgid_plural "Delete selected clips"
@@ -32803,7 +32803,7 @@ msgid "Edit Marker…"
 msgstr "Jelölő szerkesztése"
 
 #: src/mainwindow_actions.cpp:914
-#: src/timeline2/model/timelinefunctions.cpp:1336
+#: src/timeline2/model/timelinefunctions.cpp:1338
 #, fuzzy, kde-format
 #| msgid "Extract Audio"
 msgid "Restore Audio"
@@ -37891,58 +37891,58 @@ msgstr ""
 msgid "Insert Clips"
 msgstr "Klip beszúrása"
 
-#: src/timeline2/model/timelinefunctions.cpp:358
+#: src/timeline2/model/timelinefunctions.cpp:360
 #, fuzzy, kde-format
 #| msgid "Cannot cut a transition"
 msgctxt "@info:status"
 msgid "Cannot cut overlapping subtitles"
 msgstr "Átmenet nem vágható meg"
 
-#: src/timeline2/model/timelinefunctions.cpp:446
-#: src/timeline2/model/timelinefunctions.cpp:466
+#: src/timeline2/model/timelinefunctions.cpp:448
+#: src/timeline2/model/timelinefunctions.cpp:468
 #, fuzzy, kde-format
 #| msgid "Failed to create proxy clip."
 msgid "Failed to cut clip"
 msgstr "A proxyklip létrehozása nem sikerült."
 
-#: src/timeline2/model/timelinefunctions.cpp:457
+#: src/timeline2/model/timelinefunctions.cpp:459
 #, fuzzy, kde-format
 #| msgid "All tracks"
 msgid "All tracks are locked"
 msgstr "Összes sáv"
 
-#: src/timeline2/model/timelinefunctions.cpp:477
+#: src/timeline2/model/timelinefunctions.cpp:479
 #, fuzzy, kde-format
 #| msgid "No clip copied"
 msgid "No clips to cut"
 msgstr "Nem lett klip másolva"
 
-#: src/timeline2/model/timelinefunctions.cpp:479
+#: src/timeline2/model/timelinefunctions.cpp:481
 #, fuzzy, kde-format
 #| msgid "Cut clip"
 msgid "Cut all clips"
 msgstr "Klip kivágása"
 
-#: src/timeline2/model/timelinefunctions.cpp:774
+#: src/timeline2/model/timelinefunctions.cpp:776
 #: src/timeline2/view/timelinecontroller.cpp:1833
 #, kde-format
 msgid "Insert space"
 msgstr "Üres hely beszúrása"
 
-#: src/timeline2/model/timelinefunctions.cpp:776
+#: src/timeline2/model/timelinefunctions.cpp:778
 #: src/timeline2/view/timelinecontroller.cpp:1835
 #, kde-format
 msgid "Remove space"
 msgstr "Üres hely eltávolítása"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #, fuzzy, kde-format
 #| msgid "Lift: Red"
 msgid "Lift zone"
 msgstr "Eltolás: Vörös"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:835
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #: src/timeline2/view/timelinecontroller.cpp:3631
@@ -37951,12 +37951,12 @@ msgstr "Eltolás: Vörös"
 msgid "Extract zone"
 msgstr "Zóna kibontása"
 
-#: src/timeline2/model/timelinefunctions.cpp:931
+#: src/timeline2/model/timelinefunctions.cpp:933
 #, kde-format
 msgid "Please activate a track by clicking on a track's label"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:1080
+#: src/timeline2/model/timelinefunctions.cpp:1082
 #: src/timeline2/view/timelinecontroller.cpp:970
 #: src/timeline2/view/timelinecontroller.cpp:1380
 #: src/timeline2/view/timelinecontroller.cpp:1460
@@ -37988,37 +37988,37 @@ msgstr ""
 msgid "No clip selected"
 msgstr "Nincs elérhető klip kiválasztva"
 
-#: src/timeline2/model/timelinefunctions.cpp:1150
+#: src/timeline2/model/timelinefunctions.cpp:1152
 #, fuzzy, kde-format
 #| msgid "Cannot move effect"
 msgid "Cannot move selected group"
 msgstr "Effektus nem mozgatható"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, fuzzy, kde-format
 #| msgid "Title clip"
 msgid "Enable clips"
 msgstr "Cím klip"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, fuzzy, kde-format
 #| msgid "Title clip"
 msgid "Disable clips"
 msgstr "Cím klip"
 
-#: src/timeline2/model/timelinefunctions.cpp:1259
+#: src/timeline2/model/timelinefunctions.cpp:1261
 #, fuzzy, kde-format
 #| msgid "Cannot reverse clip"
 msgid "Cannot change clip state"
 msgstr "Nem fordítható meg a klip"
 
-#: src/timeline2/model/timelinefunctions.cpp:1288
+#: src/timeline2/model/timelinefunctions.cpp:1290
 #, kde-format
 msgid "One or more clips do not have audio, or are already audio"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:1313
-#: src/timeline2/model/timelinefunctions.cpp:1329
+#: src/timeline2/model/timelinefunctions.cpp:1315
+#: src/timeline2/model/timelinefunctions.cpp:1331
 #, fuzzy, kde-format
 #| msgid ""
 #| "Audio\n"
@@ -38028,168 +38028,168 @@ msgstr ""
 "Hang\n"
 "bitsebesség"
 
-#: src/timeline2/model/timelinefunctions.cpp:1368
+#: src/timeline2/model/timelinefunctions.cpp:1370
 #, kde-format
 msgid "No available video track for restore operation"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:1376
-#: src/timeline2/model/timelinefunctions.cpp:1389
+#: src/timeline2/model/timelinefunctions.cpp:1378
+#: src/timeline2/model/timelinefunctions.cpp:1391
 #, fuzzy, kde-format
 #| msgid "Video player"
 msgid "Video restore failed"
 msgstr "Videolejátszó"
 
-#: src/timeline2/model/timelinefunctions.cpp:1395
+#: src/timeline2/model/timelinefunctions.cpp:1397
 #, fuzzy, kde-format
 #| msgid "mute video"
 msgid "Restore Video"
 msgstr "videó elnémítása"
 
-#: src/timeline2/model/timelinefunctions.cpp:1447
+#: src/timeline2/model/timelinefunctions.cpp:1449
 #, fuzzy, kde-format
 #| msgid "Change Track"
 msgid "Change Composition Track"
 msgstr "Sáv változtatása"
 
-#: src/timeline2/model/timelinefunctions.cpp:1466
+#: src/timeline2/model/timelinefunctions.cpp:1468
 #, fuzzy, kde-format
 #| msgid "Cannot remove space in a locked track"
 msgid "Cannot enable multitrack view on a single track"
 msgstr "Üres hely nem távolítható el zárolt sávokból"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, fuzzy, kde-format
 #| msgid "Add clip to project"
 #| msgid_plural "Add clips to project"
 msgid "Add Clip to Library"
 msgstr "Új klip hozzáadása a projekthez"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:1976
+#: src/timeline2/model/timelinefunctions.cpp:1978
 #, fuzzy, kde-format
 #| msgid "Playlist clips"
 msgid "Paste clips"
 msgstr "Lejátszólista klipek"
 
-#: src/timeline2/model/timelinefunctions.cpp:1990
-#: src/timeline2/model/timelinefunctions.cpp:2164
-#: src/timeline2/model/timelinefunctions.cpp:2187
-#: src/timeline2/model/timelinefunctions.cpp:2224
-#: src/timeline2/model/timelinefunctions.cpp:2645
+#: src/timeline2/model/timelinefunctions.cpp:1992
+#: src/timeline2/model/timelinefunctions.cpp:2166
+#: src/timeline2/model/timelinefunctions.cpp:2189
+#: src/timeline2/model/timelinefunctions.cpp:2226
+#: src/timeline2/model/timelinefunctions.cpp:2647
 #, fuzzy, kde-format
 #| msgid "Import keyframes from clip"
 msgid "Not enough tracks to paste clipboard"
 msgstr "Kulcsképkockák importálása a klipből"
 
-#: src/timeline2/model/timelinefunctions.cpp:2059
+#: src/timeline2/model/timelinefunctions.cpp:2061
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2072
+#: src/timeline2/model/timelinefunctions.cpp:2074
 #, fuzzy, kde-format
 #| msgid "No clip in clipboard"
 msgid "No valid data in clipboard"
 msgstr "Nincs klip a vágólapon"
 
-#: src/timeline2/model/timelinefunctions.cpp:2110
+#: src/timeline2/model/timelinefunctions.cpp:2112
 #, fuzzy, kde-format
 #| msgid "Import keyframes from clip"
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr "Kulcsképkockák importálása a klipből"
 
-#: src/timeline2/model/timelinefunctions.cpp:2253
-#: src/timeline2/model/timelinefunctions.cpp:2274
-#: src/timeline2/model/timelinefunctions.cpp:2305
-#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2255
+#: src/timeline2/model/timelinefunctions.cpp:2276
+#: src/timeline2/model/timelinefunctions.cpp:2307
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, fuzzy, kde-format
 #| msgid "Playlist clips"
 msgid "Pasted clips"
 msgstr "Lejátszólista klipek"
 
-#: src/timeline2/model/timelinefunctions.cpp:2294
+#: src/timeline2/model/timelinefunctions.cpp:2296
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
 "project.<br/>Clips or keyframes might be messed up."
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #, kde-format
 msgid "Pasting Warning"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #: src/titler/titlewidget.cpp:4161
 #, fuzzy, kde-format
 #| msgid "Playlist clips"
 msgid "Paste"
 msgstr "Lejátszólista klipek"
 
-#: src/timeline2/model/timelinefunctions.cpp:2429
-#: src/timeline2/model/timelinefunctions.cpp:2553
-#: src/timeline2/model/timelinefunctions.cpp:2581
+#: src/timeline2/model/timelinefunctions.cpp:2431
+#: src/timeline2/model/timelinefunctions.cpp:2555
+#: src/timeline2/model/timelinefunctions.cpp:2583
 #, fuzzy, kde-format
 #| msgid "Adding clips"
 msgid "Could not add bin clip"
 msgstr "Klipek hozzáadása"
 
-#: src/timeline2/model/timelinefunctions.cpp:2637
+#: src/timeline2/model/timelinefunctions.cpp:2639
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2693
-#: src/timeline2/model/timelinefunctions.cpp:2874
+#: src/timeline2/model/timelinefunctions.cpp:2695
+#: src/timeline2/model/timelinefunctions.cpp:2876
 #, fuzzy, kde-format
 #| msgid "update values in timeline"
 msgid "Could not paste items in timeline"
 msgstr "Értékek frissítése az idővonalon"
 
-#: src/timeline2/model/timelinefunctions.cpp:2898
+#: src/timeline2/model/timelinefunctions.cpp:2900
 #, fuzzy, kde-format
 #| msgid "Delete timeline clip"
 #| msgid_plural "Delete timeline clips"
 msgid "Paste timeline clips"
 msgstr "Idővonal klip törlése"
 
-#: src/timeline2/model/timelinefunctions.cpp:3120
+#: src/timeline2/model/timelinefunctions.cpp:3122
 #, fuzzy, kde-format
 #| msgid "Remove Space"
 msgid "Remove space on track"
 msgstr "Üres hely eltávolítása"
 
-#: src/timeline2/model/timelinefunctions.cpp:3156
+#: src/timeline2/model/timelinefunctions.cpp:3158
 #, fuzzy, kde-format
 #| msgid "Delete track"
 msgid "Delete clips on track"
 msgstr "Sáv törlése"
 
-#: src/timeline2/model/timelinefunctions.cpp:3177
+#: src/timeline2/model/timelinefunctions.cpp:3179
 #, fuzzy, kde-format
 #| msgid "Cannot insert clip in timeline"
 msgid "No clips found in timeline"
 msgstr "A klip nem illeszthető bele az idővonalba"
 
-#: src/timeline2/model/timelinefunctions.cpp:3206
+#: src/timeline2/model/timelinefunctions.cpp:3208
 #, fuzzy, kde-format
 #| msgid "Cannot insert clip in timeline"
 msgid "No gaps found in timeline"
 msgstr "A klip nem illeszthető bele az idővonalba"
 
-#: src/timeline2/model/timelinefunctions.cpp:3215
-#: src/timeline2/model/timelinefunctions.cpp:3250
+#: src/timeline2/model/timelinefunctions.cpp:3217
+#: src/timeline2/model/timelinefunctions.cpp:3252
 #, kde-format
 msgid "Gap"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3245
 #, fuzzy, kde-format
 #| msgid "Cannot paste clip to selected place"
 msgid "No gaps found on selected track"

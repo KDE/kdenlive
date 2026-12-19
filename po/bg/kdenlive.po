@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"POT-Creation-Date: 2026-12-19 00:59+0000\n"
 "PO-Revision-Date: 2026-12-16 21:00+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -22292,7 +22292,7 @@ msgid "No audio"
 msgstr "Няма аудио"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -23404,7 +23404,7 @@ msgstr ""
 "Вашият проект се нуждае от повече звукови пътеки за обработка на всички "
 "потоци. Да се добави ли звукова пътека %1?"
 
-#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1808
+#: src/bin/bin.cpp:6739 src/mainwindow.cpp:1811
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "Няма открит клип за добавяне на маркер"
@@ -23503,7 +23503,7 @@ msgstr "Изтриване на ефект %1"
 msgid "Project Bin"
 msgstr "Контейнер на проекта"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3863
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Контейнер на проекта %1"
@@ -23852,7 +23852,7 @@ msgstr "Преместване на субтитри"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:783
+#: src/effects/effectstack/view/effectstackview.cpp:786
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -24002,7 +24002,7 @@ msgstr "Невалиден"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1580
+#: src/timeline2/model/timelinefunctions.cpp:1582
 #, kde-format
 msgid "File already exists"
 msgstr "Файлът вече съществува"
@@ -25002,7 +25002,7 @@ msgstr "Експортиране на данни за маркери"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:818
+#: src/effects/effectstack/view/effectstackview.cpp:821
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -28626,7 +28626,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Файлът с субтитри:<br/>%1<br/>вече съществува. Презаписване на файла?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2423
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2426
 #, kde-format
 msgid "Overwrite"
 msgstr "Презаписване"
@@ -29298,8 +29298,8 @@ msgid "No name provided, effect not saved."
 msgstr "Не е посочено име, ефектът не е запазен."
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:1052
+#: src/effects/effectstack/view/effectstackview.cpp:968
+#: src/effects/effectstack/view/effectstackview.cpp:1055
 #, kde-format
 msgid "Remove Background"
 msgstr "Премахване на фона"
@@ -29309,47 +29309,47 @@ msgstr "Премахване на фона"
 msgid "Exporting…"
 msgstr "Експортиране…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "Активиране на стека с ефекти"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
+#: src/effects/effectstack/view/effectstackview.cpp:696
 #: src/timeline2/view/timelinecontroller.cpp:3922
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "Изключване на списъка с ефекти"
 
-#: src/effects/effectstack/view/effectstackview.cpp:732
+#: src/effects/effectstack/view/effectstackview.cpp:735
 #, kde-format
 msgid "No effect selected."
 msgstr "Няма избран ефект."
 
-#: src/effects/effectstack/view/effectstackview.cpp:746
+#: src/effects/effectstack/view/effectstackview.cpp:749
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Запазване на текущия списък с ефекти"
 
-#: src/effects/effectstack/view/effectstackview.cpp:751
+#: src/effects/effectstack/view/effectstackview.cpp:754
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "Име на запазения стек:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:755
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Описание:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:764
+#: src/effects/effectstack/view/effectstackview.cpp:767
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "Не е зададено име, стекът с ефекти не е запазен."
 
-#: src/effects/effectstack/view/effectstackview.cpp:771
+#: src/effects/effectstack/view/effectstackview.cpp:774
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29358,28 +29358,28 @@ msgstr ""
 "Няма предоставено описание.\n"
 "Да се запази ли ефектът без описание?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:962
-#: src/effects/effectstack/view/effectstackview.cpp:988
+#: src/effects/effectstack/view/effectstackview.cpp:965
+#: src/effects/effectstack/view/effectstackview.cpp:991
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "Прекъсване на създаването на маска"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1035
+#: src/effects/effectstack/view/effectstackview.cpp:1038
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "Хоризонтално обръщане"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1044
 #, kde-format
 msgid "Vertical Flip"
 msgstr "Вертикално обръщане"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1053
+#: src/effects/effectstack/view/effectstackview.cpp:1056
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "Премахване на фона с ИИ"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
+#: src/effects/effectstack/view/effectstackview.cpp:1069
 #, kde-format
 msgid "Flip"
 msgstr "Огледално обръщане"
@@ -29861,7 +29861,7 @@ msgid "Generators"
 msgstr "Генератори"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2763
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2766
 #, kde-format
 msgid "Extract Audio"
 msgstr "Извличане на аудио"
@@ -30982,18 +30982,18 @@ msgstr "Това ще премахне всички неизползвани к�
 msgid "Clean up project"
 msgstr "Почистване на проекта"
 
-#: src/mainwindow.cpp:1530
+#: src/mainwindow.cpp:1533
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr "Изтегляне на нови клавиатурни схеми…"
 
-#: src/mainwindow.cpp:1574
+#: src/mainwindow.cpp:1577
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "Общи"
 
-#: src/mainwindow.cpp:1653
+#: src/mainwindow.cpp:1656
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
@@ -31002,28 +31002,28 @@ msgstr ""
 "Това ще изтрие конфигурационния файл на Kdenlive и ще рестартира "
 "приложението. Желаете ли да продължите?"
 
-#: src/mainwindow.cpp:1654
+#: src/mainwindow.cpp:1657
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Нулиране на конфигурацията"
 
-#: src/mainwindow.cpp:1826 src/mainwindow.cpp:1853
+#: src/mainwindow.cpp:1829 src/mainwindow.cpp:1856
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "Не може да бъде намерен клип за да се премахне маркера"
 
-#: src/mainwindow.cpp:1836 src/mainwindow.cpp:1892
+#: src/mainwindow.cpp:1839 src/mainwindow.cpp:1895
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "Няма открит маркер при текущото време на курсора"
 
-#: src/mainwindow.cpp:1858 src/mainwindow.cpp:1868
+#: src/mainwindow.cpp:1861 src/mainwindow.cpp:1871
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "Възникна грешка при изтриване на маркери"
 
-#: src/mainwindow.cpp:1885 src/timeline2/view/timelinecontroller.cpp:1482
+#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1482
 #: src/timeline2/view/timelinecontroller.cpp:1490
 #: src/timeline2/view/timelinecontroller.cpp:1511
 #: src/timeline2/view/timelinecontroller.cpp:1551
@@ -31033,46 +31033,46 @@ msgstr "Възникна грешка при изтриване на марке�
 msgid "Cannot find clip to edit marker"
 msgstr "Няма открит клип за редактиране на маркера"
 
-#: src/mainwindow.cpp:1937
+#: src/mainwindow.cpp:1940
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "Категорията на маркера не съществува"
 
-#: src/mainwindow.cpp:2072 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2075 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Зона за презаписване"
 
-#: src/mainwindow.cpp:2074 src/mainwindow.cpp:2093
-#: src/timeline2/model/timelinefunctions.cpp:897
+#: src/mainwindow.cpp:2077 src/mainwindow.cpp:2096
+#: src/timeline2/model/timelinefunctions.cpp:899
 #: src/timeline2/view/timelinecontroller.cpp:3755
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Неуспешно вмъкване на зона"
 
-#: src/mainwindow.cpp:2084
+#: src/mainwindow.cpp:2087
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "Няма избран клип в контейнера на проекта"
 
-#: src/mainwindow.cpp:2091 src/timeline2/model/timelinefunctions.cpp:895
+#: src/mainwindow.cpp:2094 src/timeline2/model/timelinefunctions.cpp:897
 #: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Insert zone"
 msgstr "Вмъкване на зона"
 
-#: src/mainwindow.cpp:2158
+#: src/mainwindow.cpp:2161
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "Невъзможно е добавянето на ефект към активния елемент"
 
-#: src/mainwindow.cpp:2220
+#: src/mainwindow.cpp:2223
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "Ниво на мащабиране: %1/%2"
 
-#: src/mainwindow.cpp:2373
+#: src/mainwindow.cpp:2376
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31087,7 +31087,7 @@ msgstr ""
 "shortcut> за панорамиране, <shortcut>Shift + посочване</shortcut> за "
 "превъртане по кадрите"
 
-#: src/mainwindow.cpp:2377
+#: src/mainwindow.cpp:2380
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31102,24 +31102,24 @@ msgstr ""
 "влачене</shortcut> за панорамиране, <shortcut>Shift + посочване</shortcut> "
 "за превъртане по кадрите"
 
-#: src/mainwindow.cpp:2381
+#: src/mainwindow.cpp:2384
 #, kde-format
 msgid "Select"
 msgstr "Избиране"
 
-#: src/mainwindow.cpp:2383
+#: src/mainwindow.cpp:2386
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>Shift</shortcut> за предварителен преглед на изрязания кадър"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2384 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2387 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "Ножче"
 
-#: src/mainwindow.cpp:2388
+#: src/mainwindow.cpp:2391
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31130,12 +31130,12 @@ msgstr ""
 "<shortcut>Shift</shortcut> и за преместване на водачите. Може да се "
 "комбинират и двата модификатора."
 
-#: src/mainwindow.cpp:2389
+#: src/mainwindow.cpp:2392
 #, kde-format
 msgid "Spacer"
 msgstr "Разделител"
 
-#: src/mainwindow.cpp:2391
+#: src/mainwindow.cpp:2394
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31145,13 +31145,13 @@ msgstr ""
 "<shortcut>Кликване</shortcut> върху елемент за плъзгане на съдържанието му, "
 "<shortcut>Shift + кликване</shortcut> за множествено избиране"
 
-#: src/mainwindow.cpp:2392
+#: src/mainwindow.cpp:2395
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "Плъзгане"
 
-#: src/mainwindow.cpp:2397
+#: src/mainwindow.cpp:2400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31164,13 +31164,13 @@ msgstr ""
 "избиране на елемент в група, <shortcut>Ctrl + влачене</shortcut> за "
 "панорамиране"
 
-#: src/mainwindow.cpp:2399
+#: src/mainwindow.cpp:2402
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "Изместване"
 
-#: src/mainwindow.cpp:2405
+#: src/mainwindow.cpp:2408
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -31180,109 +31180,109 @@ msgstr ""
 "<shortcut>Кликване</shortcut> върху изглед на пътека в монитора на проекта "
 "извежда на преден план всички пътеки без активната"
 
-#: src/mainwindow.cpp:2406 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2409 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "Мултикамера"
 
-#: src/mainwindow.cpp:2421
+#: src/mainwindow.cpp:2424
 #, kde-format
 msgid "Insert"
 msgstr "Вмъкване"
 
-#: src/mainwindow.cpp:2653 src/mainwindow.cpp:2655
+#: src/mainwindow.cpp:2656 src/mainwindow.cpp:2658
 #, kde-format
 msgid "Scopes"
 msgstr "Видеоанализатори"
 
-#: src/mainwindow.cpp:2660
+#: src/mainwindow.cpp:2663
 #, kde-format
 msgid "Project Bins"
 msgstr "Контейнери на проекта"
 
-#: src/mainwindow.cpp:2737
+#: src/mainwindow.cpp:2740
 #, kde-format
 msgid "Clip Jobs"
 msgstr "Задачи за клипове"
 
-#: src/mainwindow.cpp:2756
+#: src/mainwindow.cpp:2759
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "Конфигуриране на задачи за клипове…"
 
-#: src/mainwindow.cpp:2762
+#: src/mainwindow.cpp:2765
 #, kde-format
 msgid "Transcoders"
 msgstr "Прекодиране"
 
-#: src/mainwindow.cpp:2829
+#: src/mainwindow.cpp:2832
 #, kde-format
 msgid "-merged"
 msgstr "-слити"
 
-#: src/mainwindow.cpp:2832
+#: src/mainwindow.cpp:2835
 #, kde-format
 msgid "-stream-%1"
 msgstr "-поток-%1"
 
-#: src/mainwindow.cpp:2865 src/mainwindow.cpp:3203
+#: src/mainwindow.cpp:2868 src/mainwindow.cpp:3206
 #, kde-format
 msgid "Interface"
 msgstr "Интерфейс"
 
-#: src/mainwindow.cpp:2936
+#: src/mainwindow.cpp:2939
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "Файлове за прекодиране"
 
-#: src/mainwindow.cpp:3110
+#: src/mainwindow.cpp:3113
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "Файлът на проекта не можа да бъде запазен за архивиране."
 
-#: src/mainwindow.cpp:3118
+#: src/mainwindow.cpp:3121
 #, kde-format
 msgid "Archiving project"
 msgstr "Архивиране на проект"
 
-#: src/mainwindow.cpp:3217
+#: src/mainwindow.cpp:3220
 #, kde-format
 msgid "Raise %1"
 msgstr "Повдигане на %1"
 
-#: src/mainwindow.cpp:3288
+#: src/mainwindow.cpp:3291
 #, kde-format
 msgid "Icon Size"
 msgstr "Размер на иконите"
 
-#: src/mainwindow.cpp:3292
+#: src/mainwindow.cpp:3295
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "По подразбиране"
 
-#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
+#: src/mainwindow.cpp:3316 src/mainwindow.cpp:3344
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "Малък (%1x%2)"
 
-#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
+#: src/mainwindow.cpp:3318 src/mainwindow.cpp:3346
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "Среден (%1x%2)"
 
-#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
+#: src/mainwindow.cpp:3320 src/mainwindow.cpp:3348
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "Голям (%1x%2)"
 
-#: src/mainwindow.cpp:3319 src/mainwindow.cpp:3347
+#: src/mainwindow.cpp:3322 src/mainwindow.cpp:3350
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "Огромен (%1x%2)"
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
@@ -31291,22 +31291,22 @@ msgstr ""
 "Това ще скрие лентата с менюта напълно. Можете да я покажете отново чрез Ctrl"
 "+M."
 
-#: src/mainwindow.cpp:3403
+#: src/mainwindow.cpp:3406
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Скриване на лентата с менюта"
 
-#: src/mainwindow.cpp:4040
+#: src/mainwindow.cpp:4043
 #, kde-format
 msgid "Go to download page"
 msgstr "Отиване към страницата за изтегляне"
 
-#: src/mainwindow.cpp:4046
+#: src/mainwindow.cpp:4049
 #, kde-format
 msgid "Never check again"
 msgstr "Повече да не се проверява"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31315,7 +31315,7 @@ msgstr ""
 "Вашата версия на Kdenlive е по-стара от 1 година; силно препоръчително е да "
 "я актуализирате"
 
-#: src/mainwindow.cpp:4053
+#: src/mainwindow.cpp:4056
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31323,7 +31323,7 @@ msgstr ""
 "Версията на Kdenlive е по-стара от 6 месеца; препоръчително е да я "
 "актуализирате"
 
-#: src/mainwindow.cpp:4095
+#: src/mainwindow.cpp:4098
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Проверка на размера на кешираните данни"
@@ -32235,7 +32235,7 @@ msgid "Edit Marker…"
 msgstr "Редактиране на маркер…"
 
 #: src/mainwindow_actions.cpp:914
-#: src/timeline2/model/timelinefunctions.cpp:1336
+#: src/timeline2/model/timelinefunctions.cpp:1338
 #, kde-format
 msgid "Restore Audio"
 msgstr "Възстановяване на аудиото"
@@ -37122,52 +37122,52 @@ msgstr "Поправен е клип %1, маркиран като липсва�
 msgid "Insert Clips"
 msgstr "Вмъкване на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:358
+#: src/timeline2/model/timelinefunctions.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot cut overlapping subtitles"
 msgstr "Невъзможно е изрязването на застъпващи се субтитри"
 
-#: src/timeline2/model/timelinefunctions.cpp:446
-#: src/timeline2/model/timelinefunctions.cpp:466
+#: src/timeline2/model/timelinefunctions.cpp:448
+#: src/timeline2/model/timelinefunctions.cpp:468
 #, kde-format
 msgid "Failed to cut clip"
 msgstr "Грешка при изрязване на клипа"
 
-#: src/timeline2/model/timelinefunctions.cpp:457
+#: src/timeline2/model/timelinefunctions.cpp:459
 #, kde-format
 msgid "All tracks are locked"
 msgstr "Всички пътеки са заключени"
 
-#: src/timeline2/model/timelinefunctions.cpp:477
+#: src/timeline2/model/timelinefunctions.cpp:479
 #, kde-format
 msgid "No clips to cut"
 msgstr "Няма клипове за изрязване"
 
-#: src/timeline2/model/timelinefunctions.cpp:479
+#: src/timeline2/model/timelinefunctions.cpp:481
 #, kde-format
 msgid "Cut all clips"
 msgstr "Срязване на всички клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:774
+#: src/timeline2/model/timelinefunctions.cpp:776
 #: src/timeline2/view/timelinecontroller.cpp:1833
 #, kde-format
 msgid "Insert space"
 msgstr "Вмъкване на празно място"
 
-#: src/timeline2/model/timelinefunctions.cpp:776
+#: src/timeline2/model/timelinefunctions.cpp:778
 #: src/timeline2/view/timelinecontroller.cpp:1835
 #, kde-format
 msgid "Remove space"
 msgstr "Премахване на празно място"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #, kde-format
 msgid "Lift zone"
 msgstr "Премахване на зона"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
+#: src/timeline2/model/timelinefunctions.cpp:862
 #: src/timeline2/view/timelinecontroller.cpp:835
 #: src/timeline2/view/timelinecontroller.cpp:3554
 #: src/timeline2/view/timelinecontroller.cpp:3631
@@ -37175,12 +37175,12 @@ msgstr "Премахване на зона"
 msgid "Extract zone"
 msgstr "Извличане на зона"
 
-#: src/timeline2/model/timelinefunctions.cpp:931
+#: src/timeline2/model/timelinefunctions.cpp:933
 #, kde-format
 msgid "Please activate a track by clicking on a track's label"
 msgstr "Моля, активирайте пътека чрез кликване върху етикета на пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1080
+#: src/timeline2/model/timelinefunctions.cpp:1082
 #: src/timeline2/view/timelinecontroller.cpp:970
 #: src/timeline2/view/timelinecontroller.cpp:1380
 #: src/timeline2/view/timelinecontroller.cpp:1460
@@ -37211,99 +37211,99 @@ msgstr "Моля, активирайте пътека чрез кликване 
 msgid "No clip selected"
 msgstr "Няма избран клип"
 
-#: src/timeline2/model/timelinefunctions.cpp:1150
+#: src/timeline2/model/timelinefunctions.cpp:1152
 #, kde-format
 msgid "Cannot move selected group"
 msgstr "Не може да се премести избраната група"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Enable clips"
 msgstr "Активиране на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Disable clips"
 msgstr "Деактивиране на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:1259
+#: src/timeline2/model/timelinefunctions.cpp:1261
 #, kde-format
 msgid "Cannot change clip state"
 msgstr "Не може да се промени състоянието на клипа"
 
-#: src/timeline2/model/timelinefunctions.cpp:1288
+#: src/timeline2/model/timelinefunctions.cpp:1290
 #, kde-format
 msgid "One or more clips do not have audio, or are already audio"
 msgstr "Един или повече клипове нямат аудио или са само аудио"
 
-#: src/timeline2/model/timelinefunctions.cpp:1313
-#: src/timeline2/model/timelinefunctions.cpp:1329
+#: src/timeline2/model/timelinefunctions.cpp:1315
+#: src/timeline2/model/timelinefunctions.cpp:1331
 #, kde-format
 msgid "Audio restore failed"
 msgstr "Грешка при възстановяване на аудиото"
 
-#: src/timeline2/model/timelinefunctions.cpp:1368
+#: src/timeline2/model/timelinefunctions.cpp:1370
 #, kde-format
 msgid "No available video track for restore operation"
 msgstr "Няма налична видео пътека за операцията по възстановяване"
 
-#: src/timeline2/model/timelinefunctions.cpp:1376
-#: src/timeline2/model/timelinefunctions.cpp:1389
+#: src/timeline2/model/timelinefunctions.cpp:1378
+#: src/timeline2/model/timelinefunctions.cpp:1391
 #, kde-format
 msgid "Video restore failed"
 msgstr "Грешка при възстановяване на видеото"
 
-#: src/timeline2/model/timelinefunctions.cpp:1395
+#: src/timeline2/model/timelinefunctions.cpp:1397
 #, kde-format
 msgid "Restore Video"
 msgstr "Възстановяване на видео"
 
-#: src/timeline2/model/timelinefunctions.cpp:1447
+#: src/timeline2/model/timelinefunctions.cpp:1449
 #, kde-format
 msgid "Change Composition Track"
 msgstr "Промяна на композиционната пътека"
 
-#: src/timeline2/model/timelinefunctions.cpp:1466
+#: src/timeline2/model/timelinefunctions.cpp:1468
 #, kde-format
 msgid "Cannot enable multitrack view on a single track"
 msgstr ""
 "Невъзможно е активирането на изглед с множество пътеки за единична пътека"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Добавяне на клип към библиотеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Въведете име за клипа в библиотеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1976
+#: src/timeline2/model/timelinefunctions.cpp:1978
 #, kde-format
 msgid "Paste clips"
 msgstr "Поставяне на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:1990
-#: src/timeline2/model/timelinefunctions.cpp:2164
-#: src/timeline2/model/timelinefunctions.cpp:2187
-#: src/timeline2/model/timelinefunctions.cpp:2224
-#: src/timeline2/model/timelinefunctions.cpp:2645
+#: src/timeline2/model/timelinefunctions.cpp:1992
+#: src/timeline2/model/timelinefunctions.cpp:2166
+#: src/timeline2/model/timelinefunctions.cpp:2189
+#: src/timeline2/model/timelinefunctions.cpp:2226
+#: src/timeline2/model/timelinefunctions.cpp:2647
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Недостатъчни пътеки за поставяне от клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2059
+#: src/timeline2/model/timelinefunctions.cpp:2061
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Изпълнява се друга операция по поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2072
+#: src/timeline2/model/timelinefunctions.cpp:2074
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Няма валидни данни в клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2110
+#: src/timeline2/model/timelinefunctions.cpp:2112
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -37311,15 +37311,15 @@ msgstr ""
 "Недостатъчно пътеки за поставяне от клипборда (изискват се %1 звукови и %2 "
 "видео пътеки)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2253
-#: src/timeline2/model/timelinefunctions.cpp:2274
-#: src/timeline2/model/timelinefunctions.cpp:2305
-#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2255
+#: src/timeline2/model/timelinefunctions.cpp:2276
+#: src/timeline2/model/timelinefunctions.cpp:2307
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasted clips"
 msgstr "Поставени клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:2294
+#: src/timeline2/model/timelinefunctions.cpp:2296
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37328,67 +37328,67 @@ msgstr ""
 "Източникът на проекта има различна честота на кадрите (%1fps) от текущия ви "
 "проект.<br/>Клиповете или ключовите кадри може да бъдат разбъркани."
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Предупреждение при поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2298
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2429
-#: src/timeline2/model/timelinefunctions.cpp:2553
-#: src/timeline2/model/timelinefunctions.cpp:2581
+#: src/timeline2/model/timelinefunctions.cpp:2431
+#: src/timeline2/model/timelinefunctions.cpp:2555
+#: src/timeline2/model/timelinefunctions.cpp:2583
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Неуспешно добавяне на клип в контейнера"
 
-#: src/timeline2/model/timelinefunctions.cpp:2637
+#: src/timeline2/model/timelinefunctions.cpp:2639
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Не всички клипове са копирани успешно"
 
-#: src/timeline2/model/timelinefunctions.cpp:2693
-#: src/timeline2/model/timelinefunctions.cpp:2874
+#: src/timeline2/model/timelinefunctions.cpp:2695
+#: src/timeline2/model/timelinefunctions.cpp:2876
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Грешка при поставяне на елементи във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:2898
+#: src/timeline2/model/timelinefunctions.cpp:2900
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Поставяне на клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3120
+#: src/timeline2/model/timelinefunctions.cpp:3122
 #, kde-format
 msgid "Remove space on track"
 msgstr "Премахване на празно пространство в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3156
+#: src/timeline2/model/timelinefunctions.cpp:3158
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Изтриване на клипове в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3177
+#: src/timeline2/model/timelinefunctions.cpp:3179
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Няма намерени клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3206
+#: src/timeline2/model/timelinefunctions.cpp:3208
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Няма открити празнини във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3215
-#: src/timeline2/model/timelinefunctions.cpp:3250
+#: src/timeline2/model/timelinefunctions.cpp:3217
+#: src/timeline2/model/timelinefunctions.cpp:3252
 #, kde-format
 msgid "Gap"
 msgstr "Празно пространство"
 
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3245
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Няма намерени празнини в избраната пътека"
