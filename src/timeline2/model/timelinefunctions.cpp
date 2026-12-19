@@ -1595,6 +1595,9 @@ void TimelineFunctions::saveTimelineSelection(const std::shared_ptr<TimelineItem
     // Build a copy of selected tracks.
     QMap<int, int> sourceTracks;
     for (int i : selection) {
+        if (timeline->isSubTitle(i)) {
+            continue;
+        }
         int sourceTrack = timeline->getItemTrackId(i);
         int clipPos = timeline->getItemPosition(i);
         if (offset < 0 || clipPos < offset) {

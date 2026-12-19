@@ -5358,6 +5358,9 @@ void TimelineController::saveTimelineSelection(const QDir &targetDir)
     int startPos = 0;
     int endPos = 0;
     for (int id : items_list) {
+        if (m_model->isSubTitle(id)) {
+            continue;
+        }
         int start = m_model->getItemPosition(id);
         int end = start + m_model->getItemPlaytime(id);
         if (startPos == 0 || start < startPos) {
