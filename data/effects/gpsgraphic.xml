@@ -139,7 +139,7 @@ but if changing <em>Legend unit</em> to feet it will mean 10 feet).]]></comment>
     	<comment><![CDATA[If enabled it will draw 5 horizontal (and vertical for map type) <br>
     	lines with small values each corresponding to the current data source value at 0%, 25%, 50%, 75% and 100% of current graph shown, affected by the <em>Legend unit</em> type if applicable, and with the string appended to the value. For speedometer type this shows division values (but without appending unit).]]></comment>
     </parameter>
-    <parameter type="keywords" name="legend_unit" default="m" paramlist="m;meter;km;kilometer;mi;mile;ft;feet;nm;nautical;ms;m/ss;meter;km/h;mi/h;ft/s;kn;nm/h;knots;mmin;m/min;ftmin;ft/min">
+    <parameter type="keywords" name="legend_unit" default="m" paramlist="m;meter;km;kilometer;mi;mile;ft;feet;nm;nautical;ms;m/s;meter;km;km/h;kilometer;mi;mi/h;mile;ft;ft/s;feet;kn;nm/h;knots;mmin;m/min;ftmin;ft/min">
         <name>Legend unit</name>
         <comment><![CDATA[Sets the unit to be used for displaying values of type altitude and speed.<br>
         Default is meters and km/h respectively. The unit is matched anywhere in the string so extra spaces can be used to tweak displaying.]]></comment>
