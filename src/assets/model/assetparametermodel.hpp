@@ -359,6 +359,9 @@ public:
     Q_INVOKABLE void setParameter(const QString &name, const QString &paramValue, bool update = true, QModelIndex paramIndex = QModelIndex(),
                                   bool groupedCommand = false);
     void setParameter(const QString &name, int value, bool update = true);
+    /** @brief A parameter was updated, inform all children
+     */
+    void refreshParameter(const QString &name, QModelIndex paramIndex);
 
     /** @brief Return all the parameters as pairs (parameter name, parameter value) */
     QVector<QPair<QString, QVariant>> getAllParameters() const;
