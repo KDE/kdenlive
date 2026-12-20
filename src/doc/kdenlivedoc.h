@@ -66,8 +66,13 @@ public:
      */
     KdenliveDoc(QString projectFolder, QUndoGroup *undoGroup, const QString &profileName, const QMap<QString, QString> &properties,
                 const QMap<QString, QString> &metadata, const std::pair<int, int> &tracks, int audioChannels, MainWindow *parent = nullptr);
-    /** @brief Open an existing Kdenlive project, returning nothing if the project cannot be opened. */
-    static DocOpenResult Open(const QUrl &url, const QString &projectFolder, QUndoGroup *undoGroup, bool recoverCorruption, MainWindow *parent = nullptr);
+    /** @brief Open an existing Kdenlive project, returning nothing if the project cannot be opened.
+     *
+     * @param projectUrl When @p url is an autosave file, the url of the project it belongs to: the relative paths of the autosave file are relative to the
+     * project folder, not to the autosave folder.
+     */
+    static DocOpenResult Open(const QUrl &url, const QString &projectFolder, QUndoGroup *undoGroup, bool recoverCorruption, MainWindow *parent = nullptr,
+                              const QUrl &projectUrl = QUrl());
     /** @brief Create a dummy project, used for testing. */
     KdenliveDoc(std::shared_ptr<DocUndoStack> undoStack, std::pair<int, int> tracks = {2, 2}, MainWindow *parent = nullptr);
     ~KdenliveDoc() override;

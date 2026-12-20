@@ -377,6 +377,47 @@ TEST_CASE("Check File Corruption", "[CFC]")
     }
 }
 
+TEST_CASE("Recover autosave file", "[RecoverAutosave]")
+{
+    auto binModel = pCore->projectItemModel();
+    binModel->clean();
+    std::shared_ptr<DocUndoStack> undoStack = std::make_shared<DocUndoStack>(nullptr);
+
+    SECTION("Relative paths of an autosave file are resolved from the project folder")
+    {
+        // Projects are saved without root, like the autosave files that are stored in another folder
+        const QString projectFile = sourcesPath + QStringLiteral("/dataset/test-keyframes.kdenlive");
+        QFile source(projectFile);
+        REQUIRE(source.open(QIODevice::ReadOnly));
+        const QByteArray contents = source.readAll();
+        source.close();
+        REQUIRE(contents.contains("root=\"\""));
+        REQUIRE(contents.contains("<property name=\"resource\">red.mpg</property>"));
+
+        QTemporaryDir autosaveDir;
+        REQUIRE(autosaveDir.isValid());
+        QFile autosaveFile(autosaveDir.filePath(QStringLiteral("test-keyframes.kdenlive")));
+        REQUIRE(autosaveFile.open(QIODevice::WriteOnly));
+        autosaveFile.write(contents);
+        autosaveFile.close();
+        const QUrl autosaveUrl = QUrl::fromLocalFile(autosaveFile.fileName());
+
+        QUndoGroup *undoGroup = new QUndoGroup();
+        undoGroup->addStack(undoStack.get());
+        // Without the project url, red.mpg is searched in the autosave folder
+        DocOpenResult openResults = KdenliveDoc::Open(autosaveUrl, QDir::temp().path(), undoGroup, false, nullptr);
+        REQUIRE(openResults.isSuccessful() == false);
+
+        openResults = KdenliveDoc::Open(autosaveUrl, QDir::temp().path(), undoGroup, false, nullptr, QUrl::fromLocalFile(projectFile));
+        CAPTURE(openResults.getError());
+        REQUIRE(openResults.isSuccessful() == true);
+        std::unique_ptr<KdenliveDoc> openedDoc = openResults.getDocument();
+        REQUIRE(openedDoc->documentRoot() == QDir::cleanPath(sourcesPath + QStringLiteral("/dataset")) + QLatin1Char('/'));
+        pCore->projectManager()->testSetDocument(openedDoc.get());
+        pCore->projectManager()->closeCurrentDocument(false, false);
+    }
+}
+
 TEST_CASE("Non-BMP Unicode", "[NONBMP]")
 {
     auto binModel = pCore->projectItemModel();
