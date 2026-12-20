@@ -732,7 +732,7 @@ function getTrackColor(audio, header) {
         function moveDrop(offset, voffset)
         {
             if (root.clipBeingDroppedId >= 0) {
-                const track = Logic.getTrackIdFromPos(drag.y + voffset + scrollView.contentY - subtitleTrack.height)
+                let track = Logic.getTrackIdFromPos(drag.y + voffset + scrollView.contentY - subtitleTrack.height)
                 if (track !== -1) {
                     const frame = Math.floor((drag.x + scrollView.contentX + offset) / root.timeScale)
                     if (root.controller.isAudioTrack(track) != compoArea.isAudioDrag) {
@@ -1508,11 +1508,11 @@ function getTrackColor(audio, header) {
                                     // Activate spacer on subtitle track only
                                     root.spacerTrack = -2
                                 } else {
-                                    let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y - subtitleTrack.height)) as Track
+                                    const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y - subtitleTrack.height)) as Track
                                     root.spacerTrack = track.trackInternalId
                                 }
                             } else {
-                                let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as Track
+                                const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as Track
                                 root.spacerTrack = track.trackInternalId
                             }
                         }
@@ -1745,9 +1745,9 @@ function getTrackColor(audio, header) {
                 }
             }
             onReleased: mouse => {
-		if (root.skimming) {
+                if (root.skimming) {
                     root.endSkim()
-	        }
+                }
                 tracksArea.isWarping = false
                 if (tracksArea.isCursorHidden) {
                     root.timeline.hideCursor(false)
@@ -1762,29 +1762,29 @@ function getTrackColor(audio, header) {
                 }
                 if (rubberSelect.visible) {
                     rubberSelect.visible = false
-                    const y = rubberSelect.y
-                    const selectSubs = false
-                    const selectOnlySubs = false
-                    const selectionHeight = rubberSelect.height
+                    let rubberY = rubberSelect.y
+                    let selectSubs = false
+                    let selectOnlySubs = false
+                    let selectionHeight = rubberSelect.height
                     if (root.showSubtitles) {
-                        selectSubs = y < subtitleTrack.height
-                        const bottomRubber = y + rubberSelect.height
+                        selectSubs = rubberY < subtitleTrack.height
+                        const bottomRubber = rubberY + rubberSelect.height
                         if (bottomRubber > subtitleTrack.height) {
-                            y = Math.max(0, y - subtitleTrack.height)
+                            rubberY = Math.max(0, rubberY - subtitleTrack.height)
                             if (selectSubs) {
                                 selectionHeight = bottomRubber - subtitleTrack.height
                             }
                         } else {
-                            y -= subtitleTrack.height
+                            rubberY -= subtitleTrack.height
                             selectOnlySubs = true
                         }
                     }
-                    const topTrackIx = Logic.getTrackIndexFromPos(Math.max(0, y))
-                    const bottomTrackIx = Logic.getTrackIndexFromPos(Math.max(0, y) + selectionHeight)
+                    const topTrackIx = Logic.getTrackIndexFromPos(Math.max(0, rubberY))
+                    const bottomTrackIx = Logic.getTrackIndexFromPos(Math.max(0, rubberY) + selectionHeight)
                     const bottomTrack = tracksRepeater.itemAt(bottomTrackIx) as K.Track
                     // Check if bottom of rubber selection covers the last track compositions
-                    console.log('Got rubber bottom: ', y, ' - height: ', selectionHeight, ', TK y: ', Logic.getTrackYFromId(bottomTrack.trackInternalId), ', SCROLLVIEWY: ', scrollView.contentY)
-                    const selectBottomCompositions = ((y + selectionHeight) - Logic.getTrackYFromId(bottomTrack.trackInternalId)) > (Logic.getTrackHeightByPos(bottomTrackIx) * 0.6)
+                    console.log('Got rubber bottom: ', rubberY, ' - height: ', selectionHeight, ', TK y: ', Logic.getTrackYFromId(bottomTrack.trackInternalId), ', SCROLLVIEW: ', scrollView.contentY)
+                    const selectBottomCompositions = ((rubberY + selectionHeight) - Logic.getTrackYFromId(bottomTrack.trackInternalId)) > (Logic.getTrackHeightByPos(bottomTrackIx) * 0.6)
                     if (bottomTrackIx >= topTrackIx) {
                         let t = []
                         if (!selectOnlySubs) {
