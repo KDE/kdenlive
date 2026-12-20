@@ -154,7 +154,8 @@ KdenliveDoc::KdenliveDoc(std::shared_ptr<DocUndoStack> undoStack, std::pair<int,
     pCore->taskManager.unBlock();
 }
 
-DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, QUndoGroup *undoGroup, bool recoverCorruption, MainWindow *parent)
+DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, QUndoGroup *undoGroup, bool recoverCorruption, MainWindow *parent,
+                                const QUrl &projectUrl)
 {
 
     DocOpenResult result = DocOpenResult{};
@@ -172,8 +173,10 @@ DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, Q
         return result;
     }
 
+    // An autosave file is stored outside of the project folder, but its relative paths are relative to the project folder
+    const QUrl rootUrl = projectUrl.isEmpty() ? url : projectUrl;
     // Set default directory to project to ensure working relative paths
-    QDir::setCurrent(url.adjusted(QUrl::RemoveFilename).toLocalFile());
+    QDir::setCurrent(rootUrl.adjusted(QUrl::RemoveFilename).toLocalFile());
 
     QDomDocument domDoc{};
     QString domErrorMessage;
@@ -227,6 +230,10 @@ DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, Q
         }
     }
     file.close();
+    if (!projectUrl.isEmpty() && domDoc.documentElement().attribute(QStringLiteral("root")).isEmpty()) {
+        // Projects are saved without root, so the folder of the autosave file would be used to resolve the relative paths
+        domDoc.documentElement().setAttribute(QStringLiteral("root"), projectUrl.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash).toLocalFile());
+    }
 
     qCDebug(KDENLIVE_LOG) << "// validating project file";
     DocumentValidator validator(domDoc, url);
@@ -257,7 +264,7 @@ DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, Q
         return result;
     }
 
-    DocumentChecker d(url, domDoc);
+    DocumentChecker d(rootUrl, domDoc);
 
     if (d.hasErrorInProject()) {
         if (pCore->window() == nullptr) {
