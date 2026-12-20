@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:59+0000\n"
+"POT-Creation-Date: 2026-12-20 01:00+0000\n"
 "PO-Revision-Date: 2026-12-16 21:00+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -3214,7 +3214,7 @@ msgstr "Премахване на лого"
 msgid "Remove logo from input video"
 msgstr "Премахване на логото от входното видео"
 
-#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:313
+#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:329
 #, kde-format
 msgid "Logo"
 msgstr "Лого"
@@ -7556,7 +7556,7 @@ msgstr "Продължителност"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1293 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, kde-format
@@ -23283,7 +23283,7 @@ msgstr "Въведете пътя на приложението за видео�
 msgid "Please set a default application to open video files"
 msgstr "Моля, задайте приложение по подразбиране за отваряне на видео файлове"
 
-#: src/bin/bin.cpp:5874 src/core.cpp:808 src/core.cpp:836
+#: src/bin/bin.cpp:5874 src/core.cpp:812 src/core.cpp:840
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -23503,7 +23503,7 @@ msgstr "Изтриване на ефект %1"
 msgid "Project Bin"
 msgstr "Контейнер на проекта"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3869
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Контейнер на проекта %1"
@@ -24220,13 +24220,13 @@ msgstr ""
 msgid "Disable GPU processing"
 msgstr "Деактивиране на GPU обработка"
 
-#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:586
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:587
 #: src/project/projectmanager.cpp:932
 #, kde-format
 msgid "Loading project…"
 msgstr "Зареждане на проект…"
 
-#: src/core.cpp:455
+#: src/core.cpp:456
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
@@ -24235,19 +24235,19 @@ msgstr ""
 "Стандартният профил на Kdenlive не е зададен или е невалиден; натиснете OK "
 "за задаване на коректна стойност."
 
-#: src/core.cpp:467
+#: src/core.cpp:468
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Default Profile"
 msgstr "Избор на стандартен профил"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:468 src/ui/profiledialog_ui.ui:37
 #, kde-format
 msgid "Profile:"
 msgstr "Профил:"
 
-#: src/core.cpp:480
+#: src/core.cpp:481
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
@@ -24256,12 +24256,12 @@ msgstr ""
 "Подаденият профил е невалиден. Използва се профилът по подразбиране \"dv_pal"
 "\", но това може да бъде променено от панела с настройки на Kdenlive"
 
-#: src/core.cpp:533 src/core.cpp:548 src/titler/unicodedialog.cpp:42
+#: src/core.cpp:534 src/core.cpp:549 src/titler/unicodedialog.cpp:42
 #, kde-format
 msgid "Details"
 msgstr "Детайли"
 
-#: src/core.cpp:537 src/core.cpp:552
+#: src/core.cpp:538 src/core.cpp:553
 #, kde-format
 msgid ""
 "Your system is running out of file descriptors (%1 available). This can lead "
@@ -24276,275 +24276,275 @@ msgstr ""
 "затворете други приложения. Можете да изключите проверката за файлови "
 "дескриптори от настройките на Kdenlive, на страницата „Среда“."
 
-#: src/core.cpp:545 src/core.cpp:560
+#: src/core.cpp:546 src/core.cpp:561
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
 msgstr ""
 "Системните ресурси са на изчерпване, наблюдението на файловете се изключва "
 "(%1)."
 
-#: src/core.cpp:565 src/core.cpp:571
+#: src/core.cpp:566 src/core.cpp:572
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
 msgstr ""
 "Системните ресурси са възстановени, наблюдението на файловете се възобновява"
 
-#: src/core.cpp:888
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr "Квадратни две ленти"
 
-#: src/core.cpp:889
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr "Малка шахматна дъска"
 
-#: src/core.cpp:890
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "Хоризонтални щори"
 
-#: src/core.cpp:891
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "Радиален"
 
-#: src/core.cpp:892
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "Линеен X"
 
-#: src/core.cpp:893
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "Билинейно X"
 
-#: src/core.cpp:894
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "Линеен Y"
 
-#: src/core.cpp:895
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "Билинеен Y"
 
-#: src/core.cpp:896
+#: src/core.cpp:900
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr "Квадрат"
 
-#: src/core.cpp:897
+#: src/core.cpp:901
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr "Квадрат 2"
 
-#: src/core.cpp:898
+#: src/core.cpp:902
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr "Облак"
 
-#: src/core.cpp:899
+#: src/core.cpp:903
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr "Симетричен часовник"
 
-#: src/core.cpp:900
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr "Радиални ленти"
 
-#: src/core.cpp:901
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr "Спирала"
 
-#: src/core.cpp:902
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr "Спирала 2"
 
-#: src/core.cpp:903
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr "Завеса"
 
-#: src/core.cpp:904
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr "Импулс"
 
-#: src/core.cpp:905
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr "Часовник"
 
-#: src/core.cpp:907
+#: src/core.cpp:911
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "Хоризонтални ленти"
 
-#: src/core.cpp:908
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "Вертикални ленти"
 
-#: src/core.cpp:909
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "Хоризонтално затваряне на врати"
 
-#: src/core.cpp:910
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr "Вертикално затваряне на врати"
 
-#: src/core.cpp:911
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr "Двойна врата по диагонал ЮЗ-СИ"
 
-#: src/core.cpp:912
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr "Двойна врата по диагонал СЗ-ЮИ"
 
-#: src/core.cpp:913
+#: src/core.cpp:917
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr "Диагонал горе вляво"
 
-#: src/core.cpp:914
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr "Диагонал горе вдясно"
 
-#: src/core.cpp:915
+#: src/core.cpp:919
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr "Матричен водопад (хоризонтален)"
 
-#: src/core.cpp:916
+#: src/core.cpp:920
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr "Матричен вертикален водопад"
 
-#: src/core.cpp:917
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "Хоризонтална матрична змия"
 
-#: src/core.cpp:918
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr "Матрица — успоредна хоризонтална змия"
 
-#: src/core.cpp:919
+#: src/core.cpp:923
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr "Вертикална матрична змия"
 
-#: src/core.cpp:920
+#: src/core.cpp:924
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr "Матрична змия (паралелна вертикална)"
 
-#: src/core.cpp:921
+#: src/core.cpp:925
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr "Двойна врата: V нагоре"
 
-#: src/core.cpp:922
+#: src/core.cpp:926
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr "Кръг „Ирис“"
 
-#: src/core.cpp:923
+#: src/core.cpp:927
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "Двойна ирис преливка"
 
-#: src/core.cpp:924
+#: src/core.cpp:928
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr "Ирисен квадрат"
 
-#: src/core.cpp:925
+#: src/core.cpp:929
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "Правоъгълник долу вдясно"
 
-#: src/core.cpp:926
+#: src/core.cpp:930
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "Правоъгълник долу вляво"
 
-#: src/core.cpp:927
+#: src/core.cpp:931
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr "Правоъгълник централно вдясно"
 
-#: src/core.cpp:928
+#: src/core.cpp:932
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr "Часовник (горе)"
 
-#: src/core.cpp:1239
+#: src/core.cpp:1243
 #, kde-format
 msgid "Your project profile is invalid, rendering might fail."
 msgstr "Профилът на вашия проект е невалиден; рендерирането може да не успее."
 
-#: src/core.cpp:1604
+#: src/core.cpp:1608
 #, kde-format
 msgid "Loading clips"
 msgstr "Зареждане на клипове"
 
-#: src/core.cpp:2114
+#: src/core.cpp:2118
 #, kde-format
 msgid "Marker %1"
 msgstr "Маркер %1"
 
-#: src/core.cpp:2475
+#: src/core.cpp:2479
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -24555,12 +24555,12 @@ msgstr ""
 "следния URL адрес:\n"
 " %1"
 
-#: src/core.cpp:2476 src/core.cpp:2487
+#: src/core.cpp:2480 src/core.cpp:2491
 #, kde-format
 msgid "Open Browser"
 msgstr "Отваряне на браузър"
 
-#: src/core.cpp:2486
+#: src/core.cpp:2490
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -24995,8 +24995,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "Експортиране на данни за маркери"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
-#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -25014,8 +25014,8 @@ msgstr "Експортиране на данни за маркери"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6017
-#: src/timeline2/view/timelinecontroller.cpp:6022
+#: src/timeline2/view/timelinecontroller.cpp:6020
+#: src/timeline2/view/timelinecontroller.cpp:6025
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -25474,7 +25474,7 @@ msgstr "Показване на дневника"
 msgid "Show Xml"
 msgstr "Показване на XML"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2166
 #, kde-format
 msgid "Waiting…"
 msgstr "Изчакване…"
@@ -25738,7 +25738,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "Възникнаха следните грешки при опит за рендериране"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2152
 #, kde-format
 msgid ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25747,7 +25747,7 @@ msgstr ""
 "Вече има задача за запис на файл:<br /><b>%1</b><br />Прекъсване на задачата "
 "при желание за презапис…"
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2153
 #, kde-format
 msgid "Already running"
 msgstr "Вече се изпълнява"
@@ -25762,7 +25762,7 @@ msgstr "Видео без звукова пътека"
 msgid "Audio without video track"
 msgstr "Аудио без видео пътека"
 
-#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:550
+#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:566
 #, kde-format
 msgid "Rendering %1 started"
 msgstr "Стартиране на рендерирането на %1"
@@ -25801,61 +25801,67 @@ msgstr ""
 msgid "Remaining time "
 msgstr "Оставащо време "
 
-#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1857
+#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1861
 #, kde-format
 msgid "%1 day "
 msgid_plural "%1 days "
 msgstr[0] "%1 ден "
 msgstr[1] "%1 дни "
 
-#: src/dialogs/renderwidget.cpp:1749
+#: src/dialogs/renderwidget.cpp:1750
+#, fuzzy, kde-format
+#| msgid " (frame %1 @ %2 fps)"
+msgid " (frame %1 / %2 @ %3 fps)"
+msgstr " (кадър %1 @ %2 fps)"
+
+#: src/dialogs/renderwidget.cpp:1752
 #, kde-format
 msgid " (frame %1 @ %2 fps)"
 msgstr " (кадър %1 @ %2 fps)"
 
-#: src/dialogs/renderwidget.cpp:1791
+#: src/dialogs/renderwidget.cpp:1795
 #, kde-format
 msgid "Less than %1MB of available memory remaining."
 msgstr "Остава по-малко от %1 MB налична памет."
 
-#: src/dialogs/renderwidget.cpp:1859
+#: src/dialogs/renderwidget.cpp:1863
 #, kde-format
 msgid "Rendering finished in %1"
 msgstr "Рендерирането приключи за %1"
 
-#: src/dialogs/renderwidget.cpp:1870
+#: src/dialogs/renderwidget.cpp:1874
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "Рендерирането на %1 приключи за %2"
 
-#: src/dialogs/renderwidget.cpp:1873
+#: src/dialogs/renderwidget.cpp:1877
 #, kde-format
 msgid "First pass rendering of %1 finished"
 msgstr "Завършване на първия проход при рендериране на %1"
 
-#: src/dialogs/renderwidget.cpp:1896
+#: src/dialogs/renderwidget.cpp:1900
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>Рендерирането се срина</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1898
+#: src/dialogs/renderwidget.cpp:1902
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr "<strong>Рендерирането на %1 се срина</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1970
+#: src/dialogs/renderwidget.cpp:1974
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
 msgstr "Сигурни ли сте, че искате да прекъснете текущата задача?"
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
+#: src/dialogs/renderwidget.cpp:1974 src/dialogs/renderwidget.cpp:2009
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "Прекъсване на задачата"
 
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1975 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:723
 #: src/project/dialogs/archivewidget.cpp:1409
@@ -25864,63 +25870,63 @@ msgstr "Прекъсване на задачата"
 msgid "Abort"
 msgstr "Прекъсване"
 
-#: src/dialogs/renderwidget.cpp:1978
+#: src/dialogs/renderwidget.cpp:1982
 #, kde-format
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "Сигурни ли сте, че искате да премахнете очакващата задача от опашката?"
 
-#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
+#: src/dialogs/renderwidget.cpp:1982 src/dialogs/renderwidget.cpp:2012
 #, kde-format
 msgid "Remove Job"
 msgstr "Премахване на задача"
 
-#: src/dialogs/renderwidget.cpp:2113
+#: src/dialogs/renderwidget.cpp:2117
 #, kde-format
 msgid "Start Selected Scripts"
 msgstr "Стартиране на избраните скриптове"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2117 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "Стартиране на скрипт"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2118
 #, kde-format
 msgid "Delete Selected Scripts"
 msgstr "Изтриване на избраните скриптове"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2118 src/dialogs/renderwidget.cpp:2190
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "Изтриване на скрипт"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2119
 #, kde-format
 msgid "Copy Selected Commands"
 msgstr "Копиране на избраните команди"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2119 src/ui/renderwidget_ui.ui:1104
 #, kde-format
 msgid "Copy Command"
 msgstr "Копиране на командата"
 
-#: src/dialogs/renderwidget.cpp:2137
+#: src/dialogs/renderwidget.cpp:2141
 #, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
 msgstr "Изходният файл %1 вече съществува. Желаете ли да го презапишете?"
 
-#: src/dialogs/renderwidget.cpp:2185
+#: src/dialogs/renderwidget.cpp:2189
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
 msgstr[0] "Сигурни ли сте, че искате да изтриете избрания скрипт?"
 msgstr[1] "Сигурни ли сте, че искате да изтриете %1 избрани скрипта?"
 
-#: src/dialogs/renderwidget.cpp:2226
+#: src/dialogs/renderwidget.cpp:2230
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
@@ -25929,32 +25935,32 @@ msgstr ""
 "Командата за рендериране е копирана в клипборда:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2428
+#: src/dialogs/renderwidget.cpp:2432
 #, kde-format
 msgid "Cannot start the waiting render jobs"
 msgstr "Невъзможно е стартирането на очакващите се задачи за рендериране"
 
-#: src/dialogs/renderwidget.cpp:2583
+#: src/dialogs/renderwidget.cpp:2587
 #, kde-format
 msgid "Rendered File Length: %1"
 msgstr "Продължителност на рендерирания файл: %1"
 
-#: src/dialogs/renderwidget.cpp:2586
+#: src/dialogs/renderwidget.cpp:2590
 #, kde-format
 msgid "Timecode Offset: %1"
 msgstr "Отместване на времеви код: %1"
 
-#: src/dialogs/renderwidget.cpp:2591
+#: src/dialogs/renderwidget.cpp:2595
 #, kde-format
 msgid "Add clips in timeline before rendering"
 msgstr "Добавяне на клипове във времевата линия преди рендериране"
 
-#: src/dialogs/renderwidget.cpp:2601
+#: src/dialogs/renderwidget.cpp:2605
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr "Мястото за изход не е за запис, моля изберете друго"
 
-#: src/dialogs/renderwidget.cpp:2606
+#: src/dialogs/renderwidget.cpp:2610
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
@@ -25963,7 +25969,7 @@ msgstr ""
 "Резултатът от рендерирането ще има приблизителен размер от %1, но свободното "
 "дисково пространство е само %2. Рендерирането може да не успее."
 
-#: src/dialogs/renderwidget.cpp:2612
+#: src/dialogs/renderwidget.cpp:2616
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
@@ -25973,26 +25979,26 @@ msgstr ""
 "Има %1 свободно дисково пространство, а резултатът от рендерирането ще заеме "
 "приблизително %2."
 
-#: src/dialogs/renderwidget.cpp:2627
+#: src/dialogs/renderwidget.cpp:2631
 #, kde-format
 msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
 msgstr[0] "<b>Липсва един клип, използван в проекта.</b>"
 msgstr[1] "<b>Липсват %1 клипа, използвани в проекта.</b>"
 
-#: src/dialogs/renderwidget.cpp:2629
+#: src/dialogs/renderwidget.cpp:2633
 #, kde-format
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
 msgstr[0] "Липсващ клип (%1) (неизползван)"
 msgstr[1] "Липсващи клипове (%1) (неизползвани)"
 
-#: src/dialogs/renderwidget.cpp:2631
+#: src/dialogs/renderwidget.cpp:2635
 #, kde-format
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "%1 липсващи клипове (<b>%2 използвани в проекта</b>)."
 
-#: src/dialogs/renderwidget.cpp:2775
+#: src/dialogs/renderwidget.cpp:2779
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -26007,7 +26013,7 @@ msgstr[1] ""
 "Деинтерлейсването на едно поле може да намали наполовина вертикалната "
 "резолюция на %1 презредови клипа: %2"
 
-#: src/dialogs/renderwidget.cpp:2815
+#: src/dialogs/renderwidget.cpp:2819
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -26016,12 +26022,12 @@ msgstr ""
 "Параметри за скорост на кодека:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2835
+#: src/dialogs/renderwidget.cpp:2839
 #, kde-format
 msgid "Add to Current Project"
 msgstr "Добавяне към текущия проект"
 
-#: src/dialogs/renderwidget.cpp:2844
+#: src/dialogs/renderwidget.cpp:2848
 #: src/effects/effectstack/view/maskmanager.cpp:687
 #: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
@@ -26533,7 +26539,7 @@ msgstr ""
 msgid "Made by KDE"
 msgstr "Създадено от KDE"
 
-#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:293
+#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:309
 #, kde-format
 msgid "Kdenlive"
 msgstr "Kdenlive"
@@ -30407,27 +30413,27 @@ msgid "Cannot write to Library path: %1, using default"
 msgstr ""
 "Не може да се запише в пътя на библиотеката: %1, използва се стандартният"
 
-#: src/main.cpp:290
+#: src/main.cpp:306
 #, kde-format
 msgid "Please report bugs to <a href=\"%1\">%2</a>"
 msgstr "Моля, съобщавайте за грешки на <a href=\"%1\">%2</a>"
 
-#: src/main.cpp:293
+#: src/main.cpp:309
 #, kde-format
 msgid "An open source video editor."
 msgstr "Видеоредактор с отворен код."
 
-#: src/main.cpp:294
+#: src/main.cpp:310
 #, kde-format
 msgid "Copyright © 2007–2025 Kdenlive authors"
 msgstr "Авторски права © 2007–2025 Автори на Kdenlive"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid "Jean-Baptiste Mardelle"
 msgstr "Jean-Baptiste Mardelle"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid ""
 "Core team member, main developer and maintainer, MLT, and KDE SC 4 / KF5 port"
@@ -30435,120 +30441,120 @@ msgstr ""
 "Член на основния екип, главен разработчик и поддръжка, MLT и порт към KDE SC "
 "4 / KF5"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Julius Künzel"
 msgstr "Julius Künzel"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Core team member, feature development, packaging, bug fixing"
 msgstr ""
 "Член на основния екип, разработка на функционалности, опаковане, "
 "отстраняване на грешки"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "Vincent Pinon"
 msgstr "Vincent Pinon"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "KF5 port, Windows cross-build, packaging, bug fixing"
 msgstr ""
 "Портиране към KF5, крос-компилация за Windows, опаковане, отстраняване на "
 "грешки"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Eric Jiang"
 msgstr "Eric Jiang"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Bug fixing and test improvements"
 msgstr "Корекция на грешки и подобрения в тестовете"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Simon A. Eugster"
 msgstr "Simon A. Eugster"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Color scopes, decimal separator issue, bug fixing"
 msgstr ""
 "Цветови видеоанализатори, проблем с десетичния разделител, отстраняване на "
 "грешки"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Jason Wood"
 msgstr "Jason Wood"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Original KDE 3 version author (not active anymore)"
 msgstr "Автор на оригиналната версия за KDE 3 (вече неактивен)"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Farid Abdelnour"
 msgstr "Farid Abdelnour"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Logo, promotion, testing"
 msgstr "Лого, промоция, тестване"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "balooii"
 msgstr "balooii"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "Monitor, scopes, and timeline QOL improvements"
 msgstr ""
 "Подобрения в удобството при работа с монитора, видеоанализаторите и "
 "времевата линия"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Nicolas Carion"
 msgstr "Nicolas Carion"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Code re-architecture & timeline rewrite (2019)"
 msgstr "Преработване на кода и пренаписване на времевата линия (2019)"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "Dan Dennedy"
 msgstr "Dan Dennedy"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "MLT maintainer, Bug fixing, etc."
 msgstr "Поддръжка на MLT, Отстраняване на грешки и др."
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "Darby Johnston"
 msgstr "Darby Johnston"
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "OTIO rewrite"
 msgstr "Презаписване на OTIO"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid "Bernd Jordan"
 msgstr "Bernd Jordan"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid ""
 "Core team member, documentation, effect UI and testing, community support"
@@ -30556,65 +30562,65 @@ msgstr ""
 "Член на основния екип, документация, интерфейс на ефекти и тестване, "
 "поддръжка на общността"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Eugen Mohr"
 msgstr "Eugen Mohr"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Core team member, documentation maintainer, bug triaging, testing"
 msgstr ""
 "Член на основния екип, поддръжка на документацията, сортиране на грешки, "
 "тестване"
 
-#: src/main.cpp:313
+#: src/main.cpp:329
 #, kde-format
 msgid "Nara Oliveira"
 msgstr "Nara Oliveira"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Bruno Santos"
 msgstr "Bruno Santos"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Testing"
 msgstr "Тестване"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Massimo Stella"
 msgstr "Massimo Stella"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Core team member, expert advice, testing"
 msgstr "Член на основния екип, експертни съвети, тестване"
 
-#: src/main.cpp:317
+#: src/main.cpp:333
 #, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
 msgstr "Преводачески екипи на KDE"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "MLT"
 msgstr "MLT"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "Open source multimedia framework."
 msgstr "Мултимедийна рамка с отворен код."
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid ""
 "A complete, cross-platform solution to record, convert and stream audio and "
@@ -30623,43 +30629,43 @@ msgstr ""
 "Завършено решение за запис, конвертиране и стрийминг на аудио и видео, "
 "разработено за множество платформи."
 
-#: src/main.cpp:342
+#: src/main.cpp:358
 #, kde-format
 msgid "Set a custom config file name."
 msgstr "Задайте потребителско име за конфигурационния файл."
 
-#: src/main.cpp:343
+#: src/main.cpp:359
 #, kde-format
 msgid "Set the path for MLT environment."
 msgstr "Задаване на пътя за средата на MLT."
 
-#: src/main.cpp:345
+#: src/main.cpp:361
 #, kde-format
 msgid "Set the MLT log level. Leave this unset for level \"warning\"."
 msgstr ""
 "Задаване на нивото на регистриране в дневник на MLT. Оставете го непопълнено "
 "за ниво „предупреждение“."
 
-#: src/main.cpp:348
+#: src/main.cpp:364
 #, kde-format
 msgid "Comma separated list of files to add as clips to the bin."
 msgstr ""
 "Списък с файлове, разделени със запетая, за добавяне като клипове в "
 "контейнера."
 
-#: src/main.cpp:352
+#: src/main.cpp:368
 #, kde-format
 msgid "Directly render the project and exit."
 msgstr "Директно рендериране на проекта и изход."
 
-#: src/main.cpp:355
+#: src/main.cpp:371
 #, kde-format
 msgid "Kdenlive render preset name (MP4-H264/AAC will be used if none given)."
 msgstr ""
 "Име на профил за рендериране в Kdenlive (ако не е зададено, се използва MP4-"
 "H264/AAC)."
 
-#: src/main.cpp:360
+#: src/main.cpp:376
 #, kde-format
 msgid ""
 "Exit after (detached) render process started, without this flag it exists "
@@ -30668,12 +30674,12 @@ msgstr ""
 "Изход след стартиране на (отделен) процес за рендериране; без този флаг "
 "изходът става само след приключване на процеса."
 
-#: src/main.cpp:363
+#: src/main.cpp:379
 #, kde-format
 msgid "Do not show any welcome screen."
 msgstr "Без показване на начален екран."
 
-#: src/main.cpp:366
+#: src/main.cpp:382
 #, kde-format
 msgid ""
 "Show some development specific features in the UI, disable all exclude lists "
@@ -30682,12 +30688,12 @@ msgstr ""
 "Показване на специфични функции за разработка в потребителския интерфейс, "
 "изключване на всички списъци с изключения за активите."
 
-#: src/main.cpp:369
+#: src/main.cpp:385
 #, kde-format
 msgid "Save a json report about components in the given path."
 msgstr "Запазване на JSON отчет за компонентите в зададения път."
 
-#: src/main.cpp:372
+#: src/main.cpp:388
 #, kde-format
 msgid ""
 "Verify whether a Kdenlive project file is valid, print details, and exit."
@@ -30695,12 +30701,12 @@ msgstr ""
 "Проверка за валидност на файла на проекта на Kdenlive, отпечатване на "
 "подробности и изход."
 
-#: src/main.cpp:375
+#: src/main.cpp:391
 #, kde-format
 msgid "Kdenlive document to open."
 msgstr "Документ на Kdenlive за отваряне."
 
-#: src/main.cpp:376
+#: src/main.cpp:392
 #, kde-format
 msgid "Output file for rendered video."
 msgstr "Изходен файл за рендерирано видео."
@@ -31296,17 +31302,17 @@ msgstr ""
 msgid "Hide menu bar"
 msgstr "Скриване на лентата с менюта"
 
-#: src/mainwindow.cpp:4043
+#: src/mainwindow.cpp:4046
 #, kde-format
 msgid "Go to download page"
 msgstr "Отиване към страницата за изтегляне"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid "Never check again"
 msgstr "Повече да не се проверява"
 
-#: src/mainwindow.cpp:4052
+#: src/mainwindow.cpp:4055
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31315,7 +31321,7 @@ msgstr ""
 "Вашата версия на Kdenlive е по-стара от 1 година; силно препоръчително е да "
 "я актуализирате"
 
-#: src/mainwindow.cpp:4056
+#: src/mainwindow.cpp:4059
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
@@ -31323,7 +31329,7 @@ msgstr ""
 "Версията на Kdenlive е по-стара от 6 месеца; препоръчително е да я "
 "актуализирате"
 
-#: src/mainwindow.cpp:4098
+#: src/mainwindow.cpp:4101
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Проверка на размера на кешираните данни"
@@ -32440,7 +32446,7 @@ msgid "Fit all Tracks in View"
 msgstr "Побиране на всички пътеки в изгледа"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5742
+#: src/timeline2/view/timelinecontroller.cpp:5745
 #, kde-format
 msgid "Sequence effects"
 msgstr "Ефекти на последователността"
@@ -33427,7 +33433,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "Не може да се зареди източникът за монитора на клипа"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6541
+#: src/timeline2/view/timelinecontroller.cpp:6544
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
@@ -33439,13 +33445,13 @@ msgid "Create Range Marker from Zone"
 msgstr "Създаване на маркер за интервал от зона"
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6556
+#: src/timeline2/view/timelinecontroller.cpp:6559
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Създаден маркер за интервал от зона"
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6559
+#: src/timeline2/view/timelinecontroller.cpp:6562
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Грешка при създаване на маркер за интервал от зона"
@@ -33598,7 +33604,7 @@ msgid "Go to Zone End"
 msgstr "Края на зоната"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6548
+#: src/timeline2/view/timelinecontroller.cpp:6551
 #, kde-format
 msgid "Zone marker"
 msgstr "Маркер на зона"
@@ -36452,7 +36458,7 @@ msgstr "Избор на име за това рендериране."
 msgid "begin"
 msgstr "начало"
 
-#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:121
+#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:122
 #, kde-format
 msgid "Can't open communication with render job %1"
 msgstr ""
@@ -37279,31 +37285,31 @@ msgstr "Добавяне на клип към библиотеката"
 msgid "Enter a name for the clip in Library"
 msgstr "Въведете име за клипа в библиотеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1978
+#: src/timeline2/model/timelinefunctions.cpp:1981
 #, kde-format
 msgid "Paste clips"
 msgstr "Поставяне на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:1992
-#: src/timeline2/model/timelinefunctions.cpp:2166
-#: src/timeline2/model/timelinefunctions.cpp:2189
-#: src/timeline2/model/timelinefunctions.cpp:2226
-#: src/timeline2/model/timelinefunctions.cpp:2647
+#: src/timeline2/model/timelinefunctions.cpp:1995
+#: src/timeline2/model/timelinefunctions.cpp:2169
+#: src/timeline2/model/timelinefunctions.cpp:2192
+#: src/timeline2/model/timelinefunctions.cpp:2229
+#: src/timeline2/model/timelinefunctions.cpp:2650
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Недостатъчни пътеки за поставяне от клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2061
+#: src/timeline2/model/timelinefunctions.cpp:2064
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Изпълнява се друга операция по поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2074
+#: src/timeline2/model/timelinefunctions.cpp:2077
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Няма валидни данни в клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2112
+#: src/timeline2/model/timelinefunctions.cpp:2115
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -37311,15 +37317,15 @@ msgstr ""
 "Недостатъчно пътеки за поставяне от клипборда (изискват се %1 звукови и %2 "
 "видео пътеки)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2255
-#: src/timeline2/model/timelinefunctions.cpp:2276
-#: src/timeline2/model/timelinefunctions.cpp:2307
-#: src/timeline2/model/timelinefunctions.cpp:2312
+#: src/timeline2/model/timelinefunctions.cpp:2258
+#: src/timeline2/model/timelinefunctions.cpp:2279
+#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2315
 #, kde-format
 msgid "Pasted clips"
 msgstr "Поставени клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2299
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37328,67 +37334,67 @@ msgstr ""
 "Източникът на проекта има различна честота на кадрите (%1fps) от текущия ви "
 "проект.<br/>Клиповете или ключовите кадри може да бъдат разбъркани."
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Предупреждение при поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2431
-#: src/timeline2/model/timelinefunctions.cpp:2555
-#: src/timeline2/model/timelinefunctions.cpp:2583
+#: src/timeline2/model/timelinefunctions.cpp:2434
+#: src/timeline2/model/timelinefunctions.cpp:2558
+#: src/timeline2/model/timelinefunctions.cpp:2586
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Неуспешно добавяне на клип в контейнера"
 
-#: src/timeline2/model/timelinefunctions.cpp:2639
+#: src/timeline2/model/timelinefunctions.cpp:2642
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Не всички клипове са копирани успешно"
 
-#: src/timeline2/model/timelinefunctions.cpp:2695
-#: src/timeline2/model/timelinefunctions.cpp:2876
+#: src/timeline2/model/timelinefunctions.cpp:2698
+#: src/timeline2/model/timelinefunctions.cpp:2879
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Грешка при поставяне на елементи във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:2900
+#: src/timeline2/model/timelinefunctions.cpp:2903
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Поставяне на клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3122
+#: src/timeline2/model/timelinefunctions.cpp:3125
 #, kde-format
 msgid "Remove space on track"
 msgstr "Премахване на празно пространство в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3158
+#: src/timeline2/model/timelinefunctions.cpp:3161
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Изтриване на клипове в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3179
+#: src/timeline2/model/timelinefunctions.cpp:3182
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Няма намерени клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3208
+#: src/timeline2/model/timelinefunctions.cpp:3211
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Няма открити празнини във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3217
-#: src/timeline2/model/timelinefunctions.cpp:3252
+#: src/timeline2/model/timelinefunctions.cpp:3220
+#: src/timeline2/model/timelinefunctions.cpp:3255
 #, kde-format
 msgid "Gap"
 msgstr "Празно пространство"
 
-#: src/timeline2/model/timelinefunctions.cpp:3245
+#: src/timeline2/model/timelinefunctions.cpp:3248
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Няма намерени празнини в избраната пътека"
@@ -38263,7 +38269,7 @@ msgid "Could not duplicate clip"
 msgstr "Грешка при дублиране на клип"
 
 #: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5905
+#: src/timeline2/view/timelinecontroller.cpp:5908
 #, kde-format
 msgid "Could not insert track"
 msgstr "Неуспешно добавяне на пътека"
@@ -38353,7 +38359,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "Невъзможно е промяната на скоростта на елемента/елементите"
 
 #: src/timeline2/view/timelinecontroller.cpp:3528
-#: src/timeline2/view/timelinecontroller.cpp:6170
+#: src/timeline2/view/timelinecontroller.cpp:6173
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr ""
@@ -38510,12 +38516,12 @@ msgstr "Замяна на клип"
 msgid "Move item"
 msgstr "Преместване на елемент"
 
-#: src/timeline2/view/timelinecontroller.cpp:5591
+#: src/timeline2/view/timelinecontroller.cpp:5594
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Невъзможно е записване на заключена пътека"
 
-#: src/timeline2/view/timelinecontroller.cpp:5602
+#: src/timeline2/view/timelinecontroller.cpp:5605
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38524,45 +38530,45 @@ msgstr ""
 "Невъзможно е записване тук: записът може да застъпи клипове. Моля, "
 "премахнете клиповете след текущата позиция или изберете друг пътека"
 
-#: src/timeline2/view/timelinecontroller.cpp:5696
+#: src/timeline2/view/timelinecontroller.cpp:5699
 #, kde-format
 msgid "Record audio"
 msgstr "Запис на аудио"
 
-#: src/timeline2/view/timelinecontroller.cpp:5845
+#: src/timeline2/view/timelinecontroller.cpp:5848
 #, kde-format
 msgid "Expand clip"
 msgstr "Разширяване на клип"
 
-#: src/timeline2/view/timelinecontroller.cpp:5848
+#: src/timeline2/view/timelinecontroller.cpp:5851
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Грешка при разширяване на клипа"
 
-#: src/timeline2/view/timelinecontroller.cpp:5903
+#: src/timeline2/view/timelinecontroller.cpp:5906
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
 msgstr[0] "Вмъкване на пътека"
 msgstr[1] "Вмъкване на пътеки"
 
-#: src/timeline2/view/timelinecontroller.cpp:5971
+#: src/timeline2/view/timelinecontroller.cpp:5974
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "Няма субтитри в текущия проект. Експортът е невъзможен."
 
-#: src/timeline2/view/timelinecontroller.cpp:5982
+#: src/timeline2/view/timelinecontroller.cpp:5985
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Експортиране на файл с субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:5983
+#: src/timeline2/view/timelinecontroller.cpp:5986
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr ""
 "Файл на Sub Station Alpha v4.00+ (*.ass);;Файл с субтитри SubRip (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:6000
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38575,12 +38581,12 @@ msgstr ""
 "запазени само субтитрите от най-ниския слой. Това може да доведе до загуба "
 "на някои субтитри в експортирания файл. Желаете ли да продължите?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6002
+#: src/timeline2/view/timelinecontroller.cpp:6005
 #, kde-format
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: src/timeline2/view/timelinecontroller.cpp:6040
+#: src/timeline2/view/timelinecontroller.cpp:6043
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38589,40 +38595,40 @@ msgstr ""
 "Филтърът avfilter.subtitles е необходим, но не е намерен. Функцията за "
 "субтитри вероятно няма да работи според очакванията."
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Показване на пътека за субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Скриване на пътеката за субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Отключване на пътеката за субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Заключване на пътека за субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6247
-#: src/timeline2/view/timelinecontroller.cpp:6256
+#: src/timeline2/view/timelinecontroller.cpp:6250
+#: src/timeline2/view/timelinecontroller.cpp:6259
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6258
+#: src/timeline2/view/timelinecontroller.cpp:6261
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Управление на субтитри"
 
-#: src/timeline2/view/timelinecontroller.cpp:6489
+#: src/timeline2/view/timelinecontroller.cpp:6492
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Не е намерен маркер за обхват на позиция"

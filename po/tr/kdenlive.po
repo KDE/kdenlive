@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:59+0000\n"
+"POT-Creation-Date: 2026-12-20 01:00+0000\n"
 "PO-Revision-Date: 2026-12-18 21:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -3184,7 +3184,7 @@ msgstr "Logo Kaldır"
 msgid "Remove logo from input video"
 msgstr "Giriş yapılan videodan logoları kaldırın."
 
-#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:313
+#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:329
 #, kde-format
 msgid "Logo"
 msgstr "Logo"
@@ -7500,7 +7500,7 @@ msgstr "Süre"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1293 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, kde-format
@@ -23069,7 +23069,7 @@ msgstr "Video düzenleme uygulaması yolunu girin"
 msgid "Please set a default application to open video files"
 msgstr "Video dosyalarını açmak için bir varsayılan uygulama ayarlayın"
 
-#: src/bin/bin.cpp:5874 src/core.cpp:808 src/core.cpp:836
+#: src/bin/bin.cpp:5874 src/core.cpp:812 src/core.cpp:840
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -23288,7 +23288,7 @@ msgstr "%1 Efektini Sil"
 msgid "Project Bin"
 msgstr "Proje Kovası"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3869
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Proje Kovası %1"
@@ -24005,13 +24005,13 @@ msgstr ""
 msgid "Disable GPU processing"
 msgstr "GPU işlemeyi devre dışı bırak"
 
-#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:586
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:587
 #: src/project/projectmanager.cpp:932
 #, kde-format
 msgid "Loading project…"
 msgstr "Proje yükleniyor…"
 
-#: src/core.cpp:455
+#: src/core.cpp:456
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
@@ -24020,19 +24020,19 @@ msgstr ""
 "Kdenlive varsayılan profili ayarlanmamış veya geçersiz, Tamam’a basarak "
 "doğru değerlere ayarlayın."
 
-#: src/core.cpp:467
+#: src/core.cpp:468
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Default Profile"
 msgstr "Varsayılan Profili Seç"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:468 src/ui/profiledialog_ui.ui:37
 #, kde-format
 msgid "Profile:"
 msgstr "Profil:"
 
-#: src/core.cpp:480
+#: src/core.cpp:481
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
@@ -24041,12 +24041,12 @@ msgstr ""
 "Verilen profil adı geçersiz. Varsayılan olarak “dv_pal” yapıldı; ancak "
 "Kdenlive’in ayarlar panelinden değiştirebilirsiniz"
 
-#: src/core.cpp:533 src/core.cpp:548 src/titler/unicodedialog.cpp:42
+#: src/core.cpp:534 src/core.cpp:549 src/titler/unicodedialog.cpp:42
 #, kde-format
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: src/core.cpp:537 src/core.cpp:552
+#: src/core.cpp:538 src/core.cpp:553
 #, kde-format
 msgid ""
 "Your system is running out of file descriptors (%1 available). This can lead "
@@ -24062,272 +24062,272 @@ msgstr ""
 "tanımlayıcı denetimini, Kdenlive ayarlarındaki “Ortam” sayfasından devre "
 "dışı bırakabilirsiniz."
 
-#: src/core.cpp:545 src/core.cpp:560
+#: src/core.cpp:546 src/core.cpp:561
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
 msgstr "Sistem özkaynakları azaldı, dosya izleme devre dışı bırakılıyor (%1)."
 
-#: src/core.cpp:565 src/core.cpp:571
+#: src/core.cpp:566 src/core.cpp:572
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
 msgstr "Özkaynaklar şu an yeterli durumda, dosya izleme yeniden başlatılıyor."
 
-#: src/core.cpp:888
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr "Kareden Çubuklara"
 
-#: src/core.cpp:889
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr "Küçük Dama Tahtası"
 
-#: src/core.cpp:890
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "Yatay Panjurlar"
 
-#: src/core.cpp:891
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "Yarıçap"
 
-#: src/core.cpp:892
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "Doğrusal X"
 
-#: src/core.cpp:893
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "Çift Doğrusal X"
 
-#: src/core.cpp:894
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "Doğrusal Y"
 
-#: src/core.cpp:895
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "Çift Doğrusal Y"
 
-#: src/core.cpp:896
+#: src/core.cpp:900
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr "Kare"
 
-#: src/core.cpp:897
+#: src/core.cpp:901
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr "Kare 2"
 
-#: src/core.cpp:898
+#: src/core.cpp:902
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr "Bulut"
 
-#: src/core.cpp:899
+#: src/core.cpp:903
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr "Simetrik Saat"
 
-#: src/core.cpp:900
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr "Yarıçap Çubukları"
 
-#: src/core.cpp:901
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr "Sarmal"
 
-#: src/core.cpp:902
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr "Sarmal 2"
 
-#: src/core.cpp:903
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr "Perde"
 
-#: src/core.cpp:904
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr "Patlama"
 
-#: src/core.cpp:905
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr "Saat"
 
-#: src/core.cpp:907
+#: src/core.cpp:911
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "Yatay Çubuk"
 
-#: src/core.cpp:908
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "Dikey Çubuk"
 
-#: src/core.cpp:909
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "Yatay Ahır Kapısı"
 
-#: src/core.cpp:910
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr "Dikey Ahır Kapısı"
 
-#: src/core.cpp:911
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr "Köşegenel Ahır Kapısı GB-KD"
 
-#: src/core.cpp:912
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr "Köşegenel Ahır Kapısı KB-GD"
 
-#: src/core.cpp:913
+#: src/core.cpp:917
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr "Köşegenel Sol Üst"
 
-#: src/core.cpp:914
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr "Köşegenel Sağ Üst"
 
-#: src/core.cpp:915
+#: src/core.cpp:919
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr "Yatay Matris Şelalesi"
 
-#: src/core.cpp:916
+#: src/core.cpp:920
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr "Dikey Matris Şelalesi"
 
-#: src/core.cpp:917
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "Yatay Matris Yılanı"
 
-#: src/core.cpp:918
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr "Yatay Paralel Matris Yılanı"
 
-#: src/core.cpp:919
+#: src/core.cpp:923
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr "Dikey Matris Yılanı"
 
-#: src/core.cpp:920
+#: src/core.cpp:924
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr "Dikey Paralel Matris Yılanı"
 
-#: src/core.cpp:921
+#: src/core.cpp:925
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr "Yukarı Dikey Ahır"
 
-#: src/core.cpp:922
+#: src/core.cpp:926
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr "İris Çemberi"
 
-#: src/core.cpp:923
+#: src/core.cpp:927
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "Çift İris"
 
-#: src/core.cpp:924
+#: src/core.cpp:928
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr "İris Kutusu"
 
-#: src/core.cpp:925
+#: src/core.cpp:929
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "Sağ Alt Kutu"
 
-#: src/core.cpp:926
+#: src/core.cpp:930
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "Sol Alt Kutu"
 
-#: src/core.cpp:927
+#: src/core.cpp:931
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr "Sağ Orta Kutu"
 
-#: src/core.cpp:928
+#: src/core.cpp:932
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr "Üstte Saat"
 
-#: src/core.cpp:1239
+#: src/core.cpp:1243
 #, kde-format
 msgid "Your project profile is invalid, rendering might fail."
 msgstr "Proje profiliniz geçersiz, görüntü alma başarısız olabilir."
 
-#: src/core.cpp:1604
+#: src/core.cpp:1608
 #, kde-format
 msgid "Loading clips"
 msgstr "Klipler yükleniyor"
 
-#: src/core.cpp:2114
+#: src/core.cpp:2118
 #, kde-format
 msgid "Marker %1"
 msgstr "İmleyici %1"
 
-#: src/core.cpp:2475
+#: src/core.cpp:2479
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -24338,12 +24338,12 @@ msgstr ""
 "bir tarayıcı penceresi açacaktır:\n"
 " %1"
 
-#: src/core.cpp:2476 src/core.cpp:2487
+#: src/core.cpp:2480 src/core.cpp:2491
 #, kde-format
 msgid "Open Browser"
 msgstr "Tarayıcıyı Aç"
 
-#: src/core.cpp:2486
+#: src/core.cpp:2490
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -24773,8 +24773,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "İmleyiciler Verisini Dışa Aktar"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
-#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -24792,8 +24792,8 @@ msgstr "İmleyiciler Verisini Dışa Aktar"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6017
-#: src/timeline2/view/timelinecontroller.cpp:6022
+#: src/timeline2/view/timelinecontroller.cpp:6020
+#: src/timeline2/view/timelinecontroller.cpp:6025
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -25247,7 +25247,7 @@ msgstr "Günlüğü Göster"
 msgid "Show Xml"
 msgstr "XML’yi Göster"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2166
 #, kde-format
 msgid "Waiting…"
 msgstr "Bekliyor…"
@@ -25511,7 +25511,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "Görüntü almaya çalışırken aşağıdaki hatalar oluştu"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2152
 #, kde-format
 msgid ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25520,7 +25520,7 @@ msgstr ""
 "Bir dosyaya yazan bir iş hâlihazırda var:<br /><b>%1</b><br />Üzerine yazmak "
 "istiyorsanız işi iptal edin…"
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2153
 #, kde-format
 msgid "Already running"
 msgstr "Hâlihazırda çalışıyor"
@@ -25535,7 +25535,7 @@ msgstr "Ses izi olmayan video"
 msgid "Audio without video track"
 msgstr "Video izi olmayan ses"
 
-#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:550
+#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:566
 #, kde-format
 msgid "Rendering %1 started"
 msgstr "%1 görüntüsünü alma başladı"
@@ -25574,61 +25574,67 @@ msgstr ""
 msgid "Remaining time "
 msgstr "Kalan süre "
 
-#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1857
+#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1861
 #, kde-format
 msgid "%1 day "
 msgid_plural "%1 days "
 msgstr[0] "%1 gün "
 msgstr[1] "%1 gün "
 
-#: src/dialogs/renderwidget.cpp:1749
+#: src/dialogs/renderwidget.cpp:1750
+#, fuzzy, kde-format
+#| msgid " (frame %1 @ %2 fps)"
+msgid " (frame %1 / %2 @ %3 fps)"
+msgstr " (kare %1, @%2 fps)"
+
+#: src/dialogs/renderwidget.cpp:1752
 #, kde-format
 msgid " (frame %1 @ %2 fps)"
 msgstr " (kare %1, @%2 fps)"
 
-#: src/dialogs/renderwidget.cpp:1791
+#: src/dialogs/renderwidget.cpp:1795
 #, kde-format
 msgid "Less than %1MB of available memory remaining."
 msgstr "%1 MB’den az kullanılabilir bellek var."
 
-#: src/dialogs/renderwidget.cpp:1859
+#: src/dialogs/renderwidget.cpp:1863
 #, kde-format
 msgid "Rendering finished in %1"
 msgstr "Görüntü alma, %1 içinde bitti"
 
-#: src/dialogs/renderwidget.cpp:1870
+#: src/dialogs/renderwidget.cpp:1874
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "%1 görüntüsünü alma, %2 içinde bitti"
 
-#: src/dialogs/renderwidget.cpp:1873
+#: src/dialogs/renderwidget.cpp:1877
 #, kde-format
 msgid "First pass rendering of %1 finished"
 msgstr "%1 görüntüsünü almanın ilk geçişi bitti"
 
-#: src/dialogs/renderwidget.cpp:1896
+#: src/dialogs/renderwidget.cpp:1900
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>Görüntü alma çöktü</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1898
+#: src/dialogs/renderwidget.cpp:1902
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr "<strong>%1 görüntüsünü alma çöktü</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1970
+#: src/dialogs/renderwidget.cpp:1974
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
 msgstr "Geçerli işi iptal etmek istediğinizden emin misiniz?"
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
+#: src/dialogs/renderwidget.cpp:1974 src/dialogs/renderwidget.cpp:2009
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "İşi İptal Et"
 
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1975 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:723
 #: src/project/dialogs/archivewidget.cpp:1409
@@ -25637,63 +25643,63 @@ msgstr "İşi İptal Et"
 msgid "Abort"
 msgstr "İptal"
 
-#: src/dialogs/renderwidget.cpp:1978
+#: src/dialogs/renderwidget.cpp:1982
 #, kde-format
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "Bekleyen işi kuyruktan kaldırmak istediğinizden emin misiniz?"
 
-#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
+#: src/dialogs/renderwidget.cpp:1982 src/dialogs/renderwidget.cpp:2012
 #, kde-format
 msgid "Remove Job"
 msgstr "İşi Kaldır"
 
-#: src/dialogs/renderwidget.cpp:2113
+#: src/dialogs/renderwidget.cpp:2117
 #, kde-format
 msgid "Start Selected Scripts"
 msgstr "Seçili Betikleri Başlat"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2117 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "Betiği Başlat"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2118
 #, kde-format
 msgid "Delete Selected Scripts"
 msgstr "Seçili Betikleri Sil"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2118 src/dialogs/renderwidget.cpp:2190
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "Betiği Sil"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2119
 #, kde-format
 msgid "Copy Selected Commands"
 msgstr "Seçili Komutları Kopyala"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2119 src/ui/renderwidget_ui.ui:1104
 #, kde-format
 msgid "Copy Command"
 msgstr "Komutu Kopyala"
 
-#: src/dialogs/renderwidget.cpp:2137
+#: src/dialogs/renderwidget.cpp:2141
 #, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
 msgstr "Çıktı dosyası %1 hâlihazırda var. Üzerine yazmak istiyor musunuz?"
 
-#: src/dialogs/renderwidget.cpp:2185
+#: src/dialogs/renderwidget.cpp:2189
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
 msgstr[0] "Seçili betiği silmek istediğinizden emin misiniz?"
 msgstr[1] "%1 seçili betiği silmek istediğinizden emin misiniz?"
 
-#: src/dialogs/renderwidget.cpp:2226
+#: src/dialogs/renderwidget.cpp:2230
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
@@ -25702,32 +25708,32 @@ msgstr ""
 "Görüntü alma komutu panoya kopyalandı:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2428
+#: src/dialogs/renderwidget.cpp:2432
 #, kde-format
 msgid "Cannot start the waiting render jobs"
 msgstr "Bekleyen görüntü alma işleri başlatılamıyor"
 
-#: src/dialogs/renderwidget.cpp:2583
+#: src/dialogs/renderwidget.cpp:2587
 #, kde-format
 msgid "Rendered File Length: %1"
 msgstr "Görüntü alınan dosya uzunluğu: %1"
 
-#: src/dialogs/renderwidget.cpp:2586
+#: src/dialogs/renderwidget.cpp:2590
 #, kde-format
 msgid "Timecode Offset: %1"
 msgstr "Zaman kodu ofseti: %1"
 
-#: src/dialogs/renderwidget.cpp:2591
+#: src/dialogs/renderwidget.cpp:2595
 #, kde-format
 msgid "Add clips in timeline before rendering"
 msgstr "Görüntü alma öncesi klipleri zaman akışına ekle"
 
-#: src/dialogs/renderwidget.cpp:2601
+#: src/dialogs/renderwidget.cpp:2605
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr "Çıktı konumu yazılabilir değil, lütfen başka bir tane seçin"
 
-#: src/dialogs/renderwidget.cpp:2606
+#: src/dialogs/renderwidget.cpp:2610
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
@@ -25736,7 +25742,7 @@ msgstr ""
 "Görüntü alma sonucunda dosya boyutu aşağı yukarı %1 olur; ancak yalnızca %2 "
 "boş disk alanınız var. Görüntü alma başarısız olacaktır."
 
-#: src/dialogs/renderwidget.cpp:2612
+#: src/dialogs/renderwidget.cpp:2616
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
@@ -25745,26 +25751,26 @@ msgstr ""
 "Disk alanınız sınırlı.\n"
 "%1 boş disk alanınız var ve görüntü alma sonucunda yaklaşık %2 kullanılacak."
 
-#: src/dialogs/renderwidget.cpp:2627
+#: src/dialogs/renderwidget.cpp:2631
 #, kde-format
 msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
 msgstr[0] "<b>Projede kullanılan 1 eksik klip var.</b>"
 msgstr[1] "<b>Projede kullanılan %1 eksik klip var.</b>"
 
-#: src/dialogs/renderwidget.cpp:2629
+#: src/dialogs/renderwidget.cpp:2633
 #, kde-format
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
 msgstr[0] "1 eksik klip (kullanılmayan)."
 msgstr[1] "%1 eksik klip (kullanılmayan)."
 
-#: src/dialogs/renderwidget.cpp:2631
+#: src/dialogs/renderwidget.cpp:2635
 #, kde-format
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "%1 eksik klip (<b>%2 projede kullanılıyor</b>)."
 
-#: src/dialogs/renderwidget.cpp:2775
+#: src/dialogs/renderwidget.cpp:2779
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -25779,7 +25785,7 @@ msgstr[1] ""
 "Tek alanlı ayrıştırma, birbirine geçmeli %1 klibin dikey çözünürlüğünü "
 "yarıya düşürebilir: %2"
 
-#: src/dialogs/renderwidget.cpp:2815
+#: src/dialogs/renderwidget.cpp:2819
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -25788,12 +25794,12 @@ msgstr ""
 "Kod çözücü hız parametreleri:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2835
+#: src/dialogs/renderwidget.cpp:2839
 #, kde-format
 msgid "Add to Current Project"
 msgstr "Geçerli Projeye Ekle"
 
-#: src/dialogs/renderwidget.cpp:2844
+#: src/dialogs/renderwidget.cpp:2848
 #: src/effects/effectstack/view/maskmanager.cpp:687
 #: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
@@ -26304,7 +26310,7 @@ msgstr ""
 msgid "Made by KDE"
 msgstr "Bir KDE ürünü"
 
-#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:293
+#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:309
 #, kde-format
 msgid "Kdenlive"
 msgstr "Kdenlive"
@@ -30150,142 +30156,142 @@ msgstr "Kitaplık yolu özel olarak ayarlı: %1"
 msgid "Cannot write to Library path: %1, using default"
 msgstr "Kitaplık yoluna yazılamadı: %1, varsayılan kullanılıyor"
 
-#: src/main.cpp:290
+#: src/main.cpp:306
 #, kde-format
 msgid "Please report bugs to <a href=\"%1\">%2</a>"
 msgstr "Lütfen hataları <a href=\"%1\">%2</a> adresine bildirin"
 
-#: src/main.cpp:293
+#: src/main.cpp:309
 #, kde-format
 msgid "An open source video editor."
 msgstr "Açık kaynak kodlu bir video düzenleyicisi."
 
-#: src/main.cpp:294
+#: src/main.cpp:310
 #, kde-format
 msgid "Copyright © 2007–2025 Kdenlive authors"
 msgstr "© 2007–2025 Kdenlive yazarları"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid "Jean-Baptiste Mardelle"
 msgstr "Jean–Baptiste Mardelle"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid ""
 "Core team member, main developer and maintainer, MLT, and KDE SC 4 / KF5 port"
 msgstr ""
 "Çekirdek takım üyesi, ana geliştirici ve bakımcı, MLT ve KDE SC 4/KF5 geçişi"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Julius Künzel"
 msgstr "Julius Künzel"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Core team member, feature development, packaging, bug fixing"
 msgstr ""
 "Çekirdek takım üyesi, özellik geliştirmeleri, paketleme, hata düzeltmeleri"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "Vincent Pinon"
 msgstr "Vincent Pinon"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "KF5 port, Windows cross-build, packaging, bug fixing"
 msgstr "KF5 geçişi, Windows çapraz yapısı, paketleme, hata düzeltme"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Eric Jiang"
 msgstr "Eric Jiang"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Bug fixing and test improvements"
 msgstr "Hata düzeltmeleri ve sınama iyileştirmeleri"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Simon A. Eugster"
 msgstr "Simon A. Eugster"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Color scopes, decimal separator issue, bug fixing"
 msgstr "Renk kapsamları, ondalık ayırıcısı sorunları, hata düzeltmeleri"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Jason Wood"
 msgstr "Jason Wood"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Original KDE 3 version author (not active anymore)"
 msgstr "Özgün KDE 3 sürümünün yazarı (artık etkin değil)"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Farid Abdelnour"
 msgstr "Farid Abdelnour"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Logo, promotion, testing"
 msgstr "Logo, promosyon, sınama"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "balooii"
 msgstr "balooii"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "Monitor, scopes, and timeline QOL improvements"
 msgstr "Monitör, kapsamlar ve zaman akışı kalite iyileştirmeleri"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Nicolas Carion"
 msgstr "Nicolas Carion"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Code re-architecture & timeline rewrite (2019)"
 msgstr ""
 "Kod mimârisinin yeniden düzenlenmesi ve zaman akışının yeniden yazılması "
 "(2019)"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "Dan Dennedy"
 msgstr "Dan Dennedy"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "MLT maintainer, Bug fixing, etc."
 msgstr "MLT bakımcısı, hata düzeltmeleri vb."
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "Darby Johnston"
 msgstr "Darby Johnston"
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "OTIO rewrite"
 msgstr "OTIO yeniden yazımı"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid "Bernd Jordan"
 msgstr "Bernd Jordan"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid ""
 "Core team member, documentation, effect UI and testing, community support"
@@ -30293,63 +30299,63 @@ msgstr ""
 "Çekirdek takım üyesi, belgelendirme, efektler arayüzü ve sınama, topluluk "
 "desteği"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Eugen Mohr"
 msgstr "Eugen Mohr"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Core team member, documentation maintainer, bug triaging, testing"
 msgstr "Çekirdek takım üyesi, belgelendirme bakımcısı, hata triyajı, sınama"
 
-#: src/main.cpp:313
+#: src/main.cpp:329
 #, kde-format
 msgid "Nara Oliveira"
 msgstr "Nara Oliveira"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Bruno Santos"
 msgstr "Bruno Santos"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Testing"
 msgstr "Sınama"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Massimo Stella"
 msgstr "Massimo Stella"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Core team member, expert advice, testing"
 msgstr "Çekirdek takım üyesi, uzman görüşü, sınama"
 
-#: src/main.cpp:317
+#: src/main.cpp:333
 #, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
 msgstr "KDE Çeviri Takımları"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "MLT"
 msgstr "MLT"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "Open source multimedia framework."
 msgstr "Açık kaynaklı çoklu ortam kod kitaplığı"
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid ""
 "A complete, cross-platform solution to record, convert and stream audio and "
@@ -30358,38 +30364,38 @@ msgstr ""
 "Ses ve video kayıt, dönüştürme ve aktarmak için tam ve çapraz platform bir "
 "çözüm."
 
-#: src/main.cpp:342
+#: src/main.cpp:358
 #, kde-format
 msgid "Set a custom config file name."
 msgstr "Özel yapılandırma dosyası adı ayarla."
 
-#: src/main.cpp:343
+#: src/main.cpp:359
 #, kde-format
 msgid "Set the path for MLT environment."
 msgstr "MLT ortamının yolunu ayarla."
 
-#: src/main.cpp:345
+#: src/main.cpp:361
 #, kde-format
 msgid "Set the MLT log level. Leave this unset for level \"warning\"."
 msgstr "MLT günlük düzeyini ayarla. “Uyarı” düzeyi için bunu boş bırak."
 
-#: src/main.cpp:348
+#: src/main.cpp:364
 #, kde-format
 msgid "Comma separated list of files to add as clips to the bin."
 msgstr "Kovaya klip olarak eklenecek dosyaların virgülle ayrılmış listesi."
 
-#: src/main.cpp:352
+#: src/main.cpp:368
 #, kde-format
 msgid "Directly render the project and exit."
 msgstr "Projenin görüntüsünü doğrudan al ve çık."
 
-#: src/main.cpp:355
+#: src/main.cpp:371
 #, kde-format
 msgid "Kdenlive render preset name (MP4-H264/AAC will be used if none given)."
 msgstr ""
 "Kdenlive görüntü alma önayarı adı (verilmezse MP4-H264/AAC kullanılır)."
 
-#: src/main.cpp:360
+#: src/main.cpp:376
 #, kde-format
 msgid ""
 "Exit after (detached) render process started, without this flag it exists "
@@ -30397,12 +30403,12 @@ msgid ""
 msgstr ""
 "(Ayrık) görüntü alma başladıktan sonra çık, yoksa iş bittikten sonra çıkar."
 
-#: src/main.cpp:363
+#: src/main.cpp:379
 #, kde-format
 msgid "Do not show any welcome screen."
 msgstr "Karşılama ekranı gösterme."
 
-#: src/main.cpp:366
+#: src/main.cpp:382
 #, kde-format
 msgid ""
 "Show some development specific features in the UI, disable all exclude lists "
@@ -30411,12 +30417,12 @@ msgstr ""
 "Arayüzde bazı geliştirmeye özel özellikleri gösterip varlıklar için olan\n"
 "tüm dışlama listelerini devre dışı bırak."
 
-#: src/main.cpp:369
+#: src/main.cpp:385
 #, kde-format
 msgid "Save a json report about components in the given path."
 msgstr "Verilen yoldaki bileşenlerle ilgili JSON biçiminde bir rapor kaydedin."
 
-#: src/main.cpp:372
+#: src/main.cpp:388
 #, kde-format
 msgid ""
 "Verify whether a Kdenlive project file is valid, print details, and exit."
@@ -30424,12 +30430,12 @@ msgstr ""
 "Kdenlive proje dosyasının geçerli olup olmadığını denetle, ayrıntıları "
 "yazdır ve çık."
 
-#: src/main.cpp:375
+#: src/main.cpp:391
 #, kde-format
 msgid "Kdenlive document to open."
 msgstr "Açılacak Kdenlive belgesi."
 
-#: src/main.cpp:376
+#: src/main.cpp:392
 #, kde-format
 msgid "Output file for rendered video."
 msgstr "Görüntüsün alınan videonun çıktı dosyası."
@@ -31021,17 +31027,17 @@ msgstr ""
 msgid "Hide menu bar"
 msgstr "Menü çubuğunu gizle"
 
-#: src/mainwindow.cpp:4043
+#: src/mainwindow.cpp:4046
 #, kde-format
 msgid "Go to download page"
 msgstr "İndirme sayfasına git"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid "Never check again"
 msgstr "Bir daha denetleme"
 
-#: src/mainwindow.cpp:4052
+#: src/mainwindow.cpp:4055
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31039,14 +31045,14 @@ msgid ""
 msgstr ""
 "Kdenlive sürümünüz bir yıldan daha eski; sürüm yükseltmesi yapmanız önerilir"
 
-#: src/mainwindow.cpp:4056
+#: src/mainwindow.cpp:4059
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr ""
 "Kdenlive sürümünüz altı aydan daha eski; sürüm yükseltmesi yapmanız önerilir"
 
-#: src/mainwindow.cpp:4098
+#: src/mainwindow.cpp:4101
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Ön belleğe alınmış veri boyutu denetleniyor"
@@ -32158,7 +32164,7 @@ msgid "Fit all Tracks in View"
 msgstr "Tüm İzleri Görünüme Sığdır"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5742
+#: src/timeline2/view/timelinecontroller.cpp:5745
 #, kde-format
 msgid "Sequence effects"
 msgstr "Sekans Efektleri"
@@ -33141,7 +33147,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "Klip monitörü için olan üreteç alınamıyor"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6541
+#: src/timeline2/view/timelinecontroller.cpp:6544
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
@@ -33153,13 +33159,13 @@ msgid "Create Range Marker from Zone"
 msgstr "Bölgeden Erim İmleyicisi Oluştur"
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6556
+#: src/timeline2/view/timelinecontroller.cpp:6559
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Bölgeden oluşturulmuş erim imleyicisi"
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6559
+#: src/timeline2/view/timelinecontroller.cpp:6562
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Bölgeden erim imleyicisi oluşturulamadı"
@@ -33311,7 +33317,7 @@ msgid "Go to Zone End"
 msgstr "Bölge Sonuna Git"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6548
+#: src/timeline2/view/timelinecontroller.cpp:6551
 #, kde-format
 msgid "Zone marker"
 msgstr "Bölge imleyicisi"
@@ -36133,7 +36139,7 @@ msgstr "Bu sunma için bir ad seçin."
 msgid "begin"
 msgstr "başla"
 
-#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:121
+#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:122
 #, kde-format
 msgid "Can't open communication with render job %1"
 msgstr "%1 sunma işi ile iletişim kurulamıyor"
@@ -36952,46 +36958,46 @@ msgstr "Klibi Kitaplığa Ekle"
 msgid "Enter a name for the clip in Library"
 msgstr "Kitaplıktaki klip için bir ad girin"
 
-#: src/timeline2/model/timelinefunctions.cpp:1978
+#: src/timeline2/model/timelinefunctions.cpp:1981
 #, kde-format
 msgid "Paste clips"
 msgstr "Klipleri yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:1992
-#: src/timeline2/model/timelinefunctions.cpp:2166
-#: src/timeline2/model/timelinefunctions.cpp:2189
-#: src/timeline2/model/timelinefunctions.cpp:2226
-#: src/timeline2/model/timelinefunctions.cpp:2647
+#: src/timeline2/model/timelinefunctions.cpp:1995
+#: src/timeline2/model/timelinefunctions.cpp:2169
+#: src/timeline2/model/timelinefunctions.cpp:2192
+#: src/timeline2/model/timelinefunctions.cpp:2229
+#: src/timeline2/model/timelinefunctions.cpp:2650
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Panoyu yapıştırmak için yeterli iz yok"
 
-#: src/timeline2/model/timelinefunctions.cpp:2061
+#: src/timeline2/model/timelinefunctions.cpp:2064
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Başka bir yapıştırma işlemi sürüyor"
 
-#: src/timeline2/model/timelinefunctions.cpp:2074
+#: src/timeline2/model/timelinefunctions.cpp:2077
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Panoda geçerli veri yok"
 
-#: src/timeline2/model/timelinefunctions.cpp:2112
+#: src/timeline2/model/timelinefunctions.cpp:2115
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr ""
 "Panoyu yapıştırmak için yeterli iz yok (%1 ses, %2 video izi gerektirir)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2255
-#: src/timeline2/model/timelinefunctions.cpp:2276
-#: src/timeline2/model/timelinefunctions.cpp:2307
-#: src/timeline2/model/timelinefunctions.cpp:2312
+#: src/timeline2/model/timelinefunctions.cpp:2258
+#: src/timeline2/model/timelinefunctions.cpp:2279
+#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2315
 #, kde-format
 msgid "Pasted clips"
 msgstr "Yapıştırılan klipler"
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2299
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37000,67 +37006,67 @@ msgstr ""
 "Kaynak projenin kare hızı (%1 fps), geçerli projenizin kare hızından ayrımlı."
 "<br/>Klipler veya anahtar kareler altüst olabilir."
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Yapıştırma Uyarısı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:2431
-#: src/timeline2/model/timelinefunctions.cpp:2555
-#: src/timeline2/model/timelinefunctions.cpp:2583
+#: src/timeline2/model/timelinefunctions.cpp:2434
+#: src/timeline2/model/timelinefunctions.cpp:2558
+#: src/timeline2/model/timelinefunctions.cpp:2586
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Kova klibi eklenemedi"
 
-#: src/timeline2/model/timelinefunctions.cpp:2639
+#: src/timeline2/model/timelinefunctions.cpp:2642
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Tüm klipler başarıyla kopyalanamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2695
-#: src/timeline2/model/timelinefunctions.cpp:2876
+#: src/timeline2/model/timelinefunctions.cpp:2698
+#: src/timeline2/model/timelinefunctions.cpp:2879
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Ögeler, zaman akışına yapıştırılamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2900
+#: src/timeline2/model/timelinefunctions.cpp:2903
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Zaman akışı kliplerini yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:3122
+#: src/timeline2/model/timelinefunctions.cpp:3125
 #, kde-format
 msgid "Remove space on track"
 msgstr "İzdeki boşluğu kaldır"
 
-#: src/timeline2/model/timelinefunctions.cpp:3158
+#: src/timeline2/model/timelinefunctions.cpp:3161
 #, kde-format
 msgid "Delete clips on track"
 msgstr "İzdeki klipleri sil"
 
-#: src/timeline2/model/timelinefunctions.cpp:3179
+#: src/timeline2/model/timelinefunctions.cpp:3182
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Zaman akışında klip bulunamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:3208
+#: src/timeline2/model/timelinefunctions.cpp:3211
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Zaman akışında boşluk bulunamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:3217
-#: src/timeline2/model/timelinefunctions.cpp:3252
+#: src/timeline2/model/timelinefunctions.cpp:3220
+#: src/timeline2/model/timelinefunctions.cpp:3255
 #, kde-format
 msgid "Gap"
 msgstr "Boşluk"
 
-#: src/timeline2/model/timelinefunctions.cpp:3245
+#: src/timeline2/model/timelinefunctions.cpp:3248
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Seçili izde boşluk bulunamadı"
@@ -37925,7 +37931,7 @@ msgid "Could not duplicate clip"
 msgstr "Klip çoğaltılamadı"
 
 #: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5905
+#: src/timeline2/view/timelinecontroller.cpp:5908
 #, kde-format
 msgid "Could not insert track"
 msgstr "İz yerleştirilemedi"
@@ -38017,7 +38023,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "Ögelerin hızı değiştirilemiyor"
 
 #: src/timeline2/view/timelinecontroller.cpp:3528
-#: src/timeline2/view/timelinecontroller.cpp:6170
+#: src/timeline2/view/timelinecontroller.cpp:6173
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "Lütfen etikete tıklayarak bu işlem için bir iz etkinleştirin"
@@ -38171,12 +38177,12 @@ msgstr "Klibi Değiştir"
 msgid "Move item"
 msgstr "Ögeyi taşı"
 
-#: src/timeline2/view/timelinecontroller.cpp:5591
+#: src/timeline2/view/timelinecontroller.cpp:5594
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Kilitli bir izde yakalama olanaksız"
 
-#: src/timeline2/view/timelinecontroller.cpp:5602
+#: src/timeline2/view/timelinecontroller.cpp:5605
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38185,45 +38191,45 @@ msgstr ""
 "Burada yakalama olanaksız: Yakalama, klipleri geçersiz kılabilir. Geçerli "
 "konumdan sonraki klipleri kaldırın veya başka bir iz seçin"
 
-#: src/timeline2/view/timelinecontroller.cpp:5696
+#: src/timeline2/view/timelinecontroller.cpp:5699
 #, kde-format
 msgid "Record audio"
 msgstr "Ses kaydet"
 
-#: src/timeline2/view/timelinecontroller.cpp:5845
+#: src/timeline2/view/timelinecontroller.cpp:5848
 #, kde-format
 msgid "Expand clip"
 msgstr "Klibi genişlet"
 
-#: src/timeline2/view/timelinecontroller.cpp:5848
+#: src/timeline2/view/timelinecontroller.cpp:5851
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Klip genişletilemedi"
 
-#: src/timeline2/view/timelinecontroller.cpp:5903
+#: src/timeline2/view/timelinecontroller.cpp:5906
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
 msgstr[0] "İz Yerleştir"
 msgstr[1] "İzler Yerleştir"
 
-#: src/timeline2/view/timelinecontroller.cpp:5971
+#: src/timeline2/view/timelinecontroller.cpp:5974
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "Geçerli projede alt yazı yok. Dışa aktarma olanaklı değil."
 
-#: src/timeline2/view/timelinecontroller.cpp:5982
+#: src/timeline2/view/timelinecontroller.cpp:5985
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Alt Yazı Dosyasını Dışa Aktar"
 
-#: src/timeline2/view/timelinecontroller.cpp:5983
+#: src/timeline2/view/timelinecontroller.cpp:5986
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr ""
 "Sub Station Alpha v4.00+ dosyası (*.ass);;SubRip alt yazı dosyası (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:6000
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38237,12 +38243,12 @@ msgstr ""
 "dosyadaki bazı alt yazıların kaybolmasına neden olabilir. Sürdürmek istiyor "
 "musunuz?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6002
+#: src/timeline2/view/timelinecontroller.cpp:6005
 #, kde-format
 msgid "Warning"
 msgstr "Uyarı"
 
-#: src/timeline2/view/timelinecontroller.cpp:6040
+#: src/timeline2/view/timelinecontroller.cpp:6043
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38251,40 +38257,40 @@ msgstr ""
 "avfilter.subtitles süzgeci gerekiyor; ancak bulunamadı. Alt yazılar özelliği "
 "büyük olasılıkla istendiği gibi çalışmayacak."
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Alt yazı izini göster"
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Alt yazı izini sil"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Alt yazı izi kilidini aç"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Alt yazı izini kilitle"
 
-#: src/timeline2/view/timelinecontroller.cpp:6247
-#: src/timeline2/view/timelinecontroller.cpp:6256
+#: src/timeline2/view/timelinecontroller.cpp:6250
+#: src/timeline2/view/timelinecontroller.cpp:6259
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Alt yazılar"
 
-#: src/timeline2/view/timelinecontroller.cpp:6258
+#: src/timeline2/view/timelinecontroller.cpp:6261
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Alt yazıları yönet"
 
-#: src/timeline2/view/timelinecontroller.cpp:6489
+#: src/timeline2/view/timelinecontroller.cpp:6492
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Konumda hiçbir erim kılavuzu bulunamadı"

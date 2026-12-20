@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:59+0000\n"
+"POT-Creation-Date: 2026-12-20 01:00+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -3177,7 +3177,7 @@ msgstr "Odstránenie loga"
 msgid "Remove logo from input video"
 msgstr "Odstrániť logo zo vstupného videa"
 
-#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:313
+#: data/effects/avfilter/avfilter_delogo.xml:8 src/main.cpp:329
 #, kde-format
 msgid "Logo"
 msgstr "Logo"
@@ -7468,7 +7468,7 @@ msgstr "Trvanie"
 
 #. i18n: ectx: Menu (subtitles)
 #: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1293 src/kdenliveui.rc:196 src/mainwindow.cpp:277
+#: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
 #, kde-format
@@ -23088,7 +23088,7 @@ msgstr ""
 "Prosím, nastavte predvolenú aplikáciu pre otváranie video súborov v dialógu "
 "Nastavenie."
 
-#: src/bin/bin.cpp:5874 src/core.cpp:808 src/core.cpp:836
+#: src/bin/bin.cpp:5874 src/core.cpp:812 src/core.cpp:840
 #: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
@@ -23308,7 +23308,7 @@ msgstr "Vymazať efekt %1"
 msgid "Project Bin"
 msgstr "Kôš projektu"
 
-#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3866
+#: src/bin/bin.cpp:7712 src/bin/bin.cpp:7715 src/mainwindow.cpp:3869
 #, kde-format
 msgid "Project Bin %1"
 msgstr "Project Bin %1"
@@ -24031,13 +24031,13 @@ msgstr ""
 msgid "Disable GPU processing"
 msgstr "Zakázať spracovanie GPU"
 
-#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:586
+#: src/core.cpp:278 src/core.cpp:321 src/core.cpp:587
 #: src/project/projectmanager.cpp:932
 #, kde-format
 msgid "Loading project…"
 msgstr "Načítavanie projektu…"
 
-#: src/core.cpp:455
+#: src/core.cpp:456
 #, kde-format
 msgid ""
 "The default profile of Kdenlive is not set or invalid, press OK to set it to "
@@ -24046,19 +24046,19 @@ msgstr ""
 "Predvolený profil Kdenlive nie je nastavený alebo je neplatný, stlačte OK na "
 "nastavenie na správnu hodnotu."
 
-#: src/core.cpp:467
+#: src/core.cpp:468
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Default Profile"
 msgstr "Vyberte predvolený profil"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: src/core.cpp:467 src/ui/profiledialog_ui.ui:37
+#: src/core.cpp:468 src/ui/profiledialog_ui.ui:37
 #, kde-format
 msgid "Profile:"
 msgstr "Profil:"
 
-#: src/core.cpp:480
+#: src/core.cpp:481
 #, kde-format
 msgid ""
 "The given profile is invalid. We default to the profile \"dv_pal\", but you "
@@ -24067,12 +24067,12 @@ msgstr ""
 "Daný proil je neplatný. Predvolíme profil \"dv_pal\", ale môžete to zmeniť z "
 "panelu nastavení Kdenlive"
 
-#: src/core.cpp:533 src/core.cpp:548 src/titler/unicodedialog.cpp:42
+#: src/core.cpp:534 src/core.cpp:549 src/titler/unicodedialog.cpp:42
 #, kde-format
 msgid "Details"
 msgstr "Detaily"
 
-#: src/core.cpp:537 src/core.cpp:552
+#: src/core.cpp:538 src/core.cpp:553
 #, kde-format
 msgid ""
 "Your system is running out of file descriptors (%1 available). This can lead "
@@ -24087,272 +24087,272 @@ msgstr ""
 "iné aplikácie. Kontrolu deskriptorov súborov môžete vypnúť v nastaveniach "
 "Kdenlive na stránke prostredia."
 
-#: src/core.cpp:545 src/core.cpp:560
+#: src/core.cpp:546 src/core.cpp:561
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
 msgstr "Málo systémových prostriedkov, sledovanie súborov sa vypína (%1)."
 
-#: src/core.cpp:565 src/core.cpp:571
+#: src/core.cpp:566 src/core.cpp:572
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
 msgstr "Prostriedky v poriadku, sledovanie súborov sa znova spúšťa"
 
-#: src/core.cpp:888
+#: src/core.cpp:892
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2 Bars"
 msgstr "Štvorec 2 pruhy"
 
-#: src/core.cpp:889
+#: src/core.cpp:893
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Checkerboard Small"
 msgstr "Šachovnica malá"
 
-#: src/core.cpp:890
+#: src/core.cpp:894
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Horizontal Blinds"
 msgstr "Horizontálne žalúzie"
 
-#: src/core.cpp:891
+#: src/core.cpp:895
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial"
 msgstr "Radiálne"
 
-#: src/core.cpp:892
+#: src/core.cpp:896
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear X"
 msgstr "Lineárne X"
 
-#: src/core.cpp:893
+#: src/core.cpp:897
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear X"
 msgstr "Bilineárne X"
 
-#: src/core.cpp:894
+#: src/core.cpp:898
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Linear Y"
 msgstr "Lineárne Y"
 
-#: src/core.cpp:895
+#: src/core.cpp:899
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bi-Linear Y"
 msgstr "Bilineárne Y"
 
-#: src/core.cpp:896
+#: src/core.cpp:900
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square"
 msgstr "Štvorec"
 
-#: src/core.cpp:897
+#: src/core.cpp:901
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Square 2"
 msgstr "Štvorec 2"
 
-#: src/core.cpp:898
+#: src/core.cpp:902
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
 msgstr "Oblak"
 
-#: src/core.cpp:899
+#: src/core.cpp:903
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Symmetric Clock"
 msgstr "Symetrické hodiny"
 
-#: src/core.cpp:900
+#: src/core.cpp:904
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Radial Bars"
 msgstr "Radiálne pruhy"
 
-#: src/core.cpp:901
+#: src/core.cpp:905
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral"
 msgstr "Špirála"
 
-#: src/core.cpp:902
+#: src/core.cpp:906
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Spiral 2"
 msgstr "Špirála 2"
 
-#: src/core.cpp:903
+#: src/core.cpp:907
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Curtain"
 msgstr "Opona"
 
-#: src/core.cpp:904
+#: src/core.cpp:908
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
 msgstr "Výbuch"
 
-#: src/core.cpp:905
+#: src/core.cpp:909
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock"
 msgstr "Hodiny"
 
-#: src/core.cpp:907
+#: src/core.cpp:911
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Horizontal"
 msgstr "Horizontálna tyč"
 
-#: src/core.cpp:908
+#: src/core.cpp:912
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Bar Vertical"
 msgstr "Vertikálna tyč"
 
-#: src/core.cpp:909
+#: src/core.cpp:913
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Horizontal"
 msgstr "Horizontálne otváracie dvere"
 
-#: src/core.cpp:910
+#: src/core.cpp:914
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Vertical"
 msgstr "Zvierací lis vertikálny"
 
-#: src/core.cpp:911
+#: src/core.cpp:915
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal SW-NE"
 msgstr "Stodolové dvere diagonálne JZ-SV"
 
-#: src/core.cpp:912
+#: src/core.cpp:916
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn Door Diagonal NW-SE"
 msgstr "Stodolové dvere diagonálne SZ-JV"
 
-#: src/core.cpp:913
+#: src/core.cpp:917
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
 msgstr "Diagonálne vľavo hore"
 
-#: src/core.cpp:914
+#: src/core.cpp:918
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Right"
 msgstr "Diagonálne vpravo hore"
 
-#: src/core.cpp:915
+#: src/core.cpp:919
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Horizontal"
 msgstr "Maticový vodopád horizontálny"
 
-#: src/core.cpp:916
+#: src/core.cpp:920
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Waterfall Vertical"
 msgstr "Maticový vodopád vertikálny"
 
-#: src/core.cpp:917
+#: src/core.cpp:921
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Horizontal"
 msgstr "Horizontálne"
 
-#: src/core.cpp:918
+#: src/core.cpp:922
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Horizontal"
 msgstr "Maticový had paralelný horizontálny"
 
-#: src/core.cpp:919
+#: src/core.cpp:923
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Vertical"
 msgstr "Maticový had vertikálny"
 
-#: src/core.cpp:920
+#: src/core.cpp:924
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Matrix Snake Parallel Vertical"
 msgstr "Maticový had paralelný vertikálny"
 
-#: src/core.cpp:921
+#: src/core.cpp:925
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Barn V Up"
 msgstr "Stodola V hore"
 
-#: src/core.cpp:922
+#: src/core.cpp:926
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Circle"
 msgstr "Kruhová dúhovka"
 
-#: src/core.cpp:923
+#: src/core.cpp:927
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Double Iris"
 msgstr "Dvojitá dúhovka"
 
-#: src/core.cpp:924
+#: src/core.cpp:928
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Iris Box"
 msgstr "Irisový box"
 
-#: src/core.cpp:925
+#: src/core.cpp:929
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Right"
 msgstr "Pole dole vpravo"
 
-#: src/core.cpp:926
+#: src/core.cpp:930
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Bottom Left"
 msgstr "Pole dole vľavo"
 
-#: src/core.cpp:927
+#: src/core.cpp:931
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Box Right Center"
 msgstr "Box pravý stred"
 
-#: src/core.cpp:928
+#: src/core.cpp:932
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Clock Top"
 msgstr "Hodiny zhora"
 
-#: src/core.cpp:1239
+#: src/core.cpp:1243
 #, kde-format
 msgid "Your project profile is invalid, rendering might fail."
 msgstr "Profil projektu je neplatný, vykresľovanie môže zlyhať."
 
-#: src/core.cpp:1604
+#: src/core.cpp:1608
 #, kde-format
 msgid "Loading clips"
 msgstr "Načítanie klipov"
 
-#: src/core.cpp:2114
+#: src/core.cpp:2118
 #, kde-format
 msgid "Marker %1"
 msgstr "Marker %1"
 
-#: src/core.cpp:2475
+#: src/core.cpp:2479
 #, kde-format
 msgid ""
 "This will open a browser to display Kdenlive's online documentation at the "
@@ -24363,12 +24363,12 @@ msgstr ""
 "adrese URL:\n"
 " %1"
 
-#: src/core.cpp:2476 src/core.cpp:2487
+#: src/core.cpp:2480 src/core.cpp:2491
 #, kde-format
 msgid "Open Browser"
 msgstr "Otvoriť prehliadač"
 
-#: src/core.cpp:2486
+#: src/core.cpp:2490
 #, kde-format
 msgid ""
 "This will open a browser to display a link:\n"
@@ -24799,8 +24799,8 @@ msgctxt "@title:window"
 msgid "Export Markers Data"
 msgstr "Exportovať dáta značiek"
 
-#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
-#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
+#: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:798
 #: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
@@ -24818,8 +24818,8 @@ msgstr "Exportovať dáta značiek"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6017
-#: src/timeline2/view/timelinecontroller.cpp:6022
+#: src/timeline2/view/timelinecontroller.cpp:6020
+#: src/timeline2/view/timelinecontroller.cpp:6025
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -25274,7 +25274,7 @@ msgstr "Ukázať záznam"
 msgid "Show Xml"
 msgstr "Zobraziť XML"
 
-#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2162
+#: src/dialogs/renderwidget.cpp:273 src/dialogs/renderwidget.cpp:2166
 #, kde-format
 msgid "Waiting…"
 msgstr "Čakám..."
@@ -25537,7 +25537,7 @@ msgstr ""
 msgid "The following errors occurred while trying to render"
 msgstr "Pri pokuse o vykreslenie sa vyskytli nasledujúce chyby"
 
-#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2148
+#: src/dialogs/renderwidget.cpp:1124 src/dialogs/renderwidget.cpp:2152
 #, kde-format
 msgid ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
@@ -25546,7 +25546,7 @@ msgstr ""
 "There is already a job writing file:<br /><b>%1</b><br />Abort the job if "
 "you want to overwrite it…"
 
-#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2149
+#: src/dialogs/renderwidget.cpp:1125 src/dialogs/renderwidget.cpp:2153
 #, kde-format
 msgid "Already running"
 msgstr "Už beží"
@@ -25561,7 +25561,7 @@ msgstr "Video bez zvukovej stopy"
 msgid "Audio without video track"
 msgstr "Zvuk bez video stopy"
 
-#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:550
+#: src/dialogs/renderwidget.cpp:1243 src/main.cpp:566
 #, kde-format
 msgid "Rendering %1 started"
 msgstr "Renderovanie <i>%1</i> spustené"
@@ -25599,7 +25599,7 @@ msgstr ""
 msgid "Remaining time "
 msgstr "Zostávajúci čas "
 
-#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1857
+#: src/dialogs/renderwidget.cpp:1737 src/dialogs/renderwidget.cpp:1861
 #, kde-format
 msgid "%1 day "
 msgid_plural "%1 days "
@@ -25607,54 +25607,60 @@ msgstr[0] "%1 deň "
 msgstr[1] "%1 dB"
 msgstr[2] "%1 dB"
 
-#: src/dialogs/renderwidget.cpp:1749
+#: src/dialogs/renderwidget.cpp:1750
+#, fuzzy, kde-format
+#| msgid " (frame %1 @ %2 fps)"
+msgid " (frame %1 / %2 @ %3 fps)"
+msgstr " (frame %1 @ %2 fps)"
+
+#: src/dialogs/renderwidget.cpp:1752
 #, kde-format
 msgid " (frame %1 @ %2 fps)"
 msgstr " (frame %1 @ %2 fps)"
 
-#: src/dialogs/renderwidget.cpp:1791
+#: src/dialogs/renderwidget.cpp:1795
 #, kde-format
 msgid "Less than %1MB of available memory remaining."
 msgstr "Zostáva menej ako %1 MB dostupnej pamäte."
 
-#: src/dialogs/renderwidget.cpp:1859
+#: src/dialogs/renderwidget.cpp:1863
 #, kde-format
 msgid "Rendering finished in %1"
 msgstr "Vykresľovanie ukončené v %1"
 
-#: src/dialogs/renderwidget.cpp:1870
+#: src/dialogs/renderwidget.cpp:1874
 #, kde-format
 msgid "Rendering of %1 finished in %2"
 msgstr "Vykresľovanie %1 ukončené v %2"
 
-#: src/dialogs/renderwidget.cpp:1873
+#: src/dialogs/renderwidget.cpp:1877
 #, kde-format
 msgid "First pass rendering of %1 finished"
 msgstr "Prvý priechod vykresľovania %1 dokončený"
 
-#: src/dialogs/renderwidget.cpp:1896
+#: src/dialogs/renderwidget.cpp:1900
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
 msgstr "<strong>Rendering crashed</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1898
+#: src/dialogs/renderwidget.cpp:1902
 #, kde-format
 msgid "<strong>Rendering of %1 crashed</strong><br />"
 msgstr "<strong>Vykresľovanie %1 spadlo</strong><br />"
 
-#: src/dialogs/renderwidget.cpp:1970
+#: src/dialogs/renderwidget.cpp:1974
 #, kde-format
 msgid "Are you sure you want to abort the current job?"
 msgstr "Naozaj chcete prerušiť aktuálnu úlohu?"
 
 #. i18n: ectx: property (text), widget (QPushButton, abort_job)
-#: src/dialogs/renderwidget.cpp:1970 src/dialogs/renderwidget.cpp:2005
+#: src/dialogs/renderwidget.cpp:1974 src/dialogs/renderwidget.cpp:2009
 #: src/ui/renderwidget_ui.ui:943
 #, kde-format
 msgid "Abort Job"
 msgstr "Prerušiť úlohu"
 
-#: src/dialogs/renderwidget.cpp:1971 src/dialogs/wizard.cpp:80
+#: src/dialogs/renderwidget.cpp:1975 src/dialogs/wizard.cpp:80
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:723
 #: src/project/dialogs/archivewidget.cpp:1409
@@ -25663,56 +25669,56 @@ msgstr "Prerušiť úlohu"
 msgid "Abort"
 msgstr "Prerušiť"
 
-#: src/dialogs/renderwidget.cpp:1978
+#: src/dialogs/renderwidget.cpp:1982
 #, kde-format
 msgid "Are you sure you want to remove the waiting job from queue?"
 msgstr "Naozaj chcete odstrániť čakajúcu úlohu z frontu?"
 
-#: src/dialogs/renderwidget.cpp:1978 src/dialogs/renderwidget.cpp:2008
+#: src/dialogs/renderwidget.cpp:1982 src/dialogs/renderwidget.cpp:2012
 #, kde-format
 msgid "Remove Job"
 msgstr "Odstrániť úlohu"
 
-#: src/dialogs/renderwidget.cpp:2113
+#: src/dialogs/renderwidget.cpp:2117
 #, kde-format
 msgid "Start Selected Scripts"
 msgstr "Spustiť vybrané skripty"
 
 #. i18n: ectx: property (text), widget (QPushButton, start_script)
-#: src/dialogs/renderwidget.cpp:2113 src/ui/renderwidget_ui.ui:1156
+#: src/dialogs/renderwidget.cpp:2117 src/ui/renderwidget_ui.ui:1156
 #, kde-format
 msgid "Start Script"
 msgstr "Spustiť skript"
 
-#: src/dialogs/renderwidget.cpp:2114
+#: src/dialogs/renderwidget.cpp:2118
 #, kde-format
 msgid "Delete Selected Scripts"
 msgstr "Odstrániť vybrané skripty"
 
 #. i18n: ectx: property (text), widget (QPushButton, delete_script)
-#: src/dialogs/renderwidget.cpp:2114 src/dialogs/renderwidget.cpp:2186
+#: src/dialogs/renderwidget.cpp:2118 src/dialogs/renderwidget.cpp:2190
 #: src/ui/renderwidget_ui.ui:1149
 #, kde-format
 msgid "Delete Script"
 msgstr "Vymazať skript"
 
-#: src/dialogs/renderwidget.cpp:2115
+#: src/dialogs/renderwidget.cpp:2119
 #, kde-format
 msgid "Copy Selected Commands"
 msgstr "Kopírovať vybrané príkazy"
 
 #. i18n: ectx: property (text), widget (QPushButton, copy_script_command)
-#: src/dialogs/renderwidget.cpp:2115 src/ui/renderwidget_ui.ui:1104
+#: src/dialogs/renderwidget.cpp:2119 src/ui/renderwidget_ui.ui:1104
 #, kde-format
 msgid "Copy Command"
 msgstr "Kopírovať príkaz"
 
-#: src/dialogs/renderwidget.cpp:2137
+#: src/dialogs/renderwidget.cpp:2141
 #, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
 msgstr "Výstupný súbor %1 už existuje. Chcete ho prepísať?"
 
-#: src/dialogs/renderwidget.cpp:2185
+#: src/dialogs/renderwidget.cpp:2189
 #, kde-format
 msgid "Are you sure you want to delete the selected script?"
 msgid_plural "Are you sure you want to delete %1 selected scripts?"
@@ -25720,7 +25726,7 @@ msgstr[0] "Naozaj chcete odstrániť vybraný skript?"
 msgstr[1] "Naozaj chcete odstrániť %1 vybrané skripty?"
 msgstr[2] "Naozaj chcete odstrániť %1 vybraných skriptov?"
 
-#: src/dialogs/renderwidget.cpp:2226
+#: src/dialogs/renderwidget.cpp:2230
 #, kde-format
 msgid ""
 "Render command copied to clipboard:\n"
@@ -25729,32 +25735,32 @@ msgstr ""
 "Príkaz vykresľovania bol skopírovaný do schránky:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2428
+#: src/dialogs/renderwidget.cpp:2432
 #, kde-format
 msgid "Cannot start the waiting render jobs"
 msgstr "Čakajúce úlohy vykresľovania nemožno spustiť"
 
-#: src/dialogs/renderwidget.cpp:2583
+#: src/dialogs/renderwidget.cpp:2587
 #, kde-format
 msgid "Rendered File Length: %1"
 msgstr "Rendered File Length: %1"
 
-#: src/dialogs/renderwidget.cpp:2586
+#: src/dialogs/renderwidget.cpp:2590
 #, kde-format
 msgid "Timecode Offset: %1"
 msgstr "Posun časového kódu: %1"
 
-#: src/dialogs/renderwidget.cpp:2591
+#: src/dialogs/renderwidget.cpp:2595
 #, kde-format
 msgid "Add clips in timeline before rendering"
 msgstr "Pridať klipy do časovej osi pred vykresľovaním"
 
-#: src/dialogs/renderwidget.cpp:2601
+#: src/dialogs/renderwidget.cpp:2605
 #, kde-format
 msgid "Output location is not writable, please select another one"
 msgstr "Výstupné umiestnenie nie je zapisovateľné, vyberte iné"
 
-#: src/dialogs/renderwidget.cpp:2606
+#: src/dialogs/renderwidget.cpp:2610
 #, kde-format
 msgid ""
 "The render result will roughly have a file size of %1, but there is only %2 "
@@ -25763,7 +25769,7 @@ msgstr ""
 "Výsledok vykresľovania bude mať približne %1, na disku je však voľných iba "
 "%2. Vykresľovanie môže zlyhať."
 
-#: src/dialogs/renderwidget.cpp:2612
+#: src/dialogs/renderwidget.cpp:2616
 #, kde-format
 msgid ""
 "Your disk space is limited.\n"
@@ -25772,7 +25778,7 @@ msgstr ""
 "Miesto na disku je obmedzené.\n"
 "Voľných je %1 a výsledok vykresľovania zaberie približne %2."
 
-#: src/dialogs/renderwidget.cpp:2627
+#: src/dialogs/renderwidget.cpp:2631
 #, kde-format
 msgid "<b>One missing clip used in the project.</b>"
 msgid_plural "<b>%1 missing clips used in the project.</b>"
@@ -25780,7 +25786,7 @@ msgstr[0] "Máte 1 chýbajúci klip v projekte."
 msgstr[1] "Máte %1 chýbajúce klipy v projekte."
 msgstr[2] "Máte %1 chýbajúcich klipov v projekte."
 
-#: src/dialogs/renderwidget.cpp:2629
+#: src/dialogs/renderwidget.cpp:2633
 #, kde-format
 msgid "One missing clip (unused)."
 msgid_plural "%1 missing clips (unused)."
@@ -25788,12 +25794,12 @@ msgstr[0] "One chýbajúce klip (unused)."
 msgstr[1] "%1 chýbajúce klipy (unused)."
 msgstr[2] "%1 chýbajúce klipy (unused)."
 
-#: src/dialogs/renderwidget.cpp:2631
+#: src/dialogs/renderwidget.cpp:2635
 #, kde-format
 msgid "%1 missing clips (<b>%2 used in the project</b>)."
 msgstr "%1 missing clips (<b>%2 used in the project</b>)."
 
-#: src/dialogs/renderwidget.cpp:2775
+#: src/dialogs/renderwidget.cpp:2779
 #, kde-format
 msgid ""
 "One Field deinterlacing may halve the vertical resolution of interlaced clip "
@@ -25811,7 +25817,7 @@ msgstr[2] ""
 "Odstránenie prekladania jedným poľom môže znížiť na polovicu zvislé "
 "rozlíšenie %1 prekladaných klipov: %2"
 
-#: src/dialogs/renderwidget.cpp:2815
+#: src/dialogs/renderwidget.cpp:2819
 #, kde-format
 msgid ""
 "Codec speed parameters:\n"
@@ -25820,12 +25826,12 @@ msgstr ""
 "Codec speed parameters:\n"
 "%1"
 
-#: src/dialogs/renderwidget.cpp:2835
+#: src/dialogs/renderwidget.cpp:2839
 #, kde-format
 msgid "Add to Current Project"
 msgstr "Pridať do aktuálneho projektu"
 
-#: src/dialogs/renderwidget.cpp:2844
+#: src/dialogs/renderwidget.cpp:2848
 #: src/effects/effectstack/view/maskmanager.cpp:687
 #: src/library/librarywidget.cpp:280 src/project/dialogs/backupwidget.cpp:42
 #, kde-format
@@ -26333,7 +26339,7 @@ msgstr ""
 msgid "Made by KDE"
 msgstr "Vytvorené KDE"
 
-#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:293
+#: src/dialogs/Simplesplash.qml:151 src/dialogs/Splash.qml:656 src/main.cpp:309
 #, kde-format
 msgid "Kdenlive"
 msgstr "Kdenlive"
@@ -30175,139 +30181,139 @@ msgstr "Cesta knižnice nastavená na vlastnú: %1"
 msgid "Cannot write to Library path: %1, using default"
 msgstr "Nie je možné zapísať do cesty knižnice: %1, používam predvolené"
 
-#: src/main.cpp:290
+#: src/main.cpp:306
 #, kde-format
 msgid "Please report bugs to <a href=\"%1\">%2</a>"
 msgstr "Please report bugs to <a href=\"%1\">%2</a>"
 
-#: src/main.cpp:293
+#: src/main.cpp:309
 #, kde-format
 msgid "An open source video editor."
 msgstr "Otvorený editor zdrojového videa"
 
-#: src/main.cpp:294
+#: src/main.cpp:310
 #, kde-format
 msgid "Copyright © 2007–2025 Kdenlive authors"
 msgstr "Copyright © 2007–2020 Autori Kdenlive"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid "Jean-Baptiste Mardelle"
 msgstr "Jean-Baptiste Mardelle"
 
-#: src/main.cpp:296
+#: src/main.cpp:312
 #, kde-format
 msgid ""
 "Core team member, main developer and maintainer, MLT, and KDE SC 4 / KF5 port"
 msgstr ""
 "Člen hlavného tímu, hlavný vývojár a správca, MLT a port na KDE SC 4 / KF5"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Julius Künzel"
 msgstr "Julius Künzel"
 
-#: src/main.cpp:298
+#: src/main.cpp:314
 #, kde-format
 msgid "Core team member, feature development, packaging, bug fixing"
 msgstr "Člen hlavného tímu, vývoj funkcií, balíčkovanie, oprava chýb"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "Vincent Pinon"
 msgstr "Vincent Pinon"
 
-#: src/main.cpp:299
+#: src/main.cpp:315
 #, kde-format
 msgid "KF5 port, Windows cross-build, packaging, bug fixing"
 msgstr "KF5 port, Windows cross-build, packaging, bug fixing"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Eric Jiang"
 msgstr "Eric Jiang"
 
-#: src/main.cpp:301
+#: src/main.cpp:317
 #, kde-format
 msgid "Bug fixing and test improvements"
 msgstr "Oprava chýb a vylepšenia testov"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Simon A. Eugster"
 msgstr "Simon A. Eugster"
 
-#: src/main.cpp:303
+#: src/main.cpp:319
 #, kde-format
 msgid "Color scopes, decimal separator issue, bug fixing"
 msgstr "Farebné rozsahy, problém s desatinným oddeľovačom, oprava chýb"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Jason Wood"
 msgstr "Jason Wood"
 
-#: src/main.cpp:304
+#: src/main.cpp:320
 #, kde-format
 msgid "Original KDE 3 version author (not active anymore)"
 msgstr "Pôvodný autor verzie pre KDE 3 (už nie je aktívny)"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Farid Abdelnour"
 msgstr "Farid Abdelnour"
 
-#: src/main.cpp:306
+#: src/main.cpp:322
 #, kde-format
 msgid "Logo, promotion, testing"
 msgstr "Logo, propagácia, testovanie"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "balooii"
 msgstr "balooii"
 
-#: src/main.cpp:307
+#: src/main.cpp:323
 #, kde-format
 msgid "Monitor, scopes, and timeline QOL improvements"
 msgstr "Vylepšenia monitora, rozsahov a časovej osi"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Nicolas Carion"
 msgstr "Nicolas Carion"
 
-#: src/main.cpp:308
+#: src/main.cpp:324
 #, kde-format
 msgid "Code re-architecture & timeline rewrite (2019)"
 msgstr "Code re-architecture & timeline rewrite (2019)"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "Dan Dennedy"
 msgstr "Dan Dennedy"
 
-#: src/main.cpp:309
+#: src/main.cpp:325
 #, kde-format
 msgid "MLT maintainer, Bug fixing, etc."
 msgstr "Opravy chýb, atď."
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "Darby Johnston"
 msgstr "Darby Johnston"
 
-#: src/main.cpp:310
+#: src/main.cpp:326
 #, kde-format
 msgid "OTIO rewrite"
 msgstr "Prepis OTIO"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid "Bernd Jordan"
 msgstr "Bernd Jordan"
 
-#: src/main.cpp:311
+#: src/main.cpp:327
 #, kde-format
 msgid ""
 "Core team member, documentation, effect UI and testing, community support"
@@ -30315,63 +30321,63 @@ msgstr ""
 "Člen hlavného tímu, dokumentácia, rozhranie efektov a testovanie, podpora "
 "komunity"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Eugen Mohr"
 msgstr "Eugen Mohr"
 
-#: src/main.cpp:312
+#: src/main.cpp:328
 #, kde-format
 msgid "Core team member, documentation maintainer, bug triaging, testing"
 msgstr "Člen hlavného tímu, správca dokumentácie, triedenie chýb, testovanie"
 
-#: src/main.cpp:313
+#: src/main.cpp:329
 #, kde-format
 msgid "Nara Oliveira"
 msgstr "Nara Oliveira"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Bruno Santos"
 msgstr "Bruno Santos"
 
-#: src/main.cpp:314
+#: src/main.cpp:330
 #, kde-format
 msgid "Testing"
 msgstr "Testovanie"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Massimo Stella"
 msgstr "Massimo Stella"
 
-#: src/main.cpp:315
+#: src/main.cpp:331
 #, kde-format
 msgid "Core team member, expert advice, testing"
 msgstr "Člen hlavného tímu, odborné rady, testovanie"
 
-#: src/main.cpp:317
+#: src/main.cpp:333
 #, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
 msgstr "Prekladateľské tímy KDE"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "MLT"
 msgstr "MLT"
 
-#: src/main.cpp:322
+#: src/main.cpp:338
 #, kde-format
 msgid "Open source multimedia framework."
 msgstr "Open source multimedia framework."
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/main.cpp:324
+#: src/main.cpp:340
 #, kde-format
 msgid ""
 "A complete, cross-platform solution to record, convert and stream audio and "
@@ -30380,38 +30386,38 @@ msgstr ""
 "Kompletné, multiplatformové riešenie na nahrávanie, konverziu a streamovanie "
 "zvuku a videa."
 
-#: src/main.cpp:342
+#: src/main.cpp:358
 #, kde-format
 msgid "Set a custom config file name."
 msgstr "Nastaviť vlastný názov konfiguračného súboru"
 
-#: src/main.cpp:343
+#: src/main.cpp:359
 #, kde-format
 msgid "Set the path for MLT environment."
 msgstr "Nastaviť cestu pre MLT prostredie"
 
-#: src/main.cpp:345
+#: src/main.cpp:361
 #, kde-format
 msgid "Set the MLT log level. Leave this unset for level \"warning\"."
 msgstr ""
 "Nastaviť úroveň záznamu MLT. Nechajte nevyplnené pre úroveň \"varovanie\"."
 
-#: src/main.cpp:348
+#: src/main.cpp:364
 #, kde-format
 msgid "Comma separated list of files to add as clips to the bin."
 msgstr "Čiarkami oddelený zoznam klipov pre pridanie"
 
-#: src/main.cpp:352
+#: src/main.cpp:368
 #, kde-format
 msgid "Directly render the project and exit."
 msgstr "Priamo vykresliť projekt a ukončiť."
 
-#: src/main.cpp:355
+#: src/main.cpp:371
 #, kde-format
 msgid "Kdenlive render preset name (MP4-H264/AAC will be used if none given)."
 msgstr "Kdenlive render preset name (MP4-H264/AAC will be used if none given)."
 
-#: src/main.cpp:360
+#: src/main.cpp:376
 #, kde-format
 msgid ""
 "Exit after (detached) render process started, without this flag it exists "
@@ -30420,12 +30426,12 @@ msgstr ""
 "Ukončiť po spustení (oddeleného) procesu vykresľovania; bez tohto príznaku "
 "sa ukončí až po dokončení."
 
-#: src/main.cpp:363
+#: src/main.cpp:379
 #, kde-format
 msgid "Do not show any welcome screen."
 msgstr "Nezobrazovať žiadnu uvítaciu obrazovku."
 
-#: src/main.cpp:366
+#: src/main.cpp:382
 #, kde-format
 msgid ""
 "Show some development specific features in the UI, disable all exclude lists "
@@ -30434,24 +30440,24 @@ msgstr ""
 "Zobrazuje niektoré vývojovo špecifické funkcie v používateľskom rozhraní, "
 "vypína všetky zoznamy vylúčení pre assety."
 
-#: src/main.cpp:369
+#: src/main.cpp:385
 #, kde-format
 msgid "Save a json report about components in the given path."
 msgstr "Uložiť JSON správu o komponentoch v zadanej ceste."
 
-#: src/main.cpp:372
+#: src/main.cpp:388
 #, kde-format
 msgid ""
 "Verify whether a Kdenlive project file is valid, print details, and exit."
 msgstr ""
 "Overí, či je súbor projektu Kdenlive platný, vypíše podrobnosti a skončí."
 
-#: src/main.cpp:375
+#: src/main.cpp:391
 #, kde-format
 msgid "Kdenlive document to open."
 msgstr "Dokument na otvorenie"
 
-#: src/main.cpp:376
+#: src/main.cpp:392
 #, kde-format
 msgid "Output file for rendered video."
 msgstr "Výstupný súbor pre vykresľované video."
@@ -31046,17 +31052,17 @@ msgstr ""
 msgid "Hide menu bar"
 msgstr "Skryť lištu ponuky"
 
-#: src/mainwindow.cpp:4043
+#: src/mainwindow.cpp:4046
 #, kde-format
 msgid "Go to download page"
 msgstr "Prejsť na stránku sťahovania"
 
-#: src/mainwindow.cpp:4049
+#: src/mainwindow.cpp:4052
 #, kde-format
 msgid "Never check again"
 msgstr "Nikdy viac nekontrolovať"
 
-#: src/mainwindow.cpp:4052
+#: src/mainwindow.cpp:4055
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
@@ -31065,14 +31071,14 @@ msgstr ""
 "Vaša verzia Kdenlive je staršia ako 1 rok, dôrazne vám odporúčame "
 "aktualizovať"
 
-#: src/mainwindow.cpp:4056
+#: src/mainwindow.cpp:4059
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr ""
 "Vaša verzia Kdenlive je staršia ako 6 mesiacov, odporúčame vám aktualizovať"
 
-#: src/mainwindow.cpp:4098
+#: src/mainwindow.cpp:4101
 #, kde-format
 msgid "Checking cached data size"
 msgstr "Kontrola veľkosti údajov vyrovnávacej pamäte"
@@ -32174,7 +32180,7 @@ msgid "Fit all Tracks in View"
 msgstr "Prispôsobiť všetky stopy na zobrazenie"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5742
+#: src/timeline2/view/timelinecontroller.cpp:5745
 #, kde-format
 msgid "Sequence effects"
 msgstr "Efekty sekvencie"
@@ -33152,7 +33158,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "Nie je možné získať producenta pre monitor klipov"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6541
+#: src/timeline2/view/timelinecontroller.cpp:6544
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "No valid zone defined. Please set in/out points first."
@@ -33163,13 +33169,13 @@ msgid "Create Range Marker from Zone"
 msgstr "Vytvoriť rozsahovú značku zo zóny"
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6556
+#: src/timeline2/view/timelinecontroller.cpp:6559
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Rozsahová značka vytvorená zo zóny"
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6559
+#: src/timeline2/view/timelinecontroller.cpp:6562
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Zlyhalo vytvorenie rozsahovej značky zo zóny"
@@ -33320,7 +33326,7 @@ msgid "Go to Zone End"
 msgstr "Prejsť na koniec zóny"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6548
+#: src/timeline2/view/timelinecontroller.cpp:6551
 #, kde-format
 msgid "Zone marker"
 msgstr "Značka zóny"
@@ -36139,7 +36145,7 @@ msgstr "Vyberte názov pre toto vykresľovanie."
 msgid "begin"
 msgstr "begin"
 
-#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:121
+#: src/render/renderserver.cpp:23 src/render/renderserver.cpp:122
 #, kde-format
 msgid "Can't open communication with render job %1"
 msgstr "Nie je možné otvoriť komunikáciu s úlohou vykresľovania %1"
@@ -36963,31 +36969,31 @@ msgstr "Pridať klip do knižnice"
 msgid "Enter a name for the clip in Library"
 msgstr "Zadajte názov pre klip v knižnici"
 
-#: src/timeline2/model/timelinefunctions.cpp:1978
+#: src/timeline2/model/timelinefunctions.cpp:1981
 #, kde-format
 msgid "Paste clips"
 msgstr "Vložiť klipy"
 
-#: src/timeline2/model/timelinefunctions.cpp:1992
-#: src/timeline2/model/timelinefunctions.cpp:2166
-#: src/timeline2/model/timelinefunctions.cpp:2189
-#: src/timeline2/model/timelinefunctions.cpp:2226
-#: src/timeline2/model/timelinefunctions.cpp:2647
+#: src/timeline2/model/timelinefunctions.cpp:1995
+#: src/timeline2/model/timelinefunctions.cpp:2169
+#: src/timeline2/model/timelinefunctions.cpp:2192
+#: src/timeline2/model/timelinefunctions.cpp:2229
+#: src/timeline2/model/timelinefunctions.cpp:2650
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Nedostatok stôp na vloženie zo schránky"
 
-#: src/timeline2/model/timelinefunctions.cpp:2061
+#: src/timeline2/model/timelinefunctions.cpp:2064
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Prebieha ďalšia operácia vkladania"
 
-#: src/timeline2/model/timelinefunctions.cpp:2074
+#: src/timeline2/model/timelinefunctions.cpp:2077
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "V schránke nie sú žiadne platné dáta"
 
-#: src/timeline2/model/timelinefunctions.cpp:2112
+#: src/timeline2/model/timelinefunctions.cpp:2115
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -36995,15 +37001,15 @@ msgstr ""
 "Nie je dostatok stôp na vloženie obsahu schránky (vyžaduje sa %1 zvukových, "
 "%2 video stôp)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2255
-#: src/timeline2/model/timelinefunctions.cpp:2276
-#: src/timeline2/model/timelinefunctions.cpp:2307
-#: src/timeline2/model/timelinefunctions.cpp:2312
+#: src/timeline2/model/timelinefunctions.cpp:2258
+#: src/timeline2/model/timelinefunctions.cpp:2279
+#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2315
 #, kde-format
 msgid "Pasted clips"
 msgstr "Vložené klipy"
 
-#: src/timeline2/model/timelinefunctions.cpp:2296
+#: src/timeline2/model/timelinefunctions.cpp:2299
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37012,67 +37018,67 @@ msgstr ""
 "The source project has a different framerate (%1fps) than your current "
 "project.<br/>Clips or keyframes might be messed up."
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Pasting Warning"
 
-#: src/timeline2/model/timelinefunctions.cpp:2298
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Vložiť"
 
-#: src/timeline2/model/timelinefunctions.cpp:2431
-#: src/timeline2/model/timelinefunctions.cpp:2555
-#: src/timeline2/model/timelinefunctions.cpp:2583
+#: src/timeline2/model/timelinefunctions.cpp:2434
+#: src/timeline2/model/timelinefunctions.cpp:2558
+#: src/timeline2/model/timelinefunctions.cpp:2586
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Nepodarilo sa pridať klip do koša"
 
-#: src/timeline2/model/timelinefunctions.cpp:2639
+#: src/timeline2/model/timelinefunctions.cpp:2642
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Nie všetky klipy boli úspešne skopírované"
 
-#: src/timeline2/model/timelinefunctions.cpp:2695
-#: src/timeline2/model/timelinefunctions.cpp:2876
+#: src/timeline2/model/timelinefunctions.cpp:2698
+#: src/timeline2/model/timelinefunctions.cpp:2879
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Nepodarilo sa vložiť položky do časovej osi"
 
-#: src/timeline2/model/timelinefunctions.cpp:2900
+#: src/timeline2/model/timelinefunctions.cpp:2903
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Vložiť klipy časovej osi"
 
-#: src/timeline2/model/timelinefunctions.cpp:3122
+#: src/timeline2/model/timelinefunctions.cpp:3125
 #, kde-format
 msgid "Remove space on track"
 msgstr "Odstrániť medzeru na stope"
 
-#: src/timeline2/model/timelinefunctions.cpp:3158
+#: src/timeline2/model/timelinefunctions.cpp:3161
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Vymazať klipy na stope"
 
-#: src/timeline2/model/timelinefunctions.cpp:3179
+#: src/timeline2/model/timelinefunctions.cpp:3182
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "V časovej osi sa nenašli žiadne klipy"
 
-#: src/timeline2/model/timelinefunctions.cpp:3208
+#: src/timeline2/model/timelinefunctions.cpp:3211
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "V časovej osi sa nenašli žiadne medzery"
 
-#: src/timeline2/model/timelinefunctions.cpp:3217
-#: src/timeline2/model/timelinefunctions.cpp:3252
+#: src/timeline2/model/timelinefunctions.cpp:3220
+#: src/timeline2/model/timelinefunctions.cpp:3255
 #, kde-format
 msgid "Gap"
 msgstr "Medzera"
 
-#: src/timeline2/model/timelinefunctions.cpp:3245
+#: src/timeline2/model/timelinefunctions.cpp:3248
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Na vybranej stope sa nenašli žiadne medzery"
@@ -37943,7 +37949,7 @@ msgid "Could not duplicate clip"
 msgstr "Nepodarilo sa duplikovať klip"
 
 #: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5905
+#: src/timeline2/view/timelinecontroller.cpp:5908
 #, kde-format
 msgid "Could not insert track"
 msgstr "Nepodarilo sa vložiť stopu"
@@ -38033,7 +38039,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "Nie je možné zmeniť rýchlosť položky (položiek)"
 
 #: src/timeline2/view/timelinecontroller.cpp:3528
-#: src/timeline2/view/timelinecontroller.cpp:6170
+#: src/timeline2/view/timelinecontroller.cpp:6173
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "Pre túto operáciu aktivujte stopu kliknutím na jej popis"
@@ -38187,12 +38193,12 @@ msgstr "Nahradiť klip"
 msgid "Move item"
 msgstr "Presunúť položku"
 
-#: src/timeline2/view/timelinecontroller.cpp:5591
+#: src/timeline2/view/timelinecontroller.cpp:5594
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Nie je možné použiť medzeru v zamknutej stope"
 
-#: src/timeline2/view/timelinecontroller.cpp:5602
+#: src/timeline2/view/timelinecontroller.cpp:5605
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38201,22 +38207,22 @@ msgstr ""
 "Záznam tu nie je možný: záznam by mohol prepísať klipy. Prosím, odstráňte "
 "klipy za aktuálnou pozíciou alebo zvoľte inú stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:5696
+#: src/timeline2/view/timelinecontroller.cpp:5699
 #, kde-format
 msgid "Record audio"
 msgstr "Nahrať zvuk"
 
-#: src/timeline2/view/timelinecontroller.cpp:5845
+#: src/timeline2/view/timelinecontroller.cpp:5848
 #, kde-format
 msgid "Expand clip"
 msgstr "Expandovať klip"
 
-#: src/timeline2/view/timelinecontroller.cpp:5848
+#: src/timeline2/view/timelinecontroller.cpp:5851
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Nepodarilo sa rozbaliť klip"
 
-#: src/timeline2/view/timelinecontroller.cpp:5903
+#: src/timeline2/view/timelinecontroller.cpp:5906
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -38224,22 +38230,22 @@ msgstr[0] "Vložiť stopu"
 msgstr[1] "Vložiť stopu"
 msgstr[2] "Vložiť stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:5971
+#: src/timeline2/view/timelinecontroller.cpp:5974
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "V aktuálnom projekte nie sú žiadne titulky. Export nie je možný."
 
-#: src/timeline2/view/timelinecontroller.cpp:5982
+#: src/timeline2/view/timelinecontroller.cpp:5985
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Exportovať súbor titulkov"
 
-#: src/timeline2/view/timelinecontroller.cpp:5983
+#: src/timeline2/view/timelinecontroller.cpp:5986
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:6000
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38252,12 +38258,12 @@ msgstr ""
 "titulok z najnižšej vrstvy. Môže to viesť k strate niektorých titulkov v "
 "exportovanom súbore. Chcete pokračovať?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6002
+#: src/timeline2/view/timelinecontroller.cpp:6005
 #, kde-format
 msgid "Warning"
 msgstr "Upozornenie"
 
-#: src/timeline2/view/timelinecontroller.cpp:6040
+#: src/timeline2/view/timelinecontroller.cpp:6043
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38266,40 +38272,40 @@ msgstr ""
 "Filter avfilter.subtitles je vyžadovaný, ale nebol nájdený. Funkcia titulkov "
 "pravdepodobne nebude fungovať podľa očakávania."
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Zobraziť titulkovú stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:6057
+#: src/timeline2/view/timelinecontroller.cpp:6060
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Skryť titulkovú stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Odomknúť titulkovú stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:6080
+#: src/timeline2/view/timelinecontroller.cpp:6083
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Zamknúť titulkovú stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:6247
-#: src/timeline2/view/timelinecontroller.cpp:6256
+#: src/timeline2/view/timelinecontroller.cpp:6250
+#: src/timeline2/view/timelinecontroller.cpp:6259
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Titulky"
 
-#: src/timeline2/view/timelinecontroller.cpp:6258
+#: src/timeline2/view/timelinecontroller.cpp:6261
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Titulky"
 
-#: src/timeline2/view/timelinecontroller.cpp:6489
+#: src/timeline2/view/timelinecontroller.cpp:6492
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Na pozícii nebolo nájdené žiadne rozsahové vodidlo"
