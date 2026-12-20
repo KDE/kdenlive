@@ -61,7 +61,7 @@ public:
     /** @brief Store command line args for later opening. */
     void init(const QUrl &projectUrl, const QStringList &clipList);
 
-    void doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBackup = false);
+    void doOpenFile(const QUrl &url, KAutoSaveFile *stale, const QUrl &backupSource = QUrl());
     void doOpenFileHeadless(const QUrl &url);
     KRecentFilesAction *recentFilesAction();
     void prepareSave();

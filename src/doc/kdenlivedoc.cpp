@@ -166,6 +166,7 @@ DocOpenResult KdenliveDoc::Open(const QUrl &url, const QString &projectFolder, Q
     }
 
     qCDebug(KDENLIVE_LOG) << "// opening file " << url.toLocalFile();
+    qDebug() << "// opening file " << url.toLocalFile() << ", REAL PROJECT URL: " << projectUrl;
 
     QFile file(url.toLocalFile());
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {

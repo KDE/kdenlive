@@ -920,7 +920,7 @@ void ProjectManager::finalizeDocumentOpening(KdenliveDoc *document)
     Q_EMIT pCore->doCheckFileDescriptors(true);
 }
 
-void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBackup)
+void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, const QUrl &backupSource)
 {
     Q_ASSERT(m_project == nullptr);
     m_fileRevert->setEnabled(true);
@@ -935,13 +935,19 @@ void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBa
     if (pCore->closing) {
         return;
     }
+    QUrl sourceUrl;
+    if (stale) {
+        sourceUrl = url;
+    } else if (backupSource.isValid()) {
+        sourceUrl = backupSource;
+    }
 
-    DocOpenResult openResult = KdenliveDoc::Open(stale ? QUrl::fromLocalFile(stale->fileName()) : url, QString(), pCore->window()->m_commandStack, false,
-                                                 pCore->window(), stale ? url : QUrl());
+    DocOpenResult openResult =
+        KdenliveDoc::Open(stale ? QUrl::fromLocalFile(stale->fileName()) : url, QString(), pCore->window()->m_commandStack, false, pCore->window(), sourceUrl);
 
     KdenliveDoc *doc = nullptr;
     if (!openResult.isSuccessful() && !openResult.isAborted()) {
-        if (!isBackup) {
+        if (!backupSource.isValid()) {
             KMessageBox::ButtonCode answer = KMessageBox::warningTwoActionsCancel(
                 pCore->window(), i18n("Cannot open the project file. Error:\n%1\nDo you want to open a backup file?", openResult.getError()),
                 i18n("Error opening file"), KGuiItem(i18n("Open Backup")), KGuiItem(i18n("Recover")));
@@ -1006,7 +1012,7 @@ void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBa
         doc->setModified(!loadingFailed);
         stale->setParent(doc);
     }
-    if (isBackup) {
+    if (backupSource.isValid()) {
         // Copy subtitle files if any
         // Get timestamp
         QFileInfo info(url.toLocalFile());
@@ -1049,7 +1055,7 @@ void ProjectManager::doOpenFile(const QUrl &url, KAutoSaveFile *stale, bool isBa
 
     // Set default target tracks to upper audio / lower video tracks
     m_project = doc;
-    if (!isBackup) {
+    if (!backupSource.isValid()) {
         // For backups the doc url is the backup file, not the project: slotOpenBackup() handles the lock
         updateProjectLock();
     }
@@ -1341,7 +1347,7 @@ bool ProjectManager::slotOpenBackup(const QUrl &url)
             m_projectLock = std::move(keptLock);
             m_lockedProjectPath = keptPath;
         }
-        doOpenFile(QUrl::fromLocalFile(requestedBackup), nullptr, true);
+        doOpenFile(QUrl::fromLocalFile(requestedBackup), nullptr, projectFile);
         if (m_project) {
             if (!m_project->url().isEmpty()) {
                 // Only update if restore succeeded
