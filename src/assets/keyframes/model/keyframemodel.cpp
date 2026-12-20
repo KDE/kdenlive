@@ -142,12 +142,12 @@ void KeyframeModel::setup()
             return;
         }
         // First modify the param value
-        // sendModification();
+        sendModification();
         // Then trigger a refresh of the keyframe view
         Q_EMIT refreshModel();
 
     });
-    // connect(this, &KeyframeModel::modelChanged, this, &KeyframeModel::sendModification);
+    connect(this, &KeyframeModel::modelChanged, this, &KeyframeModel::sendModification);
 }
 
 bool KeyframeModel::addKeyframe(GenTime pos, KeyframeType::KeyframeEnum type, QVariant value, bool notify, Fun &undo, Fun &redo)
@@ -1326,7 +1326,6 @@ void KeyframeModel::parseAnimProperty(const QString &prop, int in, int out, Fun 
             addKeyframe(GenTime(frame, pCore->getCurrentFps()), convertFromMltType(type), value, false, undo, redo);
         }
     }
-    // connect(this, &KeyframeModel::modelChanged, this, &KeyframeModel::sendModification);
 }
 
 void KeyframeModel::resetAnimProperty(const QString &prop)
@@ -1511,9 +1510,10 @@ void KeyframeModel::sendModification()
         return;
     }
     if (auto ptr = m_model.lock()) {
+        // Ensure all instances of the clip are notified
         const QString name = ptr->data(m_index, AssetParameterModel::NameRole).toString();
         if (AssetParameterModel::isAnimated(m_paramType)) {
-            ptr->setParameter(name, getAnimProperty(), false, m_index);
+            ptr->refreshParameter(name, m_index);
         } else {
             Q_ASSERT(false); // Not implemented, TODO
         }

@@ -730,6 +730,61 @@ void AssetParameterModel::setParameter(const QString &name, const QString &param
     }
 }
 
+void AssetParameterModel::refreshParameter(const QString &name, QModelIndex paramIndex)
+{
+    if (!paramIndex.isValid()) {
+        paramIndex = index(m_rows.indexOf(name), 0);
+    }
+    QStringList paramName = {name};
+    if (m_builtIn) {
+        bool isDisabled = m_asset->get_int("disable") == 1;
+        if (!isDisabled) {
+            if (isDefault()) {
+                m_asset->set("disable", 1);
+            }
+        } else {
+            // Asset disabled
+            if (!isDefault()) {
+                m_asset->clear("disable");
+            }
+        }
+    }
+    bool updateChildRequired = true;
+    if (m_assetId.startsWith(QStringLiteral("sox_"))) {
+        // Warning, SOX effect, need unplug/replug
+        QStringList effectParam = {m_assetId.section(QLatin1Char('_'), 1)};
+        for (const QString &pName : m_paramOrder) {
+            effectParam << m_asset->get(pName.toUtf8().constData());
+        }
+        m_asset->set("effect", effectParam.join(QLatin1Char(' ')).toUtf8().constData());
+        Q_EMIT replugEffect(shared_from_this());
+        updateChildRequired = false;
+    } else if (m_assetId.startsWith(QStringLiteral("ladspa"))) {
+        // these effects don't understand param change and need to be rebuild
+        Q_EMIT replugEffect(shared_from_this());
+        updateChildRequired = false;
+    }
+    if (updateChildRequired) {
+        Q_EMIT updateChildren({paramName});
+    }
+    // Update timeline view if necessary
+    if (m_ownerId.type == KdenliveObjectType::NoItem) {
+        // Used for generator clips
+        Q_EMIT modelChanged();
+    } else {
+        // Update fades in timeline
+        pCore->updateItemModel(m_ownerId, m_assetId, name);
+        if (!m_isAudio) {
+            // Trigger monitor refresh
+            pCore->refreshProjectItem(m_ownerId);
+            // Invalidate timeline preview
+            pCore->invalidateItem(m_ownerId);
+        } else {
+            pCore->invalidateAudio(m_ownerId);
+        }
+    }
+}
+
 AssetParameterModel::~AssetParameterModel() = default;
 
 QVariant AssetParameterModel::data(const QModelIndex &index, int role) const
