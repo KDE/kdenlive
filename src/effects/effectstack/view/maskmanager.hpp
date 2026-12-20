@@ -29,6 +29,7 @@ public:
     bool jobRunning() const;
     /** @brief return true if a mask job is running */
     bool isLocked() const;
+    ObjectId stackOwner() const;
 
 public Q_SLOTS:
     bool launchSimpleSam();

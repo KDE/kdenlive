@@ -284,7 +284,7 @@ void AssetPanel::showEffectStack(const QString &itemName, const std::shared_ptr<
     }
     if (effectsModel == nullptr) {
         // Item is not ready
-        if (m_effectStackWidget->isVisible()) {
+        if (m_effectStackWidget->isVisible() || m_maskManager->isVisible()) {
             clear();
         }
         return;
@@ -434,6 +434,9 @@ ObjectId AssetPanel::effectStackOwner()
     }
     if (m_mixWidget->isVisible()) {
         return m_mixWidget->stackOwner();
+    }
+    if (m_maskManager->isVisible()) {
+        return m_maskManager->stackOwner();
     }
     return ObjectId();
 }

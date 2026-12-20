@@ -701,3 +701,8 @@ void MaskManager::slotOpenFolder()
     const QString filePath = current->data(0, Qt::UserRole).toString();
     pCore->highlightFileInExplorer({QUrl::fromLocalFile(filePath)});
 }
+
+ObjectId MaskManager::stackOwner() const
+{
+    return m_owner;
+}
