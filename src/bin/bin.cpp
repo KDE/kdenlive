@@ -3623,7 +3623,10 @@ void Bin::selectProxyModel(const QModelIndex &id)
     if (isLoading) {
         // return;
     }
-    if (id.isValid()) {
+    if (!id.isValid()) {
+        // No item selected in bin
+        clearMonitor();
+    } else {
         std::shared_ptr<AbstractProjectItem> currentItem = m_itemModel->getBinItemByIndex(m_proxyModel->mapToSource(id));
         if (currentItem) {
             if (pCore->getMonitor(Kdenlive::ClipMonitor)->activeClipId(true) == currentItem->clipId(true)) {
@@ -3741,9 +3744,6 @@ void Bin::selectProxyModel(const QModelIndex &id)
             }
             return;
         }
-    } else {
-        // No item selected in bin
-        clearMonitor();
     }
     m_editAction->setEnabled(false);
     if (m_clipsActionsMenu) {
