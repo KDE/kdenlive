@@ -228,6 +228,9 @@ void AutomaskHelper::launchSam(const QDir &previewFolder, int offset, const Obje
                     .arg(KdenliveSettings::maskBorderColor().blue())
                     .arg(KdenliveSettings::maskBorderColor().alpha());
     }
+    if (KdenliveSettings::maskFeather() > 0) {
+        args << QStringLiteral("--feather") << QString::number(KdenliveSettings::maskFeather());
+    }
     args << QStringLiteral("--color")
          << QStringLiteral("%1,%2,%3,%4")
                 .arg(KdenliveSettings::maskColor().red())
@@ -354,6 +357,7 @@ void AutomaskHelper::generateImage()
     } else {
         args << QStringLiteral("--border") << QString::number(0);
     }
+    args << QStringLiteral("--feather") << QString::number(KdenliveSettings::maskFeather());
     args << QStringLiteral("--color")
          << QStringLiteral("%1,%2,%3,%4")
                 .arg(KdenliveSettings::maskColor().red())
@@ -383,6 +387,7 @@ void AutomaskHelper::updateMaskParams()
     } else {
         args << QStringLiteral("--border") << QString::number(0);
     }
+    args << QStringLiteral("--feather") << QString::number(KdenliveSettings::maskFeather());
     args << QStringLiteral("--color")
          << QStringLiteral("%1,%2,%3,%4")
                 .arg(KdenliveSettings::maskColor().red())

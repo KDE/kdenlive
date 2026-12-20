@@ -49,6 +49,7 @@ MaskManager::MaskManager(QWidget *parent)
     maskColor->setColor(KdenliveSettings::maskColor());
     borderColor->setColor(KdenliveSettings::maskBorderColor());
     borderWidth->setValue(KdenliveSettings::maskBorderWidth());
+    maskFeather->setValue(KdenliveSettings::maskFeather());
     m_paramsTimer.setSingleShot(true);
     m_paramsTimer.setInterval(500);
     connect(maskColor, &KColorButton::changed, this, [this](QColor color) {
@@ -63,10 +64,15 @@ MaskManager::MaskManager(QWidget *parent)
         KdenliveSettings::setMaskBorderWidth(width);
         m_paramsTimer.start();
     });
+    connect(maskFeather, &QSpinBox::valueChanged, this, [this](int feather) {
+        KdenliveSettings::setMaskFeather(feather);
+        m_paramsTimer.start();
+    });
     connect(resetMask, &QToolButton::clicked, this, [this]() {
         maskColor->setColor(QColor(255, 100, 100, 180));
         borderColor->setColor(QColor(255, 100, 100, 100));
         borderWidth->setValue(0);
+        maskFeather->setValue(0);
     });
     samProgress->hide();
     buttonAbort->hide();

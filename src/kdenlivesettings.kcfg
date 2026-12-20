@@ -1568,6 +1568,10 @@
        <label>Default border width for mask.</label>
        <default>0</default>
      </entry>
+     <entry name="maskFeather" type="Int">
+       <label>Default feather radius for mask borders.</label>
+       <default>0</default>
+     </entry>
      <entry name="maskBorderColor" type="Color">
        <label>Default border color for mask.</label>
        <default>#64FF6464</default>

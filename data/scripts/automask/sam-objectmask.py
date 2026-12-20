@@ -44,6 +44,7 @@ if __name__ == "__main__":
     parser.add_argument("--color", help="mask color", default="255,100,100,180")
     parser.add_argument("--bordercolor", help="mask border color", default="255,100,100,100")
     parser.add_argument("--border", help="mask border width", default="0")
+    parser.add_argument("--feather", help="mask border feather radius", default="0")
     parser.add_argument('--offload', help="offload memory to CPU", action='store_true')
     args = parser.parse_args()
     #if (args.point_coordinates is None or args.labels is None) and args.box_coordinates is None:
@@ -74,6 +75,7 @@ if __name__ == "__main__":
     if args.device != None:
         requestedDevice = args.device
     borders = int(args.border)
+    feather = int(args.feather)
     mask_color = process_list(args.color)
     border_color = process_list(args.bordercolor)
 
@@ -135,6 +137,21 @@ def save_mask(mask, filename, obj_id=None):
         #contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
         # Try to smooth contours
         #contours = [cv2.approxPolyDP(contour, epsilon=0.01, closed=True) for contour in contours]
+
+    if feather > 0:
+        import cv2
+        k = feather * 2 + 1
+        img_f = mask_image.astype(np.float32)
+        alpha = img_f[:, :, 3]
+        # Blur premultiplied RGB and alpha to avoid dark halos on feathered edges
+        alpha_norm = alpha[:, :, np.newaxis] / 255.0
+        premult_rgb = img_f[:, :, :3] * alpha_norm
+        blurred_rgb = cv2.GaussianBlur(premult_rgb, (k, k), 0)
+        blurred_alpha = cv2.GaussianBlur(alpha, (k, k), 0)
+        out_rgb = np.zeros_like(blurred_rgb)
+        nonzero = blurred_alpha > 0
+        out_rgb[nonzero] = blurred_rgb[nonzero] / (blurred_alpha[nonzero, np.newaxis] / 255.0)
+        mask_image = np.dstack((np.clip(out_rgb, 0, 255), np.clip(blurred_alpha, 0, 255)))
 
     pil_img = Image.fromarray(np.uint8(mask_image))
     pil_img.save(filename)
@@ -212,6 +229,7 @@ while 1:
     if line.startswith("edit="):
         inArgs = parser.parse_args(line[5:].split())
         borders = int(inArgs.border)
+        feather = int(inArgs.feather)
         mask_color = process_list(inArgs.color)
         border_color = process_list(inArgs.bordercolor)
         if preview_frame >= 0 and (preview_frame in points or preview_frame in box):
@@ -228,6 +246,7 @@ while 1:
             process_csv(box, inArgs.box_coordinates, 4)
         preview_frame = int(inArgs.preview_frame)
         borders = int(inArgs.border)
+        feather = int(inArgs.feather)
         mask_color = process_list(inArgs.color)
         border_color = process_list(inArgs.bordercolor)
         generate_preview(predictor)
