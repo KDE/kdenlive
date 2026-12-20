@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-11-15 09:42+0200\n"
+"PO-Revision-Date: 2026-12-19 08:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -26757,7 +26757,7 @@ msgstr "Африкаанс"
 #: src/pythoninterfaces/speechtotextwhisper.cpp:60
 #, kde-format
 msgid "Amharic"
-msgstr "Ахмарский"
+msgstr "Амхарский"
 
 #: src/dialogs/speechdialog.cpp:504
 #: src/pythoninterfaces/speechtotextwhisper.cpp:62
@@ -39500,7 +39500,7 @@ msgid ""
 "Figure space (non-breaking). Width of a digit if digits have fixed width in "
 "this font."
 msgstr ""
-"Пробел шириной c цифру, если цифры имеют фиксированную ширину в данном "
+"Пробел шириной с цифру, если цифры имеют фиксированную ширину в данном "
 "шрифте (неразрывный)."
 
 #: src/titler/unicodedialog.cpp:185
