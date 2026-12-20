@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:00+0000\n"
-"PO-Revision-Date: 2026-12-19 09:00+0200\n"
+"PO-Revision-Date: 2026-12-20 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -25962,10 +25962,9 @@ msgstr[2] "%1 дней "
 msgstr[3] "%1 день "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (кадр %1 @ %2 кадров/с)"
+msgstr " (кадр %1 / %2 @ %3 кадров/с)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format

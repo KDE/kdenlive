@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:00+0000\n"
-"PO-Revision-Date: 2026-12-19 06:55+0100\n"
+"PO-Revision-Date: 2026-12-20 06:47+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -24823,10 +24823,9 @@ msgstr[0] "%1 დღე "
 msgstr[1] "%1 დღე "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (კადრი %1 @ %2 კადრი/წმ)"
+msgstr " (კადრი %1 / %2 @ %3 კადრი/წმ)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
