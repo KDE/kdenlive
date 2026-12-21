@@ -21,6 +21,7 @@
 #include "kdenlivesettings.h"
 #include "monitor/monitorproxy.h"
 #include "timelinewidget.h"
+#include "transitions/transitionsrepository.hpp"
 
 #include <QAction>
 #include <QActionGroup>
@@ -86,6 +87,30 @@ void TimelineWidget::updateTransitionFavorites()
         i.next();
         QAction *ac = m_favCompositions->addAction(i.key());
         ac->setData(i.value());
+    }
+    m_clickedTrackIsAudio = false;
+}
+
+void TimelineWidget::updateTransitionsType(bool isAudio)
+{
+    if (isAudio == m_clickedTrackIsAudio) {
+        // Nothing to do
+        return;
+    }
+    m_clickedTrackIsAudio = isAudio;
+    if (m_clickedTrackIsAudio) {
+        const QMap<QString, QString> assets = TransitionsRepository::get()->getAudioTransitions();
+        QMapIterator<QString, QString> i(assets);
+        m_favCompositions->clear();
+        while (i.hasNext()) {
+            i.next();
+            QAction *ac = m_favCompositions->addAction(i.key());
+            ac->setData(i.value());
+        }
+
+    } else {
+        // Standard video transitions
+        updateTransitionFavorites();
     }
 }
 
@@ -261,7 +286,11 @@ void TimelineWidget::populateActions(KActionCollection *actions)
     updateEffectFavorites();
     updateTransitionFavorites();
     connect(m_favEffects, &QMenu::triggered, this, [&](QAction *ac) { timelineController.addEffectToClip(ac->data().toString()); });
-    connect(m_favCompositions, &QMenu::triggered, this, [&](QAction *ac) { timelineController.addCompositionToClip(ac->data().toString()); });
+    connect(m_favCompositions, &QMenu::triggered, this, [&](QAction *ac) {
+        QPoint posInWidget = mapFromGlobal(m_clickPos);
+        int addClipFrame = timelineController.getMousePos(posInWidget);
+        timelineController.insertNewCompositionAtPos(timelineController.activeTrack(), addClipFrame, ac->data().toString());
+    });
     connect(m_guideMenu, &QMenu::triggered, this, [&](QAction *ac) { timelineController.setPosition(ac->data().toInt()); });
     connect(m_thumbsMenu, &QMenu::triggered, this, [&](QAction *ac) {
         if (!ac->isCheckable()) {
@@ -372,8 +401,10 @@ void TimelineWidget::showClipMenu(int cid)
     bool isAudioTrack = false;
     if (tid > -1) {
         isAudioTrack = model()->isAudioTrack(tid);
+    } else if (model()->isTrack(timelineController.activeTrack())) {
+        isAudioTrack = model()->isAudioTrack(timelineController.activeTrack());
     }
-    m_favCompositions->setEnabled(!isAudioTrack);
+    updateTransitionsType(isAudioTrack);
     for (auto ac : std::as_const(effects)) {
         const QString &id = ac->data().toString();
         if (EffectsRepository::get()->isAudioEffect(id) != isAudioTrack) {
@@ -535,6 +566,11 @@ void TimelineWidget::showTimelineMenu()
         }
         m_guideMenu->addAction(ac);
     }
+    bool isAudioTrack = false;
+    if (model()->isTrack(timelineController.activeTrack())) {
+        isAudioTrack = model()->isAudioTrack(timelineController.activeTrack());
+    }
+    updateTransitionsType(isAudioTrack);
     QObject::disconnect(m_addMenuConnection);
     m_addMenuConnection = connect(m_addClipMenu, &QMenu::aboutToShow, this, [this]() {
         QPoint posInWidget = mapFromGlobal(m_clickPos);
