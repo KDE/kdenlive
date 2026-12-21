@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:01+0000\n"
+"POT-Creation-Date: 2026-12-21 06:49+0000\n"
 "PO-Revision-Date: 2026-07-12 09:49+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -22728,7 +22728,7 @@ msgid "Duplicating sequence failed"
 msgstr "Nie udało się powielić szeregu"
 
 #: src/bin/bin.cpp:3173 src/bin/bin.cpp:3188
-#: src/timeline2/view/timelinecontroller.cpp:985
+#: src/timeline2/view/timelinecontroller.cpp:996
 #, kde-format
 msgid "Duplicate clip"
 msgstr "Powiel wycinek"
@@ -22892,7 +22892,7 @@ msgid "Cannot set rating on this item"
 msgstr "Nie można ustawić oceny na tym elemencie"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:252
+#: src/timeline2/view/timelinewidget.cpp:277
 #, kde-format
 msgid "Add Clip"
 msgstr "Dodaj wycinek"
@@ -23045,8 +23045,8 @@ msgstr[2] "Przenieś wycinki"
 msgid "No valid clip to insert"
 msgstr "Brak prawidłowych wycinków do wstawienia"
 
-#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1908
-#: src/timeline2/view/timelinecontroller.cpp:4076
+#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1919
+#: src/timeline2/view/timelinecontroller.cpp:4087
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "Wybierz wycinek, na który chcesz nałożyć efekt"
@@ -23244,8 +23244,8 @@ msgstr "Nie można znaleźć wycinka do dodania znacznika"
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
 #: src/bin/bin.cpp:6753 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
-#: src/timeline2/view/timelinecontroller.cpp:1556
-#: src/timeline2/view/timelinecontroller.cpp:1872
+#: src/timeline2/view/timelinecontroller.cpp:1567
+#: src/timeline2/view/timelinecontroller.cpp:1883
 #: src/ui/exportguidesdialog_ui.ui:18 src/ui/markerdialog_ui.ui:24
 #: src/ui/multiplemarkerdialog_ui.ui:18
 #, kde-format
@@ -23566,8 +23566,8 @@ msgid "Delete marker"
 msgstr "Usuń znacznik"
 
 #: src/bin/model/markerlistmodel.cpp:437
-#: src/timeline2/view/timelinecontroller.cpp:1723
-#: src/timeline2/view/timelinecontroller.cpp:1727
+#: src/timeline2/view/timelinecontroller.cpp:1734
+#: src/timeline2/view/timelinecontroller.cpp:1738
 #, kde-format
 msgid "Move marker"
 msgstr "Przesuń znacznik"
@@ -23600,7 +23600,7 @@ msgstr "Usuń wszystkie znaczniki"
 #: src/bin/model/markerlistmodel.cpp:1076
 #: src/bin/model/markerlistmodel.cpp:1118
 #: src/bin/model/markerlistmodel.cpp:1148
-#: src/timeline2/view/timelinecontroller.cpp:1862
+#: src/timeline2/view/timelinecontroller.cpp:1873
 #, kde-format
 msgid "No marker found at current position"
 msgstr "Nie znaleziono znacznika bieżącym miejscu"
@@ -23684,7 +23684,7 @@ msgstr "Przesuń napisy"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:786
+#: src/effects/effectstack/view/effectstackview.cpp:789
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -24831,7 +24831,7 @@ msgstr "Wyeksportuj dane znaczników"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:821
+#: src/effects/effectstack/view/effectstackview.cpp:824
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -24843,8 +24843,8 @@ msgstr "Wyeksportuj dane znaczników"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6020
-#: src/timeline2/view/timelinecontroller.cpp:6025
+#: src/timeline2/view/timelinecontroller.cpp:6031
+#: src/timeline2/view/timelinecontroller.cpp:6036
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -29128,8 +29128,8 @@ msgid "No name provided, effect not saved."
 msgstr "Nie wpisano żadnej nazwy, więc nie zapisano efektu."
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:968
-#: src/effects/effectstack/view/effectstackview.cpp:1055
+#: src/effects/effectstack/view/effectstackview.cpp:971
+#: src/effects/effectstack/view/effectstackview.cpp:1058
 #, kde-format
 msgid "Remove Background"
 msgstr "Usuń tło"
@@ -29139,47 +29139,47 @@ msgstr "Usuń tło"
 msgid "Exporting…"
 msgstr "Eksportowanie…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:696
-#: src/timeline2/view/timelinecontroller.cpp:3922
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3933
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "Włącz stos efektów"
 
-#: src/effects/effectstack/view/effectstackview.cpp:696
-#: src/timeline2/view/timelinecontroller.cpp:3922
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3933
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "Wyłącz stos efektów"
 
-#: src/effects/effectstack/view/effectstackview.cpp:735
+#: src/effects/effectstack/view/effectstackview.cpp:738
 #, kde-format
 msgid "No effect selected."
 msgstr "Nie wybrano żadnego efektu."
 
-#: src/effects/effectstack/view/effectstackview.cpp:749
+#: src/effects/effectstack/view/effectstackview.cpp:752
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Zapisz bieżący stos efektów"
 
-#: src/effects/effectstack/view/effectstackview.cpp:754
+#: src/effects/effectstack/view/effectstackview.cpp:757
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "Nazwa dla zapisanego stosu:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:755
+#: src/effects/effectstack/view/effectstackview.cpp:758
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Opis:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:767
+#: src/effects/effectstack/view/effectstackview.cpp:770
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "Nie wpisano żadnej nazwy, więc nie zapisano stosu efektów."
 
-#: src/effects/effectstack/view/effectstackview.cpp:774
+#: src/effects/effectstack/view/effectstackview.cpp:777
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29188,28 +29188,28 @@ msgstr ""
 "Nie podano żadnego opisu.\n"
 "Czy zapisać efekt bez niego?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:991
+#: src/effects/effectstack/view/effectstackview.cpp:968
+#: src/effects/effectstack/view/effectstackview.cpp:994
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "Przerwij tworzenie maski"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1038
+#: src/effects/effectstack/view/effectstackview.cpp:1041
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "Odbij w poziomie"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1044
+#: src/effects/effectstack/view/effectstackview.cpp:1047
 #, kde-format
 msgid "Vertical Flip"
 msgstr "Odbicie w pionie"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1056
+#: src/effects/effectstack/view/effectstackview.cpp:1059
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "Usuń tło przy użyciu modelu AI"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1069
+#: src/effects/effectstack/view/effectstackview.cpp:1072
 #, kde-format
 msgid "Flip"
 msgstr "Odbij"
@@ -29805,13 +29805,13 @@ msgstr "Ustawienia monitora"
 #. i18n: ectx: Menu (markers)
 #. i18n: ectx: attribute (title), widget (QWidget, tab_5)
 #: src/kdenliveui.rc:313 src/mainwindow.cpp:294
-#: src/timeline2/view/timelinewidget.cpp:128 src/ui/projectsettings_ui.ui:598
+#: src/timeline2/view/timelinewidget.cpp:153 src/ui/projectsettings_ui.ui:598
 #, kde-format
 msgid "Markers"
 msgstr "Znaczniki"
 
 #. i18n: ectx: Menu (marker_category_menu)
-#: src/kdenliveui.rc:318 src/timeline2/view/timelinewidget.cpp:132
+#: src/kdenliveui.rc:318 src/timeline2/view/timelinewidget.cpp:157
 #, kde-format
 msgid "Add Markers by Category"
 msgstr "Dodaj znaczniki po kategorii"
@@ -30716,7 +30716,7 @@ msgstr "Rozpocznij je teraz"
 msgid "Delete them"
 msgstr "Usuń je"
 
-#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2570
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2581
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "Wybierz wycinek do efektu porównania"
@@ -30840,12 +30840,12 @@ msgstr "Nie znaleziono znacznika w wybranym czasie"
 msgid "An error occurred while deleting markers"
 msgstr "Wystąpił błąd podczas usuwania znaczników"
 
-#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1482
-#: src/timeline2/view/timelinecontroller.cpp:1490
-#: src/timeline2/view/timelinecontroller.cpp:1511
-#: src/timeline2/view/timelinecontroller.cpp:1551
-#: src/timeline2/view/timelinecontroller.cpp:1586
-#: src/timeline2/view/timelinecontroller.cpp:1606
+#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1493
+#: src/timeline2/view/timelinecontroller.cpp:1501
+#: src/timeline2/view/timelinecontroller.cpp:1522
+#: src/timeline2/view/timelinecontroller.cpp:1562
+#: src/timeline2/view/timelinecontroller.cpp:1597
+#: src/timeline2/view/timelinecontroller.cpp:1617
 #, kde-format
 msgid "Cannot find clip to edit marker"
 msgstr "Nie można znaleźć wycinka do edycji znacznika"
@@ -30856,14 +30856,14 @@ msgid "Marker category does not exist"
 msgstr "Kategoria znaczników nie istnieje"
 
 #: src/mainwindow.cpp:2075 src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3753
+#: src/timeline2/view/timelinecontroller.cpp:3764
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Zastąp zakres"
 
 #: src/mainwindow.cpp:2077 src/mainwindow.cpp:2096
 #: src/timeline2/model/timelinefunctions.cpp:899
-#: src/timeline2/view/timelinecontroller.cpp:3755
+#: src/timeline2/view/timelinecontroller.cpp:3766
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Nie można wstawić zakresu"
@@ -30874,7 +30874,7 @@ msgid "No clip selected in project bin"
 msgstr "Nie wybrano wycinka w pojemniku projektu"
 
 #: src/mainwindow.cpp:2094 src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3753
+#: src/timeline2/view/timelinecontroller.cpp:3764
 #, kde-format
 msgid "Insert zone"
 msgstr "Wstaw zakres"
@@ -32265,7 +32265,7 @@ msgid "Fit all Tracks in View"
 msgstr "Zmieść wszystkie ścieżki w widoku"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5745
+#: src/timeline2/view/timelinecontroller.cpp:5756
 #, kde-format
 msgid "Sequence effects"
 msgstr "Efekty ciągu"
@@ -32327,8 +32327,8 @@ msgstr "Usuń znacznik na osi czasu"
 msgid "Delete All Timeline Markers"
 msgstr "Usuń wszystkie znaczniki na osi czasu"
 
-#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:188
-#: src/timeline2/view/timelinewidget.cpp:218
+#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:213
+#: src/timeline2/view/timelinewidget.cpp:243
 #, kde-format
 msgid "Identify Gaps"
 msgstr ""
@@ -33168,7 +33168,7 @@ msgid "Cannot change zone when creating a mask"
 msgstr "Nie można zmienić strefy przy tworzeniu maski"
 
 #: src/monitor/monitor.cpp:981 src/monitor/monitor.cpp:1017
-#: src/timeline2/view/timelinecontroller.cpp:2187
+#: src/timeline2/view/timelinecontroller.cpp:2198
 #, kde-format
 msgid "Set Zone"
 msgstr "Ustaw zakres"
@@ -33247,7 +33247,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "Nie można uzyskać producenta dla monitora wycinka"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6544
+#: src/timeline2/view/timelinecontroller.cpp:6555
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
@@ -33258,13 +33258,13 @@ msgid "Create Range Marker from Zone"
 msgstr ""
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6559
+#: src/timeline2/view/timelinecontroller.cpp:6570
 #, kde-format
 msgid "Range marker created from zone"
 msgstr ""
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6573
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Nie udało się utworzyć znacznika zakresu z obszaru"
@@ -33414,7 +33414,7 @@ msgid "Go to Zone End"
 msgstr "Przejdź do końca zakresu"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6551
+#: src/timeline2/view/timelinecontroller.cpp:6562
 #, kde-format
 msgid "Zone marker"
 msgstr "Znacznik obszaru"
@@ -34818,7 +34818,7 @@ msgid "Select some timecodes to reassign"
 msgstr "Zaznacz kody czasowe do ponownego przypisania"
 
 #: src/project/dialogs/noteswidget.cpp:259
-#: src/timeline2/view/timelinecontroller.cpp:4719
+#: src/timeline2/view/timelinecontroller.cpp:4730
 #, kde-format
 msgid "No clip selected in timeline"
 msgstr "Nie zaznaczono żadnego wycinka na osi czasu"
@@ -36980,27 +36980,27 @@ msgid "Cut all clips"
 msgstr "Wytnij wszystkie wycinki"
 
 #: src/timeline2/model/timelinefunctions.cpp:776
-#: src/timeline2/view/timelinecontroller.cpp:1833
+#: src/timeline2/view/timelinecontroller.cpp:1844
 #, kde-format
 msgid "Insert space"
 msgstr "Wstaw odstęp"
 
 #: src/timeline2/model/timelinefunctions.cpp:778
-#: src/timeline2/view/timelinecontroller.cpp:1835
+#: src/timeline2/view/timelinecontroller.cpp:1846
 #, kde-format
 msgid "Remove space"
 msgstr "Usuń odstęp"
 
 #: src/timeline2/model/timelinefunctions.cpp:862
-#: src/timeline2/view/timelinecontroller.cpp:3554
+#: src/timeline2/view/timelinecontroller.cpp:3565
 #, kde-format
 msgid "Lift zone"
 msgstr "Podnieś zakres"
 
 #: src/timeline2/model/timelinefunctions.cpp:862
-#: src/timeline2/view/timelinecontroller.cpp:835
-#: src/timeline2/view/timelinecontroller.cpp:3554
-#: src/timeline2/view/timelinecontroller.cpp:3631
+#: src/timeline2/view/timelinecontroller.cpp:846
+#: src/timeline2/view/timelinecontroller.cpp:3565
+#: src/timeline2/view/timelinecontroller.cpp:3642
 #, kde-format
 msgid "Extract zone"
 msgstr "Wydobądź zakres"
@@ -37011,32 +37011,32 @@ msgid "Please activate a track by clicking on a track's label"
 msgstr "Uaktywnij ścieżkę poprzez kliknięcie na jej etykietę"
 
 #: src/timeline2/model/timelinefunctions.cpp:1082
-#: src/timeline2/view/timelinecontroller.cpp:970
-#: src/timeline2/view/timelinecontroller.cpp:1380
-#: src/timeline2/view/timelinecontroller.cpp:1460
-#: src/timeline2/view/timelinecontroller.cpp:1470
-#: src/timeline2/view/timelinecontroller.cpp:1499
-#: src/timeline2/view/timelinecontroller.cpp:1539
-#: src/timeline2/view/timelinecontroller.cpp:1574
-#: src/timeline2/view/timelinecontroller.cpp:1599
-#: src/timeline2/view/timelinecontroller.cpp:1655
-#: src/timeline2/view/timelinecontroller.cpp:2769
-#: src/timeline2/view/timelinecontroller.cpp:3572
-#: src/timeline2/view/timelinecontroller.cpp:3640
-#: src/timeline2/view/timelinecontroller.cpp:3884
-#: src/timeline2/view/timelinecontroller.cpp:3930
-#: src/timeline2/view/timelinecontroller.cpp:3976
-#: src/timeline2/view/timelinecontroller.cpp:3983
-#: src/timeline2/view/timelinecontroller.cpp:4011
-#: src/timeline2/view/timelinecontroller.cpp:4085
-#: src/timeline2/view/timelinecontroller.cpp:4102
-#: src/timeline2/view/timelinecontroller.cpp:4364
-#: src/timeline2/view/timelinecontroller.cpp:4379
-#: src/timeline2/view/timelinecontroller.cpp:4404
-#: src/timeline2/view/timelinecontroller.cpp:4419
-#: src/timeline2/view/timelinecontroller.cpp:4473
-#: src/timeline2/view/timelinecontroller.cpp:4526
-#: src/timeline2/view/timelinecontroller.cpp:4549
+#: src/timeline2/view/timelinecontroller.cpp:981
+#: src/timeline2/view/timelinecontroller.cpp:1391
+#: src/timeline2/view/timelinecontroller.cpp:1471
+#: src/timeline2/view/timelinecontroller.cpp:1481
+#: src/timeline2/view/timelinecontroller.cpp:1510
+#: src/timeline2/view/timelinecontroller.cpp:1550
+#: src/timeline2/view/timelinecontroller.cpp:1585
+#: src/timeline2/view/timelinecontroller.cpp:1610
+#: src/timeline2/view/timelinecontroller.cpp:1666
+#: src/timeline2/view/timelinecontroller.cpp:2780
+#: src/timeline2/view/timelinecontroller.cpp:3583
+#: src/timeline2/view/timelinecontroller.cpp:3651
+#: src/timeline2/view/timelinecontroller.cpp:3895
+#: src/timeline2/view/timelinecontroller.cpp:3941
+#: src/timeline2/view/timelinecontroller.cpp:3987
+#: src/timeline2/view/timelinecontroller.cpp:3994
+#: src/timeline2/view/timelinecontroller.cpp:4022
+#: src/timeline2/view/timelinecontroller.cpp:4096
+#: src/timeline2/view/timelinecontroller.cpp:4113
+#: src/timeline2/view/timelinecontroller.cpp:4375
+#: src/timeline2/view/timelinecontroller.cpp:4390
+#: src/timeline2/view/timelinecontroller.cpp:4415
+#: src/timeline2/view/timelinecontroller.cpp:4430
+#: src/timeline2/view/timelinecontroller.cpp:4484
+#: src/timeline2/view/timelinecontroller.cpp:4537
+#: src/timeline2/view/timelinecontroller.cpp:4560
 #, kde-format
 msgid "No clip selected"
 msgstr "Nie wybrano wycinka"
@@ -37304,7 +37304,7 @@ msgid "Not enough frames at clip %1 to apply the mix"
 msgstr "Niewystarczająco klatek w wycinku %1 do zastosowania mieszania"
 
 #: src/timeline2/model/timelinemodel.cpp:1344
-#: src/timeline2/view/timelinecontroller.cpp:2064
+#: src/timeline2/view/timelinecontroller.cpp:2075
 #, kde-format
 msgid "No active track"
 msgstr "Brak uaktywnionej ścieżki"
@@ -37331,7 +37331,7 @@ msgstr "Przesuń wycinek"
 #: src/timeline2/model/timelinemodel.cpp:2273
 #: src/timeline2/model/timelinemodel.cpp:2286
 #: src/timeline2/model/timelinemodel.cpp:2294
-#: src/timeline2/view/timelinecontroller.cpp:3961
+#: src/timeline2/view/timelinecontroller.cpp:3972
 #, kde-format
 msgid "No available track for insert operation"
 msgstr "Brak ścieżek do wykonania wstawienia"
@@ -37390,7 +37390,7 @@ msgstr "Usuń element składu"
 
 #: src/timeline2/model/timelinemodel.cpp:2867
 #: src/timeline2/model/timelinemodel.cpp:3141
-#: src/timeline2/view/timelinecontroller.cpp:5037
+#: src/timeline2/view/timelinecontroller.cpp:5048
 #, kde-format
 msgid "Move group"
 msgstr "Przesuń grupę"
@@ -37481,7 +37481,7 @@ msgid "Ungroup clips"
 msgstr "Rozgrupuj wycinki"
 
 #: src/timeline2/model/timelinemodel.cpp:5140
-#: src/timeline2/view/timelinecontroller.cpp:1067
+#: src/timeline2/view/timelinecontroller.cpp:1078
 #, kde-format
 msgid "Delete Track"
 msgstr "Usuń ścieżkę"
@@ -37547,7 +37547,7 @@ msgid "Change speed failed"
 msgstr "Nie udało się zmienić szybkości"
 
 #: src/timeline2/model/timelinemodel.cpp:7274
-#: src/timeline2/view/timelinecontroller.cpp:3472
+#: src/timeline2/view/timelinecontroller.cpp:3483
 #, kde-format
 msgid "Change clip speed"
 msgstr "Zmień szybkość wycinka"
@@ -38077,262 +38077,274 @@ msgstr "Włącz ścieżkę"
 msgid "No item under timeline cursor in active track"
 msgstr "Brake elementu pod myszą na obrabianej ścieżce"
 
-#: src/timeline2/view/timelinecontroller.cpp:675
-#: src/timeline2/view/timelinecontroller.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:573
+#, fuzzy, kde-format
+#| msgid "Cannot move clip at position %1, track %2"
+msgid "Cannot add a video composition on this track"
+msgstr "Nie można przenieść wycinka na pozycię %1, ścieżka %2"
+
+#: src/timeline2/view/timelinecontroller.cpp:575
+#, fuzzy, kde-format
+#| msgid "Cannot move transition at position %1, track %2"
+msgid "Cannot add an audio composition on this track"
+msgstr "Nie można przenieść przejścia na pozycję %1, ścieżka %2"
+
+#: src/timeline2/view/timelinecontroller.cpp:686
+#: src/timeline2/view/timelinecontroller.cpp:710
 #, kde-format
 msgid "Could not add composition at selected position"
 msgstr "Nie można dodać elementu składu w wybranym miejscu"
 
-#: src/timeline2/view/timelinecontroller.cpp:774
-#: src/timeline2/view/timelinecontroller.cpp:1264
-#: src/timeline2/view/timelinecontroller.cpp:1281
-#: src/timeline2/view/timelinecontroller.cpp:1305
-#: src/timeline2/view/timelinecontroller.cpp:1389
+#: src/timeline2/view/timelinecontroller.cpp:785
+#: src/timeline2/view/timelinecontroller.cpp:1275
+#: src/timeline2/view/timelinecontroller.cpp:1292
+#: src/timeline2/view/timelinecontroller.cpp:1316
+#: src/timeline2/view/timelinecontroller.cpp:1400
 #, kde-format
 msgid "Cannot perform operation while dragging in timeline"
 msgstr "Nie można wykonać działania, przeciągając na osi czasu"
 
-#: src/timeline2/view/timelinecontroller.cpp:986
+#: src/timeline2/view/timelinecontroller.cpp:997
 #, fuzzy, kde-format
 #| msgid "Could not find master clip"
 msgid "Could not duplicate clip"
 msgstr "Nie można znaleźć głównego wycinka"
 
-#: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5908
+#: src/timeline2/view/timelinecontroller.cpp:1055
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Could not insert track"
 msgstr "Nie można wstawić ścieżki"
 
-#: src/timeline2/view/timelinecontroller.cpp:1067
+#: src/timeline2/view/timelinecontroller.cpp:1078
 #, kde-format
 msgid "Delete Tracks"
 msgstr "Usuń utwory"
 
-#: src/timeline2/view/timelinecontroller.cpp:1132
+#: src/timeline2/view/timelinecontroller.cpp:1143
 #, kde-format
 msgid "Select an audio track to display record controls"
 msgstr ""
 "Wybierz ścieżkę dźwiękową, aby wyświetlić elementy sterowania nagraniem"
 
-#: src/timeline2/view/timelinecontroller.cpp:1269
+#: src/timeline2/view/timelinecontroller.cpp:1280
 #, kde-format
 msgid "Select at least 2 items to group"
 msgstr "Wybierz co najmniej 2 elementy do zgrupowania"
 
-#: src/timeline2/view/timelinecontroller.cpp:1616
+#: src/timeline2/view/timelinecontroller.cpp:1627
 #, kde-format
 msgid "No range marker found at position"
 msgstr "Nie znaleziono znacznika zakresu w danym miejscu"
 
-#: src/timeline2/view/timelinecontroller.cpp:1788
+#: src/timeline2/view/timelinecontroller.cpp:1799
 #, kde-format
 msgid "No marker at frame %1"
 msgstr "Nie ma żadnego znacznika na klatce %1"
 
-#: src/timeline2/view/timelinecontroller.cpp:2148
+#: src/timeline2/view/timelinecontroller.cpp:2159
 #, kde-format
 msgid "No item selected in timeline"
 msgstr "Nie zaznaczono żadnej rzeczy na osi czasu"
 
-#: src/timeline2/view/timelinecontroller.cpp:2286
+#: src/timeline2/view/timelinecontroller.cpp:2297
 #, kde-format
 msgid "No clip to cut"
 msgstr "Brak wycinka do wycięcia"
 
-#: src/timeline2/view/timelinecontroller.cpp:2688
+#: src/timeline2/view/timelinecontroller.cpp:2699
 #, kde-format
 msgid "In:%1, Out:%2 (%3%4)"
 msgstr "We.:%1, Wy.:%2 (%3%4)"
 
-#: src/timeline2/view/timelinecontroller.cpp:2776
+#: src/timeline2/view/timelinecontroller.cpp:2787
 #, kde-format
 msgid "Slip can only be performed on video, audio or animation clips"
 msgstr ""
 "Poślizg jest możliwy tylko na wycinkach filmowych, dźwiękowych lub "
 "animowanych"
 
-#: src/timeline2/view/timelinecontroller.cpp:3183
+#: src/timeline2/view/timelinecontroller.cpp:3194
 #, kde-format
 msgid "No clips found to insert space"
 msgstr "Nie znaleziono wycinków do wstawienia przestrzeni"
 
-#: src/timeline2/view/timelinecontroller.cpp:3201
+#: src/timeline2/view/timelinecontroller.cpp:3212
 #, kde-format
 msgid "Cannot remove space at given position"
 msgstr "Nie można usunąć przestrzeni w danym miejscu"
 
-#: src/timeline2/view/timelinecontroller.cpp:3215
+#: src/timeline2/view/timelinecontroller.cpp:3226
 #, kde-format
 msgid "Cannot remove all spaces"
 msgstr "Nie można usunąć wszystkich odstępów"
 
-#: src/timeline2/view/timelinecontroller.cpp:3229
+#: src/timeline2/view/timelinecontroller.cpp:3240
 #, kde-format
 msgid "Cannot remove all clips"
 msgstr "Nie można usunąć wszystkich wycinków"
 
-#: src/timeline2/view/timelinecontroller.cpp:3237
+#: src/timeline2/view/timelinecontroller.cpp:3248
 #, fuzzy, kde-format
 #| msgid "Select an audio track to display record controls"
 msgid "Select an audio track to activate solo mode"
 msgstr ""
 "Wybierz ścieżkę dźwiękową, aby wyświetlić elementy sterowania nagraniem"
 
-#: src/timeline2/view/timelinecontroller.cpp:3289
-#: src/timeline2/view/timelinecontroller.cpp:3294
-#: src/timeline2/view/timelinecontroller.cpp:3320
-#: src/timeline2/view/timelinecontroller.cpp:3325
+#: src/timeline2/view/timelinecontroller.cpp:3300
+#: src/timeline2/view/timelinecontroller.cpp:3305
+#: src/timeline2/view/timelinecontroller.cpp:3331
+#: src/timeline2/view/timelinecontroller.cpp:3336
 #, kde-format
 msgid "No item to edit"
 msgstr "Brak elementu do edycji"
 
-#: src/timeline2/view/timelinecontroller.cpp:3331
-#: src/timeline2/view/timelinecontroller.cpp:3468
+#: src/timeline2/view/timelinecontroller.cpp:3342
+#: src/timeline2/view/timelinecontroller.cpp:3479
 #, kde-format
 msgid "Cannot change speed of item(s)"
 msgstr "Nie można zmienić szybkości elementu"
 
-#: src/timeline2/view/timelinecontroller.cpp:3528
-#: src/timeline2/view/timelinecontroller.cpp:6173
+#: src/timeline2/view/timelinecontroller.cpp:3539
+#: src/timeline2/view/timelinecontroller.cpp:6184
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr ""
 "Uaktywnij ścieżkę dla tego działania poprzez kliknięcie na jej etykietę"
 
-#: src/timeline2/view/timelinecontroller.cpp:3798
+#: src/timeline2/view/timelinecontroller.cpp:3809
 #, kde-format
 msgid "Please select a target track by clicking on a track's target zone"
 msgstr "Wybierz ścieżkę docelową, klikając na zakresie ścieżki docelowej"
 
-#: src/timeline2/view/timelinecontroller.cpp:3825
+#: src/timeline2/view/timelinecontroller.cpp:3836
 #, kde-format
 msgid "Clip not found in project bin"
 msgstr "Nie znaleziono wycinka w pojemniku projektu"
 
-#: src/timeline2/view/timelinecontroller.cpp:3833
+#: src/timeline2/view/timelinecontroller.cpp:3844
 #, kde-format
 msgid "No timecode metadata found in clip"
 msgstr "Nie znaleziono żadnych metadanych kodów czasu w wycinku"
 
-#: src/timeline2/view/timelinecontroller.cpp:3839
+#: src/timeline2/view/timelinecontroller.cpp:3850
 #, kde-format
 msgid "Please select a target track"
 msgstr "Wskaż ścieżkę docelową"
 
-#: src/timeline2/view/timelinecontroller.cpp:3845
+#: src/timeline2/view/timelinecontroller.cpp:3856
 #, kde-format
 msgid "Failed to insert clip at %1 on track %2"
 msgstr "Nie udało się wstawić wycinka w miejscu %1 na ścieżce %2"
 
-#: src/timeline2/view/timelinecontroller.cpp:3896
+#: src/timeline2/view/timelinecontroller.cpp:3907
 #, kde-format
 msgid "Select a favorite composition"
 msgstr "Wybierz ulubiony element składu"
 
-#: src/timeline2/view/timelinecontroller.cpp:3967
+#: src/timeline2/view/timelinecontroller.cpp:3978
 #, kde-format
 msgid "No clip found to perform AV split operation"
 msgstr "Nie znaleziono wycinka do wykonania oddzielenia dźwięku i obrazu"
 
-#: src/timeline2/view/timelinecontroller.cpp:3995
-#: src/timeline2/view/timelinecontroller.cpp:4063
-#: src/timeline2/view/timelinecontroller.cpp:4119
+#: src/timeline2/view/timelinecontroller.cpp:4006
+#: src/timeline2/view/timelinecontroller.cpp:4074
+#: src/timeline2/view/timelinecontroller.cpp:4130
 #, kde-format
 msgid "Cannot move clip to frame %1."
 msgstr "Nie można przenieść wycinka do klatki %1."
 
-#: src/timeline2/view/timelinecontroller.cpp:4016
+#: src/timeline2/view/timelinecontroller.cpp:4027
 #, kde-format
 msgid "Set audio reference before attempting to align"
 msgstr "Wybierz odniesienie dla dźwięku przed próbą wyrównania"
 
-#: src/timeline2/view/timelinecontroller.cpp:4090
-#: src/timeline2/view/timelinecontroller.cpp:4112
+#: src/timeline2/view/timelinecontroller.cpp:4101
+#: src/timeline2/view/timelinecontroller.cpp:4123
 #, kde-format
 msgid "No timecode for clip"
 msgstr "Nie ma żadnego kodu czasowego dla wycinka"
 
-#: src/timeline2/view/timelinecontroller.cpp:4107
+#: src/timeline2/view/timelinecontroller.cpp:4118
 #, kde-format
 msgid "Set timecode reference before attempting to align"
 msgstr "Wybierz odniesienie na osi czasu przed próbą wyrównania"
 
-#: src/timeline2/view/timelinecontroller.cpp:4228
+#: src/timeline2/view/timelinecontroller.cpp:4239
 #, kde-format
 msgid "All streams already assigned, deselect another audio target first"
 msgstr ""
 "Przypisano już wszystkie strumienie, więc najpierw odznacz inny cel dźwięku"
 
-#: src/timeline2/view/timelinecontroller.cpp:4387
+#: src/timeline2/view/timelinecontroller.cpp:4398
 #, kde-format
 msgid "Delete effects"
 msgstr "Usuń efekty"
 
-#: src/timeline2/view/timelinecontroller.cpp:4425
-#: src/timeline2/view/timelinecontroller.cpp:4431
-#: src/timeline2/view/timelinecontroller.cpp:4437
+#: src/timeline2/view/timelinecontroller.cpp:4436
+#: src/timeline2/view/timelinecontroller.cpp:4442
+#: src/timeline2/view/timelinecontroller.cpp:4448
 #, kde-format
 msgid "No information in clipboard"
 msgstr "Brak danych w schowku"
 
-#: src/timeline2/view/timelinecontroller.cpp:4462
+#: src/timeline2/view/timelinecontroller.cpp:4473
 #, kde-format
 msgid "Paste effects"
 msgstr "Wklej efekty"
 
-#: src/timeline2/view/timelinecontroller.cpp:4464
+#: src/timeline2/view/timelinecontroller.cpp:4475
 #, kde-format
 msgid "Cannot paste effect on selected clip"
 msgstr "Nie można wkleić efektu do wybranego wycinka"
 
-#: src/timeline2/view/timelinecontroller.cpp:4511
+#: src/timeline2/view/timelinecontroller.cpp:4522
 #, kde-format
 msgid "Open sequence"
 msgstr "Otwórz szereg"
 
-#: src/timeline2/view/timelinecontroller.cpp:4533
+#: src/timeline2/view/timelinecontroller.cpp:4544
 #, kde-format
 msgid "Item is not a title clip"
 msgstr "Rzecz nie jest wycinkiem tytułowym"
 
-#: src/timeline2/view/timelinecontroller.cpp:4625
+#: src/timeline2/view/timelinecontroller.cpp:4636
 #, kde-format
 msgid "%1 items selected (%2) |"
 msgstr "%1 wybranych rzeczy: (%2) |"
 
-#: src/timeline2/view/timelinecontroller.cpp:4735
+#: src/timeline2/view/timelinecontroller.cpp:4746
 #, kde-format
 msgid ""
 "No replacement clip selected in project bin. Select a clip in the bin and "
 "try this action again, or import a new clip."
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:4736
-#: src/timeline2/view/timelinecontroller.cpp:4792
+#: src/timeline2/view/timelinecontroller.cpp:4747
+#: src/timeline2/view/timelinecontroller.cpp:4803
 #, fuzzy, kde-format
 #| msgid "Replace clip"
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "Zastąp wycinek"
 
-#: src/timeline2/view/timelinecontroller.cpp:4736
+#: src/timeline2/view/timelinecontroller.cpp:4747
 #, fuzzy, kde-format
 #| msgid "Import selected clips"
 msgid "Import New Clip"
 msgstr "Zaimportuj zaznaczone wycinki"
 
-#: src/timeline2/view/timelinecontroller.cpp:4779
+#: src/timeline2/view/timelinecontroller.cpp:4790
 #, kde-format
 msgid "Incompatible clip types for replacement"
 msgstr "Niezgodne rodzaje wycinków do zastąpienia"
 
-#: src/timeline2/view/timelinecontroller.cpp:4786
+#: src/timeline2/view/timelinecontroller.cpp:4797
 #, kde-format
 msgid "Replace clip <b>%1</b> with <b>%2</b>?"
 msgstr "Czy zastąpić wycinek <b>%1</b> wycinkiem <b>%2</b>?"
 
-#: src/timeline2/view/timelinecontroller.cpp:4789
+#: src/timeline2/view/timelinecontroller.cpp:4800
 #, kde-format
 msgid "Replace <b>%1</b> clip with <b>%2</b>?"
 msgid_plural "Replace <b>%1</b> clips with <b>%2</b>?"
@@ -38340,23 +38352,23 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: src/timeline2/view/timelinecontroller.cpp:4792
+#: src/timeline2/view/timelinecontroller.cpp:4803
 #, fuzzy, kde-format
 #| msgid "Replace clip"
 msgid "Replace Clip"
 msgstr "Zastąp wycinek"
 
-#: src/timeline2/view/timelinecontroller.cpp:5016
+#: src/timeline2/view/timelinecontroller.cpp:5027
 #, kde-format
 msgid "Move item"
 msgstr "Przesuń element"
 
-#: src/timeline2/view/timelinecontroller.cpp:5594
+#: src/timeline2/view/timelinecontroller.cpp:5605
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Nie można przechwycić na zablokowanej ścieżce"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5616
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38365,22 +38377,22 @@ msgstr ""
 "Nie można nagrać tutaj: nagrywanie mogłoby zastąpić wycinki. Usuń wycinki po "
 "bieżącym miejscu i wybierz inną ścieżkę"
 
-#: src/timeline2/view/timelinecontroller.cpp:5699
+#: src/timeline2/view/timelinecontroller.cpp:5710
 #, kde-format
 msgid "Record audio"
 msgstr "Nagraj dźwięk"
 
-#: src/timeline2/view/timelinecontroller.cpp:5848
+#: src/timeline2/view/timelinecontroller.cpp:5859
 #, kde-format
 msgid "Expand clip"
 msgstr "Rozszerz wycinek"
 
-#: src/timeline2/view/timelinecontroller.cpp:5851
+#: src/timeline2/view/timelinecontroller.cpp:5862
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Nie można rozszerzyć wycinka"
 
-#: src/timeline2/view/timelinecontroller.cpp:5906
+#: src/timeline2/view/timelinecontroller.cpp:5917
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -38388,23 +38400,23 @@ msgstr[0] "Wstaw ścieżkę"
 msgstr[1] "Wstaw ścieżki"
 msgstr[2] "Wstaw ścieżki"
 
-#: src/timeline2/view/timelinecontroller.cpp:5974
+#: src/timeline2/view/timelinecontroller.cpp:5985
 #, fuzzy, kde-format
 #| msgid "No subtitles in current project"
 msgid "No subtitles in current project. Export not possible."
 msgstr "Brak napisów w bieżącym projekcie"
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5996
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Wyeksportuj plik napisów"
 
-#: src/timeline2/view/timelinecontroller.cpp:5986
+#: src/timeline2/view/timelinecontroller.cpp:5997
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "Plik Sub Station Alpha v4.00+ (*.ass);;Plik napisu SubRip (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:6000
+#: src/timeline2/view/timelinecontroller.cpp:6011
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38417,12 +38429,12 @@ msgstr ""
 "najniższej warstwy zostanie zachowany. Może to powodować utratę niektórych "
 "napisów w eksportowanych plikach. Czy idziemy dalej?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6005
+#: src/timeline2/view/timelinecontroller.cpp:6016
 #, kde-format
 msgid "Warning"
 msgstr "Ostrzeżenie"
 
-#: src/timeline2/view/timelinecontroller.cpp:6043
+#: src/timeline2/view/timelinecontroller.cpp:6054
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38431,40 +38443,40 @@ msgstr ""
 "Wymagany jest filtr avfilter.subtitles, lecz go nie znaleziono. Obsługa "
 "napisów prawdopodobnie nie będzie działać tak, jak tego oczekujesz."
 
-#: src/timeline2/view/timelinecontroller.cpp:6060
+#: src/timeline2/view/timelinecontroller.cpp:6071
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Pokaż ścieżkę napisów"
 
-#: src/timeline2/view/timelinecontroller.cpp:6060
+#: src/timeline2/view/timelinecontroller.cpp:6071
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Ukryj ścieżkę napisów"
 
-#: src/timeline2/view/timelinecontroller.cpp:6083
+#: src/timeline2/view/timelinecontroller.cpp:6094
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Odblokuj ścieżkę napisów"
 
-#: src/timeline2/view/timelinecontroller.cpp:6083
+#: src/timeline2/view/timelinecontroller.cpp:6094
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Zablokuj ścieżkę napisów"
 
-#: src/timeline2/view/timelinecontroller.cpp:6250
-#: src/timeline2/view/timelinecontroller.cpp:6259
+#: src/timeline2/view/timelinecontroller.cpp:6261
+#: src/timeline2/view/timelinecontroller.cpp:6270
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Napisy"
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Zarządzanie napisami"
 
-#: src/timeline2/view/timelinecontroller.cpp:6492
+#: src/timeline2/view/timelinecontroller.cpp:6503
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Nie znaleziono prowadnicy w danym miejscu"
@@ -38516,63 +38528,63 @@ msgstr "Zamknij %1"
 msgid "Rename Sequence"
 msgstr "Przemianuj ciąg"
 
-#: src/timeline2/view/timelinewidget.cpp:50
+#: src/timeline2/view/timelinewidget.cpp:51
 #, kde-format
 msgid "Insert an effect..."
 msgstr "Wstaw efekt…"
 
-#: src/timeline2/view/timelinewidget.cpp:51
+#: src/timeline2/view/timelinewidget.cpp:52
 #, kde-format
 msgid "Insert a composition..."
 msgstr "Wstaw element składu…"
 
-#: src/timeline2/view/timelinewidget.cpp:159
+#: src/timeline2/view/timelinewidget.cpp:184
 #, kde-format
 msgid "Align to Reference"
 msgstr "Wyrównaj do odniesienia"
 
-#: src/timeline2/view/timelinewidget.cpp:180
+#: src/timeline2/view/timelinewidget.cpp:205
 #, kde-format
 msgid "Go to Marker…"
 msgstr "Przejdź do znacznika…"
 
-#: src/timeline2/view/timelinewidget.cpp:227
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Thumbnails"
 msgstr "Miniatury"
 
-#: src/timeline2/view/timelinewidget.cpp:235
+#: src/timeline2/view/timelinewidget.cpp:260
 #, kde-format
 msgid "In Frame"
 msgstr "W klatce"
 
-#: src/timeline2/view/timelinewidget.cpp:236
+#: src/timeline2/view/timelinewidget.cpp:261
 #, kde-format
 msgid "In/Out Frames"
 msgstr "Klatki we/wy"
 
-#: src/timeline2/view/timelinewidget.cpp:237
+#: src/timeline2/view/timelinewidget.cpp:262
 #, kde-format
 msgid "All Frames"
 msgstr "Wszystkie klatki"
 
-#: src/timeline2/view/timelinewidget.cpp:238
+#: src/timeline2/view/timelinewidget.cpp:263
 #, kde-format
 msgid "No Thumbnails"
 msgstr "Bez miniatur"
 
-#: src/timeline2/view/timelinewidget.cpp:240
+#: src/timeline2/view/timelinewidget.cpp:265
 #, fuzzy, kde-format
 #| msgid "Split Audio Tracks"
 msgid "Apply to All Video Tracks"
 msgstr "Oddziel ścieżki dźwięku"
 
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:266
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
 msgstr ""
 
-#: src/timeline2/view/timelinewidget.cpp:462
+#: src/timeline2/view/timelinewidget.cpp:493
 #, kde-format
 msgid "No available stream"
 msgstr "Brak strumieni"
@@ -47870,12 +47882,6 @@ msgstr "%1h"
 #~ msgid "You must be in an empty space to remove space (time: %1, track: %2)"
 #~ msgstr ""
 #~ "Musisz być w pustym odstępie aby usunąć odstęp (czas: %1, ścieżka: %2)"
-
-#~ msgid "Cannot move clip at position %1, track %2"
-#~ msgstr "Nie można przenieść wycinka na pozycię %1, ścieżka %2"
-
-#~ msgid "Cannot move transition at position %1, track %2"
-#~ msgstr "Nie można przenieść przejścia na pozycję %1, ścieżka %2"
 
 #~ msgid "Delete selected group"
 #~ msgid_plural "Delete selected groups"

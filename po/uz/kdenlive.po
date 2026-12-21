@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:01+0000\n"
+"POT-Creation-Date: 2026-12-21 06:49+0000\n"
 "PO-Revision-Date: 2026-12-03 12:55+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -22786,7 +22786,7 @@ msgid "Duplicating sequence failed"
 msgstr "Ketma-ketlikni nusxalaş muvaffaqiyatsiz tugadi"
 
 #: src/bin/bin.cpp:3173 src/bin/bin.cpp:3188
-#: src/timeline2/view/timelinecontroller.cpp:985
+#: src/timeline2/view/timelinecontroller.cpp:996
 #, kde-format
 msgid "Duplicate clip"
 msgstr "Klipni nusxalaş"
@@ -22950,7 +22950,7 @@ msgid "Cannot set rating on this item"
 msgstr "Uşbu elementga reyting örnatib bölmaydi"
 
 #: src/bin/bin.cpp:4716 src/bin/bin.cpp:4852 src/mainwindow.cpp:147
-#: src/timeline2/view/timelinewidget.cpp:252
+#: src/timeline2/view/timelinewidget.cpp:277
 #, kde-format
 msgid "Add Clip"
 msgstr "Klip qöşiş"
@@ -23102,8 +23102,8 @@ msgstr[1] "Kliplarni siljitiş"
 msgid "No valid clip to insert"
 msgstr "Qöşiş uçun töğri klip yöq"
 
-#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1908
-#: src/timeline2/view/timelinecontroller.cpp:4076
+#: src/bin/bin.cpp:5124 src/timeline2/view/timelinecontroller.cpp:1919
+#: src/timeline2/view/timelinecontroller.cpp:4087
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "Effekt qöllaş uçun klipni tanlang"
@@ -23299,8 +23299,8 @@ msgstr "Marker qöşiş uçun klip topilmadi"
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
 #: src/bin/bin.cpp:6753 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
-#: src/timeline2/view/timelinecontroller.cpp:1556
-#: src/timeline2/view/timelinecontroller.cpp:1872
+#: src/timeline2/view/timelinecontroller.cpp:1567
+#: src/timeline2/view/timelinecontroller.cpp:1883
 #: src/ui/exportguidesdialog_ui.ui:18 src/ui/markerdialog_ui.ui:24
 #: src/ui/multiplemarkerdialog_ui.ui:18
 #, kde-format
@@ -23618,8 +23618,8 @@ msgid "Delete marker"
 msgstr "Markerni öçiriş"
 
 #: src/bin/model/markerlistmodel.cpp:437
-#: src/timeline2/view/timelinecontroller.cpp:1723
-#: src/timeline2/view/timelinecontroller.cpp:1727
+#: src/timeline2/view/timelinecontroller.cpp:1734
+#: src/timeline2/view/timelinecontroller.cpp:1738
 #, kde-format
 msgid "Move marker"
 msgstr "Markerni siljitiş"
@@ -23652,7 +23652,7 @@ msgstr "Barça markerlarni öçiriş"
 #: src/bin/model/markerlistmodel.cpp:1076
 #: src/bin/model/markerlistmodel.cpp:1118
 #: src/bin/model/markerlistmodel.cpp:1148
-#: src/timeline2/view/timelinecontroller.cpp:1862
+#: src/timeline2/view/timelinecontroller.cpp:1873
 #, kde-format
 msgid "No marker found at current position"
 msgstr "Joriy joylaşuvda marker topilmadi"
@@ -23736,7 +23736,7 @@ msgstr "Subtitrni siljitiş"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:786
+#: src/effects/effectstack/view/effectstackview.cpp:789
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -24882,7 +24882,7 @@ msgstr "Markerlar maʼlumotlarini eksport qiliş"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:821
+#: src/effects/effectstack/view/effectstackview.cpp:824
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -24894,8 +24894,8 @@ msgstr "Markerlar maʼlumotlarini eksport qiliş"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6020
-#: src/timeline2/view/timelinecontroller.cpp:6025
+#: src/timeline2/view/timelinecontroller.cpp:6031
+#: src/timeline2/view/timelinecontroller.cpp:6036
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -29162,8 +29162,8 @@ msgid "No name provided, effect not saved."
 msgstr "Nom kiritilmadi, effekt saqlanmadi."
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:968
-#: src/effects/effectstack/view/effectstackview.cpp:1055
+#: src/effects/effectstack/view/effectstackview.cpp:971
+#: src/effects/effectstack/view/effectstackview.cpp:1058
 #, kde-format
 msgid "Remove Background"
 msgstr "Fonni olib taşlaş"
@@ -29173,47 +29173,47 @@ msgstr "Fonni olib taşlaş"
 msgid "Exporting…"
 msgstr "Eksport qilinmoqda…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:696
-#: src/timeline2/view/timelinecontroller.cpp:3922
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3933
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "Effektlar stekini yoqiş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:696
-#: src/timeline2/view/timelinecontroller.cpp:3922
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3933
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "Effektlar stekini öçiriş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:735
+#: src/effects/effectstack/view/effectstackview.cpp:738
 #, kde-format
 msgid "No effect selected."
 msgstr "Effekt tanlanmagan."
 
-#: src/effects/effectstack/view/effectstackview.cpp:749
+#: src/effects/effectstack/view/effectstackview.cpp:752
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Joriy effektlar stekini saqlaş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:754
+#: src/effects/effectstack/view/effectstackview.cpp:757
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "Saqlangan stek nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:755
+#: src/effects/effectstack/view/effectstackview.cpp:758
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Tavsifi:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:767
+#: src/effects/effectstack/view/effectstackview.cpp:770
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "Nom kiritilmadi, effektlar steki saqlanmadi."
 
-#: src/effects/effectstack/view/effectstackview.cpp:774
+#: src/effects/effectstack/view/effectstackview.cpp:777
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29222,28 +29222,28 @@ msgstr ""
 "Tavsif kiritilmadi. \n"
 "Effekt tavsifsiz saqlansinmi?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:991
+#: src/effects/effectstack/view/effectstackview.cpp:968
+#: src/effects/effectstack/view/effectstackview.cpp:994
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "Niqob yaratişni töxtatiş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1038
+#: src/effects/effectstack/view/effectstackview.cpp:1041
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "Gorizontal aylantiriş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1044
+#: src/effects/effectstack/view/effectstackview.cpp:1047
 #, kde-format
 msgid "Vertical Flip"
 msgstr "Vertikal aylantiriş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1056
+#: src/effects/effectstack/view/effectstackview.cpp:1059
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "AI modeli yordamida fonni olib taşlaş"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1069
+#: src/effects/effectstack/view/effectstackview.cpp:1072
 #, kde-format
 msgid "Flip"
 msgstr "Vertikal aks ettiriş"
@@ -29841,13 +29841,13 @@ msgstr "Monitor sozlamasi"
 #. i18n: ectx: Menu (markers)
 #. i18n: ectx: attribute (title), widget (QWidget, tab_5)
 #: src/kdenliveui.rc:313 src/mainwindow.cpp:294
-#: src/timeline2/view/timelinewidget.cpp:128 src/ui/projectsettings_ui.ui:598
+#: src/timeline2/view/timelinewidget.cpp:153 src/ui/projectsettings_ui.ui:598
 #, kde-format
 msgid "Markers"
 msgstr "Markerlar"
 
 #. i18n: ectx: Menu (marker_category_menu)
-#: src/kdenliveui.rc:318 src/timeline2/view/timelinewidget.cpp:132
+#: src/kdenliveui.rc:318 src/timeline2/view/timelinewidget.cpp:157
 #, kde-format
 msgid "Add Markers by Category"
 msgstr "Toifa böyiça markerlar qöşiş"
@@ -30746,7 +30746,7 @@ msgstr "Ularni hozir boşlaş"
 msgid "Delete them"
 msgstr "Ularni öçiriş"
 
-#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2570
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2581
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "Effektni taqqoslaş uçun klipni tanlang"
@@ -30866,12 +30866,12 @@ msgstr "Kursor vaqtida marker topilmadi"
 msgid "An error occurred while deleting markers"
 msgstr "Markerlarni öçirişda xatolik yuz berdi"
 
-#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1482
-#: src/timeline2/view/timelinecontroller.cpp:1490
-#: src/timeline2/view/timelinecontroller.cpp:1511
-#: src/timeline2/view/timelinecontroller.cpp:1551
-#: src/timeline2/view/timelinecontroller.cpp:1586
-#: src/timeline2/view/timelinecontroller.cpp:1606
+#: src/mainwindow.cpp:1888 src/timeline2/view/timelinecontroller.cpp:1493
+#: src/timeline2/view/timelinecontroller.cpp:1501
+#: src/timeline2/view/timelinecontroller.cpp:1522
+#: src/timeline2/view/timelinecontroller.cpp:1562
+#: src/timeline2/view/timelinecontroller.cpp:1597
+#: src/timeline2/view/timelinecontroller.cpp:1617
 #, kde-format
 msgid "Cannot find clip to edit marker"
 msgstr "Markerni tahrirlaş uçun klip topilmadi"
@@ -30882,14 +30882,14 @@ msgid "Marker category does not exist"
 msgstr "Marker toifasi mavjud emas"
 
 #: src/mainwindow.cpp:2075 src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3753
+#: src/timeline2/view/timelinecontroller.cpp:3764
 #, kde-format
 msgid "Overwrite zone"
 msgstr "Zonani qayta yoziş"
 
 #: src/mainwindow.cpp:2077 src/mainwindow.cpp:2096
 #: src/timeline2/model/timelinefunctions.cpp:899
-#: src/timeline2/view/timelinecontroller.cpp:3755
+#: src/timeline2/view/timelinecontroller.cpp:3766
 #, kde-format
 msgid "Could not insert zone"
 msgstr "Zonani qöşib bölmadi"
@@ -30900,7 +30900,7 @@ msgid "No clip selected in project bin"
 msgstr "Loyiha savatçasida klip tanlanmagan"
 
 #: src/mainwindow.cpp:2094 src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3753
+#: src/timeline2/view/timelinecontroller.cpp:3764
 #, kde-format
 msgid "Insert zone"
 msgstr "Zonani qöşiş"
@@ -32275,7 +32275,7 @@ msgid "Fit all Tracks in View"
 msgstr "Barça treklarni körinişga siğdiriş"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5745
+#: src/timeline2/view/timelinecontroller.cpp:5756
 #, kde-format
 msgid "Sequence effects"
 msgstr "Ketma-ketlik effektlari"
@@ -32335,8 +32335,8 @@ msgstr "Vaqt şkalasi markerini öçiriş"
 msgid "Delete All Timeline Markers"
 msgstr "Barça vaqt şkalasi markerlarini öçiriş"
 
-#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:188
-#: src/timeline2/view/timelinewidget.cpp:218
+#: src/mainwindow_actions.cpp:1106 src/timeline2/view/timelinewidget.cpp:213
+#: src/timeline2/view/timelinewidget.cpp:243
 #, kde-format
 msgid "Identify Gaps"
 msgstr "Böşliqlarni aniqlaş"
@@ -33178,7 +33178,7 @@ msgid "Cannot change zone when creating a mask"
 msgstr "Niqob yaratilayotganda zonani özgartirib bölmaydi"
 
 #: src/monitor/monitor.cpp:981 src/monitor/monitor.cpp:1017
-#: src/timeline2/view/timelinecontroller.cpp:2187
+#: src/timeline2/view/timelinecontroller.cpp:2198
 #, kde-format
 msgid "Set Zone"
 msgstr "Zonani belgilaş"
@@ -33256,7 +33256,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "Klip monitori uçun prodyuser olib bölmadi"
 
 #: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6544
+#: src/timeline2/view/timelinecontroller.cpp:6555
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
@@ -33268,13 +33268,13 @@ msgid "Create Range Marker from Zone"
 msgstr "Zonadan diapazon markerini yaratiş"
 
 #: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6559
+#: src/timeline2/view/timelinecontroller.cpp:6570
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Zonadan diapazon markeri yaratildi"
 
 #: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6573
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Zonadan diapazon markerini yaratib bölmadi"
@@ -33425,7 +33425,7 @@ msgid "Go to Zone End"
 msgstr "Zona oxiriga ötiş"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6551
+#: src/timeline2/view/timelinecontroller.cpp:6562
 #, kde-format
 msgid "Zone marker"
 msgstr "Zona markeri"
@@ -34809,7 +34809,7 @@ msgid "Select some timecodes to reassign"
 msgstr "Qayta tayinlaş uçun bir neçta taymkodlarni tanlang"
 
 #: src/project/dialogs/noteswidget.cpp:259
-#: src/timeline2/view/timelinecontroller.cpp:4719
+#: src/timeline2/view/timelinecontroller.cpp:4730
 #, kde-format
 msgid "No clip selected in timeline"
 msgstr "Vaqt şkalasida klip tanlanmagan"
@@ -36939,27 +36939,27 @@ msgid "Cut all clips"
 msgstr "Barça kliplarni kesiş"
 
 #: src/timeline2/model/timelinefunctions.cpp:776
-#: src/timeline2/view/timelinecontroller.cpp:1833
+#: src/timeline2/view/timelinecontroller.cpp:1844
 #, kde-format
 msgid "Insert space"
 msgstr "Böşliq qöşiş"
 
 #: src/timeline2/model/timelinefunctions.cpp:778
-#: src/timeline2/view/timelinecontroller.cpp:1835
+#: src/timeline2/view/timelinecontroller.cpp:1846
 #, kde-format
 msgid "Remove space"
 msgstr "Böşliqni olib taşlaş"
 
 #: src/timeline2/model/timelinefunctions.cpp:862
-#: src/timeline2/view/timelinecontroller.cpp:3554
+#: src/timeline2/view/timelinecontroller.cpp:3565
 #, kde-format
 msgid "Lift zone"
 msgstr "Zonani kötariş"
 
 #: src/timeline2/model/timelinefunctions.cpp:862
-#: src/timeline2/view/timelinecontroller.cpp:835
-#: src/timeline2/view/timelinecontroller.cpp:3554
-#: src/timeline2/view/timelinecontroller.cpp:3631
+#: src/timeline2/view/timelinecontroller.cpp:846
+#: src/timeline2/view/timelinecontroller.cpp:3565
+#: src/timeline2/view/timelinecontroller.cpp:3642
 #, kde-format
 msgid "Extract zone"
 msgstr "Zonani ajratib oliş"
@@ -36970,32 +36970,32 @@ msgid "Please activate a track by clicking on a track's label"
 msgstr "Iltimos, trek yorliğini bosib trekni faollaştiring"
 
 #: src/timeline2/model/timelinefunctions.cpp:1082
-#: src/timeline2/view/timelinecontroller.cpp:970
-#: src/timeline2/view/timelinecontroller.cpp:1380
-#: src/timeline2/view/timelinecontroller.cpp:1460
-#: src/timeline2/view/timelinecontroller.cpp:1470
-#: src/timeline2/view/timelinecontroller.cpp:1499
-#: src/timeline2/view/timelinecontroller.cpp:1539
-#: src/timeline2/view/timelinecontroller.cpp:1574
-#: src/timeline2/view/timelinecontroller.cpp:1599
-#: src/timeline2/view/timelinecontroller.cpp:1655
-#: src/timeline2/view/timelinecontroller.cpp:2769
-#: src/timeline2/view/timelinecontroller.cpp:3572
-#: src/timeline2/view/timelinecontroller.cpp:3640
-#: src/timeline2/view/timelinecontroller.cpp:3884
-#: src/timeline2/view/timelinecontroller.cpp:3930
-#: src/timeline2/view/timelinecontroller.cpp:3976
-#: src/timeline2/view/timelinecontroller.cpp:3983
-#: src/timeline2/view/timelinecontroller.cpp:4011
-#: src/timeline2/view/timelinecontroller.cpp:4085
-#: src/timeline2/view/timelinecontroller.cpp:4102
-#: src/timeline2/view/timelinecontroller.cpp:4364
-#: src/timeline2/view/timelinecontroller.cpp:4379
-#: src/timeline2/view/timelinecontroller.cpp:4404
-#: src/timeline2/view/timelinecontroller.cpp:4419
-#: src/timeline2/view/timelinecontroller.cpp:4473
-#: src/timeline2/view/timelinecontroller.cpp:4526
-#: src/timeline2/view/timelinecontroller.cpp:4549
+#: src/timeline2/view/timelinecontroller.cpp:981
+#: src/timeline2/view/timelinecontroller.cpp:1391
+#: src/timeline2/view/timelinecontroller.cpp:1471
+#: src/timeline2/view/timelinecontroller.cpp:1481
+#: src/timeline2/view/timelinecontroller.cpp:1510
+#: src/timeline2/view/timelinecontroller.cpp:1550
+#: src/timeline2/view/timelinecontroller.cpp:1585
+#: src/timeline2/view/timelinecontroller.cpp:1610
+#: src/timeline2/view/timelinecontroller.cpp:1666
+#: src/timeline2/view/timelinecontroller.cpp:2780
+#: src/timeline2/view/timelinecontroller.cpp:3583
+#: src/timeline2/view/timelinecontroller.cpp:3651
+#: src/timeline2/view/timelinecontroller.cpp:3895
+#: src/timeline2/view/timelinecontroller.cpp:3941
+#: src/timeline2/view/timelinecontroller.cpp:3987
+#: src/timeline2/view/timelinecontroller.cpp:3994
+#: src/timeline2/view/timelinecontroller.cpp:4022
+#: src/timeline2/view/timelinecontroller.cpp:4096
+#: src/timeline2/view/timelinecontroller.cpp:4113
+#: src/timeline2/view/timelinecontroller.cpp:4375
+#: src/timeline2/view/timelinecontroller.cpp:4390
+#: src/timeline2/view/timelinecontroller.cpp:4415
+#: src/timeline2/view/timelinecontroller.cpp:4430
+#: src/timeline2/view/timelinecontroller.cpp:4484
+#: src/timeline2/view/timelinecontroller.cpp:4537
+#: src/timeline2/view/timelinecontroller.cpp:4560
 #, kde-format
 msgid "No clip selected"
 msgstr "Klip tanlanmagan"
@@ -37259,7 +37259,7 @@ msgid "Not enough frames at clip %1 to apply the mix"
 msgstr "Miksni qöllaş uçun %1 klipda kadrlar yetarli emas"
 
 #: src/timeline2/model/timelinemodel.cpp:1344
-#: src/timeline2/view/timelinecontroller.cpp:2064
+#: src/timeline2/view/timelinecontroller.cpp:2075
 #, kde-format
 msgid "No active track"
 msgstr "Faol trek yöq"
@@ -37286,7 +37286,7 @@ msgstr "Klipni siljitiş"
 #: src/timeline2/model/timelinemodel.cpp:2273
 #: src/timeline2/model/timelinemodel.cpp:2286
 #: src/timeline2/model/timelinemodel.cpp:2294
-#: src/timeline2/view/timelinecontroller.cpp:3961
+#: src/timeline2/view/timelinecontroller.cpp:3972
 #, kde-format
 msgid "No available track for insert operation"
 msgstr "Qöşiş amali uçun mavjud trek yöq"
@@ -37344,7 +37344,7 @@ msgstr "Kompozitsiyani öçiriş"
 
 #: src/timeline2/model/timelinemodel.cpp:2867
 #: src/timeline2/model/timelinemodel.cpp:3141
-#: src/timeline2/view/timelinecontroller.cpp:5037
+#: src/timeline2/view/timelinecontroller.cpp:5048
 #, kde-format
 msgid "Move group"
 msgstr "Guruhni siljitiş"
@@ -37434,7 +37434,7 @@ msgid "Ungroup clips"
 msgstr "Kliplarni guruhdan çiqariş"
 
 #: src/timeline2/model/timelinemodel.cpp:5140
-#: src/timeline2/view/timelinecontroller.cpp:1067
+#: src/timeline2/view/timelinecontroller.cpp:1078
 #, kde-format
 msgid "Delete Track"
 msgstr "Trekni öçiriş"
@@ -37500,7 +37500,7 @@ msgid "Change speed failed"
 msgstr "Tezlikni özgartiriş muvaffaqiyatsiz tugadi"
 
 #: src/timeline2/model/timelinemodel.cpp:7274
-#: src/timeline2/view/timelinecontroller.cpp:3472
+#: src/timeline2/view/timelinecontroller.cpp:3483
 #, kde-format
 msgid "Change clip speed"
 msgstr "Klip tezligini özgartiriş"
@@ -38024,226 +38024,237 @@ msgstr "Trekni yoqiş"
 msgid "No item under timeline cursor in active track"
 msgstr "Faol trekdagi vaqt şkalasi kursori ostida element yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:675
-#: src/timeline2/view/timelinecontroller.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:573
+#, fuzzy, kde-format
+#| msgid "Cannot add effect %1 to master track"
+msgid "Cannot add a video composition on this track"
+msgstr "%1 effektini asosiy trekka qöşib bölmaydi"
+
+#: src/timeline2/view/timelinecontroller.cpp:575
+#, kde-format
+msgid "Cannot add an audio composition on this track"
+msgstr ""
+
+#: src/timeline2/view/timelinecontroller.cpp:686
+#: src/timeline2/view/timelinecontroller.cpp:710
 #, kde-format
 msgid "Could not add composition at selected position"
 msgstr "Tanlangan joylaşuvga kompozitsiya qöşib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:774
-#: src/timeline2/view/timelinecontroller.cpp:1264
-#: src/timeline2/view/timelinecontroller.cpp:1281
-#: src/timeline2/view/timelinecontroller.cpp:1305
-#: src/timeline2/view/timelinecontroller.cpp:1389
+#: src/timeline2/view/timelinecontroller.cpp:785
+#: src/timeline2/view/timelinecontroller.cpp:1275
+#: src/timeline2/view/timelinecontroller.cpp:1292
+#: src/timeline2/view/timelinecontroller.cpp:1316
+#: src/timeline2/view/timelinecontroller.cpp:1400
 #, kde-format
 msgid "Cannot perform operation while dragging in timeline"
 msgstr "Vaqt şkalasida sudrayotganda amalni bajarib bölmaydi"
 
-#: src/timeline2/view/timelinecontroller.cpp:986
+#: src/timeline2/view/timelinecontroller.cpp:997
 #, kde-format
 msgid "Could not duplicate clip"
 msgstr "Klipni nusxalab bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:1044
-#: src/timeline2/view/timelinecontroller.cpp:5908
+#: src/timeline2/view/timelinecontroller.cpp:1055
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Could not insert track"
 msgstr "Trekni qöşib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:1067
+#: src/timeline2/view/timelinecontroller.cpp:1078
 #, kde-format
 msgid "Delete Tracks"
 msgstr "Treklarni öçiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:1132
+#: src/timeline2/view/timelinecontroller.cpp:1143
 #, kde-format
 msgid "Select an audio track to display record controls"
 msgstr "Yozib oliş boşqaruvlarini körsatiş uçun audio trekni tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:1269
+#: src/timeline2/view/timelinecontroller.cpp:1280
 #, kde-format
 msgid "Select at least 2 items to group"
 msgstr "Guruhlaş uçun kamida 2 ta elementni tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:1616
+#: src/timeline2/view/timelinecontroller.cpp:1627
 #, kde-format
 msgid "No range marker found at position"
 msgstr "Uşbu joylaşuvda diapazon markeri topilmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:1788
+#: src/timeline2/view/timelinecontroller.cpp:1799
 #, kde-format
 msgid "No marker at frame %1"
 msgstr "%1-kadrda marker yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:2148
+#: src/timeline2/view/timelinecontroller.cpp:2159
 #, kde-format
 msgid "No item selected in timeline"
 msgstr "Vaqt şkalasida element tanlanmagan"
 
-#: src/timeline2/view/timelinecontroller.cpp:2286
+#: src/timeline2/view/timelinecontroller.cpp:2297
 #, kde-format
 msgid "No clip to cut"
 msgstr "Kesiş uçun klip yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:2688
+#: src/timeline2/view/timelinecontroller.cpp:2699
 #, kde-format
 msgid "In:%1, Out:%2 (%3%4)"
 msgstr "Kiriş:%1, Çiqiş:%2 (%3%4)"
 
-#: src/timeline2/view/timelinecontroller.cpp:2776
+#: src/timeline2/view/timelinecontroller.cpp:2787
 #, kde-format
 msgid "Slip can only be performed on video, audio or animation clips"
 msgstr ""
 "Siljitişni (Slip) faqat video, audio yoki animatsiya kliplarida bajariş "
 "mumkin"
 
-#: src/timeline2/view/timelinecontroller.cpp:3183
+#: src/timeline2/view/timelinecontroller.cpp:3194
 #, kde-format
 msgid "No clips found to insert space"
 msgstr "Böşliq qöşiş uçun kliplar topilmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3201
+#: src/timeline2/view/timelinecontroller.cpp:3212
 #, kde-format
 msgid "Cannot remove space at given position"
 msgstr "Berilgan joylaşuvdagi böşliqni olib taşlab bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3215
+#: src/timeline2/view/timelinecontroller.cpp:3226
 #, kde-format
 msgid "Cannot remove all spaces"
 msgstr "Barça böşliqlarni olib taşlab bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3229
+#: src/timeline2/view/timelinecontroller.cpp:3240
 #, kde-format
 msgid "Cannot remove all clips"
 msgstr "Barça kliplarni olib taşlab bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3237
+#: src/timeline2/view/timelinecontroller.cpp:3248
 #, kde-format
 msgid "Select an audio track to activate solo mode"
 msgstr "Solo rejimini faollaştiriş uçun audio trekni tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:3289
-#: src/timeline2/view/timelinecontroller.cpp:3294
-#: src/timeline2/view/timelinecontroller.cpp:3320
-#: src/timeline2/view/timelinecontroller.cpp:3325
+#: src/timeline2/view/timelinecontroller.cpp:3300
+#: src/timeline2/view/timelinecontroller.cpp:3305
+#: src/timeline2/view/timelinecontroller.cpp:3331
+#: src/timeline2/view/timelinecontroller.cpp:3336
 #, kde-format
 msgid "No item to edit"
 msgstr "Tahrirlaş uçun element yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:3331
-#: src/timeline2/view/timelinecontroller.cpp:3468
+#: src/timeline2/view/timelinecontroller.cpp:3342
+#: src/timeline2/view/timelinecontroller.cpp:3479
 #, kde-format
 msgid "Cannot change speed of item(s)"
 msgstr "Element(lar) tezligini özgartirib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3528
-#: src/timeline2/view/timelinecontroller.cpp:6173
+#: src/timeline2/view/timelinecontroller.cpp:3539
+#: src/timeline2/view/timelinecontroller.cpp:6184
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "Iltimos, uşbu amal uçun trek yorliğini bosib trekni faollaştiring"
 
-#: src/timeline2/view/timelinecontroller.cpp:3798
+#: src/timeline2/view/timelinecontroller.cpp:3809
 #, kde-format
 msgid "Please select a target track by clicking on a track's target zone"
 msgstr "Iltimos, trekning maqsadli zonasini bosib maqsadli trekni tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:3825
+#: src/timeline2/view/timelinecontroller.cpp:3836
 #, kde-format
 msgid "Clip not found in project bin"
 msgstr "Klip loyiha savatçasida topilmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3833
+#: src/timeline2/view/timelinecontroller.cpp:3844
 #, kde-format
 msgid "No timecode metadata found in clip"
 msgstr "Klipda taymkod metamaʼlumotlari topilmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3839
+#: src/timeline2/view/timelinecontroller.cpp:3850
 #, kde-format
 msgid "Please select a target track"
 msgstr "Iltimos, maqsadli trekni tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:3845
+#: src/timeline2/view/timelinecontroller.cpp:3856
 #, kde-format
 msgid "Failed to insert clip at %1 on track %2"
 msgstr "%2-trekdagi %1 ga klip qöşib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3896
+#: src/timeline2/view/timelinecontroller.cpp:3907
 #, kde-format
 msgid "Select a favorite composition"
 msgstr "Sevimli kompozitsiyani tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:3967
+#: src/timeline2/view/timelinecontroller.cpp:3978
 #, kde-format
 msgid "No clip found to perform AV split operation"
 msgstr "AV ajratiş amalini bajariş uçun klip topilmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:3995
-#: src/timeline2/view/timelinecontroller.cpp:4063
-#: src/timeline2/view/timelinecontroller.cpp:4119
+#: src/timeline2/view/timelinecontroller.cpp:4006
+#: src/timeline2/view/timelinecontroller.cpp:4074
+#: src/timeline2/view/timelinecontroller.cpp:4130
 #, kde-format
 msgid "Cannot move clip to frame %1."
 msgstr "Klipni %1-kadrga siljitib bölmadi."
 
-#: src/timeline2/view/timelinecontroller.cpp:4016
+#: src/timeline2/view/timelinecontroller.cpp:4027
 #, kde-format
 msgid "Set audio reference before attempting to align"
 msgstr "Tekislaşga urinişdan oldin audio tayançini belgilang"
 
-#: src/timeline2/view/timelinecontroller.cpp:4090
-#: src/timeline2/view/timelinecontroller.cpp:4112
+#: src/timeline2/view/timelinecontroller.cpp:4101
+#: src/timeline2/view/timelinecontroller.cpp:4123
 #, kde-format
 msgid "No timecode for clip"
 msgstr "Klip uçun taymkod yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:4107
+#: src/timeline2/view/timelinecontroller.cpp:4118
 #, kde-format
 msgid "Set timecode reference before attempting to align"
 msgstr "Tekislaşga urinişdan oldin taymkod tayançini belgilang"
 
-#: src/timeline2/view/timelinecontroller.cpp:4228
+#: src/timeline2/view/timelinecontroller.cpp:4239
 #, kde-format
 msgid "All streams already assigned, deselect another audio target first"
 msgstr ""
 "Barça oqimlar allaqaçon tayinlangan, avval boqsa audio maqsadini bekor qiling"
 
-#: src/timeline2/view/timelinecontroller.cpp:4387
+#: src/timeline2/view/timelinecontroller.cpp:4398
 #, kde-format
 msgid "Delete effects"
 msgstr "Effektlarni öçiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:4425
-#: src/timeline2/view/timelinecontroller.cpp:4431
-#: src/timeline2/view/timelinecontroller.cpp:4437
+#: src/timeline2/view/timelinecontroller.cpp:4436
+#: src/timeline2/view/timelinecontroller.cpp:4442
+#: src/timeline2/view/timelinecontroller.cpp:4448
 #, kde-format
 msgid "No information in clipboard"
 msgstr "Almaşiş buferida maʼlumot yöq"
 
-#: src/timeline2/view/timelinecontroller.cpp:4462
+#: src/timeline2/view/timelinecontroller.cpp:4473
 #, kde-format
 msgid "Paste effects"
 msgstr "Effektlarni qöşiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:4464
+#: src/timeline2/view/timelinecontroller.cpp:4475
 #, kde-format
 msgid "Cannot paste effect on selected clip"
 msgstr "Tanlangan klipga effektni qöşib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:4511
+#: src/timeline2/view/timelinecontroller.cpp:4522
 #, kde-format
 msgid "Open sequence"
 msgstr "Ketma-ketlikni oçiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:4533
+#: src/timeline2/view/timelinecontroller.cpp:4544
 #, kde-format
 msgid "Item is not a title clip"
 msgstr "Element sarlavha klipi emas"
 
-#: src/timeline2/view/timelinecontroller.cpp:4625
+#: src/timeline2/view/timelinecontroller.cpp:4636
 #, kde-format
 msgid "%1 items selected (%2) |"
 msgstr "%1 ta element tanlangan (%2) |"
 
-#: src/timeline2/view/timelinecontroller.cpp:4735
+#: src/timeline2/view/timelinecontroller.cpp:4746
 #, kde-format
 msgid ""
 "No replacement clip selected in project bin. Select a clip in the bin and "
@@ -38252,51 +38263,51 @@ msgstr ""
 "Loyiha savatçasida almaştiruvçi klip tanlanmagan. Savatçadan klip tanlab "
 "uşbu amalni qayta urinib köring yoki yangi klip import qiling."
 
-#: src/timeline2/view/timelinecontroller.cpp:4736
-#: src/timeline2/view/timelinecontroller.cpp:4792
+#: src/timeline2/view/timelinecontroller.cpp:4747
+#: src/timeline2/view/timelinecontroller.cpp:4803
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "Klipni almaştiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:4736
+#: src/timeline2/view/timelinecontroller.cpp:4747
 #, kde-format
 msgid "Import New Clip"
 msgstr "Yangi klip import qiliş"
 
-#: src/timeline2/view/timelinecontroller.cpp:4779
+#: src/timeline2/view/timelinecontroller.cpp:4790
 #, kde-format
 msgid "Incompatible clip types for replacement"
 msgstr "Almaştiriş uçun mos kelmaydigan klip turlari"
 
-#: src/timeline2/view/timelinecontroller.cpp:4786
+#: src/timeline2/view/timelinecontroller.cpp:4797
 #, kde-format
 msgid "Replace clip <b>%1</b> with <b>%2</b>?"
 msgstr "<b>%1</b> klipi <b>%2</b> bilan almaştirilsinmi?"
 
-#: src/timeline2/view/timelinecontroller.cpp:4789
+#: src/timeline2/view/timelinecontroller.cpp:4800
 #, kde-format
 msgid "Replace <b>%1</b> clip with <b>%2</b>?"
 msgid_plural "Replace <b>%1</b> clips with <b>%2</b>?"
 msgstr[0] "<b>%1</b> ta klip <b>%2</b> bilan almaştirilsinmi?"
 msgstr[1] "<b>%1</b> ta klip <b>%2</b> bilan almaştirilsinmi?"
 
-#: src/timeline2/view/timelinecontroller.cpp:4792
+#: src/timeline2/view/timelinecontroller.cpp:4803
 #, kde-format
 msgid "Replace Clip"
 msgstr "Klipni almaştiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5016
+#: src/timeline2/view/timelinecontroller.cpp:5027
 #, kde-format
 msgid "Move item"
 msgstr "Elementni siljitiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5594
+#: src/timeline2/view/timelinecontroller.cpp:5605
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Qulflangan trekda yozib oliş imkonsiz"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5616
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38306,44 +38317,44 @@ msgstr ""
 "mumkin. Iltimos, joriy joylaşuvdan keyingi kliplarni olib taşlang yoki boqsa "
 "trek tanlang"
 
-#: src/timeline2/view/timelinecontroller.cpp:5699
+#: src/timeline2/view/timelinecontroller.cpp:5710
 #, kde-format
 msgid "Record audio"
 msgstr "Audioni yozib oliş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5848
+#: src/timeline2/view/timelinecontroller.cpp:5859
 #, kde-format
 msgid "Expand clip"
 msgstr "Klipni yoyiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5851
+#: src/timeline2/view/timelinecontroller.cpp:5862
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Klipni yoyib bölmadi"
 
-#: src/timeline2/view/timelinecontroller.cpp:5906
+#: src/timeline2/view/timelinecontroller.cpp:5917
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
 msgstr[0] "Trek qöşiş"
 msgstr[1] "Treklar qöşiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5974
+#: src/timeline2/view/timelinecontroller.cpp:5985
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "Joriy loyihada subtitrlar yöq. Eksport qiliş imkonsiz."
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5996
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Subtitr faylini eksport qiliş"
 
-#: src/timeline2/view/timelinecontroller.cpp:5986
+#: src/timeline2/view/timelinecontroller.cpp:5997
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "Sub Station Alpha v4.00+ fayli (*.ass);;SubRip subtitr fayli (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:6000
+#: src/timeline2/view/timelinecontroller.cpp:6011
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38356,12 +38367,12 @@ msgstr ""
 "qatlamdagi subtitr saqlanib qoladi. Bu eksport qilingan faylda baʼzi "
 "subtitrlarning yöqolişiga olib kelişi mumkin. Davom etişni xohlaysizmi?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6005
+#: src/timeline2/view/timelinecontroller.cpp:6016
 #, kde-format
 msgid "Warning"
 msgstr "Ogohlantiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6043
+#: src/timeline2/view/timelinecontroller.cpp:6054
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38370,40 +38381,40 @@ msgstr ""
 "avfilter.subtitles filtri talab qilinadi, ammo topilmadi. Subtitrlar "
 "funksiyasi kutilganidek işlamasligi mumkin."
 
-#: src/timeline2/view/timelinecontroller.cpp:6060
+#: src/timeline2/view/timelinecontroller.cpp:6071
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Subtitr trekini körsatiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6060
+#: src/timeline2/view/timelinecontroller.cpp:6071
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Subtitr trekini yaşiriş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6083
+#: src/timeline2/view/timelinecontroller.cpp:6094
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Subtitr treki qulfini oçiş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6083
+#: src/timeline2/view/timelinecontroller.cpp:6094
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Subtitr trekini qulflaş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6250
-#: src/timeline2/view/timelinecontroller.cpp:6259
+#: src/timeline2/view/timelinecontroller.cpp:6261
+#: src/timeline2/view/timelinecontroller.cpp:6270
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Subtitrlar"
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Subtitrlarni boşqariş"
 
-#: src/timeline2/view/timelinecontroller.cpp:6492
+#: src/timeline2/view/timelinecontroller.cpp:6503
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Uşbu joylaşuvda diapazon yönaltiruvçisi topilmadi"
@@ -38457,62 +38468,62 @@ msgstr "%1 ni yopiş"
 msgid "Rename Sequence"
 msgstr "Ketma-ketlik nomini özgartiriş"
 
-#: src/timeline2/view/timelinewidget.cpp:50
+#: src/timeline2/view/timelinewidget.cpp:51
 #, kde-format
 msgid "Insert an effect..."
 msgstr "Effekt qöşiş..."
 
-#: src/timeline2/view/timelinewidget.cpp:51
+#: src/timeline2/view/timelinewidget.cpp:52
 #, kde-format
 msgid "Insert a composition..."
 msgstr "Kompozitsiya qöşiş..."
 
-#: src/timeline2/view/timelinewidget.cpp:159
+#: src/timeline2/view/timelinewidget.cpp:184
 #, kde-format
 msgid "Align to Reference"
 msgstr "Tayançga tekislaş"
 
-#: src/timeline2/view/timelinewidget.cpp:180
+#: src/timeline2/view/timelinewidget.cpp:205
 #, kde-format
 msgid "Go to Marker…"
 msgstr "Markerga ötiş…"
 
-#: src/timeline2/view/timelinewidget.cpp:227
+#: src/timeline2/view/timelinewidget.cpp:252
 #, kde-format
 msgid "Thumbnails"
 msgstr "Eskizlar"
 
-#: src/timeline2/view/timelinewidget.cpp:235
+#: src/timeline2/view/timelinewidget.cpp:260
 #, kde-format
 msgid "In Frame"
 msgstr "Kiriş kadri"
 
-#: src/timeline2/view/timelinewidget.cpp:236
+#: src/timeline2/view/timelinewidget.cpp:261
 #, kde-format
 msgid "In/Out Frames"
 msgstr "Kiriş/Çiqiş kadrlari"
 
-#: src/timeline2/view/timelinewidget.cpp:237
+#: src/timeline2/view/timelinewidget.cpp:262
 #, kde-format
 msgid "All Frames"
 msgstr "Barça kadrlar"
 
-#: src/timeline2/view/timelinewidget.cpp:238
+#: src/timeline2/view/timelinewidget.cpp:263
 #, kde-format
 msgid "No Thumbnails"
 msgstr "Eskizlarsiz"
 
-#: src/timeline2/view/timelinewidget.cpp:240
+#: src/timeline2/view/timelinewidget.cpp:265
 #, kde-format
 msgid "Apply to All Video Tracks"
 msgstr "Barça video treklarga qöllaş"
 
-#: src/timeline2/view/timelinewidget.cpp:241
+#: src/timeline2/view/timelinewidget.cpp:266
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
 msgstr "Uşbu trekning miniatyuralar körinişini barça video treklarda işlatiş"
 
-#: src/timeline2/view/timelinewidget.cpp:462
+#: src/timeline2/view/timelinewidget.cpp:493
 #, kde-format
 msgid "No available stream"
 msgstr "Mavjud oqim yöq"
