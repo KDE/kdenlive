@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-11-15 09:43+0100\n"
+"PO-Revision-Date: 2026-12-20 12:17+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -11845,7 +11845,7 @@ msgid ""
 "Adds black borders at the top and bottom for that widescreen cinema look"
 msgstr ""
 "Afegeix vores negres a la part superior i a la inferior per a aparentar un "
-"cine de pantalla gran"
+"cine de pantalla panoràmica"
 
 #: data/effects/frei0r/frei0r_letterb0xed.xml:8
 #, kde-format
@@ -34399,7 +34399,7 @@ msgstr "SD/DVD"
 #: src/profiles/tree/profiletreemodel.cpp:54
 #, kde-format
 msgid "SD/DVD Widescreen"
-msgstr "SD/DVD pantalla ampla"
+msgstr "SD/DVD panoràmica"
 
 #: src/project/clipstabilize.cpp:30
 #, kde-format
