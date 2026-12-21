@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:01+0000\n"
 "PO-Revision-Date: 2026-12-03 12:55+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -1124,7 +1124,6 @@ msgid "Planes"
 msgstr "Tekisliklar"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:15
-#: data/effects/avfilter/avfilter_cas.xml:13
 #, kde-format
 msgid "Alpha,Y,U,V,Red,Green,Blue,All"
 msgstr "Alfa,Y,U,V,Qizil,Yaşil,Kök,Barçasi"
@@ -1296,9 +1295,14 @@ msgid "Set sigma of gaussian function to calculate range weight."
 msgstr "Diapazon vaznini hisoblaş uçun Gauss funksiyasi sigmasini belgilaş."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:17
+#: data/effects/avfilter/avfilter_cas.xml:13
+#: data/effects/avfilter/avfilter_deblock.xml:28
+#: data/effects/avfilter/avfilter_fftdnoiz.xml:40
+#: data/effects/avfilter/avfilter_median.xml:24
+#: data/effects/avfilter/avfilter_oscilloscope.xml:46
 #, kde-format
-msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
-msgstr "Alfa,Y,U,V,Qizil,Yaşil,Kök,Barçasi,"
+msgid "None,Y,U,YU,V,YV,UV,All"
+msgstr "Yöq,Y,U,YU,V,YV,UV,Hammasi"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:4
 #, kde-format
@@ -2995,11 +2999,6 @@ msgstr "Gamma çegarasi"
 msgid "Delta threshold"
 msgstr "Delta çegarasi"
 
-#: data/effects/avfilter/avfilter_deblock.xml:28
-#, kde-format
-msgid "All,Y,U,V,Alpha,Red,Green,Blue"
-msgstr "Barçasi,Y,U,V,Alfa,Qizil,Yaşil,Kök"
-
 #: data/effects/avfilter/avfilter_dedot.xml:4
 #, kde-format
 msgid "DeDot"
@@ -3808,13 +3807,6 @@ msgid ""
 msgstr ""
 "Vaqtinça şovqinni pasaytiriş uçun<br>\n"
 "        <em>keyingi</em> kadrni qöşiş"
-
-#: data/effects/avfilter/avfilter_fftdnoiz.xml:40
-#: data/effects/avfilter/avfilter_median.xml:24
-#: data/effects/avfilter/avfilter_oscilloscope.xml:46
-#, kde-format
-msgid "None,Y,U,YU,V,YV,UV,All"
-msgstr "Yöq,Y,U,YU,V,YV,UV,Hammasi"
 
 #: data/effects/avfilter/avfilter_fftfilt.xml:4
 #, kde-format
@@ -4877,10 +4869,12 @@ msgid "Set value which will be added to filtered result."
 msgstr "Filtrlangan natijaga qöşiladigan qiymatni belgilaş."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, kde-format
-msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
-msgstr ""
-"Alfa,Y (Yorqinlik),U (Rangdorlik),V (Rangdorlik),Qizil,Yaşil,Kök,Hammasi"
+#, fuzzy, kde-format
+#| msgid ""
+#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+#| "Alpha"
+msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
+msgstr "Yöq,Y (Yoruğlik),U (Qizil-farq),YU,V (Kök-farq),YV,UV,Barçasi,Alfa"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -8066,8 +8060,8 @@ msgstr "Asta söniş"
 msgid "Fade video to black"
 msgstr "Videoni qoraga asta söndiriş"
 
-#: data/effects/fade_to_black.xml:11 data/effects/mask_start_shape.xml:38
-#: data/effects/shape.xml:35 src/monitor/view/MonitorTrimming.qml:126
+#: data/effects/fade_to_black.xml:11 data/effects/mask_start_shape.xml:43
+#: data/effects/shape.xml:40 src/monitor/view/MonitorTrimming.qml:126
 #, kde-format
 msgid "Out"
 msgstr "Çiqiş"
@@ -9875,7 +9869,9 @@ msgid "Transparent Background"
 msgstr "Şaffof fon"
 
 #: data/effects/frei0r/frei0r_c0rners.xml:51
-#: data/effects/mask_start_rotoscoping.xml:16 data/effects/rotoscoping.xml:13
+#: data/effects/mask_start_rotoscoping.xml:16
+#: data/effects/mask_start_shape.xml:34 data/effects/rotoscoping.xml:13
+#: data/effects/shape.xml:31
 #, kde-format
 msgid "Alpha Operation"
 msgstr "Alfa amali"
@@ -9952,7 +9948,7 @@ msgstr "Yakuniy Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
-#: data/effects/mask_start_shape.xml:34 data/effects/shape.xml:31
+#: data/effects/mask_start_shape.xml:39 data/effects/shape.xml:36
 #: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:286
 #, kde-format
 msgid "Offset"
@@ -10156,8 +10152,8 @@ msgstr "RGB sozlaş"
 msgid "Simple color adjustment"
 msgstr "Oddiy rang sozlaş"
 
-#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2771 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10166,8 +10162,8 @@ msgstr "Qizil"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
-#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2772 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10178,8 +10174,8 @@ msgstr "Yaşil"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
-#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2773 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15145,16 +15141,16 @@ msgid "<b><u>Hue Shift</u></b> Red"
 msgstr "<b><u>Tus siljişi</u></b> Qizil"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
-#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2774 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
 msgstr "Sariq"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
-#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:404
-#: src/doc/kdenlivedoc.cpp:2767 src/project/dialogs/guidecategories.cpp:117
+#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:412
+#: src/doc/kdenlivedoc.cpp:2775 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Moviy (Cyan)"
@@ -18438,14 +18434,36 @@ msgstr ""
 "nusxalanadi."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, kde-format
-msgid "Start position for the mask file."
-msgstr "Niqob fayli uçun boşlaniş joylaşuvi."
+#, fuzzy, kde-format
+#| msgid ""
+#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
+#| "channel, in that case this needs to be last."
+msgid ""
+"How to combine the alpha channel of the mask with the alpha channel of the "
+"clip. Only used when Use Threshold is off."
+msgstr ""
+"Alfa kanalini 0 ga stroboskop qiladi. Köp boqsa filtrlar alfa kanalini qayta "
+"yozadi, bunday holda bu oxirgi bölişi kerak."
 
-#: data/effects/mask_start_shape.xml:39 data/effects/shape.xml:36
+#: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
+#, fuzzy, kde-format
+#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+msgid "Overwrite,Maximum,Minimum,Add,Subtract"
+msgstr "Tozaga yoziş,Maksimum,Minimum,Qöşiş,Ayiriş"
+
+#: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
-msgid "End position for the mask file."
-msgstr "Niqob fayli uçun yakuniy joylaşuv."
+msgid ""
+"Clip position where the mask starts. The effect is not applied before it, "
+"and a video mask plays from its first frame at this position."
+msgstr ""
+
+#: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
+#, kde-format
+msgid ""
+"Clip position where the mask ends, counted back from the end of the clip. "
+"The effect is not applied after it."
+msgstr ""
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21407,7 +21425,7 @@ msgstr "%1-trek effektlari"
 msgid "Bin %1 effects"
 msgstr "%1-savatça effektlari"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4937
+#: src/assets/assetpanel.cpp:529 src/bin/bin.cpp:4937
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -21415,19 +21433,19 @@ msgstr "%1-savatça effektlari"
 msgid "Show log"
 msgstr "Jurnalni körsatiş"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4940
+#: src/assets/assetpanel.cpp:531 src/bin/bin.cpp:4940
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
 msgid "Detailed log"
 msgstr "Batafsil jurnal"
 
-#: src/assets/assetpanel.cpp:613
+#: src/assets/assetpanel.cpp:616
 #, kde-format
 msgid "You have a mask job running. Abort the task ?"
 msgstr "Sizda niqob vazifasi bajarilmoqda. Vazifa töxtatilsinmi?"
 
-#: src/assets/assetpanel.cpp:614
+#: src/assets/assetpanel.cpp:617
 #, kde-format
 msgctxt "@action:button"
 msgid "Abort Mask Task"
@@ -21560,12 +21578,12 @@ msgstr "Kalit kadrni yangilaş"
 msgid "Delete all keyframes"
 msgstr "Barça kalit kadrlarni öçiriş"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1342
+#: src/assets/keyframes/model/keyframemodel.cpp:1341
 #, kde-format
 msgid "effect"
 msgstr "effekt"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1351
+#: src/assets/keyframes/model/keyframemodel.cpp:1350
 #, kde-format
 msgid "Reset %1"
 msgstr "%1 ni tiklaş"
@@ -21581,7 +21599,7 @@ msgid "Delete keyframes"
 msgstr "Kalit kadrlarni öçiriş"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:803
-#: src/assets/model/assetparametermodel.cpp:1869
+#: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "Effektni yangilaş"
@@ -21675,13 +21693,13 @@ msgstr "%1 kalit kadrini tahrirlaş"
 msgid "Update %1"
 msgstr "%1 ni yangilaş"
 
-#: src/assets/model/assetparametermodel.cpp:1706
-#: src/assets/model/assetparametermodel.cpp:1753
+#: src/assets/model/assetparametermodel.cpp:1761
+#: src/assets/model/assetparametermodel.cpp:1808
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "%1 andoza faylini oçib bölmadi"
 
-#: src/assets/model/assetparametermodel.cpp:1843
+#: src/assets/model/assetparametermodel.cpp:1898
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -22576,7 +22594,7 @@ msgstr "Manba klipi yetişmayapti"
 msgid "Unable to write to file %1"
 msgstr "%1 fayliga yozib bölmadi"
 
-#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:781
+#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:789
 #, kde-format
 msgid ""
 "Your project file was modified by Kdenlive.\n"
@@ -22858,7 +22876,7 @@ msgstr "Pleylist"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1789 src/project/projectmanager.cpp:1791
+#: src/project/projectmanager.cpp:1795 src/project/projectmanager.cpp:1797
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -22890,13 +22908,13 @@ msgstr "Jild"
 msgid "Create bin folder"
 msgstr "Savatça jildini yaratiş"
 
-#: src/bin/bin.cpp:3643 src/bin/bin.cpp:3656 src/bin/bin.cpp:4822
+#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4822
 #: src/timeline2/model/timelinemodel.cpp:2658
 #, kde-format
 msgid "Delete Clip"
 msgstr "Klipni öçiriş"
 
-#: src/bin/bin.cpp:3645 src/bin/bin.cpp:3658
+#: src/bin/bin.cpp:3648 src/bin/bin.cpp:3661
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22906,17 +22924,17 @@ msgstr ""
 "Hozirda tanlangan kliplarni loyiha savatçasidan va vaqt şkalasidan ham "
 "öçiradi."
 
-#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4798
+#: src/bin/bin.cpp:3649 src/bin/bin.cpp:3662 src/bin/bin.cpp:4798
 #, kde-format
 msgid "Proxy Clip"
 msgstr "Proksi klip"
 
-#: src/bin/bin.cpp:3650
+#: src/bin/bin.cpp:3653
 #, kde-format
 msgid "Delete Folder"
 msgstr "Jildni öçiriş"
 
-#: src/bin/bin.cpp:3651
+#: src/bin/bin.cpp:3654
 #, kde-format
 msgid "Proxy Folder"
 msgstr "Proksi jildi"
@@ -23151,7 +23169,7 @@ msgid "Please set a default application to open video files"
 msgstr "Iltimos, video fayllarini oçiş uçun standart ilovani belgilang"
 
 #: src/bin/bin.cpp:5874 src/core.cpp:812 src/core.cpp:840
-#: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
+#: src/doc/kdenlivedoc.cpp:173 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
 #: src/profiles/profilerepository.cpp:205
@@ -23730,10 +23748,9 @@ msgstr ""
 "Uni qayta yozişni xohlaysizmi?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Vaqtinçalik subtitr faylini yaratib bölmadi"
+msgstr "Subtitr fayliga yozib bölmadi: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24859,8 +24876,8 @@ msgid "Export Markers Data"
 msgstr "Markerlar maʼlumotlarini eksport qiliş"
 
 #: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
-#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:798
-#: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:806
+#: src/doc/kdenlivedoc.cpp:812 src/doc/kdenlivedoc.cpp:1417
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
@@ -24873,7 +24890,7 @@ msgstr "Markerlar maʼlumotlarini eksport qiliş"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2102 src/project/projectmanager.cpp:2108
+#: src/project/projectmanager.cpp:2108 src/project/projectmanager.cpp:2114
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -24967,7 +24984,7 @@ msgstr ""
 "Agar işonçingiz komil bölmasa, sinab köring:<br/><b>Unicode (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1991
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1997
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -25667,10 +25684,9 @@ msgstr[0] "%1 kun "
 msgstr[1] "%1 kun "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (%1-kadr @ %2 kadr/s)"
+msgstr " (kadr %1 / %2 @ %3 kadr/s)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -28507,18 +28523,18 @@ msgstr "Quyidagi filtrlar/ötişlar GPU bölmağan versiyalarga ötkazildi:"
 msgid "The following filters/transitions were deleted from the project:"
 msgstr "Quyidagi filtrlar/ötişlar loyihadan öçirildi:"
 
-#: src/doc/kdenlivedoc.cpp:163
+#: src/doc/kdenlivedoc.cpp:164
 #, kde-format
 msgid "Invalid file path"
 msgstr "Yaroqsiz fayl yöli"
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:908
-#: src/project/projectmanager.cpp:961
+#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:908
+#: src/project/projectmanager.cpp:967
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "Buzilgan faylni tiklab bölmadi."
 
-#: src/doc/kdenlivedoc.cpp:225
+#: src/doc/kdenlivedoc.cpp:229
 #, kde-format
 msgid ""
 "Cannot open file %1:\n"
@@ -28527,17 +28543,17 @@ msgstr ""
 "%1 faylini oçib bölmadi:\n"
 "%2 (satr %3, ustun %4)"
 
-#: src/doc/kdenlivedoc.cpp:236
+#: src/doc/kdenlivedoc.cpp:244
 #, kde-format
 msgid "File %1 is not a Kdenlive project file"
 msgstr "%1 fayli Kdenlive loyiha fayli emas"
 
-#: src/doc/kdenlivedoc.cpp:243
+#: src/doc/kdenlivedoc.cpp:251
 #, kde-format
 msgid "File %1 is not a valid Kdenlive project file."
 msgstr "%1 fayli töğri Kdenlive loyiha fayli emas."
 
-#: src/doc/kdenlivedoc.cpp:256
+#: src/doc/kdenlivedoc.cpp:264
 #, kde-format
 msgid ""
 "GPU acceleration is turned off in Kdenlive settings, but is required for "
@@ -28546,7 +28562,7 @@ msgstr ""
 "Kdenlive sozlamalarida GPU tezlaşuvi öçirilgan, ammo uşbu loyihaning Movit "
 "filtrlari uçun zarur."
 
-#: src/doc/kdenlivedoc.cpp:299
+#: src/doc/kdenlivedoc.cpp:307
 #, kde-format
 msgid ""
 "The project directory %1, is not writable.\n"
@@ -28557,7 +28573,7 @@ msgstr ""
 "Iltimos, ruxsatlarni tekşiring.\n"
 "Tizim jildlaridan foydalanilmoqda"
 
-#: src/doc/kdenlivedoc.cpp:301
+#: src/doc/kdenlivedoc.cpp:309
 #, kde-format
 msgid ""
 "Document project folder:\n"
@@ -28568,17 +28584,17 @@ msgstr ""
 "%1\n"
 "yaroqsiz, standart tizim jildlari işlatilmoqda"
 
-#: src/doc/kdenlivedoc.cpp:615 src/doc/kdenlivedoc.cpp:625
+#: src/doc/kdenlivedoc.cpp:623 src/doc/kdenlivedoc.cpp:633
 #, kde-format
 msgid "Cannot create autosave file %1"
 msgstr "%1 avtomatik saqlaş faylini yaratib bölmadi"
 
-#: src/doc/kdenlivedoc.cpp:620 src/doc/kdenlivedoc.cpp:757
+#: src/doc/kdenlivedoc.cpp:628 src/doc/kdenlivedoc.cpp:765
 #, kde-format
 msgid "Cannot write to file %1, scene list is corrupted."
 msgstr "%1 fayliga yozib bölmadi, sahnalar röyxati buzilgan."
 
-#: src/doc/kdenlivedoc.cpp:777
+#: src/doc/kdenlivedoc.cpp:785
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version.\n"
@@ -28587,7 +28603,7 @@ msgstr ""
 "Loyiha faylingiz eng sönggi Kdenlive hujjat versiyasiga yangilandi.\n"
 "Maʼlumotlarni yöqotmasligingiz uçun %1 nomli zaxira nusxasi yaratildi."
 
-#: src/doc/kdenlivedoc.cpp:791
+#: src/doc/kdenlivedoc.cpp:799
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version, but "
@@ -28596,29 +28612,29 @@ msgstr ""
 "Loyiha faylingiz eng sönggi Kdenlive hujjat versiyasiga yangilandi, ammo %1 "
 "zaxira nusxasini yaratib bölmadi."
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1653
-#: src/project/projectmanager.cpp:1697
+#: src/doc/kdenlivedoc.cpp:1015 src/project/projectmanager.cpp:1659
+#: src/project/projectmanager.cpp:1703
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "Loyiha jildini köçirişda xatolik: %1"
 
-#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2724
+#: src/doc/kdenlivedoc.cpp:1211 src/doc/kdenlivedoc.cpp:2732
 #: src/project/dialogs/archivewidget.cpp:304
 #, kde-format
 msgid "Untitled"
 msgstr "Nomsiz"
 
-#: src/doc/kdenlivedoc.cpp:1416
+#: src/doc/kdenlivedoc.cpp:1424
 #, kde-format
 msgid "The following effects were imported from the project:"
 msgstr "Loyihadan quyidagi effektlar import qilindi:"
 
-#: src/doc/kdenlivedoc.cpp:1449 src/doc/kdenlivedoc.cpp:1463
+#: src/doc/kdenlivedoc.cpp:1457 src/doc/kdenlivedoc.cpp:1471
 #, kde-format
 msgid "Project Folder"
 msgstr "Loyiha jildi"
 
-#: src/doc/kdenlivedoc.cpp:1507 src/doc/kdenlivedoc.cpp:1524
+#: src/doc/kdenlivedoc.cpp:1515 src/doc/kdenlivedoc.cpp:1532
 #, kde-format
 msgid ""
 "Cannot create backup copy:\n"
@@ -28627,55 +28643,55 @@ msgstr ""
 "Zaxira nusxasini yaratib bölmadi:\n"
 "%1"
 
-#: src/doc/kdenlivedoc.cpp:1682
+#: src/doc/kdenlivedoc.cpp:1690
 #, kde-format
 msgid "Proxy clips are not intended for compositing or color grading."
 msgstr "Proksi kliplar kompozitsiya yoki rang tuzatiş uçun möljallanmagan."
 
-#: src/doc/kdenlivedoc.cpp:1684
+#: src/doc/kdenlivedoc.cpp:1692
 #, kde-format
 msgid "The clip has an alpha channel. "
 msgid_plural "The clips have an alpha channel. "
 msgstr[0] "Klipda alfa kanali mavjud. "
 msgstr[1] "Kliplarda alfa kanali mavjud. "
 
-#: src/doc/kdenlivedoc.cpp:1690
+#: src/doc/kdenlivedoc.cpp:1698
 #, kde-format
 msgid "You have a clip with an alpha channel. "
 msgid_plural "You have %1 clips with an alpha channel. "
 msgstr[0] "Sizda alfa kanalli klip mavjud. "
 msgstr[1] "Sizda alfa kanalli %1 ta klip mavjud. "
 
-#: src/doc/kdenlivedoc.cpp:1692
+#: src/doc/kdenlivedoc.cpp:1700
 #, kde-format
 msgid "Proxy all clips"
 msgstr "Barça kliplarni proksi qiliş"
 
-#: src/doc/kdenlivedoc.cpp:1693
+#: src/doc/kdenlivedoc.cpp:1701
 #, kde-format
 msgid "Proxy clips without alpha only"
 msgstr "Faqat alfasiz kliplarni proksi qiliş"
 
-#: src/doc/kdenlivedoc.cpp:1709
+#: src/doc/kdenlivedoc.cpp:1717
 #, kde-format
 msgid "Add proxy clip"
 msgid_plural "Add proxy clips"
 msgstr[0] "Proksi klip qöşiş"
 msgstr[1] "Proksi kliplar qöşiş"
 
-#: src/doc/kdenlivedoc.cpp:1711
+#: src/doc/kdenlivedoc.cpp:1719
 #, kde-format
 msgid "Remove proxy clip"
 msgid_plural "Remove proxy clips"
 msgstr[0] "Proksi klipni olib taşlaş"
 msgstr[1] "Proksi kliplarni olib taşlaş"
 
-#: src/doc/kdenlivedoc.cpp:1757 src/doc/kdenlivedoc.cpp:1817
+#: src/doc/kdenlivedoc.cpp:1765 src/doc/kdenlivedoc.cpp:1825
 #, kde-format
 msgid "Clip type does not support proxies"
 msgstr "Klip turi proksilarni qöllab-quvvatlamaydi"
 
-#: src/doc/kdenlivedoc.cpp:1968
+#: src/doc/kdenlivedoc.cpp:1976
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -28688,7 +28704,7 @@ msgstr ""
 "\"><b>%2 -i input.mp4 %3 out.%4</b></code><br><br>Uşbu parametrlar taşlab "
 "yuboriladi."
 
-#: src/doc/kdenlivedoc.cpp:1977
+#: src/doc/kdenlivedoc.cpp:1985
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -28704,18 +28720,18 @@ msgstr ""
 "parametrlar bilan yangi proksi profili yarating:<br><code>%2<br>Kengaytma: "
 "%3</code>"
 
-#: src/doc/kdenlivedoc.cpp:1984
+#: src/doc/kdenlivedoc.cpp:1992
 #, kde-format
 msgid "Abort Loading"
 msgstr "Yuklaşni töxtatiş"
 
-#: src/doc/kdenlivedoc.cpp:2011
+#: src/doc/kdenlivedoc.cpp:2019
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Ogohlantiriş"
 
-#: src/doc/kdenlivedoc.cpp:2013
+#: src/doc/kdenlivedoc.cpp:2021
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -28726,7 +28742,7 @@ msgstr ""
 "Quyidagi buyruq bajarilişi mumkin:<br><br><code><b>%2 -i input.mp4 %3 out."
 "%4</b></code><br><br>Ruxsat bermasangiz, uşbu parametrlar taşlab yuboriladi."
 
-#: src/doc/kdenlivedoc.cpp:2105
+#: src/doc/kdenlivedoc.cpp:2113
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -28736,20 +28752,20 @@ msgstr ""
 "Loyiha nostandart kadr tezligidan (%1) foydalanadi, bu kliplarning notöğri "
 "joylaşişiga va kadr siljişiga olib keladi."
 
-#: src/doc/kdenlivedoc.cpp:2116
+#: src/doc/kdenlivedoc.cpp:2124
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "Loyihaning video profili buzilgan, standart profil işlatilmoqda"
 
-#: src/doc/kdenlivedoc.cpp:2227
+#: src/doc/kdenlivedoc.cpp:2235
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr ""
 "Ogohlantiriş: nostandart kadr tezligi, eng yaqin butun songa "
 "moslaştirilmoqda. "
 
-#: src/doc/kdenlivedoc.cpp:2258
+#: src/doc/kdenlivedoc.cpp:2266
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -28758,43 +28774,43 @@ msgstr ""
 "Standart loyiha profilingiz %1, lekin klipingiz profili (%2) — %3.\n"
 "Kelajakdagi loyihalar uçun standart profilni özgartirişni xohlaysizmi?"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2268
 #, kde-format
 msgid "Change default project profile"
 msgstr "Standart loyiha profilini özgartiriş"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2268
 #, kde-format
 msgid "Change default to %1"
 msgstr "Standartni %1 ga özgartiriş"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2269
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Joriy standart %1 ni saqlaş"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2269
 #, kde-format
 msgid "Ask me later"
 msgstr "Keyinroq söraş"
 
-#: src/doc/kdenlivedoc.cpp:2281
+#: src/doc/kdenlivedoc.cpp:2289
 #, kde-format
 msgid "Switch"
 msgstr "Almaştiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2283 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2291 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Bekor qiliş"
 
-#: src/doc/kdenlivedoc.cpp:2285
+#: src/doc/kdenlivedoc.cpp:2293
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Klip (%1) profili %2 ga ötilisinmi?"
 
-#: src/doc/kdenlivedoc.cpp:2290
+#: src/doc/kdenlivedoc.cpp:2298
 #, kde-format
 msgid ""
 "\n"
@@ -28803,7 +28819,7 @@ msgstr ""
 "\n"
 "Profil kadr tezligi asl %1 dan moslaştirildi"
 
-#: src/doc/kdenlivedoc.cpp:2294
+#: src/doc/kdenlivedoc.cpp:2302
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -28813,7 +28829,7 @@ msgstr ""
 "Yangi profil (%2x%3, %4 kadr/s) yaratilib unga ötilisinmi?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3122 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3130 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -32847,15 +32863,14 @@ msgid "Video codec:"
 msgstr "Video kodeki:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color depth:"
-msgstr "Rang modeli"
+msgstr "Rang çuqurligi:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1-bit"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -35395,7 +35410,7 @@ msgstr "Zaxira faylini oçiş…"
 msgid "Save changes to document?"
 msgstr "Özgarişlar hujjatga saqlansinmi?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1928
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1934
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -35441,7 +35456,7 @@ msgstr "Avtomatik saqlangan fayl mavjud. Hozir tiklaşni xohlaysizmi?"
 msgid "File Recovery"
 msgstr "Faylni tiklaş"
 
-#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:947
+#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:953
 #, kde-format
 msgid "Recover"
 msgstr "Tiklaş"
@@ -35461,7 +35476,7 @@ msgstr "%1 fayli mavjud emas"
 msgid "Opening file %1"
 msgstr "%1 fayli oçilmoqda"
 
-#: src/project/projectmanager.cpp:946
+#: src/project/projectmanager.cpp:952
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35472,49 +35487,49 @@ msgstr ""
 "%1\n"
 "Zaxira faylini oçişni xohlaysizmi?"
 
-#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1229
+#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1235
 #, kde-format
 msgid "Error opening file"
 msgstr "Faylni oçişda xatolik"
 
-#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1230
+#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1236
 #, kde-format
 msgid "Open Backup"
 msgstr "Zaxirani oçiş"
 
-#: src/project/projectmanager.cpp:965
+#: src/project/projectmanager.cpp:971
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "Zaxira loyiha faylini oçib bölmadi."
 
-#: src/project/projectmanager.cpp:977
+#: src/project/projectmanager.cpp:983
 #, kde-format
 msgid "Failed to open project file <b>%1</b>."
 msgstr "<b>%1</b> loyiha faylini oçib bölmadi."
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:989
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr "Loyihangiz yangilandi, keyingi saqlaşda zaxira nusxasi yaratiladi"
 
-#: src/project/projectmanager.cpp:985
+#: src/project/projectmanager.cpp:991
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
 msgstr ""
 "Loyihangiz oçilişda özgartirildi, keyingi saqlaşda zaxira nusxasi yaratiladi"
 
-#: src/project/projectmanager.cpp:1060
+#: src/project/projectmanager.cpp:1066
 #, kde-format
 msgid "Loading timeline…"
 msgstr "Vaqt şkalasi yuklanmoqda…"
 
-#: src/project/projectmanager.cpp:1083
+#: src/project/projectmanager.cpp:1089
 #, kde-format
 msgid "Building sequences…"
 msgstr "Ketma-ketliklar qurilmoqda…"
 
-#: src/project/projectmanager.cpp:1256
+#: src/project/projectmanager.cpp:1262
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35523,7 +35538,7 @@ msgstr ""
 "Loyiha faylini oçib bölmadi. Xato:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1296
+#: src/project/projectmanager.cpp:1302
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -35532,12 +35547,12 @@ msgstr ""
 "Bu loyihangizni oxirgi marta saqlaganingizdan beri kiritilgan barça "
 "özgarişlarni öçiradi. Davom etişga işonçingiz komilmi?"
 
-#: src/project/projectmanager.cpp:1297
+#: src/project/projectmanager.cpp:1303
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Oxirgi saqlangan versiyaga qaytiş"
 
-#: src/project/projectmanager.cpp:1408
+#: src/project/projectmanager.cpp:1414
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -35546,23 +35561,23 @@ msgstr ""
 "Loyiha buzilgan, zaxiralab bölmadi. Oxirgi zaxirani tiklaş uçun loyiha "
 "faylini yopib qayta oçing"
 
-#: src/project/projectmanager.cpp:1629
+#: src/project/projectmanager.cpp:1635
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr "Loyiha jildini köçirişda xatolik, keş jildiga kirib bölmadi"
 
-#: src/project/projectmanager.cpp:1667
+#: src/project/projectmanager.cpp:1673
 #, kde-format
 msgid "Moving project folder"
 msgstr "Loyiha jildi köçirilmoqda"
 
-#: src/project/projectmanager.cpp:1768 src/project/projectmanager.cpp:1824
-#: src/project/projectmanager.cpp:1828
+#: src/project/projectmanager.cpp:1774 src/project/projectmanager.cpp:1830
+#: src/project/projectmanager.cpp:1834
 #, kde-format
 msgid "Sequence 1"
 msgstr "Ketma-ketlik 1"
 
-#: src/project/projectmanager.cpp:1779
+#: src/project/projectmanager.cpp:1785
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -35570,13 +35585,13 @@ msgstr ""
 "Loyiha fayli buzilgan — treklarni yuklab bölmadi. Zaxira faylini topişga "
 "urinib körilsinmi?"
 
-#: src/project/projectmanager.cpp:1920 src/project/projectmanager.cpp:1933
-#: src/project/projectmanager.cpp:1957 src/project/projectmanager.cpp:1966
+#: src/project/projectmanager.cpp:1926 src/project/projectmanager.cpp:1939
+#: src/project/projectmanager.cpp:1963 src/project/projectmanager.cpp:1972
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "Loyiha profilini özgartiriş töxtatildi"
 
-#: src/project/projectmanager.cpp:2096
+#: src/project/projectmanager.cpp:2102
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -35585,12 +35600,12 @@ msgstr ""
 "Çiqiş fayli %1 allaqaçon mavjud.\n"
 "Uni qayta yozişni xohlaysizmi?"
 
-#: src/project/projectmanager.cpp:2121
+#: src/project/projectmanager.cpp:2127
 #, kde-format
 msgid "Project profile changed"
 msgstr "Loyiha profili özgardi"
 
-#: src/project/projectmanager.cpp:2185
+#: src/project/projectmanager.cpp:2191
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -35599,43 +35614,43 @@ msgstr ""
 "Uşbu klipdan vaqt şkalasi yaratib bölmadi:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2274
+#: src/project/projectmanager.cpp:2280
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr "Ketma-ketlik klipi import qilinmoqda, bu hozirda tajribaviy holatda"
 
-#: src/project/projectmanager.cpp:2508 src/project/projectmanager.cpp:2563
+#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2569
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "Ketma-ketlik yaratiş uçun klipni tanlang"
 
-#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2521
-#: src/project/projectmanager.cpp:2571
+#: src/project/projectmanager.cpp:2520 src/project/projectmanager.cpp:2527
+#: src/project/projectmanager.cpp:2577
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "Ketma-ketlik yaratiş muvaffaqiyatsiz tugadi"
 
-#: src/project/projectmanager.cpp:2548
+#: src/project/projectmanager.cpp:2554
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "Joriy vaqt şkalasiga ketma-ketlikni qöşib bölmadi"
 
-#: src/project/projectmanager.cpp:2552
+#: src/project/projectmanager.cpp:2558
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "Ketma-ketlik klipini yaratiş"
 
-#: src/project/projectmanager.cpp:2589
+#: src/project/projectmanager.cpp:2595
 #, kde-format
 msgid "Copy clips to new Sequence"
 msgstr "Kliplarni yangi ketma-ketlikka nusxalaş"
 
-#: src/project/projectmanager.cpp:2681
+#: src/project/projectmanager.cpp:2687
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr "<br>Qulf egasi: %2 dagi %1 jarayon."
 
-#: src/project/projectmanager.cpp:2684
+#: src/project/projectmanager.cpp:2690
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
@@ -35644,12 +35659,12 @@ msgstr ""
 "<b>\"%1\"</b> loyihasi allaqaçon boqsa Kdenlive seansida oçilgan körinadi."
 "%2<br><br>Uni ikkita seansda oçiş maʼlumotlar yöqolişiga olib kelişi mumkin."
 
-#: src/project/projectmanager.cpp:2688
+#: src/project/projectmanager.cpp:2694
 #, kde-format
 msgid "Project Already Opened"
 msgstr "Loyiha allaqaçon oçiq"
 
-#: src/project/projectmanager.cpp:2688
+#: src/project/projectmanager.cpp:2694
 #, kde-format
 msgid "Open Anyway"
 msgstr "Baribir oçiş"
@@ -43783,17 +43798,15 @@ msgstr "&Gradient:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, plain_color)
 #: src/ui/titlewidget_ui.ui:1004
-#, fuzzy, kde-format
-#| msgid "So&lid color:"
+#, kde-format
 msgid "Solid color:"
-msgstr "Ya&xlit rang:"
+msgstr "Yaxlit rang:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, typewriterBox)
 #: src/ui/titlewidget_ui.ui:1034
-#, fuzzy, kde-format
-#| msgid "&Typewriter effect"
+#, kde-format
 msgid "Typewriter effect"
-msgstr "&Yozuv maşinkasi effekti"
+msgstr "Yozuv maşinkasi effekti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_variation)
 #: src/ui/titlewidget_ui.ui:1046
@@ -44193,6 +44206,22 @@ msgstr "%1d"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1s"
+
+#~ msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
+#~ msgstr "Alfa,Y,U,V,Qizil,Yaşil,Kök,Barçasi,"
+
+#~ msgid "All,Y,U,V,Alpha,Red,Green,Blue"
+#~ msgstr "Barçasi,Y,U,V,Alfa,Qizil,Yaşil,Kök"
+
+#~ msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
+#~ msgstr ""
+#~ "Alfa,Y (Yorqinlik),U (Rangdorlik),V (Rangdorlik),Qizil,Yaşil,Kök,Hammasi"
+
+#~ msgid "Start position for the mask file."
+#~ msgstr "Niqob fayli uçun boşlaniş joylaşuvi."
+
+#~ msgid "End position for the mask file."
+#~ msgstr "Niqob fayli uçun yakuniy joylaşuv."
 
 #~ msgid "Sha&dow"
 #~ msgstr "So&ya"

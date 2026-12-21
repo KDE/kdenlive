@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 01:00+0000\n"
-"PO-Revision-Date: 2026-12-18 08:43-0300\n"
+"POT-Creation-Date: 2026-12-21 01:01+0000\n"
+"PO-Revision-Date: 2026-12-20 09:41-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -1154,7 +1154,6 @@ msgid "Planes"
 msgstr "Planos"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:15
-#: data/effects/avfilter/avfilter_cas.xml:13
 #, kde-format
 msgid "Alpha,Y,U,V,Red,Green,Blue,All"
 msgstr "Alfa,Y,U,V,Vermelho,Verde,Azul,Tudo"
@@ -1330,9 +1329,14 @@ msgid "Set sigma of gaussian function to calculate range weight."
 msgstr "Define o sigma da função gaussiana para calcular o peso do faixa."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:17
+#: data/effects/avfilter/avfilter_cas.xml:13
+#: data/effects/avfilter/avfilter_deblock.xml:28
+#: data/effects/avfilter/avfilter_fftdnoiz.xml:40
+#: data/effects/avfilter/avfilter_median.xml:24
+#: data/effects/avfilter/avfilter_oscilloscope.xml:46
 #, kde-format
-msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
-msgstr "Alfa,Y,U,V,Vermelho,Verde,Azul,Tudo,"
+msgid "None,Y,U,YU,V,YV,UV,All"
+msgstr "Nenhum,Y,U,YU,V,YV,UV,Tudo"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:4
 #, kde-format
@@ -3055,11 +3059,6 @@ msgstr "Limiar de gama"
 msgid "Delta threshold"
 msgstr "Limiar de delta"
 
-#: data/effects/avfilter/avfilter_deblock.xml:28
-#, kde-format
-msgid "All,Y,U,V,Alpha,Red,Green,Blue"
-msgstr "All,Y,U,V,Alfa,Vermelho,Verde,Azul"
-
 #: data/effects/avfilter/avfilter_dedot.xml:4
 #, kde-format
 msgid "DeDot"
@@ -3878,13 +3877,6 @@ msgid ""
 msgstr ""
 "Adiciona <em>próximo</em> quadro<br>\n"
 "        para redução de ruído temporal"
-
-#: data/effects/avfilter/avfilter_fftdnoiz.xml:40
-#: data/effects/avfilter/avfilter_median.xml:24
-#: data/effects/avfilter/avfilter_oscilloscope.xml:46
-#, kde-format
-msgid "None,Y,U,YU,V,YV,UV,All"
-msgstr "Nenhum,Y,U,YU,V,YV,UV,Tudo"
 
 #: data/effects/avfilter/avfilter_fftfilt.xml:4
 #, kde-format
@@ -4948,9 +4940,14 @@ msgid "Set value which will be added to filtered result."
 msgstr "Define o valor que será adicionado ao resultado filtrado."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, kde-format
-msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
-msgstr "Alfa,Y (luminância),U (croma),V (croma),Vermelho,Verde,Azul,Todos"
+#, fuzzy, kde-format
+#| msgid ""
+#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+#| "Alpha"
+msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
+msgstr ""
+"Nenhum,Y (Luminância),U (Croma diff de vermelho),YU,V (Croma diff de azul),"
+"YV,UV,All,Alfa"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -8146,8 +8143,8 @@ msgstr "Esmaecer"
 msgid "Fade video to black"
 msgstr "Esmaecer vídeo para preto"
 
-#: data/effects/fade_to_black.xml:11 data/effects/mask_start_shape.xml:38
-#: data/effects/shape.xml:35 src/monitor/view/MonitorTrimming.qml:126
+#: data/effects/fade_to_black.xml:11 data/effects/mask_start_shape.xml:43
+#: data/effects/shape.xml:40 src/monitor/view/MonitorTrimming.qml:126
 #, kde-format
 msgid "Out"
 msgstr "Saída"
@@ -9955,7 +9952,9 @@ msgid "Transparent Background"
 msgstr "Fundo transparente"
 
 #: data/effects/frei0r/frei0r_c0rners.xml:51
-#: data/effects/mask_start_rotoscoping.xml:16 data/effects/rotoscoping.xml:13
+#: data/effects/mask_start_rotoscoping.xml:16
+#: data/effects/mask_start_shape.xml:34 data/effects/rotoscoping.xml:13
+#: data/effects/shape.xml:31
 #, kde-format
 msgid "Alpha Operation"
 msgstr "Operação no alfa"
@@ -10032,7 +10031,7 @@ msgstr "Fim Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
-#: data/effects/mask_start_shape.xml:34 data/effects/shape.xml:31
+#: data/effects/mask_start_shape.xml:39 data/effects/shape.xml:36
 #: data/effects/timer.xml:90 src/ui/configcapture_ui.ui:286
 #, kde-format
 msgid "Offset"
@@ -10238,8 +10237,8 @@ msgstr "Ajuste RGB"
 msgid "Simple color adjustment"
 msgstr "Ajuste de cores simples"
 
-#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2771 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10248,8 +10247,8 @@ msgstr "Vermelho"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
-#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2772 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10260,8 +10259,8 @@ msgstr "Verde"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
-#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2773 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15239,16 +15238,16 @@ msgid "<b><u>Hue Shift</u></b> Red"
 msgstr "<b><u>Desvio de tonalidade</u></b> Vermelho"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
-#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2774 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
 msgstr "Amarelo"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
-#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:404
-#: src/doc/kdenlivedoc.cpp:2767 src/project/dialogs/guidecategories.cpp:117
+#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:412
+#: src/doc/kdenlivedoc.cpp:2775 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Ciano"
@@ -18552,14 +18551,36 @@ msgstr ""
 "do luma ou alfa do recurso (arquivo) é copiado ao canal alfa."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, kde-format
-msgid "Start position for the mask file."
-msgstr "Posição inicial do arquivo de máscara."
+#, fuzzy, kde-format
+#| msgid ""
+#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
+#| "channel, in that case this needs to be last."
+msgid ""
+"How to combine the alpha channel of the mask with the alpha channel of the "
+"clip. Only used when Use Threshold is off."
+msgstr ""
+"Define o canal alfa para 0. Muitos outros filtros sobrescrevem o canal alfa, "
+"nesse caso, isso precisa ser feito por último."
 
-#: data/effects/mask_start_shape.xml:39 data/effects/shape.xml:36
+#: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
+#, fuzzy, kde-format
+#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+msgid "Overwrite,Maximum,Minimum,Add,Subtract"
+msgstr "Escrever ao limpar,Máximo,Mínimo,Adicionar,Subtrair"
+
+#: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
-msgid "End position for the mask file."
-msgstr "Posição final do arquivo de máscara."
+msgid ""
+"Clip position where the mask starts. The effect is not applied before it, "
+"and a video mask plays from its first frame at this position."
+msgstr ""
+
+#: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
+#, kde-format
+msgid ""
+"Clip position where the mask ends, counted back from the end of the clip. "
+"The effect is not applied after it."
+msgstr ""
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21528,7 +21549,7 @@ msgstr "Rastrear efeitos %1"
 msgid "Bin %1 effects"
 msgstr "%1 efeitos"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4937
+#: src/assets/assetpanel.cpp:529 src/bin/bin.cpp:4937
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -21536,19 +21557,19 @@ msgstr "%1 efeitos"
 msgid "Show log"
 msgstr "Mostrar registro"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4940
+#: src/assets/assetpanel.cpp:531 src/bin/bin.cpp:4940
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
 msgid "Detailed log"
 msgstr "Log detalhado"
 
-#: src/assets/assetpanel.cpp:613
+#: src/assets/assetpanel.cpp:616
 #, kde-format
 msgid "You have a mask job running. Abort the task ?"
 msgstr "Você tem uma tarefa de máscara em execução. Deseja cancelá-la?"
 
-#: src/assets/assetpanel.cpp:614
+#: src/assets/assetpanel.cpp:617
 #, kde-format
 msgctxt "@action:button"
 msgid "Abort Mask Task"
@@ -21682,12 +21703,12 @@ msgstr "Atualizar quadro-chave"
 msgid "Delete all keyframes"
 msgstr "Excluir todos os quadros-chave"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1342
+#: src/assets/keyframes/model/keyframemodel.cpp:1341
 #, kde-format
 msgid "effect"
 msgstr "efeito"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1351
+#: src/assets/keyframes/model/keyframemodel.cpp:1350
 #, kde-format
 msgid "Reset %1"
 msgstr "Restaurar %1"
@@ -21703,7 +21724,7 @@ msgid "Delete keyframes"
 msgstr "Excluir quadros-chave"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:803
-#: src/assets/model/assetparametermodel.cpp:1869
+#: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "Atualizar efeito"
@@ -21797,13 +21818,13 @@ msgstr "Editar %1 quadro-chave"
 msgid "Update %1"
 msgstr "Atualizar %1"
 
-#: src/assets/model/assetparametermodel.cpp:1706
-#: src/assets/model/assetparametermodel.cpp:1753
+#: src/assets/model/assetparametermodel.cpp:1761
+#: src/assets/model/assetparametermodel.cpp:1808
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "Não é possível abrir o arquivo predefinido %1"
 
-#: src/assets/model/assetparametermodel.cpp:1843
+#: src/assets/model/assetparametermodel.cpp:1898
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -22698,7 +22719,7 @@ msgstr "Falta o clipe de origem"
 msgid "Unable to write to file %1"
 msgstr "Não foi possível gravar no arquivo %1"
 
-#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:781
+#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:789
 #, kde-format
 msgid ""
 "Your project file was modified by Kdenlive.\n"
@@ -22981,7 +23002,7 @@ msgstr "Lista de reprodução"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1789 src/project/projectmanager.cpp:1791
+#: src/project/projectmanager.cpp:1795 src/project/projectmanager.cpp:1797
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -23013,13 +23034,13 @@ msgstr "Pasta"
 msgid "Create bin folder"
 msgstr "Criar pasta"
 
-#: src/bin/bin.cpp:3643 src/bin/bin.cpp:3656 src/bin/bin.cpp:4822
+#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4822
 #: src/timeline2/model/timelinemodel.cpp:2658
 #, kde-format
 msgid "Delete Clip"
 msgstr "Excluir clipe"
 
-#: src/bin/bin.cpp:3645 src/bin/bin.cpp:3658
+#: src/bin/bin.cpp:3648 src/bin/bin.cpp:3661
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -23029,17 +23050,17 @@ msgstr ""
 "Exclui os clipes atualmente selecionados na biblioteca multimídia do projeto "
 "e também da linha do tempo."
 
-#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4798
+#: src/bin/bin.cpp:3649 src/bin/bin.cpp:3662 src/bin/bin.cpp:4798
 #, kde-format
 msgid "Proxy Clip"
 msgstr "Clipe de proxy"
 
-#: src/bin/bin.cpp:3650
+#: src/bin/bin.cpp:3653
 #, kde-format
 msgid "Delete Folder"
 msgstr "Excluir pasta"
 
-#: src/bin/bin.cpp:3651
+#: src/bin/bin.cpp:3654
 #, kde-format
 msgid "Proxy Folder"
 msgstr "Pasta de proxy"
@@ -23276,7 +23297,7 @@ msgid "Please set a default application to open video files"
 msgstr "Defina um aplicativo padrão para abrir arquivos de vídeo"
 
 #: src/bin/bin.cpp:5874 src/core.cpp:812 src/core.cpp:840
-#: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
+#: src/doc/kdenlivedoc.cpp:173 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
 #: src/profiles/profilerepository.cpp:205
@@ -24989,8 +25010,8 @@ msgid "Export Markers Data"
 msgstr "Exportar dados dos marcadores"
 
 #: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
-#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:798
-#: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:806
+#: src/doc/kdenlivedoc.cpp:812 src/doc/kdenlivedoc.cpp:1417
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
@@ -25003,7 +25024,7 @@ msgstr "Exportar dados dos marcadores"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2102 src/project/projectmanager.cpp:2108
+#: src/project/projectmanager.cpp:2108 src/project/projectmanager.cpp:2114
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -25096,7 +25117,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "Se não tiver certeza, tente:<br/><b>Unicode (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1991
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1997
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -25800,10 +25821,9 @@ msgstr[0] "%1 dia "
 msgstr[1] "%1 dias "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (quadro %1 @ %2 fps)"
+msgstr " (quadro %1 / %2 @ %3 fps)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -28651,18 +28671,18 @@ msgstr ""
 msgid "The following filters/transitions were deleted from the project:"
 msgstr "Foram excluídos os seguintes filtros/transições do projeto:"
 
-#: src/doc/kdenlivedoc.cpp:163
+#: src/doc/kdenlivedoc.cpp:164
 #, kde-format
 msgid "Invalid file path"
 msgstr "Caminho de arquivo inválido"
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:908
-#: src/project/projectmanager.cpp:961
+#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:908
+#: src/project/projectmanager.cpp:967
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "Não foi possível recuperar o arquivo corrompido."
 
-#: src/doc/kdenlivedoc.cpp:225
+#: src/doc/kdenlivedoc.cpp:229
 #, kde-format
 msgid ""
 "Cannot open file %1:\n"
@@ -28671,17 +28691,17 @@ msgstr ""
 "Não foi possível abrir o arquivo %1:\n"
 "%2 (linha %3, coluna %4)"
 
-#: src/doc/kdenlivedoc.cpp:236
+#: src/doc/kdenlivedoc.cpp:244
 #, kde-format
 msgid "File %1 is not a Kdenlive project file"
 msgstr "O arquivo %1 não é um arquivo de projeto do Kdenlive"
 
-#: src/doc/kdenlivedoc.cpp:243
+#: src/doc/kdenlivedoc.cpp:251
 #, kde-format
 msgid "File %1 is not a valid Kdenlive project file."
 msgstr "O arquivo %1 não é um arquivo de projeto Kdenlive válido."
 
-#: src/doc/kdenlivedoc.cpp:256
+#: src/doc/kdenlivedoc.cpp:264
 #, kde-format
 msgid ""
 "GPU acceleration is turned off in Kdenlive settings, but is required for "
@@ -28690,7 +28710,7 @@ msgstr ""
 "A aceleração da GPU está desativada nas configurações do Kdenlive, mas é "
 "necessária para os filtros Movit deste projeto."
 
-#: src/doc/kdenlivedoc.cpp:299
+#: src/doc/kdenlivedoc.cpp:307
 #, kde-format
 msgid ""
 "The project directory %1, is not writable.\n"
@@ -28701,7 +28721,7 @@ msgstr ""
 "Por favor, verifique as permissões.\n"
 "Utilizando pastas do sistema como padrão"
 
-#: src/doc/kdenlivedoc.cpp:301
+#: src/doc/kdenlivedoc.cpp:309
 #, kde-format
 msgid ""
 "Document project folder:\n"
@@ -28711,17 +28731,17 @@ msgstr ""
 "A pasta do projeto de documentos:%1é inválida; utilizando as pastas padrão "
 "do sistema"
 
-#: src/doc/kdenlivedoc.cpp:615 src/doc/kdenlivedoc.cpp:625
+#: src/doc/kdenlivedoc.cpp:623 src/doc/kdenlivedoc.cpp:633
 #, kde-format
 msgid "Cannot create autosave file %1"
 msgstr "Não é possível criar o arquivo de salvamento automático %1"
 
-#: src/doc/kdenlivedoc.cpp:620 src/doc/kdenlivedoc.cpp:757
+#: src/doc/kdenlivedoc.cpp:628 src/doc/kdenlivedoc.cpp:765
 #, kde-format
 msgid "Cannot write to file %1, scene list is corrupted."
 msgstr "Não foi possível gravar no arquivo %1, lista de cenas esta corrompido."
 
-#: src/doc/kdenlivedoc.cpp:777
+#: src/doc/kdenlivedoc.cpp:785
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version.\n"
@@ -28732,7 +28752,7 @@ msgstr ""
 "Para garantir que não haverá perdas de dados, uma cópia de segurança chamada "
 "%1 foi criada."
 
-#: src/doc/kdenlivedoc.cpp:791
+#: src/doc/kdenlivedoc.cpp:799
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version, but "
@@ -28741,29 +28761,29 @@ msgstr ""
 "Seu arquivo de projeto foi atualizado para a última versão de arquivos do "
 "Kdenlive, não foi possível criar a cópia de segurança %1."
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1653
-#: src/project/projectmanager.cpp:1697
+#: src/doc/kdenlivedoc.cpp:1015 src/project/projectmanager.cpp:1659
+#: src/project/projectmanager.cpp:1703
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "Erro ao mover a pasta do projeto: %1"
 
-#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2724
+#: src/doc/kdenlivedoc.cpp:1211 src/doc/kdenlivedoc.cpp:2732
 #: src/project/dialogs/archivewidget.cpp:304
 #, kde-format
 msgid "Untitled"
 msgstr "Sem título"
 
-#: src/doc/kdenlivedoc.cpp:1416
+#: src/doc/kdenlivedoc.cpp:1424
 #, kde-format
 msgid "The following effects were imported from the project:"
 msgstr "Os seguintes efeitos foram importados do projeto:"
 
-#: src/doc/kdenlivedoc.cpp:1449 src/doc/kdenlivedoc.cpp:1463
+#: src/doc/kdenlivedoc.cpp:1457 src/doc/kdenlivedoc.cpp:1471
 #, kde-format
 msgid "Project Folder"
 msgstr "Pasta do projeto"
 
-#: src/doc/kdenlivedoc.cpp:1507 src/doc/kdenlivedoc.cpp:1524
+#: src/doc/kdenlivedoc.cpp:1515 src/doc/kdenlivedoc.cpp:1532
 #, kde-format
 msgid ""
 "Cannot create backup copy:\n"
@@ -28772,55 +28792,55 @@ msgstr ""
 "Não foi possível criar a cópia de segurança:\n"
 "%1"
 
-#: src/doc/kdenlivedoc.cpp:1682
+#: src/doc/kdenlivedoc.cpp:1690
 #, kde-format
 msgid "Proxy clips are not intended for compositing or color grading."
 msgstr "Os clipes proxy não são destinados à composição ou correção de cor."
 
-#: src/doc/kdenlivedoc.cpp:1684
+#: src/doc/kdenlivedoc.cpp:1692
 #, kde-format
 msgid "The clip has an alpha channel. "
 msgid_plural "The clips have an alpha channel. "
 msgstr[0] "O clipe tem canal alfa."
 msgstr[1] "Os clipes têm canal alfa."
 
-#: src/doc/kdenlivedoc.cpp:1690
+#: src/doc/kdenlivedoc.cpp:1698
 #, kde-format
 msgid "You have a clip with an alpha channel. "
 msgid_plural "You have %1 clips with an alpha channel. "
 msgstr[0] "Você tem um clipe com canal alfa."
 msgstr[1] "Você tem %1 clipes com canal alfa."
 
-#: src/doc/kdenlivedoc.cpp:1692
+#: src/doc/kdenlivedoc.cpp:1700
 #, kde-format
 msgid "Proxy all clips"
 msgstr "Transformar todos os clipes em proxy"
 
-#: src/doc/kdenlivedoc.cpp:1693
+#: src/doc/kdenlivedoc.cpp:1701
 #, kde-format
 msgid "Proxy clips without alpha only"
 msgstr "Clipes de proxy sem alfa, apenas"
 
-#: src/doc/kdenlivedoc.cpp:1709
+#: src/doc/kdenlivedoc.cpp:1717
 #, kde-format
 msgid "Add proxy clip"
 msgid_plural "Add proxy clips"
 msgstr[0] "Adicionar clipe"
 msgstr[1] "Adicionar clipes"
 
-#: src/doc/kdenlivedoc.cpp:1711
+#: src/doc/kdenlivedoc.cpp:1719
 #, kde-format
 msgid "Remove proxy clip"
 msgid_plural "Remove proxy clips"
 msgstr[0] "Remover Clipe do Proxy"
 msgstr[1] "Remover Clipes do Proxy"
 
-#: src/doc/kdenlivedoc.cpp:1757 src/doc/kdenlivedoc.cpp:1817
+#: src/doc/kdenlivedoc.cpp:1765 src/doc/kdenlivedoc.cpp:1825
 #, kde-format
 msgid "Clip type does not support proxies"
 msgstr "O tipo de clipe não é compatível com proxies"
 
-#: src/doc/kdenlivedoc.cpp:1968
+#: src/doc/kdenlivedoc.cpp:1976
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -28833,7 +28853,7 @@ msgstr ""
 "color:white\"><b>%2 -i entrada.mp4 %3 saída.%4</b></code><br><br>Esses "
 "parâmetros serão descartados."
 
-#: src/doc/kdenlivedoc.cpp:1977
+#: src/doc/kdenlivedoc.cpp:1985
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -28849,18 +28869,18 @@ msgstr ""
 "proxy nas configurações do projeto com estes parâmetros:<br><code>"
 "%2<br>Extensão: %3</code>"
 
-#: src/doc/kdenlivedoc.cpp:1984
+#: src/doc/kdenlivedoc.cpp:1992
 #, kde-format
 msgid "Abort Loading"
 msgstr "Cancelar carregamento"
 
-#: src/doc/kdenlivedoc.cpp:2011
+#: src/doc/kdenlivedoc.cpp:2019
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Aviso"
 
-#: src/doc/kdenlivedoc.cpp:2013
+#: src/doc/kdenlivedoc.cpp:2021
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -28872,7 +28892,7 @@ msgstr ""
 "%3 saída.%4</b></code><br><br>Esses parâmetros serão descartados, a menos "
 "que você os permita."
 
-#: src/doc/kdenlivedoc.cpp:2105
+#: src/doc/kdenlivedoc.cpp:2113
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -28882,18 +28902,18 @@ msgstr ""
 "Este projeto usa uma taxa de quadros fora do padrão (%1), isso resultará em "
 "clipes fora do lugar e deslocamento de quadros."
 
-#: src/doc/kdenlivedoc.cpp:2116
+#: src/doc/kdenlivedoc.cpp:2124
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "O perfil de vídeo do projeto está corrompido; utilizando o padrão"
 
-#: src/doc/kdenlivedoc.cpp:2227
+#: src/doc/kdenlivedoc.cpp:2235
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr "Aviso: fps fora do padrão, ajustando para o inteiro mais próximo. "
 
-#: src/doc/kdenlivedoc.cpp:2258
+#: src/doc/kdenlivedoc.cpp:2266
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -28902,43 +28922,43 @@ msgstr ""
 "Seu perfil de projeto padrão é %1, mas o perfil (%2) do seu clipe é %3.\n"
 "Você quer alterar o perfil padrão para projetos futuros?"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2268
 #, kde-format
 msgid "Change default project profile"
 msgstr "Alterar perfil de projeto padrão"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2268
 #, kde-format
 msgid "Change default to %1"
 msgstr "Alterar o padrão para %1"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2269
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Manter o padrão atual %1"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2269
 #, kde-format
 msgid "Ask me later"
 msgstr "Pergunte-me mais tarde"
 
-#: src/doc/kdenlivedoc.cpp:2281
+#: src/doc/kdenlivedoc.cpp:2289
 #, kde-format
 msgid "Switch"
 msgstr "Mudar"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2283 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2291 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/doc/kdenlivedoc.cpp:2285
+#: src/doc/kdenlivedoc.cpp:2293
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Mudar para o perfil de clipe (%1) %2?"
 
-#: src/doc/kdenlivedoc.cpp:2290
+#: src/doc/kdenlivedoc.cpp:2298
 #, kde-format
 msgid ""
 "\n"
@@ -28947,7 +28967,7 @@ msgstr ""
 "\n"
 "Perfil fps ajustado do original %1"
 
-#: src/doc/kdenlivedoc.cpp:2294
+#: src/doc/kdenlivedoc.cpp:2302
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -28957,7 +28977,7 @@ msgstr ""
 "Criar e mudar para o novo perfil (%2x%3, %4fps)?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3122 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3130 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -35576,7 +35596,7 @@ msgstr "Abrir cópia de segurança…"
 msgid "Save changes to document?"
 msgstr "Salvar as alterações do documento?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1928
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1934
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -35624,7 +35644,7 @@ msgstr ""
 msgid "File Recovery"
 msgstr "Recuperação de arquivo"
 
-#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:947
+#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:953
 #, kde-format
 msgid "Recover"
 msgstr "Recuperar"
@@ -35644,7 +35664,7 @@ msgstr "O arquivo %1 não existe"
 msgid "Opening file %1"
 msgstr "Abrindo arquivo %1"
 
-#: src/project/projectmanager.cpp:946
+#: src/project/projectmanager.cpp:952
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35655,34 +35675,34 @@ msgstr ""
 "%1\n"
 "Deseja abrir uma cópia de segurança?"
 
-#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1229
+#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1235
 #, kde-format
 msgid "Error opening file"
 msgstr "Erro abrindo arquivo"
 
-#: src/project/projectmanager.cpp:947 src/project/projectmanager.cpp:1230
+#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1236
 #, kde-format
 msgid "Open Backup"
 msgstr "Abrir cópia de segurança"
 
-#: src/project/projectmanager.cpp:965
+#: src/project/projectmanager.cpp:971
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "Não foi possível abrir a cópia de segurança do projeto."
 
-#: src/project/projectmanager.cpp:977
+#: src/project/projectmanager.cpp:983
 #, kde-format
 msgid "Failed to open project file <b>%1</b>."
 msgstr "Falha ao abrir o projeto <b>%1</b>."
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:989
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr ""
 "Seu projeto foi atualizado, uma cópia de segurança será criada no próximo "
 "salvamento"
 
-#: src/project/projectmanager.cpp:985
+#: src/project/projectmanager.cpp:991
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
@@ -35690,17 +35710,17 @@ msgstr ""
 "Seu projeto foi modificado na abertura, uma cópia de segurança será criada "
 "no próximo salvamento"
 
-#: src/project/projectmanager.cpp:1060
+#: src/project/projectmanager.cpp:1066
 #, kde-format
 msgid "Loading timeline…"
 msgstr "Carregando linha do tempo…"
 
-#: src/project/projectmanager.cpp:1083
+#: src/project/projectmanager.cpp:1089
 #, kde-format
 msgid "Building sequences…"
 msgstr "Construindo sequências…"
 
-#: src/project/projectmanager.cpp:1256
+#: src/project/projectmanager.cpp:1262
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35709,7 +35729,7 @@ msgstr ""
 "Não foi possível abrir o arquivo de projeto. Erro:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1296
+#: src/project/projectmanager.cpp:1302
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -35718,12 +35738,12 @@ msgstr ""
 "Isto irá excluir todas as alterações efetuadas desde a última vez que você "
 "salvou o projeto. Deseja continuar?"
 
-#: src/project/projectmanager.cpp:1297
+#: src/project/projectmanager.cpp:1303
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Reverter para a última versão salva"
 
-#: src/project/projectmanager.cpp:1408
+#: src/project/projectmanager.cpp:1414
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -35732,24 +35752,24 @@ msgstr ""
 "O projeto foi corrompido, não é possível fazer uma cópia de segurança. Feche "
 "e reabra o arquivo do projeto para recuperar a última cópia de segurança"
 
-#: src/project/projectmanager.cpp:1629
+#: src/project/projectmanager.cpp:1635
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr ""
 "Erro ao mover a pasta do projeto: não é possível acessar a pasta de cache"
 
-#: src/project/projectmanager.cpp:1667
+#: src/project/projectmanager.cpp:1673
 #, kde-format
 msgid "Moving project folder"
 msgstr "Movendo pasta do projeto"
 
-#: src/project/projectmanager.cpp:1768 src/project/projectmanager.cpp:1824
-#: src/project/projectmanager.cpp:1828
+#: src/project/projectmanager.cpp:1774 src/project/projectmanager.cpp:1830
+#: src/project/projectmanager.cpp:1834
 #, kde-format
 msgid "Sequence 1"
 msgstr "Sequência 1"
 
-#: src/project/projectmanager.cpp:1779
+#: src/project/projectmanager.cpp:1785
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -35757,13 +35777,13 @@ msgstr ""
 "O arquivo do projeto está corrompido - erro ao carregar trilhas. Tentar "
 "encontrar um arquivo de cópia de segurança?"
 
-#: src/project/projectmanager.cpp:1920 src/project/projectmanager.cpp:1933
-#: src/project/projectmanager.cpp:1957 src/project/projectmanager.cpp:1966
+#: src/project/projectmanager.cpp:1926 src/project/projectmanager.cpp:1939
+#: src/project/projectmanager.cpp:1963 src/project/projectmanager.cpp:1972
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "Alteração do perfil do projeto abortada"
 
-#: src/project/projectmanager.cpp:2096
+#: src/project/projectmanager.cpp:2102
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -35772,12 +35792,12 @@ msgstr ""
 "Arquivo de saída %1 já existe.\n"
 "Você deseja sobrescrevê-lo?"
 
-#: src/project/projectmanager.cpp:2121
+#: src/project/projectmanager.cpp:2127
 #, kde-format
 msgid "Project profile changed"
 msgstr "Perfil do projeto alterado"
 
-#: src/project/projectmanager.cpp:2185
+#: src/project/projectmanager.cpp:2191
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -35786,43 +35806,43 @@ msgstr ""
 "Não foi possível criar uma linha do tempo a partir desse clipe:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2274
+#: src/project/projectmanager.cpp:2280
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr "Importando um clipe em sequência, atualmente em estado experimental"
 
-#: src/project/projectmanager.cpp:2508 src/project/projectmanager.cpp:2563
+#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2569
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "Selecione um clipe para criar a sequência"
 
-#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2521
-#: src/project/projectmanager.cpp:2571
+#: src/project/projectmanager.cpp:2520 src/project/projectmanager.cpp:2527
+#: src/project/projectmanager.cpp:2577
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "Criação da sequência falhou"
 
-#: src/project/projectmanager.cpp:2548
+#: src/project/projectmanager.cpp:2554
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "Você não pode inserir uma sequência na linha do tempo atual"
 
-#: src/project/projectmanager.cpp:2552
+#: src/project/projectmanager.cpp:2558
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "Criar clipe de sequência"
 
-#: src/project/projectmanager.cpp:2589
+#: src/project/projectmanager.cpp:2595
 #, kde-format
 msgid "Copy clips to new Sequence"
 msgstr "Copiar clipes para nova sequência"
 
-#: src/project/projectmanager.cpp:2681
+#: src/project/projectmanager.cpp:2687
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr "<br>Proprietário bloqueado: processo %1 em %2."
 
-#: src/project/projectmanager.cpp:2684
+#: src/project/projectmanager.cpp:2690
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
@@ -35831,12 +35851,12 @@ msgstr ""
 "O projeto <b>\"%1\"</b> parece já estar aberto em outra sessão do Kdenlive."
 "%2<br><br>Abri-lo em duas sessões pode causar perda de dados."
 
-#: src/project/projectmanager.cpp:2688
+#: src/project/projectmanager.cpp:2694
 #, kde-format
 msgid "Project Already Opened"
 msgstr "O projeto já está aberto"
 
-#: src/project/projectmanager.cpp:2688
+#: src/project/projectmanager.cpp:2694
 #, kde-format
 msgid "Open Anyway"
 msgstr "Abrir mesmo assim"
@@ -44395,6 +44415,21 @@ msgstr "%1min"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
+
+#~ msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
+#~ msgstr "Alfa,Y,U,V,Vermelho,Verde,Azul,Tudo,"
+
+#~ msgid "All,Y,U,V,Alpha,Red,Green,Blue"
+#~ msgstr "All,Y,U,V,Alfa,Vermelho,Verde,Azul"
+
+#~ msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
+#~ msgstr "Alfa,Y (luminância),U (croma),V (croma),Vermelho,Verde,Azul,Todos"
+
+#~ msgid "Start position for the mask file."
+#~ msgstr "Posição inicial do arquivo de máscara."
+
+#~ msgid "End position for the mask file."
+#~ msgstr "Posição final do arquivo de máscara."
 
 #~ msgid "Sha&dow"
 #~ msgstr "Som&bra"
