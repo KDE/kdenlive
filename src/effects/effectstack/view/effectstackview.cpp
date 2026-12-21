@@ -741,9 +741,10 @@ void EffectStackView::slotSaveStack()
     if (rowsToSave.size() == 1) {
         auto item = m_model->getEffectStackRow(rowsToSave.first());
         QModelIndex ix = m_filter->mapFromSource(m_model->getIndexFromItem(item));
-        auto *w = static_cast<CollapsibleEffectView *>(m_effectsTree->indexWidget(ix));
-        w->slotSaveEffect();
-        return;
+        if (auto *w = qobject_cast<CollapsibleEffectView *>(m_effectsTree->indexWidget(ix))) {
+            w->slotSaveEffect();
+            return;
+        }
     }
 
     QDialog dialog(this);
