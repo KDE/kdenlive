@@ -552,6 +552,9 @@ void EffectStackView::startDrag(const QPixmap pix, const QString assetId, Object
 
 void EffectStackView::slotSwitchCollapseAll()
 {
+    if (!m_model || !isVisible()) {
+        return;
+    }
     int active = m_model->getActiveEffect();
     CollapsibleEffectView *w = nullptr;
     if (active > -1 && active < m_model->rowCount()) {
