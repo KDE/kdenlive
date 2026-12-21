@@ -162,7 +162,7 @@ Rectangle {
     }
 
     function highlightSub(ix) {
-        var currentSub = subtitlesRepeater.itemAt(ix) as SubTitle
+        var currentSub = subtitlesRepeater.itemAt(ix) as K.SubTitle
         currentSub.editText()
     }
 
@@ -221,7 +221,7 @@ Rectangle {
             }
             newTrack = 0;
         }
-        root.timeline.activeTrack = (tracksRepeater.itemAt(newTrack) as Track).trackInternalId
+        root.timeline.activeTrack = (tracksRepeater.itemAt(newTrack) as K.Track).trackInternalId
     }
 
     function zoomByWheel(wheel) {
@@ -471,7 +471,7 @@ function getTrackColor(audio, header) {
     function getAudioTracksCount(){
         var audioCount = 0;
         for (let i = 0; i < trackHeaderRepeater.count; i++) {
-            if((trackHeaderRepeater.itemAt(i) as TrackHead).isAudio) {
+            if((trackHeaderRepeater.itemAt(i) as K.TrackHead).isAudio) {
                 audioCount++;
             }
         }
@@ -800,7 +800,7 @@ function getTrackColor(audio, header) {
                 if (root.clipBeingDroppedId >= 0) {
                     moveDrop(0, 0)
                 } else {
-                    var yOffset = 0
+                    let yOffset = 0
                     if (root.showSubtitles) {
                         yOffset = subtitleTrack.height
                     }
@@ -893,7 +893,7 @@ function getTrackColor(audio, header) {
                 }
                 const track = Logic.getTrackIndexFromPos(drag.y + voffset + scrollView.contentY - yOffset)
                 if (track >= 0  && track < tracksRepeater.count) {
-                    const targetTrack = (tracksRepeater.itemAt(track) as Track).trackInternalId
+                    const targetTrack = (tracksRepeater.itemAt(track) as K.Track).trackInternalId
                     const frame = Math.floor((drag.x + scrollView.contentX + offset) / root.timeScale)
                     // If the target track changed, recreate the preview clips so that audio mirrors
                     // are correctly assigned for the new target track (e.g. when the new track has
@@ -1017,7 +1017,7 @@ function getTrackColor(audio, header) {
                 if (track >= 0  && track < tracksRepeater.count) {
                     const frame = Math.round((drag.x + scrollView.contentX) / root.timeScale)
                     root.droppedPosition = frame
-                    root.timeline.activeTrack = (tracksRepeater.itemAt(track) as Track).trackInternalId
+                    root.timeline.activeTrack = (tracksRepeater.itemAt(track) as K.Track).trackInternalId
                     root.lastDropTrack = root.timeline.activeTrack
                     if (root.controller.normalEdit()) {
                         root.clipBeingDroppedId = insertAndMaybeGroup(root.timeline.activeTrack, frame, root.clipBeingDroppedData)
@@ -1031,7 +1031,7 @@ function getTrackColor(audio, header) {
                         // we want insert/overwrite mode, make a fake insert at end of timeline, then move to position
                         root.clipBeingDroppedId = insertAndMaybeGroup(root.timeline.activeTrack, root.timeline.fullDuration, root.clipBeingDroppedData)
                         if (root.clipBeingDroppedId > -1) {
-                            var moveData = root.controller.suggestClipMove(root.clipBeingDroppedId, root.timeline.activeTrack, frame, root.consumerPosition, root.snapping)
+                            const moveData = root.controller.suggestClipMove(root.clipBeingDroppedId, root.timeline.activeTrack, frame, root.consumerPosition, root.snapping)
                             fakeFrame = moveData[0]
                             fakeTrack = moveData[1]
                             drag.accepted=true
@@ -1056,7 +1056,7 @@ function getTrackColor(audio, header) {
                 root.clearDropData()
             } else if (root.clipBeingDroppedId > -1 && fakeTrack > -1) {
                 // Clip is dropped
-                var moveData = root.controller.suggestClipMove(root.clipBeingDroppedId, fakeTrack, 0, root.consumerPosition, root.snapping)
+                const moveData = root.controller.suggestClipMove(root.clipBeingDroppedId, fakeTrack, 0, root.consumerPosition, root.snapping)
                 fakeFrame = moveData[0]
                 fakeTrack = moveData[1]
                 root.timeline.activeTrack = fakeTrack
@@ -1086,7 +1086,7 @@ function getTrackColor(audio, header) {
                     }
                     const track = Logic.getTrackIndexFromPos(drag.y + scrollView.contentY - yOffset)
                     if (track >= 0  && track < tracksRepeater.count) {
-                        const targetTrack = (tracksRepeater.itemAt(track) as Track).trackInternalId
+                        const targetTrack = (tracksRepeater.itemAt(track) as K.Track).trackInternalId
                         frame = root.controller.suggestSnapPoint(frame, root.snapping)
                         if (lastCheckedFrame != frame || root.timeline.activeTrack != targetTrack) {
                             root.timeline.activeTrack = targetTrack
@@ -1166,7 +1166,7 @@ function getTrackColor(audio, header) {
                 }
                 const track = Logic.getTrackIndexFromPos(drag.y + scrollView.contentY - yOffset)
                 if (track >= 0  && track < tracksRepeater.count) {
-                    root.timeline.activeTrack = (tracksRepeater.itemAt(track) as Track).trackInternalId
+                    root.timeline.activeTrack = (tracksRepeater.itemAt(track) as K.Track).trackInternalId
                     root.continuousScrolling(drag.x + scrollView.contentX, drag.y + scrollView.contentY)
                 }
             }
@@ -1293,7 +1293,7 @@ function getTrackColor(audio, header) {
                                 trackHeightTimer.restart()
                             }
                         }
-                        TrackHead {
+                        K.TrackHead {
                             required property var model
                             trackName: model.name
                             thumbsFormat: model.thumbsFormat
@@ -1467,7 +1467,7 @@ function getTrackColor(audio, header) {
                         // razor tool
                         const y = mouse.y - ruler.height + scrollView.contentY - subtitleTrack.height
                         if (y >= 0) {
-                            const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as Track
+                            const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as K.Track
                             root.timeline.cutClipUnderCursor((scrollView.contentX + mouse.x) / root.timeScale, track.trackInternalId)
                         } else if (subtitleTrack.height > 0) {
                             root.timeline.cutClipUnderCursor((scrollView.contentX + mouse.x) / root.timeScale, -2)
@@ -1508,11 +1508,11 @@ function getTrackColor(audio, header) {
                                     // Activate spacer on subtitle track only
                                     root.spacerTrack = -2
                                 } else {
-                                    const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y - subtitleTrack.height)) as Track
+                                    const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y - subtitleTrack.height)) as K.Track
                                     root.spacerTrack = track.trackInternalId
                                 }
                             } else {
-                                const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as Track
+                                const track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(y)) as K.Track
                                 root.spacerTrack = track.trackInternalId
                             }
                         }
@@ -1560,7 +1560,7 @@ function getTrackColor(audio, header) {
                     if (mouse.y > ruler.height) {
                         if (mouse.y > ruler.height + subtitleTrack.height) {
                             let trackPos = mouse.y - ruler.height + scrollView.contentY - subtitleTrack.height
-                            let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(trackPos)) as Track
+                            let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(trackPos)) as K.Track
                             root.timeline.activeTrack = track.trackInternalId
                         } else {
                             root.timeline.activeTrack = -2
@@ -1598,7 +1598,7 @@ function getTrackColor(audio, header) {
                         root.timeline.activeSubLayer = (mouse.y - ruler.height) / (subtitleTrack.height / (root.maxSubLayer + 1))
                     } else {
                         let trackPos = mouse.y - ruler.height + scrollView.contentY - subtitleTrack.height
-                        let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(trackPos)) as Track
+                        let track = tracksRepeater.itemAt(Logic.getTrackIndexFromPos(trackPos)) as K.Track
                         root.timeline.activeTrack = track.trackInternalId
                     }
                 } else if (mouse.y < ruler.guideLabelHeight) {
@@ -1882,7 +1882,7 @@ function getTrackColor(audio, header) {
                             ruler.adjustStepSize()
                         }
                     }
-                    Ruler {
+                    K.Ruler {
                         id: ruler
                         width: rulercontainer.contentWidth
                         height: parent.height

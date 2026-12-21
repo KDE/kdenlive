@@ -69,7 +69,7 @@ Item {
     property var centerPoints: []
     property var centerPointsTypes: []
     enum RotationAnchorModes { Center, TopLeft }
-    property string rotationAnchorMode: MonitorGeometryScene.RotationAnchorModes.Center
+    property string rotationAnchorMode: K.MonitorGeometryScene.RotationAnchorModes.Center
     signal effectChanged(rect frame)
     signal centersChanged()
     signal effectRotationChanged(double rotation)
@@ -130,7 +130,7 @@ Item {
     {
         transformedFrame.rotationAnchorX = transformedFrame.width * root.rect_anchor.x;
         transformedFrame.rotationAnchorY = transformedFrame.height * root.rect_anchor.y;
-        console.log("updated rotation anchor to", transformedFrame.rotationAnchorX, transformedFrame.rotationAnchorY, "mode", root.rotationAnchorMode, "MonitorGeometryScene.RotationAnchorModes.TopLeft", MonitorGeometryScene.RotationAnchorModes.TopLeft);
+        console.log("updated rotation anchor to", transformedFrame.rotationAnchorX, transformedFrame.rotationAnchorY, "mode", root.rotationAnchorMode, "MonitorGeometryScene.RotationAnchorModes.TopLeft", K.MonitorGeometryScene.RotationAnchorModes.TopLeft);
     }
 
     onRotationAnchorModeChanged: updateRotationAnchor()
@@ -581,7 +581,7 @@ Item {
           }
         }
 
-        RotationHandle {
+        K.RotationHandle {
             id: rotationHandle
             rotatable: root.rotatable
             showHandle: root.showHandles
@@ -624,7 +624,7 @@ Item {
                 ResizeLogic.HandleTypes.BOTTOM_RIGHT
             ]
             
-            ResizeHandle {
+            K.ResizeHandle {
                 required property string modelData
                 // Configuration
                 handleType: modelData
@@ -671,7 +671,7 @@ Item {
         }
     }
 
-    EffectToolBar {
+    K.EffectToolBar {
         id: effectToolBar
         monitorController: root.controller
         isClipMonitor: false
@@ -683,7 +683,7 @@ Item {
             leftMargin: 4
         }
     }
-    MonitorRuler {
+    K.MonitorRuler {
         id: clipMonitorRuler
         anchors {
             left: root.left

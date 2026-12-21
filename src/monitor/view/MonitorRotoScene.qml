@@ -745,7 +745,7 @@ Item {
         }
     }
 }
-    EffectToolBar {
+    K.EffectToolBar {
         id: effectToolBar
         monitorController: root.controller
         isClipMonitor: false
@@ -757,7 +757,7 @@ Item {
             leftMargin: 4
         }
     }
-    MonitorRuler {
+    K.MonitorRuler {
         id: clipMonitorRuler
         anchors {
             left: root.left
