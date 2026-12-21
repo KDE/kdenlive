@@ -55,13 +55,13 @@ Rectangle
         let newPos
         let emptyValue
         if (event.key === Qt.Key_Left) {
-            let kfr = keyframes.itemAt(kfrModel.activeKeyframe) as KeyframeDelegate
+            let kfr = keyframes.itemAt(kfrModel.activeKeyframe) as K.KeyframeDelegate
             if (event.modifiers & Qt.AltModifier) {
                 kfrModel.setActiveKeyframe(Math.max(0, --activeIndex))
-                let activeKeyframe = keyframes.itemAt(kfrModel.activeKeyframe) as KeyframeDelegate
+                let activeKeyframe = keyframes.itemAt(kfrModel.activeKeyframe) as K.KeyframeDelegate
                 seek(activeKeyframe.frame + keyframeContainer.modelStart - keyframeContainer.inPoint)
             } else {
-                let activeKeyframe = keyframes.itemAt(activeIndex) as KeyframeDelegate
+                let activeKeyframe = keyframes.itemAt(activeIndex) as K.KeyframeDelegate
                 oldFrame = activeKeyframe.frame
                 newPos = Math.max(oldFrame - 1 - keyframeContainer.inPoint, 0)
                 if (newPos !== oldFrame) {
@@ -74,10 +74,10 @@ Rectangle
         else if (event.key === Qt.Key_Right) {
             if (event.modifiers & Qt.AltModifier) {
                 kfrModel.setActiveKeyframe(Math.min(keyframes.count - 1, ++activeIndex))
-                let activeKeyframe = keyframes.itemAt(kfrModel.activeKeyframe) as KeyframeDelegate
+                let activeKeyframe = keyframes.itemAt(kfrModel.activeKeyframe) as K.KeyframeDelegate
                 seek(activeKeyframe.frame + keyframeContainer.modelStart - keyframeContainer.inPoint)
             } else {
-                let activeKeyframe = keyframes.itemAt(activeIndex) as KeyframeDelegate
+                let activeKeyframe = keyframes.itemAt(activeIndex) as K.KeyframeDelegate
                 oldFrame = activeKeyframe.frame
                 newPos = Math.min(oldFrame + 1 - keyframeContainer.inPoint, keyframeContainer.outPoint - keyframeContainer.inPoint)
                 if (newPos !== oldFrame) {
@@ -92,13 +92,13 @@ Rectangle
             event.accepted = true
         }
         if ((event.key === Qt.Key_Plus) && !(event.modifiers & Qt.ControlModifier)) {
-            let activeKeyframe = keyframes.itemAt(activeIndex) as KeyframeDelegate
+            let activeKeyframe = keyframes.itemAt(activeIndex) as K.KeyframeDelegate
             let newVal = Math.min(activeKeyframe.value / parent.height + .05, 1)
             kfrModel.updateKeyframe(activeKeyframe.frame, newVal, true)
             event.accepted = true
         }
         else if ((event.key === Qt.Key_Minus) && !(event.modifiers & Qt.ControlModifier)) {
-            let activeKeyframe = keyframes.itemAt(activeIndex) as KeyframeDelegate
+            let activeKeyframe = keyframes.itemAt(activeIndex) as K.KeyframeDelegate
             let newVal = Math.max(activeKeyframe.value / parent.height - .05, 0)
             kfrModel.updateKeyframe(activeKeyframe.frame, newVal, true)
             event.accepted = true
@@ -115,7 +115,7 @@ Rectangle
         Repeater {
             id: keyframes
             model: keyframeContainer.kfrModel
-            KeyframeDelegate {
+            K.KeyframeDelegate {
                 id: keyframe
                 timeScale: keyframeContainer.timeScale
                 kfrModel: keyframeContainer.kfrModel
@@ -138,7 +138,7 @@ Rectangle
                 }
 
                 onSeekToIx: (ix) => {
-                    keyframeContainer.seek((keyframes.itemAt(ix) as KeyframeDelegate).frame + keyframe.keyframeModelOffset - keyframe.parentInPoint)
+                    keyframeContainer.seek((keyframes.itemAt(ix) as K.KeyframeDelegate).frame + keyframe.keyframeModelOffset - keyframe.parentInPoint)
                 }
 
                 onKeyframeSelected: (index, add, setActive) => {

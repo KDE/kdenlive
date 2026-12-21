@@ -267,7 +267,7 @@ Item {
             }
         }
     }
-    EffectToolBar {
+    K.EffectToolBar {
         id: effectToolBar
         anchors {
             right: parent.right
@@ -279,7 +279,7 @@ Item {
         monitorController: root.controller
         isClipMonitor: false
     }
-    MonitorRuler {
+    K.MonitorRuler {
         id: clipMonitorRuler
         anchors {
             left: root.left

@@ -161,10 +161,10 @@ Rectangle {
         //console.log('SCROLL START: ', clipRoot.scrollStart, '; VISIBLE: ', clipRoot.visible)
         updateLabelOffset()
         if (isAudio && thumbsLoader.item) {
-            (thumbsLoader.item as ClipAudioThumbs).reload(1)
+            (thumbsLoader.item as K.ClipAudioThumbs).reload(1)
         }
         if (!clipRoot.hideClipViews && clipRoot.width > timelineScrollViewWidth) {
-            let kfrView = effectRow.item as KeyframeView
+            let kfrView = effectRow.item as K.KeyframeView
             if (kfrView && kfrView.kfrCanvas) {
                 kfrView.kfrCanvas.requestPaint()
             }
@@ -195,7 +195,7 @@ Rectangle {
 
     function resetSelection() {
         if (effectRow.visible) {
-            (effectRow.item as KeyframeView).resetSelection()
+            (effectRow.item as K.KeyframeView).resetSelection()
         }
     }
 
@@ -219,7 +219,7 @@ Rectangle {
         width = clipDuration * timeScale
         if (parentTrack && parentTrack.isAudio && thumbsLoader.item) {
             // Duration changed, we may need a different number of repeaters
-            (thumbsLoader.item as ClipAudioThumbs).reload(1)
+            (thumbsLoader.item as K.ClipAudioThumbs).reload(1)
         }
     }
 
@@ -255,7 +255,7 @@ Rectangle {
             return;
         }
         if (thumbsLoader.item) {
-            (thumbsLoader.item as ClipAudioThumbs).reload(0)
+            (thumbsLoader.item as K.ClipAudioThumbs).reload(0)
         }
     }
 
@@ -265,7 +265,7 @@ Rectangle {
         width = clipDuration * clipRoot.timeScale;
         if (clipRoot.visible) {
             if (!clipRoot.hideClipViews) {
-                let kfrView = effectRow.item as KeyframeView
+                let kfrView = effectRow.item as K.KeyframeView
                 if (kfrView && kfrView.kfrCanvas) {
                     kfrView.kfrCanvas.requestPaint()
                 }
@@ -467,7 +467,7 @@ Rectangle {
 
         Component {
             id: videoThumb
-            ClipThumbs {
+            K.ClipThumbs {
                 visible: !clipRoot.isAudio
                 opacity: clipRoot.clipState === K.PlaylistState.Disabled ? 0.2 : 1
                 parentClip: clipRoot
@@ -479,7 +479,7 @@ Rectangle {
 
         Component {
             id: audioThumb
-            ClipAudioThumbs {
+            K.ClipAudioThumbs {
                 timeScale: clipRoot.timeScale
                 parentClip: clipRoot
                 audioColor: clipRoot.timeline.audioColor
@@ -1399,7 +1399,7 @@ Rectangle {
                 }
                 onPositionChanged: mouse => {
                     if (mouse.buttons === Qt.LeftButton) {
-                        var newDuration = Math.round((x + width + itemBorder.border.width) / clipRoot.timeScale)
+                        let newDuration = Math.round((x + width + itemBorder.border.width) / clipRoot.timeScale)
                         if (clipRoot.maxDuration > 0 && (newDuration > clipRoot.maxDuration - clipRoot.inPoint) && !(mouse.modifiers & Qt.ControlModifier)) {
                             newDuration = clipRoot.maxDuration - clipRoot.inPoint
                         }
