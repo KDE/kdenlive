@@ -109,12 +109,8 @@ Item {
         acceptedButtons: contextMenu.visible ? Qt.LeftButton : Qt.NoButton
         anchors.fill: parent
         onContainsMouseChanged: {
-            if (containsMouse) {
-                if (!cursorArea.pressed) {
-                    root.controller.dragType = ''
-                }
-            } else {
-                root.controller.dragType = '-'
+            if (!cursorArea.pressed) {
+                root.controller.dragType = ''
             }
         }
         onPositionChanged: mouse => {
@@ -189,7 +185,7 @@ Item {
                 id: audioView
                 monitorController: root.controller
                 timeScale: clipMonitorRuler.timeScale
-                forceVisible: thumbTimer.running
+                forceVisible: thumbTimer.running || root.inLowerThird
                 duration: root.duration
                 onZoomInRuler: xpos => clipMonitorRuler.zoomInRuler(xpos)
                 onZoomOutRuler: xpos => clipMonitorRuler.zoomOutRuler(xpos)
