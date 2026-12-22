@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 06:49+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2024-12-29 22:43+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -21547,9 +21547,10 @@ msgstr ""
 "विलोपयिष्यति ।"
 
 #: src/assets/assetpanel.cpp:97
-#, kde-format
-msgid "Create an object mask"
-msgstr "एकं वस्तुमास्कं रचयन्तु"
+#, fuzzy, kde-format
+#| msgid "Create or edit a mask for this clip"
+msgid "Manage object masks for this clip"
+msgstr "अस्य क्लिप् कृते मास्कं रचयन्तु सम्पादयन्तु वा"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -22343,7 +22344,7 @@ msgstr "अन्तरिक्षं सम्मिलितं कुर्�
 
 #: src/assets/view/widgets/listdependencyparamwidget.cpp:151
 #: src/assets/view/widgets/listparamwidget.cpp:82
-#: src/assets/view/widgets/urllistparamwidget.cpp:181
+#: src/assets/view/widgets/urllistparamwidget.cpp:174
 #, kde-format
 msgid "None (Dissolve)"
 msgstr "न कश्चित् (विलयनम्)"
@@ -22355,17 +22356,12 @@ msgctxt "Position as the x,y coordinate for a point"
 msgid "Position:"
 msgstr "स्थितिः:"
 
-#: src/assets/view/widgets/urllistparamwidget.cpp:61
-#, kde-format
-msgid "Create or edit a mask for this clip"
-msgstr "अस्य क्लिप् कृते मास्कं रचयन्तु सम्पादयन्तु वा"
-
-#: src/assets/view/widgets/urllistparamwidget.cpp:325
+#: src/assets/view/widgets/urllistparamwidget.cpp:318
 #, kde-format
 msgid "Custom…"
 msgstr "आचारः…"
 
-#: src/assets/view/widgets/urllistparamwidget.cpp:454
+#: src/assets/view/widgets/urllistparamwidget.cpp:453
 #, kde-format
 msgid "Invalid LUT file %1"
 msgstr "अमान्य LUT सञ्चिका %1"
@@ -23991,7 +23987,7 @@ msgstr "उपशीर्षकं चालयन्तु"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:789
+#: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -25153,7 +25149,7 @@ msgstr "निर्यात मार्गदर्शकाः आँकड�
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:824
+#: src/effects/effectstack/view/effectstackview.cpp:825
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -29424,8 +29420,8 @@ msgid "No name provided, effect not saved."
 msgstr "नाम न प्रदत्तम्, प्रभावः न रक्षितः।"
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:971
-#: src/effects/effectstack/view/effectstackview.cpp:1058
+#: src/effects/effectstack/view/effectstackview.cpp:972
+#: src/effects/effectstack/view/effectstackview.cpp:1059
 #, fuzzy, kde-format
 #| msgid "Remove group"
 msgid "Remove Background"
@@ -29454,30 +29450,30 @@ msgstr "प्रभाव ढेर अक्षम करें"
 msgid "No effect selected."
 msgstr "न प्रभावः चयनितः।"
 
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:753
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "वर्तमान Effect Stack रक्षतु"
 
-#: src/effects/effectstack/view/effectstackview.cpp:757
+#: src/effects/effectstack/view/effectstackview.cpp:758
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "रक्षितस्य ढेरस्य नाम :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:758
+#: src/effects/effectstack/view/effectstackview.cpp:759
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "वर्णनम्‌:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:770
+#: src/effects/effectstack/view/effectstackview.cpp:771
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "नाम न प्रदत्तम्, प्रभाव-ढेरः न रक्षितः ।"
 
-#: src/effects/effectstack/view/effectstackview.cpp:777
+#: src/effects/effectstack/view/effectstackview.cpp:778
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29486,29 +29482,29 @@ msgstr ""
 "न वर्णनं प्रदत्तम्। \n"
 "वर्णनं विना प्रभावं रक्षतु?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:968
-#: src/effects/effectstack/view/effectstackview.cpp:994
+#: src/effects/effectstack/view/effectstackview.cpp:969
+#: src/effects/effectstack/view/effectstackview.cpp:995
 #, fuzzy, kde-format
 #| msgid "Exit Mask Creation"
 msgid "Abort Mask Creation"
 msgstr "मास्क निर्माणात् निर्गच्छन्तु"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1042
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "क्षैतिज पलट"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1047
+#: src/effects/effectstack/view/effectstackview.cpp:1048
 #, kde-format
 msgid "Vertical Flip"
 msgstr "ऊर्ध्वाधर Flip"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1059
+#: src/effects/effectstack/view/effectstackview.cpp:1060
 #, kde-format
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1072
+#: src/effects/effectstack/view/effectstackview.cpp:1073
 #, kde-format
 msgid "Flip"
 msgstr "पर्यस्"
@@ -40053,7 +40049,6 @@ msgstr "वर्तमान बिन्दुः विलोपयन्त�
 #. i18n: ectx: property (text), widget (QToolButton, button_del)
 #. i18n: ectx: property (text), widget (QToolButton, button_remove)
 #. i18n: ectx: property (text), widget (QToolButton, button_reset)
-#. i18n: ectx: property (text), widget (QToolButton, m_maskButton)
 #. i18n: ectx: property (text), widget (QToolButton, collapseButton)
 #. i18n: ectx: property (text), widget (QToolButton, keyframesButton)
 #. i18n: ectx: property (text), widget (QToolButton, inOutButton)
@@ -40170,7 +40165,6 @@ msgstr "वर्तमान बिन्दुः विलोपयन्त�
 #: src/ui/titlewidget_ui.ui:1464 src/ui/titlewidget_ui.ui:1748
 #: src/ui/titlewidget_ui.ui:1764 src/ui/titlewidget_ui.ui:1777
 #: src/ui/unicodewidget_ui.ui:201 src/ui/unicodewidget_ui.ui:226
-#: src/ui/urllistparamwidget_ui.ui:117
 #, kde-format
 msgid "..."
 msgstr "..."
@@ -44666,6 +44660,9 @@ msgstr "%1म्"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ह"
+
+#~ msgid "Create an object mask"
+#~ msgstr "एकं वस्तुमास्कं रचयन्तु"
 
 #~ msgid "Start position for the mask file."
 #~ msgstr "मास्क सञ्चिकायाः ​​कृते आरम्भस्थानं ।"

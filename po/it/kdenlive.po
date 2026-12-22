@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 06:49+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2026-11-28 09:17+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -21595,9 +21595,10 @@ msgstr ""
 "un effetto lo eliminerà per tutte le clip del gruppo."
 
 #: src/assets/assetpanel.cpp:97
-#, kde-format
-msgid "Create an object mask"
-msgstr "Crea una maschera dell'oggetto"
+#, fuzzy, kde-format
+#| msgid "Create or edit a mask for this clip"
+msgid "Manage object masks for this clip"
+msgstr "Crea o modifica una maschera per questa clip"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -22390,7 +22391,7 @@ msgstr "Inserisci una parola chiave..."
 
 #: src/assets/view/widgets/listdependencyparamwidget.cpp:151
 #: src/assets/view/widgets/listparamwidget.cpp:82
-#: src/assets/view/widgets/urllistparamwidget.cpp:181
+#: src/assets/view/widgets/urllistparamwidget.cpp:174
 #, kde-format
 msgid "None (Dissolve)"
 msgstr "Nessuno (Dissolvenza)"
@@ -22401,17 +22402,12 @@ msgctxt "Position as the x,y coordinate for a point"
 msgid "Position:"
 msgstr "Posizione:"
 
-#: src/assets/view/widgets/urllistparamwidget.cpp:61
-#, kde-format
-msgid "Create or edit a mask for this clip"
-msgstr "Crea o modifica una maschera per questa clip"
-
-#: src/assets/view/widgets/urllistparamwidget.cpp:325
+#: src/assets/view/widgets/urllistparamwidget.cpp:318
 #, kde-format
 msgid "Custom…"
 msgstr "Personalizzato…"
 
-#: src/assets/view/widgets/urllistparamwidget.cpp:454
+#: src/assets/view/widgets/urllistparamwidget.cpp:453
 #, kde-format
 msgid "Invalid LUT file %1"
 msgstr "File LUT %1 non valido"
@@ -24033,7 +24029,7 @@ msgstr "Sposta sottotitolo"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:789
+#: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
 #: src/project/dialogs/archivewidget.cpp:1002 src/render/renderrequest.cpp:383
 #, kde-format
@@ -25183,7 +25179,7 @@ msgstr "Esporta dati sui marcatori"
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:824
+#: src/effects/effectstack/view/effectstackview.cpp:825
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:894
@@ -29512,8 +29508,8 @@ msgid "No name provided, effect not saved."
 msgstr "Non è stato fornito nessun nome, effetto non salvato."
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:971
-#: src/effects/effectstack/view/effectstackview.cpp:1058
+#: src/effects/effectstack/view/effectstackview.cpp:972
+#: src/effects/effectstack/view/effectstackview.cpp:1059
 #, kde-format
 msgid "Remove Background"
 msgstr "Rimuovi sfondo"
@@ -29540,30 +29536,30 @@ msgstr "Disabilita pila degli effetti"
 msgid "No effect selected."
 msgstr "Nessuna effetto selezionato."
 
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:753
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "Salva pila degli effetti corrente"
 
-#: src/effects/effectstack/view/effectstackview.cpp:757
+#: src/effects/effectstack/view/effectstackview.cpp:758
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "Nome per la pila salvata:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:758
+#: src/effects/effectstack/view/effectstackview.cpp:759
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "Descrizione:"
 
-#: src/effects/effectstack/view/effectstackview.cpp:770
+#: src/effects/effectstack/view/effectstackview.cpp:771
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "Non è stato fornito nessun nome, pila di effetti non salvata."
 
-#: src/effects/effectstack/view/effectstackview.cpp:777
+#: src/effects/effectstack/view/effectstackview.cpp:778
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -29572,28 +29568,28 @@ msgstr ""
 "Nessuna descrizione fornita. \n"
 "Salvare l'effetto senza una descrizione?"
 
-#: src/effects/effectstack/view/effectstackview.cpp:968
-#: src/effects/effectstack/view/effectstackview.cpp:994
+#: src/effects/effectstack/view/effectstackview.cpp:969
+#: src/effects/effectstack/view/effectstackview.cpp:995
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "Interrompi creazione della maschera"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1042
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "Ribaltamento orizzontale"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1047
+#: src/effects/effectstack/view/effectstackview.cpp:1048
 #, kde-format
 msgid "Vertical Flip"
 msgstr "Ribaltamento verticale"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1059
+#: src/effects/effectstack/view/effectstackview.cpp:1060
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "Rimuovi lo sfondo di un modello AI"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1072
+#: src/effects/effectstack/view/effectstackview.cpp:1073
 #, kde-format
 msgid "Flip"
 msgstr "Ribalta"
@@ -40130,7 +40126,6 @@ msgstr "Elimina il punto corrente."
 #. i18n: ectx: property (text), widget (QToolButton, button_del)
 #. i18n: ectx: property (text), widget (QToolButton, button_remove)
 #. i18n: ectx: property (text), widget (QToolButton, button_reset)
-#. i18n: ectx: property (text), widget (QToolButton, m_maskButton)
 #. i18n: ectx: property (text), widget (QToolButton, collapseButton)
 #. i18n: ectx: property (text), widget (QToolButton, keyframesButton)
 #. i18n: ectx: property (text), widget (QToolButton, inOutButton)
@@ -40247,7 +40242,6 @@ msgstr "Elimina il punto corrente."
 #: src/ui/titlewidget_ui.ui:1464 src/ui/titlewidget_ui.ui:1748
 #: src/ui/titlewidget_ui.ui:1764 src/ui/titlewidget_ui.ui:1777
 #: src/ui/unicodewidget_ui.ui:201 src/ui/unicodewidget_ui.ui:226
-#: src/ui/urllistparamwidget_ui.ui:117
 #, kde-format
 msgid "..."
 msgstr "..."
@@ -44734,6 +44728,9 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1o"
+
+#~ msgid "Create an object mask"
+#~ msgstr "Crea una maschera dell'oggetto"
 
 #~ msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
 #~ msgstr "Alfa,Y,U,V,Rosso,Verde,Blu,Tutto,"
