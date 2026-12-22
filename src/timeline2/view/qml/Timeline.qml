@@ -2103,7 +2103,7 @@ function getTrackColor(audio, header) {
                                             const tk = root.controller.getItemTrackId(dragProxy.draggedItem)
                                             const x = root.controller.getItemPosition(dragProxy.draggedItem)
                                             const posx = Math.round((parent.x)/ root.timeScale)
-                                            const clickAccepted = true
+                                            let clickAccepted = true
                                             const currentMouseTrack = Logic.getTrackIdFromPos(parent.y)
                                             if (root.controller.normalEdit() && (tk !== currentMouseTrack || x !== posx)) {
                                                 console.log('incorrect drag, Trying to recover item', parent.y,'xpos',x,'=',posx,'track',tk)
