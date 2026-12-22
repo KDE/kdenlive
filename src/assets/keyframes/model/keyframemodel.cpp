@@ -665,6 +665,10 @@ bool KeyframeModel::updateKeyframe(GenTime pos, const QVariant &value, bool logU
 bool KeyframeModel::updateKeyframe(int pos, double newVal, bool logUndo)
 {
     GenTime Pos(pos, pCore->getCurrentFps());
+    if (!hasSingleValue()) {
+        const QVariant value = valueFromTimeline(Pos, newVal);
+        return value.isValid() ? updateKeyframe(Pos, value, logUndo) : true;
+    }
     if (auto ptr = m_model.lock()) {
         double min = ptr->data(m_index, AssetParameterModel::VisualMinRole).toDouble();
         double max = ptr->data(m_index, AssetParameterModel::VisualMaxRole).toDouble();
@@ -1377,13 +1381,43 @@ QVariant KeyframeModel::getInterpolatedValue(int p) const
     return getInterpolatedValue(pos);
 }
 
-QVariant KeyframeModel::updateInterpolated(const QVariant &interpValue, double val)
+QVariant KeyframeModel::updateInterpolated(const QVariant &interpValue, double val) const
 {
     QStringList vals = interpValue.toString().split(QLatin1Char(' '));
     if (!vals.isEmpty()) {
         vals[vals.size() - 1] = QString::number(val, 'f');
     }
     return vals.join(QLatin1Char(' '));
+}
+
+bool KeyframeModel::hasSingleValue() const
+{
+    switch (m_paramType) {
+    case ParamType::AnimatedRect:
+    case ParamType::AnimatedFakeRect:
+    case ParamType::AnimatedPoint:
+    case ParamType::AnimatedFakePoint:
+    case ParamType::Roto_spline:
+    case ParamType::Color:
+        return false;
+    default:
+        return true;
+    }
+}
+
+QVariant KeyframeModel::valueFromTimeline(const GenTime &pos, const QVariant &normalizedVal) const
+{
+    if (!normalizedVal.isValid() || hasSingleValue()) {
+        return normalizedVal;
+    }
+    if (m_paramType == ParamType::AnimatedRect || m_paramType == ParamType::AnimatedFakeRect) {
+        const QString rect = getInterpolatedValue(pos).toString();
+        if (rect.count(QLatin1Char(' ')) == 4) {
+            // The timeline only edits the opacity, keep the geometry
+            return updateInterpolated(rect, normalizedVal.toDouble());
+        }
+    }
+    return QVariant();
 }
 
 QVariant KeyframeModel::getNormalizedValue(double newVal) const

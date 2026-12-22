@@ -265,3 +265,97 @@ TEST_CASE("Keyframe model", "[KeyframeModel]")
     timeline.reset();
     pCore->projectManager()->closeCurrentDocument(false, false);
 }
+
+TEST_CASE("Edit keyframes from the timeline keyframe view", "[KeyframeModel]")
+{
+    auto binModel = pCore->projectItemModel();
+    std::shared_ptr<DocUndoStack> undoStack = std::make_shared<DocUndoStack>(nullptr);
+    KdenliveDoc document(undoStack);
+    pCore->projectManager()->testSetDocument(&document);
+    QDateTime documentDate = QDateTime::currentDateTime();
+    KdenliveTests::updateTimeline(false, QString(), QString(), documentDate, 0);
+    auto timeline = document.getTimeline(document.uuid());
+    pCore->projectManager()->testSetActiveTimeline(timeline);
+
+    const QString binId = KdenliveTests::createProducer(pCore->getProjectProfile(), "red", binModel, 100, false);
+    std::shared_ptr<ProjectClip> clip = binModel->getClipByBinID(binId);
+    auto effectstack = clip->getEffectStack();
+    REQUIRE(effectstack->appendEffect(QStringLiteral("qtblend")));
+    auto effect = std::dynamic_pointer_cast<EffectItemModel>(effectstack->getEffectStackRow(0));
+    effect->prepareKeyframes();
+    auto keyframes = effect->getKeyframeModel();
+    REQUIRE(keyframes);
+    // The rectangle is the parameter displayed in the timeline, only its opacity can be edited there
+    KeyframeModel *rectModel = keyframes->getKeyModel();
+    REQUIRE(rectModel);
+    REQUIRE(rectModel->data(rectModel->index(0), KeyframeModel::ValueRole).toString().split(QLatin1Char(' ')).size() == 5);
+
+    const double fps = pCore->getCurrentFps();
+    REQUIRE(keyframes->addKeyframe(GenTime(20, fps), KeyframeType::Linear));
+    REQUIRE(rectModel->updateKeyframe(GenTime(20, fps), QStringLiteral("100 50 640 360 1"), false));
+
+    auto checkRect = [&](int frame, double opacity) {
+        REQUIRE(rectModel->hasKeyframe(frame));
+        const QStringList values = rectModel->getInterpolatedValue(frame).toString().split(QLatin1Char(' '));
+        REQUIRE(values.size() == 5);
+        CHECK(values.at(0).toDouble() == 100.);
+        CHECK(values.at(1).toDouble() == 50.);
+        CHECK(values.at(2).toDouble() == 640.);
+        CHECK(values.at(3).toDouble() == 360.);
+        CHECK(qAbs(values.at(4).toDouble() - opacity) < 1e-5);
+        // Check the value used by MLT
+        mlt_rect rect = effect->getAsset()->anim_get_rect("rect", frame);
+        CHECK(rect.x == 100.);
+        CHECK(rect.y == 50.);
+        CHECK(rect.w == 640.);
+        CHECK(rect.h == 360.);
+        CHECK(qAbs(rect.o - opacity) < 1e-5);
+    };
+    checkRect(20, 1.);
+
+    SECTION("Drag a keyframe to another position and opacity")
+    {
+        // Same calls as KeyframeDelegate.qml: live updates, silent revert, then the final move
+        REQUIRE(keyframes->moveKeyframe(20, 25, 0.8, false));
+        checkRect(25, 0.8);
+        REQUIRE(keyframes->moveKeyframe(25, 30, 0.5, false));
+        checkRect(30, 0.5);
+        REQUIRE(keyframes->moveKeyframe(30, 20, 1., false));
+        checkRect(20, 1.);
+        REQUIRE(keyframes->moveKeyframe(20, 30, 0.5, true));
+        checkRect(30, 0.5);
+        undoStack->undo();
+        checkRect(20, 1.);
+        undoStack->redo();
+        checkRect(30, 0.5);
+    }
+
+    SECTION("Change only the opacity")
+    {
+        REQUIRE(rectModel->updateKeyframe(20, 0.25, true));
+        checkRect(20, 0.25);
+        undoStack->undo();
+        checkRect(20, 1.);
+        undoStack->redo();
+        checkRect(20, 0.25);
+    }
+
+    SECTION("Parameters that are not a single value keep their value")
+    {
+        // The rotation anchor is a point
+        for (const auto &index : keyframes->getIndexes()) {
+            if (effect->data(index, AssetParameterModel::NameRole).toString() != QLatin1String("rotate_anchor")) {
+                continue;
+            }
+            KeyframeModel *anchorModel = keyframes->getKeyModel(index);
+            const QString anchor = anchorModel->getInterpolatedValue(20).toString();
+            REQUIRE(anchor.split(QLatin1Char(' ')).size() > 1);
+            REQUIRE(anchorModel->updateKeyframe(20, 0.25, false));
+            CHECK(anchorModel->getInterpolatedValue(20).toString() == anchor);
+            CHECK_FALSE(anchorModel->valueFromTimeline(GenTime(20, fps), 0.25).isValid());
+        }
+    }
+    clip.reset();
+    timeline.reset();
+    pCore->projectManager()->closeCurrentDocument(false, false);
+}

@@ -411,7 +411,8 @@ bool KeyframeModelList::moveKeyframe(int oldPos, int newPos, QVariant newVal, bo
     Q_ASSERT(m_parameters.size() > 0);
     auto op = [oldPos, newPos, newVal, logUndo, this](std::shared_ptr<KeyframeModel> param, bool allowedToFail, Fun &undo, Fun &redo) {
         if (param == modelInTimeline()) {
-            return param->moveKeyframe(GenTime(oldPos, pCore->getCurrentFps()), GenTime(newPos, pCore->getCurrentFps()), newVal, logUndo, undo, redo, true,
+            const GenTime oldTime(oldPos, pCore->getCurrentFps());
+            return param->moveKeyframe(oldTime, GenTime(newPos, pCore->getCurrentFps()), param->valueFromTimeline(oldTime, newVal), logUndo, undo, redo, true,
                                        allowedToFail);
         } else {
             return param->moveKeyframe(GenTime(oldPos, pCore->getCurrentFps()), GenTime(newPos, pCore->getCurrentFps()), QVariant(), logUndo, undo, redo, true,
@@ -839,6 +840,9 @@ KeyframeModel *KeyframeModelList::getKeyModel()
                     // Rect with no opacity, don't show timeline keyframes
                     continue;
                 }
+            } else if (tp == ParamType::AnimatedPoint || tp == ParamType::AnimatedFakePoint) {
+                // A point has no single value that could be displayed or edited in the timeline
+                continue;
             }
             if (ptr->data(param.first, AssetParameterModel::ShowInTimelineRole) == true) {
                 m_inTimelineIndex = param.first;

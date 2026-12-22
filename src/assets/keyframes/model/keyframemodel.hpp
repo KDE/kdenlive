@@ -160,7 +160,15 @@ public:
     /** @brief Return the interpolated value at given pos */
     QVariant getInterpolatedValue(int pos) const;
     QVariant getInterpolatedValue(const GenTime &pos) const;
-    QVariant updateInterpolated(const QVariant &interpValue, double val);
+    QVariant updateInterpolated(const QVariant &interpValue, double val) const;
+    /** @brief Returns false if the keyframes of this parameter are not a single number (rectangle, point, color, rotoscoping shape) */
+    bool hasSingleValue() const;
+    /** @brief Convert a value set in the timeline keyframe view (0 - 1) to a value that can be passed to moveKeyframe()
+        For a rectangle, this is the rectangle at the given position with an updated opacity. Returns an invalid variant if the value of this parameter
+        cannot be changed in the timeline, so that the keyframe is only moved.
+        @param pos the current position of the keyframe
+        @param normalizedVal the value in the timeline keyframe view, invalid if it did not change */
+    QVariant valueFromTimeline(const GenTime &pos, const QVariant &normalizedVal) const;
     /** @brief Return the real value from a normalized one */
     QVariant getNormalizedValue(double newVal) const;
     /** @brief Set or add a keyframe to selection */
