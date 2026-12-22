@@ -27,7 +27,10 @@ TimelineWaveform::TimelineWaveform(QQuickItem *parent)
     // setRenderTarget(QQuickPaintedItem::FramebufferObject);
     // setMipmap(true);
     // setTextureSize(QSize(1, 1));
-    connect(this, &TimelineWaveform::binIdChanged, this, &TimelineWaveform::requestRecompute);
+    connect(this, &TimelineWaveform::binIdChanged, this, [this]() {
+        m_normalizeFactor = 1.;
+        requestRecompute();
+    });
     connect(this, &TimelineWaveform::channelsChanged, this, &TimelineWaveform::requestRecompute);
     connect(this, &TimelineWaveform::audioStreamChanged, this, &TimelineWaveform::requestRecompute);
     connect(this, &TimelineWaveform::scaleFactorChanged, this, &TimelineWaveform::requestRecompute);
@@ -158,13 +161,15 @@ void TimelineWaveform::compute()
         }
         m_audioLevels.resize(points);
     }
-
     m_needRecompute = false;
+    update();
 }
+
 void TimelineWaveform::paint(QPainter *painter)
 {
     if (m_needRecompute) {
         compute();
+        return;
     }
 
     if (m_audioLevels.isEmpty()) {

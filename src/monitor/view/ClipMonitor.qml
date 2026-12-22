@@ -51,12 +51,15 @@ Item {
     property bool isClipMonitor: true
     property int dragType: 0
     property bool inLowerThird: (audioView.containsMyMouse || clipMonitorRuler.containsMouse || marker.hovered || inPointArea.containsMouse || cursorArea.containsMouse || overlayFPS.containsMouse || overlayTC.containsMouse || outPointArea.containsMouse || (barOverArea.containsMouse && (barOverArea.mouseY >= barOverArea.height / 2)))
-    property int overlayMargin: (audioView.state === 'showAudio' && !audioView.isAudioClip && audioView.visible) ? audioView.height : 0
+    property int overlayMargin: (audioView.state === 'showAudio' && root.controller.clipType != K.ClipType.Audio && audioView.visible) ? audioView.height : 0
 
     readonly property int audioStreamCount: controller.audioStreams.length
 
     onAudioStreamCountChanged: () => {
-        thumbTimer.start()
+        thumbTimer.stop()
+        if (audioStreamCount > 0) {
+            thumbTimer.start()
+        }
     }
 
     Component.onCompleted: {
@@ -85,16 +88,11 @@ Item {
         if (!clipNameLabel.hovered) {
             showAnimate.restart()
         }
-
-        // adjust monitor image size if audio thumb is displayed
-        if (K.KdenliveSettings.alwaysShowMonitorAudio && audioView.visible) {
-            controller.rulerHeight = audioView.height
-        }
     }
 
     onHeightChanged: {
         if (K.KdenliveSettings.alwaysShowMonitorAudio && audioView.visible) {
-            controller.rulerHeight = (audioView.isAudioClip ? (root.height - controller.rulerHeight) : (root.height - controller.rulerHeight) / 6)
+            controller.rulerHeight = (root.controller.clipType === K.ClipType.Audio ? (root.height - controller.rulerHeight) : (root.height - controller.rulerHeight) / 6)
         }
     }
 
@@ -191,16 +189,19 @@ Item {
                 onZoomOutRuler: xpos => clipMonitorRuler.zoomOutRuler(xpos)
                 anchors {
                     left: parent.left
+                    right: parent.right
                     bottom: parent.bottom
-                    //bottom: clipMonitorRuler.top
-                    // bottomMargin: clipMonitorRuler.height
                 }
-                height: isAudioClip ? parent.height : parent.height / 5
-                width: parent.width
+                height: root.controller.clipType === K.ClipType.Audio ? parent.height : visible ? parent.height / 5 : 0
                 enabled: !cursorArea.containsMouse
                 dragButtonsVisible: root.inLowerThird
+                onDragButtonsVisibleChanged: {
+                    if (root.inLowerThird && root.controller.clipHasAV && !K.KdenliveSettings.alwaysShowMonitorAudio) {
+                        thumbTimer.restart()
+                    }
+                }
                 dirty: !root.controller.audioSynced
-                visible: isAudioClip || ((K.KdenliveSettings.alwaysShowMonitorAudio || root.showAudiothumb) && (root.controller.clipType === K.ClipType.AV || root.controller.clipHasAV))
+                visible: stateVisible || forceVisible
             }
             Menu {
                 id: contextMenu
@@ -241,8 +242,12 @@ Item {
                     text: root.controller.clipName
                     enabled: labelContainer.opacity > 0.5
                     onTextChanged: {
-                        if (text != "") {
-                            thumbTimer.restart()
+                        if (!K.KdenliveSettings.alwaysShowMonitorAudio) {
+                            if (text != "" && root.controller.clipHasAV) {
+                                thumbTimer.restart()
+                            } else {
+                                thumbTimer.stop()
+                            }
                         }
                     }
                     bottomPadding: 0
@@ -442,13 +447,13 @@ Item {
             property string uuid
             x: 2
             y: inPoint.visible || outPoint.visible || marker.visible ? parent.height - inPoint.height - height - 2 - root.overlayMargin : parent.height - height - 2 - root.overlayMargin
-            property bool showVideoDrag: root.controller.clipHasAV || !audioView.isAudioClip
+            property bool showVideoDrag: root.controller.clipHasAV || root.controller.clipType !== K.ClipType.Audio
             height: K.UiUtils.baseSizeMedium * 3
             width: showVideoDrag ? height * 2 : height
             color: Qt.rgba(activePalette.base.r, activePalette.base.g, activePalette.base.b, 0.5)
             radius: 4
             opacity: root.inLowerThird ? 1 : 0
-            visible: root.controller.clipHasAV || audioView.isAudioClip
+            visible: root.controller.clipHasAV || root.controller.clipType === K.ClipType.Audio
             Rectangle {
                 id: videoDragArea
                 height: dragZone.height

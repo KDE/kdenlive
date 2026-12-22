@@ -211,9 +211,8 @@ void VideoWidget::setFixedImageSize(const QSize fixedSize)
     m_fixedSize = fixedSize;
 }
 
-void VideoWidget::resizeVideo(int width, int height)
+void VideoWidget::resizeVideo(int width, int height, bool forceUpdate)
 {
-    double x, y, w, h;
     height -= m_displayRulerHeight;
     double this_aspect = double(width) / height;
 
@@ -221,37 +220,40 @@ void VideoWidget::resizeVideo(int width, int height)
     const bool fillMonitorForMultitrack = rootQml && rootQml->property("viewType").toInt() == int(SceneType::MonitorSplitTrack);
     // Special case optimization to negate odd effect of sample aspect ratio
     // not corresponding exactly with image resolution.
+    QRectF updatedRect;
     if (m_fixedSize.isValid()) {
-        w = m_fixedSize.width();
-        h = m_fixedSize.height();
+        updatedRect.setWidth(m_fixedSize.width());
+        updatedRect.setHeight(m_fixedSize.height());
     } else if (fillMonitorForMultitrack) {
         // Multitrack is a preview-only composition: fill the whole monitor viewport
         // instead of letterboxing the project-aspect frame inside it. The MLT frame
         // remains at the project's resolution; only its on-screen display is stretched.
-        w = width;
-        h = height;
+        updatedRect.setWidth(width);
+        updatedRect.setHeight(height);
     } else {
         if (int(this_aspect * 1000) == int(m_dar * 1000)) {
-            w = width;
-            h = height;
+            updatedRect.setWidth(width);
+            updatedRect.setHeight(height);
         }
         // Use OpenGL to normalise sample aspect ratio
         else if (height * m_dar > width) {
-            w = width;
-            h = width / m_dar;
+            updatedRect.setWidth(width);
+            updatedRect.setHeight(width / m_dar);
         } else {
-            w = height * m_dar;
-            h = height;
+            updatedRect.setWidth(height * m_dar);
+            updatedRect.setHeight(height);
         }
     }
-    x = (width - w) / 2.0;
-    y = (height - h) / 2.0;
-    m_rect = QRectF(x, y, w, h);
+    updatedRect.moveTo((width - updatedRect.width()) / 2.0, (height - updatedRect.height()) / 2.0);
+    if (!forceUpdate && m_rect == updatedRect) {
+        return;
+    }
+    m_rect = updatedRect;
     const QSize parentSize = !m_fixedSize.isValid() && parentWidget() ? parentWidget()->size() : size();
     m_monitorOffset = QPointF((parentSize.width() - width) / 2., (parentSize.height() - m_displayRulerHeight - height) / 2.);
 
     if (rootQml) {
-        QSize s = pCore->getCurrentFrameSize();
+        const QSize s = pCore->getCurrentFrameSize();
         double scalex = m_rect.width() * m_zoom / s.width();
         double scaley = m_rect.height() * m_zoom / s.height();
         rootQml->setProperty("center", m_rect.center() + m_monitorOffset);
@@ -259,7 +261,7 @@ void VideoWidget::resizeVideo(int width, int height)
         rootQml->setProperty("scaley", scaley);
         if (rootQml->property("viewType") == SceneType::MonitorSceneSplit) {
             // Adjust splitter pos
-            rootQml->setProperty("splitterPos", x + (rootQml->property("percentage").toDouble() * w));
+            rootQml->setProperty("splitterPos", m_rect.x() + (rootQml->property("percentage").toDouble() * m_rect.width()));
         }
     }
 }
@@ -339,9 +341,11 @@ void VideoWidget::refreshRect()
 
 void VideoWidget::updateRulerHeight(int addedHeight)
 {
-    m_displayRulerHeight =
-        m_rulerHeight > 0 ? int(QFontInfo(QFontDatabase::systemFont(QFontDatabase::SmallestReadableFont)).pixelSize() * 1.5) + addedHeight : 0;
-    resizeVideo(width(), height());
+    int updatedHeight = m_rulerHeight > 0 ? int(QFontInfo(QFontDatabase::systemFont(QFontDatabase::SmallestReadableFont)).pixelSize() * 1.5) + addedHeight : 0;
+    if (m_displayRulerHeight != updatedHeight) {
+        m_displayRulerHeight = updatedHeight;
+        resizeVideo(width(), height(), true);
+    }
 }
 
 bool VideoWidget::isReady() const
@@ -964,7 +968,7 @@ void VideoWidget::reloadProfile()
     if (existingConsumer) {
         reconfigure();
     }
-    resizeVideo(width(), height());
+    resizeVideo(width(), height(), true);
     refreshSceneLayout();
 }
 
@@ -1005,7 +1009,7 @@ void VideoWidget::setZoom(float zoom, bool force)
     }
     // When zooming a lot in the image, switch to nearest neighbor interpolation for the display so we can see individual pixels
     m_nearestNeighborInterpolation = zoom > 10;
-    resizeVideo(width(), height());
+    resizeVideo(width(), height(), true);
 }
 
 void VideoWidget::onFrameDisplayed(const SharedFrame &frame)
@@ -1474,7 +1478,7 @@ bool VideoWidget::updateScaling()
     if (m_consumer) {
         m_consumer->set("width", m_profileSize.width());
         m_consumer->set("height", m_profileSize.height());
-        resizeVideo(width(), height());
+        resizeVideo(width(), height(), true);
     }
     return true;
 }
@@ -1482,8 +1486,9 @@ bool VideoWidget::updateScaling()
 void VideoWidget::switchRuler(bool show)
 {
     m_rulerHeight = show ? int(QFontInfo(QFontDatabase::systemFont(QFontDatabase::SmallestReadableFont)).pixelSize() * 1.5) : 0;
+    bool forceUpdate = m_displayRulerHeight != m_rulerHeight;
     m_displayRulerHeight = m_rulerHeight;
-    resizeVideo(width(), height());
+    resizeVideo(width(), height(), forceUpdate);
     Q_EMIT m_proxy->rulerHeightChanged();
 }
 
