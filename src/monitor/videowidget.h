@@ -270,7 +270,7 @@ private:
     void setProducerSpeed(double speed);
 
 private Q_SLOTS:
-    void resizeVideo(int width, int height);
+    void resizeVideo(int width, int height, bool forceUpdate = false);
     int reconfigure();
     void refresh();
     void switchRecordState(bool on);

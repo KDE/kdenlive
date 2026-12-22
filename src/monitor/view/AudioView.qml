@@ -20,9 +20,9 @@ Item {
     required property double timeScale
     required property int duration
     required property bool forceVisible
-    property bool isAudioClip: false
-    property bool stateVisible: false
-    property int audioZoomHeightRef: isAudioClip ? height / 5 : height / 3.5
+    property bool isAudioClip: monitorController.clipType === K.ClipType.Audio
+    property bool stateVisible: monitorController.clipType === K.ClipType.Audio || (monitorController.clipHasAV && K.KdenliveSettings.alwaysShowMonitorAudio)
+    property int audioZoomHeightRef: monitorController.clipType === K.ClipType.Audio ? height / 5 : height / 3.5
     property bool displayAudioZoom: true
     property bool dragButtonsVisible: false
     property bool dirty: false
@@ -50,32 +50,38 @@ Item {
         id: zoomCollapseTimer
         interval: 1000; running: false; repeat: false
         onTriggered: {
-            audioThumb.state = "animatedHide"
+            if (!K.KdenliveSettings.alwaysShowMonitorAudio) {
+                audioThumb.state = "animatedHide"
+            }
         }
     }
 
     onAlwaysShowMonitorAudioChanged:
     {
-        refreshView()
+        checkAudioThumbState()
     }
 
-    onClipIdChanged:
-    {
-        refreshView()
+    onClipIdChanged: {
+        if (!K.KdenliveSettings.alwaysShowMonitorAudio) {
+             checkAudioThumbState()
+        }
+    }
+
+    onStateVisibleChanged: {
+        checkAudioThumbState();
+    }
+
+    onHeightChanged: {
+        if (K.KdenliveSettings.alwaysShowMonitorAudio) {
+            checkAudioThumbState();
+        }
     }
 
     onForceVisibleChanged:
     {
         if (!K.KdenliveSettings.alwaysShowMonitorAudio) {
-            refreshView()
+            checkAudioThumbState()
         }
-    }
-
-    function refreshView()
-    {
-        audioThumb.isAudioClip = monitorController.clipType === K.ClipType.Audio
-        audioThumb.stateVisible = (monitorController.clipHasAV && (K.KdenliveSettings.alwaysShowMonitorAudio || audioThumb.forceVisible)) || audioThumb.isAudioClip
-        checkAudioThumbState()
     }
 
     onContainsMyMouseChanged: {
@@ -89,7 +95,7 @@ Item {
         if (!K.KdenliveSettings.alwaysShowMonitorAudio) {
             zoomCollapseTimer.stop()
             monitorController.rulerHeight = 0
-            if (audioThumb.stateVisible) {
+            if (audioThumb.stateVisible || audioThumb.forceVisible) {
                 audioThumb.state = "showAudio"
             } else {
                 audioThumb.state = "hideAudio"
@@ -98,8 +104,11 @@ Item {
             // adjust monitor image size
             if (audioThumb.stateVisible) {
                 monitorController.rulerHeight = audioThumb.height
+                audioThumb.state = "showAudio"
+            } else {
+                monitorController.rulerHeight = 0
+                audioThumb.state = "hideAudio"
             }
-            audioThumb.state = "showAudio"
         }
     }
 
