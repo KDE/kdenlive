@@ -412,6 +412,8 @@ TEST_CASE("Recover autosave file", "[RecoverAutosave]")
         CAPTURE(openResults.getError());
         REQUIRE(openResults.isSuccessful() == true);
         std::unique_ptr<KdenliveDoc> openedDoc = openResults.getDocument();
+        REQUIRE(openedDoc->url().adjusted(QUrl::RemoveFilename) ==
+                QUrl::fromLocalFile(QDir::cleanPath(sourcesPath + QStringLiteral("/dataset")) + QLatin1Char('/')));
         REQUIRE(openedDoc->documentRoot() == QDir::cleanPath(sourcesPath + QStringLiteral("/dataset")) + QLatin1Char('/'));
         pCore->projectManager()->testSetDocument(openedDoc.get());
         pCore->projectManager()->closeCurrentDocument(false, false);
