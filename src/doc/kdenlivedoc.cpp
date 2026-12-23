@@ -757,7 +757,7 @@ QDomDocument KdenliveDoc::xmlSceneList(const QString &scene)
     return sceneList;
 }
 
-bool KdenliveDoc::saveSceneList(const QString &path, const QString &scene, bool saveOverExistingFile)
+bool KdenliveDoc::saveSceneList(const QString &path, const QString &scene, bool saveOverExistingFile, const QString &backupTimeStamp)
 {
     QDomDocument sceneList = xmlSceneList(scene);
     if (sceneList.isNull()) {
@@ -769,7 +769,9 @@ bool KdenliveDoc::saveSceneList(const QString &path, const QString &scene, bool 
     sceneList.clear();
 
     // Backup current version
-    backupLastSavedVersion(path);
+    if (!backupTimeStamp.isEmpty()) {
+        backupLastSavedVersion(path, backupTimeStamp);
+    }
     if (m_documentOpenStatus != CleanProject && saveOverExistingFile) {
         // create visible backup file and warn user
         QString baseFile = path.section(QStringLiteral(".kdenlive"), 0, 0);
@@ -1097,8 +1099,33 @@ void KdenliveDoc::restoreRenderAssets()
     updateWorkFilesAfterSave();
 }
 
-void KdenliveDoc::updateWorkFilesBeforeSave(const QString &newUrl, bool onRender)
+void KdenliveDoc::updateWorkFilesBeforeSave(const QString &newUrl, bool onRender, const QString &timeStamp)
 {
+    if (!onRender && !timeStamp.isEmpty()) {
+        // First backup last saved subtitles
+        // backup subtitle file in case we have one
+        QStringList subFiles = getAllSubtitlesPath(true);
+        if (!subFiles.isEmpty()) {
+            // Create folder for subtitles backup
+            QDir backupFolder(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/.backup"));
+            backupFolder.mkpath(timeStamp);
+            backupFolder.cd(timeStamp);
+            for (auto &s : subFiles) {
+                QFileInfo info(s);
+                if (info.exists()) {
+                    const QString targetPath = backupFolder.absoluteFilePath(info.fileName());
+                    if (QFileInfo::exists(targetPath)) {
+                        // Remove backup if it was created less than 60 seconds ago
+                        QFile::remove(targetPath);
+                    }
+                    if (!QFile::copy(s, targetPath)) {
+                        KMessageBox::information(QApplication::activeWindow(), i18n("Cannot create backup copy:\n%1", targetPath));
+                    }
+                }
+            }
+        }
+    }
+
     QMapIterator<QUuid, std::shared_ptr<TimelineItemModel>> j(m_timelines);
     bool checkOverwrite = QUrl::fromLocalFile(newUrl) != m_url;
     while (j.hasNext()) {
@@ -1494,7 +1521,7 @@ double KdenliveDoc::getDisplayRatio(const QString &path)
     return 0;
 }
 
-void KdenliveDoc::backupLastSavedVersion(const QString &path)
+void KdenliveDoc::backupLastSavedVersion(const QString &path, const QString &backupTimeStamp)
 {
     // Ensure backup folder exists
     if (path.isEmpty()) {
@@ -1505,34 +1532,13 @@ void KdenliveDoc::backupLastSavedVersion(const QString &path)
     QString fileName = QFileInfo(path).completeBaseName();
     QFileInfo info(file);
     fileName.append(QLatin1Char('-') + m_documentProperties.value(QStringLiteral("documentid")));
-    const QString timeStamp = info.lastModified().toString(QStringLiteral("yyyy-MM-dd-hh-mm"));
-    fileName.append(QStringLiteral("-%1.kdenlive").arg(timeStamp));
+    fileName.append(QStringLiteral("-%1.kdenlive").arg(backupTimeStamp));
     QString backupFile = backupFolder.absoluteFilePath(fileName);
     if (file.exists()) {
         // delete previous backup if it was done less than 60 seconds ago
         QFile::remove(backupFile);
         if (!QFile::copy(path, backupFile)) {
             KMessageBox::information(QApplication::activeWindow(), i18n("Cannot create backup copy:\n%1", backupFile));
-        }
-        // backup subtitle file in case we have one
-        QStringList subFiles = getAllSubtitlesPath(true);
-        if (!subFiles.isEmpty()) {
-            // Create folder for subtitles backup
-            backupFolder.mkpath(timeStamp);
-            backupFolder.cd(timeStamp);
-            for (auto &s : subFiles) {
-                QFileInfo info(s);
-                if (info.exists()) {
-                    const QString targetPath = backupFolder.absoluteFilePath(info.fileName());
-                    if (QFileInfo::exists(targetPath)) {
-                        // Remove backup if it was created less than 60 seconds ago
-                        QFile::remove(targetPath);
-                    }
-                    if (!QFile::copy(s, targetPath)) {
-                        KMessageBox::information(QApplication::activeWindow(), i18n("Cannot create backup copy:\n%1", targetPath));
-                    }
-                }
-            }
         }
     }
 }

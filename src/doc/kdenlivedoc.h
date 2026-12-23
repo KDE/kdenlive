@@ -100,7 +100,7 @@ public:
     const QString description(const QString suffix = QString()) const;
     void setUrl(const QUrl &url);
     /** @brief Update path of subtitle url and timewarp sequence playlists. */
-    void updateWorkFilesBeforeSave(const QString &newUrl = QString(), bool onRender = false);
+    void updateWorkFilesBeforeSave(const QString &newUrl = QString(), bool onRender = false, const QString &timeStamp = QString());
     /** @brief Restore tmp work path for subtitle filters after saving. */
     void updateWorkFilesAfterSave();
 
@@ -136,7 +136,7 @@ public:
     /** @brief Returns the project file xml. */
     QDomDocument xmlSceneList(const QString &scene);
     /** @brief Saves the project file xml to a file. */
-    bool saveSceneList(const QString &path, const QString &scene, bool saveOverExistingFile = true);
+    bool saveSceneList(const QString &path, const QString &scene, bool saveOverExistingFile = true, const QString &backupTimeStamp = QString());
     void setProjectFolder(const QUrl &url);
     void setZone(const QUuid &uuid, int start, int end);
     QPoint zone(const QUuid &uuid) const;
@@ -175,7 +175,7 @@ public:
     /** @brief Read the display ratio from an xml project file. */
     static double getDisplayRatio(const QString &path);
     /** @brief Backup the project file */
-    void backupLastSavedVersion(const QString &path);
+    void backupLastSavedVersion(const QString &path, const QString &backupTimeStamp);
     /** @brief Returns the document metadata (author, copyright, ...) */
     const QMap<QString, QString> metadata() const;
     /** @brief Set the document metadata (author, copyright, ...) */
