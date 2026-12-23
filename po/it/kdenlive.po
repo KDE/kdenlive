@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-11-28 09:17+0100\n"
+"PO-Revision-Date: 2026-12-22 19:05+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -15532,12 +15532,12 @@ msgstr "Dry/Wet"
 #: data/effects/ladspa/ladspa_1190.xml:4
 #, kde-format
 msgid "Comb Filter"
-msgstr "Filtro combinato"
+msgstr "Filtro a pettine"
 
 #: data/effects/ladspa/ladspa_1190.xml:5
 #, kde-format
 msgid "Comb Filter (LADSPA 1190)"
-msgstr "Filtro combinato (LADSPA 1190)"
+msgstr "Filtro a pettine (LADSPA 1190)"
 
 #: data/effects/ladspa/ladspa_1190.xml:8 data/effects/ladspa/ladspa_1411.xml:9
 #, kde-format
@@ -16624,7 +16624,7 @@ msgstr "Decadimento esponenziale del segnale (LADSPA 1886)"
 #: data/effects/ladspa/ladspa_1887.xml:4
 #, kde-format
 msgid "Comb Delay Line (linear interpolation)"
-msgstr "Linea di ritardo combinato (interpolazione lineare)"
+msgstr "Linea di ritardo a pettine (interpolazione lineare)"
 
 #: data/effects/ladspa/ladspa_1887.xml:6
 #, kde-format
@@ -16632,7 +16632,7 @@ msgid ""
 "Comb Delay Line (linear interpolation) (LADSPA 1887)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (interpolazione lineare) (LADSPA 1887)<br>\n"
+"Linea di ritardo a pettine (interpolazione lineare) (LADSPA 1887)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1887.xml:9 data/effects/ladspa/ladspa_1888.xml:9
@@ -16683,7 +16683,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1888.xml:4
 #, kde-format
 msgid "Comb Delay Line (cubic spline interpolation)"
-msgstr "Linea di ritardo combinata (interpolazione spline cubica)"
+msgstr "Linea di ritardo a pettine (interpolazione spline cubica)"
 
 #: data/effects/ladspa/ladspa_1888.xml:6
 #, kde-format
@@ -16691,13 +16691,13 @@ msgid ""
 "Comb Delay Line (cubic spline interpolation) (LADSPA 1888)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (interpolazione spline cubica) (LADSPA 1888)<br>\n"
+"Linea di ritardo a pettine (interpolazione spline cubica) (LADSPA 1888)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1889.xml:4
 #, kde-format
 msgid "Comb Delay Line (non-interpolating)"
-msgstr "Linea di ritardo combinata (senza interpolazione)"
+msgstr "Linea di ritardo a pettine (senza interpolazione)"
 
 #: data/effects/ladspa/ladspa_1889.xml:6
 #, kde-format
@@ -16705,7 +16705,7 @@ msgid ""
 "Comb Delay Line (non-interpolating) (LADSPA 1889)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (senza interpolazione) (LADSPA 1889)<br>\n"
+"Linea di ritardo a pettine (senza interpolazione) (LADSPA 1889)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1890.xml:4
@@ -23838,7 +23838,7 @@ msgstr ""
 #: src/bin/model/markerlistmodel.cpp:82
 #, kde-format
 msgid "Update timeline markers categories"
-msgstr "Aggiorna le categorie dei marcatori nella linea temporale"
+msgstr "Aggiorna le categorie dei marcatori della linea temporale"
 
 #: src/bin/model/markerlistmodel.cpp:265 src/bin/model/markerlistmodel.cpp:283
 #, kde-format
@@ -25571,7 +25571,7 @@ msgstr "Più vicino (veloce)"
 #: src/dialogs/renderwidget.cpp:379 src/monitor/monitormanager.cpp:657
 #, kde-format
 msgid "Bilinear (good)"
-msgstr "Bilineare (buona)"
+msgstr "Bilineare (buono)"
 
 #: src/dialogs/renderwidget.cpp:380 src/monitor/monitormanager.cpp:658
 #, kde-format
@@ -25581,7 +25581,7 @@ msgstr "Bicubico (meglio)"
 #: src/dialogs/renderwidget.cpp:381
 #, kde-format
 msgid "Lanczos (best)"
-msgstr "Lanczos (migliore)"
+msgstr "Lanczos (ottimo)"
 
 #: src/dialogs/renderwidget.cpp:391
 #, kde-format
@@ -25621,7 +25621,7 @@ msgstr "YADIF (migliore)"
 #: src/dialogs/renderwidget.cpp:401
 #, kde-format
 msgid "BWDIF (best)"
-msgstr "BWDIF (migliore)"
+msgstr "BWDIF (ottimo)"
 
 #: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1561
 #: src/dialogs/subtitleedit.cpp:1578 src/dialogs/subtitleedit.cpp:1592
@@ -31370,13 +31370,13 @@ msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr ""
-"Questa azione nasconde completamente la barra del menu. La puoi rivedere "
+"Questa azione nasconde completamente la barra dei menu. La puoi rivedere "
 "digitando Ctrl+M."
 
 #: src/mainwindow.cpp:3401
 #, kde-format
 msgid "Hide menu bar"
-msgstr "Nascondi la barra del menu"
+msgstr "Nascondi la barra dei menu"
 
 #: src/mainwindow.cpp:4035
 #, kde-format
@@ -32621,7 +32621,7 @@ msgid ""
 "Lock Timeline Markers. When locked, the markers won't move when using the "
 "spacer tool or inserting/removing blank in tracks."
 msgstr ""
-"Blocca i marcatori della Linea temporale. Quando sono bloccati, i marcatori "
+"Blocca i marcatori della linea temporale. Quando sono bloccati, i marcatori "
 "non si spostano quando si utilizza lo strumento spaziatore,  e nemmeno "
 "quando vengono inseriti o rimossi degli spazi nelle tracce."
 
@@ -32667,7 +32667,7 @@ msgid ""
 "This switches between having a <emphasis>Menubar</emphasis> and having a "
 "<interface>Hamburger Menu</interface> button in the main Toolbar."
 msgstr ""
-"Passa dalla <emphasis>barra del menu</emphasis> a un pulsante "
+"Passa dalla <emphasis>barra dei menu</emphasis> a un pulsante "
 "<interface>menu hamburger</interface> nella barra degli strumenti principale."
 
 #: src/mainwindow_actions.cpp:1166
@@ -33634,7 +33634,7 @@ msgstr "Un campo (veloce)"
 #: src/monitor/monitormanager.cpp:641
 #, kde-format
 msgid "YADIF - temporal + spatial (best)"
-msgstr "YADIF - temporale + spaziale (migliore)"
+msgstr "YADIF - temporale + spaziale (ottimo)"
 
 #: src/monitor/monitormanager.cpp:656
 #, kde-format
@@ -33644,7 +33644,7 @@ msgstr "Più vicino (veloce)"
 #: src/monitor/monitormanager.cpp:659
 #, kde-format
 msgid "Hyper/Lanczos (best)"
-msgstr "Hyper/Lanczos (migliore)"
+msgstr "Hyper/Lanczos (ottimo)"
 
 #: src/monitor/monitormanager.cpp:673
 #, kde-format
@@ -35046,7 +35046,7 @@ msgstr "Cerca marcatori della clip"
 #: src/project/dialogs/guideslist.cpp:648
 #, kde-format
 msgid "Search Timeline Markers"
-msgstr "Cerca marcatori nella linea temporale"
+msgstr "Cerca marcatori della linea temporale"
 
 #: src/project/dialogs/noteswidget.cpp:33
 #, kde-format
