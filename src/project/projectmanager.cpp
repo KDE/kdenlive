@@ -544,9 +544,17 @@ bool ProjectManager::saveFileAs(const QString &outputFileName, bool saveOverExis
     const QString saveFolder = QFileInfo(outputFileName).absolutePath();
     m_project->setDocumentProperty(QStringLiteral("lastsavefolder"), saveFolder);
     prepareSave();
-    m_project->updateWorkFilesBeforeSave(outputFileName);
-    checkProjectIntegrity();
     bool firstSave = m_project->url().isEmpty();
+    QString timeStamp;
+    if (!firstSave) {
+        QFileInfo info(outputFileName);
+        if (info.exists()) {
+            timeStamp = info.lastModified().toString(QStringLiteral("yyyy-MM-dd-hh-mm"));
+        }
+    }
+
+    m_project->updateWorkFilesBeforeSave(outputFileName, false, timeStamp);
+    checkProjectIntegrity();
     pCore->projectItemModel()->ensureRelativeTitlerPaths(saveFolder);
     QString scene = projectSceneList(saveFolder).first;
     if (!m_replacementPattern.isEmpty()) {
@@ -557,7 +565,7 @@ bool ProjectManager::saveFileAs(const QString &outputFileName, bool saveOverExis
         }
     }
     m_project->updateWorkFilesAfterSave();
-    if (!m_project->saveSceneList(outputFileName, scene, saveOverExistingFile)) {
+    if (!m_project->saveSceneList(outputFileName, scene, saveOverExistingFile, timeStamp)) {
         KNotification::event(QStringLiteral("ErrorMessage"), i18n("Saving project file <br><b>%1</B> failed", outputFileName), QPixmap());
         if (!firstSave) {
             const QString projectFolder = m_project->url().adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash).toLocalFile() + QLatin1Char('/');
@@ -1329,17 +1337,33 @@ bool ProjectManager::slotOpenBackup(const QUrl &url)
         // we could not open the project file, guess where the backups are
         projectFolder = QUrl::fromLocalFile(KdenliveSettings::defaultprojectfolder());
         projectFile = url;
-    } else {
-        projectFolder = QUrl::fromLocalFile(m_project ? m_project->projectTempFolder().first : QString());
+    } else if (m_project) {
+        projectFolder = QUrl::fromLocalFile(m_project->projectTempFolder().first);
         projectFile = m_project->url();
         projectId = m_project->getDocumentProperty(QStringLiteral("documentid"));
+        if (m_project->isModified()) {
+            switch (KMessageBox::warningTwoActionsCancel(
+                pCore->window(), i18n("The project <b>\"%1\"</b> has been changed.\nDo you want to save your changes?", m_project->url().fileName()), {},
+                KStandardGuiItem::save(), KStandardGuiItem::dontSave())) {
+            case KMessageBox::PrimaryAction:
+                // save document here. If saving fails, return false;
+                if (!saveFile()) {
+                    return false;
+                }
+                break;
+            case KMessageBox::Cancel:
+                return false;
+                break;
+            default:
+                break;
+            }
+        }
     }
     bool result = false;
     QPointer<BackupWidget> dia = new BackupWidget(projectFile, projectFolder, projectId, pCore->window());
     if (dia->exec() == QDialog::Accepted) {
         QString requestedBackup = dia->selectedFile();
         if (m_project) {
-            m_project->backupLastSavedVersion(projectFile.toLocalFile());
             // Keep the project lock while reloading, so there is no unlocked window
             auto keptLock = std::move(m_projectLock);
             const QString keptPath = m_lockedProjectPath;
