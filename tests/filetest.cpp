@@ -22,6 +22,19 @@ using namespace fakeit;
 
 namespace {
 
+QStringList capturedQtWarnings;
+QtMessageHandler previousQtMessageHandler = nullptr;
+
+void captureQtMessages(QtMsgType type, const QMessageLogContext &context, const QString &message)
+{
+    if (type == QtWarningMsg) {
+        capturedQtWarnings << message;
+    }
+
+    if (previousQtMessageHandler) {
+        previousQtMessageHandler(type, context, message);
+    }
+}
 void saveSelection(const std::shared_ptr<TimelineItemModel> &timeline, const std::unordered_set<int> &selection, const QDir &targetDir, int duration,
                    const QString &name)
 {
@@ -375,6 +388,98 @@ TEST_CASE("Check File Corruption", "[CFC]")
         pCore->projectManager()->testSetDocument(openedDoc.get());
         pCore->projectManager()->closeCurrentDocument(false, false);
     }
+}
+
+TEST_CASE("Unexpected producer track is reported", "[CFC]")
+{
+    auto binModel = pCore->projectItemModel();
+    binModel->clean();
+
+    std::shared_ptr<DocUndoStack> undoStack = std::make_shared<DocUndoStack>(nullptr);
+
+    // Read the original project fixture
+    QFile source(sourcesPath + "/dataset/clip-ids.kdenlive");
+    REQUIRE(source.open(QIODevice::ReadOnly));
+
+    QByteArray contents = source.readAll();
+    source.close();
+
+    // Change the black track identifier to simulate an unexpected producer
+    const QByteArray originalProperty(
+        "<property name=\"kdenlive:playlistid\">black_track</property>"
+    );
+
+    const QByteArray unexpectedProperty(
+        "<property name=\"kdenlive:playlistid\">unexpected_track</property>"
+    );
+
+    REQUIRE(contents.count(originalProperty) == 1);
+    contents.replace(originalProperty, unexpectedProperty);
+
+    // Save the modified project beside the original fixture
+    QTemporaryFile modifiedFile(
+        QDir(sourcesPath + "/dataset").filePath(
+            QStringLiteral("unexpected-producer-XXXXXX.kdenlive")
+        )
+    );
+
+    REQUIRE(modifiedFile.open());
+    REQUIRE(modifiedFile.write(contents) == contents.size());
+    modifiedFile.close();
+
+    QUrl openURL = QUrl::fromLocalFile(modifiedFile.fileName());
+
+    // Open project
+    QUndoGroup *undoGroup = new QUndoGroup();
+    undoGroup->addStack(undoStack.get());
+
+    DocOpenResult openResults =
+        KdenliveDoc::Open(openURL, QDir::temp().path(), undoGroup, false, nullptr);
+
+    REQUIRE(openResults.isSuccessful());
+
+    std::unique_ptr<KdenliveDoc> openedDoc = openResults.getDocument();
+    pCore->projectManager()->testSetDocument(openedDoc.get());
+
+    const QUuid uuid = openedDoc->uuid();
+
+    QDateTime documentDate = QFileInfo(openURL.toLocalFile()).lastModified();
+
+    REQUIRE(KdenliveTests::updateTimeline(false, QString(), QString(), documentDate, false));
+
+    // Find and open the sequence
+    QMap<QUuid, QString> allSequences = binModel->getAllSequenceClips();
+
+    const QString firstSeqId = allSequences.value(uuid);
+    REQUIRE(!firstSeqId.isEmpty());
+
+    capturedQtWarnings.clear();
+
+    {
+        const auto previous = qInstallMessageHandler(captureQtMessages);
+        previousQtMessageHandler = previous;
+
+        auto restoreHandler = qScopeGuard([previous]() {
+            qInstallMessageHandler(previous);
+            previousQtMessageHandler = nullptr;
+        });
+
+        REQUIRE(pCore->projectManager()->openTimeline(firstSeqId, -1, uuid));
+    }
+
+    // Verify that the unexpected producer was reported
+    REQUIRE(capturedQtWarnings.join(QLatin1Char('\n')).contains(
+        QStringLiteral("Unexpected producer track")
+    ));
+
+    auto timeline = openedDoc->getTimeline(uuid);
+    REQUIRE(timeline);
+
+    pCore->projectManager()->testSetActiveTimeline(timeline);
+
+    REQUIRE(timeline->checkConsistency());
+
+    pCore->projectManager()->closeCurrentDocument(false, false);
 }
 
 TEST_CASE("Recover autosave file", "[RecoverAutosave]")

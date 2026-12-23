@@ -203,7 +203,7 @@ bool constructTimelineFromTractor(const std::shared_ptr<TimelineItemModel> &time
         }
         switch (track->type()) {
         case mlt_service_producer_type:
-            // TODO check that it is the black track, and otherwise log an error
+            qWarning() << "Unexpected producer track:" << track->get("id");
             break;
         case mlt_service_tractor_type: {
             // that is a double track
