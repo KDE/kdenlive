@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:01+0000\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
 "PO-Revision-Date: 2025-05-16 15:05+0200\n"
 "Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -21079,12 +21079,12 @@ msgid ""
 "or click %1 to import media"
 msgstr ""
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr ""
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr ""
@@ -31945,17 +31945,17 @@ msgstr ""
 msgid "Enable Audio Spectrum"
 msgstr "Povolit spektrum zvuku"
 
-#: src/monitor/videowidget.cpp:1243
+#: src/monitor/videowidget.cpp:1247
 #, kde-format
 msgid "Select a zone to play"
 msgstr ""
 
-#: src/monitor/videowidget.cpp:1252
+#: src/monitor/videowidget.cpp:1256
 #, kde-format
 msgid "Select a clip to play"
 msgstr ""
 
-#: src/monitor/videowidget.cpp:1358
+#: src/monitor/videowidget.cpp:1362
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -31966,38 +31966,38 @@ msgstr ""
 " Něco je v nepořádku s vaší instalací Kdenlive nebo vašimi ovladači, napravte "
 "to prosím."
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, fuzzy, kde-format
 #| msgid "Monitor Overlay Audio Waveform"
 msgid "Click to refresh audio waveform"
 msgstr "Vrstva monitoru Zvukových křivek"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1fps"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "Počáteční bod"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr ""
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "Koncový bod"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "Ukončit úlohu"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""

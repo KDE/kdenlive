@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nl\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:01+0000\n"
-"PO-Revision-Date: 2026-12-21 17:39+0100\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"PO-Revision-Date: 2026-12-22 14:08+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -21455,10 +21455,9 @@ msgstr ""
 "effect verwijderen zal het in alle clips in de groep verwijderen."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Maak of bewerk een masker voor deze clip"
+msgstr "Beheer objectmaskers voor deze clip"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -22483,12 +22482,12 @@ msgstr ""
 "Dubbelklik, laat bestanden los\n"
 "of klik op %1 om media te importeren"
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr "Sleep om alleen audio aan de tijdlijn toe te voegen"
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr "Sleep om alleen video aan de tijdlijn toe te voegen"
@@ -33666,17 +33665,17 @@ msgstr ""
 msgid "Enable Audio Spectrum"
 msgstr "Audiospectrum inschakelen"
 
-#: src/monitor/videowidget.cpp:1243
+#: src/monitor/videowidget.cpp:1247
 #, kde-format
 msgid "Select a zone to play"
 msgstr "Een af te spelen zone selecteren"
 
-#: src/monitor/videowidget.cpp:1252
+#: src/monitor/videowidget.cpp:1256
 #, kde-format
 msgid "Select a clip to play"
 msgstr "Een af te spelen clip selecteren"
 
-#: src/monitor/videowidget.cpp:1358
+#: src/monitor/videowidget.cpp:1362
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -33687,37 +33686,37 @@ msgstr ""
 "Er is iets mis met de installatie van kdenlive of met de instellingen van de "
 "aansturing van het/de appara(a)t(en), herstel dit eerst."
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, kde-format
 msgid "Click to refresh audio waveform"
 msgstr "Klik om geluidsgolfvorm te vernieuwen"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1 fps"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "Beginpunt"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr "In/uitpunt"
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "Eindpunt"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "Taak beëindigen"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""

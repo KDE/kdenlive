@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:01+0000\n"
-"PO-Revision-Date: 2026-12-21 06:37+0100\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"PO-Revision-Date: 2026-12-22 07:08+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -20489,10 +20489,9 @@ msgstr ""
 "კლიპზე წაშლას გამოიწვევს."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "ნიღბის ჩასწორება ან შექმნა ამ კლიპისთვის"
+msgstr "ობიექტის ნიღბების მართვა ამ კლიპისთვის"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -21513,12 +21512,12 @@ msgstr ""
 "ორი წკაპი, დაყარეთ ფაილები, ან \n"
 "უბრალოდ დააწკაპუნეთ %1-ზე მედიის შემოსატანად"
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr "გადაათრიეთ დროის ხაზზე, მხოლოდ, აუდიოს დასამატებლად"
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr "გადაათრიეთ დროის ხაზზე, მხოლოდ, ვიდეოს დასამატებლად"
@@ -32611,17 +32610,17 @@ msgstr "აუდიოს სპექტრის ჩასართავა�
 msgid "Enable Audio Spectrum"
 msgstr "ხმის სპექტრის ჩართვა"
 
-#: src/monitor/videowidget.cpp:1243
+#: src/monitor/videowidget.cpp:1247
 #, kde-format
 msgid "Select a zone to play"
 msgstr "აირჩიეთ დასაკრავი ზონა"
 
-#: src/monitor/videowidget.cpp:1252
+#: src/monitor/videowidget.cpp:1256
 #, kde-format
 msgid "Select a clip to play"
 msgstr "აირჩიეთ დასაკრავი კლიპი"
 
-#: src/monitor/videowidget.cpp:1358
+#: src/monitor/videowidget.cpp:1362
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -32631,37 +32630,37 @@ msgstr ""
 "ვიდეოს მინიატურის ფანჯარა ვერ შევქმენი.\n"
 "თქვენს Kdenlive-ის ფაილებს ან დრაივერის პარამეტრებს რაღაც სჭირს. გაასწორეთ."
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, kde-format
 msgid "Click to refresh audio waveform"
 msgstr "დააწკაპუნეთ აუდიოს ტალღის ფორმის განახლებისთვის"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1კადრი/წმ"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "შესვლის წერტილი"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr "შესვლის/გამოსვლის წერტილი"
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "გამოსვლის წერტილი"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "დავალების შეწყვეტა"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -37131,10 +37130,9 @@ msgid "No item under timeline cursor in active track"
 msgstr "აქტიურ ტრეკში დროის ხაზის კურსორის ქვეშ ელემენტი არ არსებობს"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "ძირითად ტრეკს ეფექტს %1 ვერ დაამატებთ"
+msgstr "ამ ტრეკზე ვიდეოკომპოზიციის დამატება შეუძლებელია"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format

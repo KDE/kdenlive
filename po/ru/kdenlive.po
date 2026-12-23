@@ -20,8 +20,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:01+0000\n"
-"PO-Revision-Date: 2026-12-21 07:47+0200\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"PO-Revision-Date: 2026-12-22 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -21567,10 +21567,9 @@ msgstr ""
 "эффектом. Удаление эффекта приведёт к его удалению для всех клипов в группе."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Создать или изменить маску для этого клипа"
+msgstr "Управление масками объектов этого клипа"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -22604,12 +22603,12 @@ msgstr ""
 "Сделайте двойной щелчок, перетащите файлы\n"
 "или нажмите %1 для импорта мультимедийных данных"
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr "Переместите, чтобы добавить на монтажный стол только аудио"
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr "Переместите, чтобы добавить на монтажный стол только видео"
@@ -33869,17 +33868,17 @@ msgstr ""
 msgid "Enable Audio Spectrum"
 msgstr "Включить спектр звуковых частот"
 
-#: src/monitor/videowidget.cpp:1243
+#: src/monitor/videowidget.cpp:1247
 #, kde-format
 msgid "Select a zone to play"
 msgstr "Выберите участок для воспроизведения"
 
-#: src/monitor/videowidget.cpp:1252
+#: src/monitor/videowidget.cpp:1256
 #, kde-format
 msgid "Select a clip to play"
 msgstr "Выберите клип для воспроизведения"
 
-#: src/monitor/videowidget.cpp:1358
+#: src/monitor/videowidget.cpp:1362
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -33890,37 +33889,37 @@ msgstr ""
 "Возможно были допущены ошибки в установке Kdenlive или настройке драйверов. "
 "Устраните их."
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, kde-format
 msgid "Click to refresh audio waveform"
 msgstr "Нажмите для обновления звукового спектра"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1 кадров/с"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "Точка входа"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr "Точка входа/выхода"
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "Точка выхода"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "Завершить задание"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -38456,16 +38455,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "Нет элемента под курсором монтажного стола на активной дорожке"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot move clip at position %1, track %2"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "Невозможно переместить клип в позицию %1 на дорожке %2"
+msgstr "Невозможно добавить видеокомпозицию на эту дорожку"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
-#, fuzzy, kde-format
-#| msgid "Cannot move transition at position %1, track %2"
+#, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr "Невозможно переместить переход в позицию %1 на дорожке %2"
+msgstr "Невозможно добавить аудиокомпозицию на эту дорожку"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710

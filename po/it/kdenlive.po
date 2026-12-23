@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:01+0000\n"
-"PO-Revision-Date: 2026-11-28 09:17+0100\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"PO-Revision-Date: 2026-12-22 19:05+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4982,14 +4982,9 @@ msgid "Set value which will be added to filtered result."
 msgstr "Imposta il valore che verrà aggiunto al risultato filtrato."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
-msgstr ""
-"Nessuna,Y (Luminanza),U (crominanza differenza rosso),YU,V (crominanza "
-"differenza blu),YV,UV,Tutte,Alfa"
+msgstr "Nessuno,Y (Luminanza),U (Crominanza),YU,V (Crominanza),YV,UV,Tutto"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -8155,20 +8150,16 @@ msgstr ""
 "Altezza della sorgente,Commento della sorgente"
 
 #: data/effects/dynamictext.xml:185
-#, fuzzy, kde-format
-#| msgid ""
-#| "Timecode,Frame number,File name,Base name,Creation date,File date (GMT),"
-#| "File date (local),Source frame rate,Source codec,Source bit rate,Source "
-#| "width,Source height,Source comment"
+#, kde-format
 msgid ""
 "Timecode,Frame number,Frame number + 1,File name,Base name,Creation date,"
 "File date (GMT),File date (local),Source frame rate,Source codec,Source bit "
 "rate,Source width,Source height,Source comment"
 msgstr ""
-"codice temporale,Numero fotogramma,Nome del file,Data di creazione,Data del "
-"file (GMT),Data del file (locale),Frequenza dei fotogrammi della sorgente,"
-"Codec della sorgente,Bit rate della sorgente,Larghezza della sorgente,"
-"Altezza della sorgente,Commento della sorgente"
+"Codice temporale,Numero fotogramma,Numero fotogramma  + 1,Nome del file,Data "
+"di creazione,Data del file (GMT),Data del file (locale),Frequenza dei "
+"fotogrammi della sorgente,Codec della sorgente,Bit rate della sorgente,"
+"Larghezza della sorgente,Altezza della sorgente,Commento della sorgente"
 
 #: data/effects/fade_from_black.xml:4
 #, kde-format
@@ -15568,12 +15559,12 @@ msgstr "Dry/Wet"
 #: data/effects/ladspa/ladspa_1190.xml:4
 #, kde-format
 msgid "Comb Filter"
-msgstr "Filtro combinato"
+msgstr "Filtro a pettine"
 
 #: data/effects/ladspa/ladspa_1190.xml:5
 #, kde-format
 msgid "Comb Filter (LADSPA 1190)"
-msgstr "Filtro combinato (LADSPA 1190)"
+msgstr "Filtro a pettine (LADSPA 1190)"
 
 #: data/effects/ladspa/ladspa_1190.xml:8 data/effects/ladspa/ladspa_1411.xml:9
 #, kde-format
@@ -16660,7 +16651,7 @@ msgstr "Decadimento esponenziale del segnale (LADSPA 1886)"
 #: data/effects/ladspa/ladspa_1887.xml:4
 #, kde-format
 msgid "Comb Delay Line (linear interpolation)"
-msgstr "Linea di ritardo combinato (interpolazione lineare)"
+msgstr "Linea di ritardo a pettine (interpolazione lineare)"
 
 #: data/effects/ladspa/ladspa_1887.xml:6
 #, kde-format
@@ -16668,7 +16659,7 @@ msgid ""
 "Comb Delay Line (linear interpolation) (LADSPA 1887)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (interpolazione lineare) (LADSPA 1887)<br>\n"
+"Linea di ritardo a pettine (interpolazione lineare) (LADSPA 1887)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1887.xml:9 data/effects/ladspa/ladspa_1888.xml:9
@@ -16719,7 +16710,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1888.xml:4
 #, kde-format
 msgid "Comb Delay Line (cubic spline interpolation)"
-msgstr "Linea di ritardo combinata (interpolazione spline cubica)"
+msgstr "Linea di ritardo a pettine (interpolazione spline cubica)"
 
 #: data/effects/ladspa/ladspa_1888.xml:6
 #, kde-format
@@ -16727,13 +16718,13 @@ msgid ""
 "Comb Delay Line (cubic spline interpolation) (LADSPA 1888)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (interpolazione spline cubica) (LADSPA 1888)<br>\n"
+"Linea di ritardo a pettine (interpolazione spline cubica) (LADSPA 1888)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1889.xml:4
 #, kde-format
 msgid "Comb Delay Line (non-interpolating)"
-msgstr "Linea di ritardo combinata (senza interpolazione)"
+msgstr "Linea di ritardo a pettine (senza interpolazione)"
 
 #: data/effects/ladspa/ladspa_1889.xml:6
 #, kde-format
@@ -16741,7 +16732,7 @@ msgid ""
 "Comb Delay Line (non-interpolating) (LADSPA 1889)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
-"Linea di ritardo combinata (senza interpolazione) (LADSPA 1889)<br>\n"
+"Linea di ritardo a pettine (senza interpolazione) (LADSPA 1889)<br>\n"
 "   Basato sul lavoro di James McCartney in SuperCollider."
 
 #: data/effects/ladspa/ladspa_1890.xml:4
@@ -18703,22 +18694,18 @@ msgstr ""
 "canale alfa."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
 msgstr ""
-"Porta il canale alfa a 0 a intermittenza. Molti altri filtri sovrascrivono "
-"il canale alfa: nel caso questo effetto deve essere applicato per ultimo."
+"Come combinare il canale alfa della maschera con quello della clip. "
+"Utilizzato solo quando l'opzione Usa soglia è disattivato."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "Write on clear,Massimo,Minimo,Aggiungi,Sottrai"
+msgstr "Sovrascrivi,Massimo,Minimo,Aggiungi,Sottrai"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -18726,6 +18713,9 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"Posizione del clip in cui inizia la maschera. L'effetto non viene applicato "
+"prima di questo punto, e la maschera video viene riprodotta a partire dal "
+"primo fotogramma in questa posizione."
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
@@ -18733,6 +18723,8 @@ msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
 msgstr ""
+"Posizione del clip in cui termina la maschera, calcolata a ritroso dalla "
+"fine del clip. L'effetto non viene applicato dopo di questo punto."
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21595,10 +21587,9 @@ msgstr ""
 "un effetto lo eliminerà per tutte le clip del gruppo."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Crea o modifica una maschera per questa clip"
+msgstr "Gestisci le maschere degli oggetti per questa clip"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -22630,12 +22621,12 @@ msgstr ""
 "Doppio clic, rilascia i file,\n"
 "oppure clic su %1 per importare i media"
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr "Trascina per aggiungere solo l'audio alla linea temporale"
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr "Trascina per aggiungere solo il video alla linea temporale"
@@ -23892,7 +23883,7 @@ msgstr ""
 #: src/bin/model/markerlistmodel.cpp:82
 #, kde-format
 msgid "Update timeline markers categories"
-msgstr "Aggiorna le categorie dei marcatori nella linea temporale"
+msgstr "Aggiorna le categorie dei marcatori della linea temporale"
 
 #: src/bin/model/markerlistmodel.cpp:265 src/bin/model/markerlistmodel.cpp:283
 #, kde-format
@@ -24041,10 +24032,9 @@ msgstr ""
 "Vuoi sovrascriverlo?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Impossibile creare il file di sottotitoli temporaneo"
+msgstr "Impossibile scrivere nel file dei sottotitoli: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24344,10 +24334,9 @@ msgid "Monitoring through %1"
 msgstr "Monitoraggio tramite %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Impossibile leggere la cartella %1"
+msgstr "Impossibile registrare su %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -24370,22 +24359,19 @@ msgid "capture"
 msgstr "cattura"
 
 #: src/capture/wavfilewriter.cpp:54
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "A file is already open"
-msgstr "Il file esiste già"
+msgstr "Un file è già aperto"
 
 #: src/capture/wavfilewriter.cpp:61
-#, fuzzy, kde-format
-#| msgid "Unsupported video format: %1"
+#, kde-format
 msgid "Unsupported audio format"
-msgstr "Formato video non supportato: %1"
+msgstr "Formato audio non supportato"
 
 #: src/capture/wavfilewriter.cpp:193
-#, fuzzy, kde-format
-#| msgid "File already exists"
+#, kde-format
 msgid "%1 already exists"
-msgstr "Il file esiste già"
+msgstr "%1 esiste già"
 
 #: src/core.cpp:176
 #, kde-format
@@ -24451,16 +24437,24 @@ msgid ""
 "applications. You can disable the file descriptors check from Kdenlive's "
 "settings, in the environment page."
 msgstr ""
+"Il sistema sta esaurendo i descrittori di file (%1 disponibili): ciò "
+"potrebbe causare un crash. Il monitoraggio dei file è stato interrotto per "
+"risparmiare risorse. Verifica se è possibile aumentare il limite sul tuo "
+"sistema, oppure chiudi le altre applicazioni. Puoi disabilitare il controllo "
+"dei descrittori dei file dalle impostazioni di Kdenlive, nella pagina "
+"Ambiente."
 
 #: src/core.cpp:546 src/core.cpp:561
 #, kde-format
 msgid "System resources low, disabling file monitoring (%1)."
 msgstr ""
+"Risorse di sistema insufficienti, disabilitazione del monitoraggio dei file "
+"(%1)."
 
 #: src/core.cpp:566 src/core.cpp:572
 #, kde-format
 msgid "Resources ok, restarting file monitoring"
-msgstr ""
+msgstr "Risorse ok, riavvio del monitoraggio dei file"
 
 #: src/core.cpp:892
 #, kde-format
@@ -25685,7 +25679,7 @@ msgstr "Più vicino (veloce)"
 #: src/dialogs/renderwidget.cpp:379 src/monitor/monitormanager.cpp:657
 #, kde-format
 msgid "Bilinear (good)"
-msgstr "Bilineare (buona)"
+msgstr "Bilineare (buono)"
 
 #: src/dialogs/renderwidget.cpp:380 src/monitor/monitormanager.cpp:658
 #, kde-format
@@ -25695,7 +25689,7 @@ msgstr "Bicubico (meglio)"
 #: src/dialogs/renderwidget.cpp:381
 #, kde-format
 msgid "Lanczos (best)"
-msgstr "Lanczos (migliore)"
+msgstr "Lanczos (ottimo)"
 
 #: src/dialogs/renderwidget.cpp:391
 #, kde-format
@@ -25735,7 +25729,7 @@ msgstr "YADIF (migliore)"
 #: src/dialogs/renderwidget.cpp:401
 #, kde-format
 msgid "BWDIF (best)"
-msgstr "BWDIF (migliore)"
+msgstr "BWDIF (ottimo)"
 
 #: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1568
 #: src/dialogs/subtitleedit.cpp:1585 src/dialogs/subtitleedit.cpp:1599
@@ -25987,10 +25981,9 @@ msgstr[0] "%1 giorno "
 msgstr[1] "%1 giorni "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (fotogramma %1 @ %2 fps)"
+msgstr " (fotogramma %1 / %2 @ %3 fps)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -29595,10 +29588,9 @@ msgid "Flip"
 msgstr "Ribalta"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
-#, fuzzy, kde-format
-#| msgid "Please configure the SAM2 plugin"
+#, kde-format
 msgid "Please configure the object detection plugin"
-msgstr "Configura l'estensione SAM2"
+msgstr "Configura l'estensione per il rilevamento degli oggetti"
 
 #: src/effects/effectstack/view/maskmanager.cpp:114
 #, kde-format
@@ -29613,13 +29605,12 @@ msgstr "L'estensione di mascheramento è andata in crash"
 #: src/effects/effectstack/view/maskmanager.cpp:196
 #, kde-format
 msgid "The object detection plugin needs to be installed"
-msgstr ""
+msgstr "Devi installare l'estensione per il rilevamento degli oggetti"
 
 #: src/effects/effectstack/view/maskmanager.cpp:196
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgid "Configure…"
-msgstr "Configura"
+msgstr "Configura…"
 
 #: src/effects/effectstack/view/maskmanager.cpp:218
 #, kde-format
@@ -30805,11 +30796,10 @@ msgid "Core team member, expert advice, testing"
 msgstr "Membro della squadra principale, consigli da esperto, prove"
 
 #: src/main.cpp:333
-#, fuzzy, kde-format
-#| msgid "Save animation as"
+#, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
-msgstr "Salva animazione come"
+msgstr "Squadre di traduzione di KDE"
 
 #: src/main.cpp:338
 #, kde-format
@@ -31501,13 +31491,13 @@ msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr ""
-"Questa azione nasconde completamente la barra del menu. La puoi rivedere "
+"Questa azione nasconde completamente la barra dei menu. La puoi rivedere "
 "digitando Ctrl+M."
 
 #: src/mainwindow.cpp:3406
 #, kde-format
 msgid "Hide menu bar"
-msgstr "Nascondi la barra del menu"
+msgstr "Nascondi la barra dei menu"
 
 #: src/mainwindow.cpp:4046
 #, kde-format
@@ -32752,7 +32742,7 @@ msgid ""
 "Lock Timeline Markers. When locked, the markers won't move when using the "
 "spacer tool or inserting/removing blank in tracks."
 msgstr ""
-"Blocca i marcatori della Linea temporale. Quando sono bloccati, i marcatori "
+"Blocca i marcatori della linea temporale. Quando sono bloccati, i marcatori "
 "non si spostano quando si utilizza lo strumento spaziatore,  e nemmeno "
 "quando vengono inseriti o rimossi degli spazi nelle tracce."
 
@@ -32798,7 +32788,7 @@ msgid ""
 "This switches between having a <emphasis>Menubar</emphasis> and having a "
 "<interface>Hamburger Menu</interface> button in the main Toolbar."
 msgstr ""
-"Passa dalla <emphasis>barra del menu</emphasis> a un pulsante "
+"Passa dalla <emphasis>barra dei menu</emphasis> a un pulsante "
 "<interface>menu hamburger</interface> nella barra degli strumenti principale."
 
 #: src/mainwindow_actions.cpp:1166
@@ -33252,15 +33242,14 @@ msgid "Video codec:"
 msgstr "Codec video:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color depth:"
-msgstr "Modello di colore"
+msgstr "Profondità di colore:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1-bit"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -33776,7 +33765,7 @@ msgstr "Un campo (veloce)"
 #: src/monitor/monitormanager.cpp:641
 #, kde-format
 msgid "YADIF - temporal + spatial (best)"
-msgstr "YADIF - temporale + spaziale (migliore)"
+msgstr "YADIF - temporale + spaziale (ottimo)"
 
 #: src/monitor/monitormanager.cpp:656
 #, kde-format
@@ -33786,7 +33775,7 @@ msgstr "Più vicino (veloce)"
 #: src/monitor/monitormanager.cpp:659
 #, kde-format
 msgid "Hyper/Lanczos (best)"
-msgstr "Hyper/Lanczos (migliore)"
+msgstr "Hyper/Lanczos (ottimo)"
 
 #: src/monitor/monitormanager.cpp:673
 #, kde-format
@@ -33890,17 +33879,17 @@ msgstr "MLT deve essere compilato con libfftw3 per abilitare lo spettro audio"
 msgid "Enable Audio Spectrum"
 msgstr "Abilita Spettro audio"
 
-#: src/monitor/videowidget.cpp:1243
+#: src/monitor/videowidget.cpp:1247
 #, kde-format
 msgid "Select a zone to play"
 msgstr "Seleziona una zona da riprodurre"
 
-#: src/monitor/videowidget.cpp:1252
+#: src/monitor/videowidget.cpp:1256
 #, kde-format
 msgid "Select a clip to play"
 msgstr "Seleziona una clip da riprodurre"
 
-#: src/monitor/videowidget.cpp:1358
+#: src/monitor/videowidget.cpp:1362
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -33911,37 +33900,37 @@ msgstr ""
 "C'è qualcosa che non va nella configurazione di Kdenlive o nelle "
 "impostazioni dei driver."
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, kde-format
 msgid "Click to refresh audio waveform"
 msgstr "Fai clic per aggiornare le forme d'onda audio"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1fps"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "Inizio selezione"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr "Punto di attacco/di stacco"
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "Fine selezione"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "Termina processo"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -35189,7 +35178,7 @@ msgstr "Cerca marcatori della clip"
 #: src/project/dialogs/guideslist.cpp:648
 #, kde-format
 msgid "Search Timeline Markers"
-msgstr "Cerca marcatori nella linea temporale"
+msgstr "Cerca marcatori della linea temporale"
 
 #: src/project/dialogs/noteswidget.cpp:33
 #, kde-format
@@ -38500,17 +38489,15 @@ msgstr ""
 
 # , kde-format
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot move clip at position %1, track %2"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "Non riesco a spostare la clip alla posizione %1, traccia %2"
+msgstr "Impossibile aggiungere una composizione video in questa traccia"
 
 # , kde-format
 #: src/timeline2/view/timelinecontroller.cpp:575
-#, fuzzy, kde-format
-#| msgid "Cannot move transition at position %1, track %2"
+#, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr "Non riesco a spostare la transizione alla posizione %1, traccia %2"
+msgstr "Impossibile aggiungere una composizione audio in questa traccia"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710
@@ -39005,15 +38992,16 @@ msgid "No Thumbnails"
 msgstr "Nessuna miniatura"
 
 #: src/timeline2/view/timelinewidget.cpp:265
-#, fuzzy, kde-format
-#| msgid "Split Audio Tracks"
+#, kde-format
 msgid "Apply to All Video Tracks"
-msgstr "Separa tracce audio"
+msgstr "Applica a tutte le tracce video"
 
 #: src/timeline2/view/timelinewidget.cpp:266
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
 msgstr ""
+"Utilizza la visualizzazione delle miniature di questa traccia su tutte le "
+"tracce video"
 
 #: src/timeline2/view/timelinewidget.cpp:493
 #, kde-format
@@ -41021,10 +41009,9 @@ msgstr "Previeni la sospensione durante la riproduzione o la generazione"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/ui/configenv_ui.ui:532
-#, fuzzy, kde-format
-#| msgid "Online Resources"
+#, kde-format
 msgid "System Resources"
-msgstr "Risorse in rete"
+msgstr "Risorse di sistema"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, lowMemoryWarning)
 #: src/ui/configenv_ui.ui:538
@@ -41051,16 +41038,15 @@ msgstr " MB"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_checkdescriptors)
 #: src/ui/configenv_ui.ui:590
-#, fuzzy, kde-format
-#| msgid "Job description"
+#, kde-format
 msgid " descriptors"
-msgstr "Descrizione del processo"
+msgstr " descrittori"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/ui/configenv_ui.ui:603
 #, kde-format
 msgid "Warn on low file descriptors availability:"
-msgstr ""
+msgstr "Avvisa in caso di scarsa disponibilità di descrittori di file:"
 
 #. i18n: ectx: property (contextualHelpText), widget (KContextualHelpButton, kcontextualhelpbutton_2)
 #: src/ui/configenv_ui.ui:623
@@ -41071,6 +41057,11 @@ msgid ""
 "no descriptor is available, Kdenlive might crash. Disable the check by "
 "setting the value to zero."
 msgstr ""
+"I descrittori di file sono un'impostazione di sistema che definisce il "
+"numero massimo di file che possono essere aperti contemporaneamente sul "
+"computer. Se vengono aperti troppi file e non sono disponibili descrittori, "
+"Kdenlive potrebbe andare in crash. Disattiva il controllo impostando il "
+"valore a zero."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableshuttle)
 #: src/ui/configjogshuttle_ui.ui:27
@@ -44318,17 +44309,15 @@ msgstr "&Gradiente:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, plain_color)
 #: src/ui/titlewidget_ui.ui:1004
-#, fuzzy, kde-format
-#| msgid "So&lid color:"
+#, kde-format
 msgid "Solid color:"
-msgstr "Tinta u&nita:"
+msgstr "Tinta unita:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, typewriterBox)
 #: src/ui/titlewidget_ui.ui:1034
-#, fuzzy, kde-format
-#| msgid "&Typewriter effect"
+#, kde-format
 msgid "Typewriter effect"
-msgstr "Effe&tto macchina da scrivere"
+msgstr "Effetto macchina da scrivere"
 
 #. i18n: ectx: property (text), widget (QLabel, label_variation)
 #: src/ui/titlewidget_ui.ui:1046
