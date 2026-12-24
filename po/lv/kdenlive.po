@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"POT-Creation-Date: 2026-12-24 00:58+0000\n"
 "PO-Revision-Date: 2025-04-28 16:59+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -10514,7 +10514,7 @@ msgid "Simple color adjustment"
 msgstr "Vienkārša krāsu koriģēšana"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:410
-#: src/doc/kdenlivedoc.cpp:2771 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2777 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10524,7 +10524,7 @@ msgstr "Sarkana"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
 #: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:410
-#: src/doc/kdenlivedoc.cpp:2772 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2778 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10536,7 +10536,7 @@ msgstr "Zaļa"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
 #: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:411
-#: src/doc/kdenlivedoc.cpp:2773 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2779 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15874,7 +15874,7 @@ msgstr "Nokrāsas nobīde"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
 #: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:411
-#: src/doc/kdenlivedoc.cpp:2774 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2780 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
@@ -15882,7 +15882,7 @@ msgstr "Dzeltena"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
 #: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:412
-#: src/doc/kdenlivedoc.cpp:2775 src/project/dialogs/guidecategories.cpp:117
+#: src/doc/kdenlivedoc.cpp:2781 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Ciāna"
@@ -23269,7 +23269,7 @@ msgstr "Trūkst avota klipa"
 msgid "Unable to write to file %1"
 msgstr "Nevar rakstīt datnē „%1“"
 
-#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:789
+#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:791
 #, kde-format
 msgid ""
 "Your project file was modified by Kdenlive.\n"
@@ -23547,7 +23547,7 @@ msgstr "Repertuārs"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1795 src/project/projectmanager.cpp:1797
+#: src/project/projectmanager.cpp:1819 src/project/projectmanager.cpp:1821
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -24816,7 +24816,7 @@ msgid "Disable GPU processing"
 msgstr "Izslēgt GPU apstrādi"
 
 #: src/core.cpp:278 src/core.cpp:321 src/core.cpp:587
-#: src/project/projectmanager.cpp:932
+#: src/project/projectmanager.cpp:940
 #, kde-format
 msgid "Loading project…"
 msgstr "Ielādē projektu…"
@@ -25584,8 +25584,8 @@ msgid "Export Markers Data"
 msgstr "Eksportēt palīgnorāžu datus"
 
 #: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
-#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:806
-#: src/doc/kdenlivedoc.cpp:812 src/doc/kdenlivedoc.cpp:1417
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:808
+#: src/doc/kdenlivedoc.cpp:814 src/doc/kdenlivedoc.cpp:1444
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
@@ -25598,7 +25598,7 @@ msgstr "Eksportēt palīgnorāžu datus"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2108 src/project/projectmanager.cpp:2114
+#: src/project/projectmanager.cpp:2132 src/project/projectmanager.cpp:2138
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -25703,7 +25703,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "Ja nezināt, mēģiniet:<br/><b>unikods (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1997
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:2021
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -29280,8 +29280,8 @@ msgstr "Šie filtri/pārejas projektā ir dzēstas:"
 msgid "Invalid file path"
 msgstr "Nederīgs datnes ceļš"
 
-#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:908
-#: src/project/projectmanager.cpp:967
+#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:916
+#: src/project/projectmanager.cpp:975
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "Nevar atgūt bojātu datni."
@@ -29349,7 +29349,7 @@ msgstr "Nevar izveidot automātiskās saglabāšanas datni „%1“"
 msgid "Cannot write to file %1, scene list is corrupted."
 msgstr "Nevar rakstīt datnē „%1“, ainu saraksts ir bojāts."
 
-#: src/doc/kdenlivedoc.cpp:785
+#: src/doc/kdenlivedoc.cpp:787
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version.\n"
@@ -29359,7 +29359,7 @@ msgstr ""
 "Lai nodrošinātu, ka nav zuduši dati, ir izveidots dublējums ar nosaukumu "
 "„%1“."
 
-#: src/doc/kdenlivedoc.cpp:799
+#: src/doc/kdenlivedoc.cpp:801
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version, but "
@@ -29368,29 +29368,13 @@ msgstr ""
 "Projekta datne ir atjaunināta uz pēdējo „Kdenlive“ dokumenta versiju, bet "
 "nebija iespējams izveidot dublējumu „%1“."
 
-#: src/doc/kdenlivedoc.cpp:1015 src/project/projectmanager.cpp:1659
-#: src/project/projectmanager.cpp:1703
+#: src/doc/kdenlivedoc.cpp:1017 src/project/projectmanager.cpp:1683
+#: src/project/projectmanager.cpp:1727
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "Kļūda, pārvietojot projekta mapi: %1"
 
-#: src/doc/kdenlivedoc.cpp:1211 src/doc/kdenlivedoc.cpp:2732
-#: src/project/dialogs/archivewidget.cpp:304
-#, kde-format
-msgid "Untitled"
-msgstr "Bez nosaukuma"
-
-#: src/doc/kdenlivedoc.cpp:1424
-#, kde-format
-msgid "The following effects were imported from the project:"
-msgstr "No projekta ir importēti šie efekti:"
-
-#: src/doc/kdenlivedoc.cpp:1457 src/doc/kdenlivedoc.cpp:1471
-#, kde-format
-msgid "Project Folder"
-msgstr "Projekta mape"
-
-#: src/doc/kdenlivedoc.cpp:1515 src/doc/kdenlivedoc.cpp:1532
+#: src/doc/kdenlivedoc.cpp:1122 src/doc/kdenlivedoc.cpp:1541
 #, kde-format
 msgid ""
 "Cannot create backup copy:\n"
@@ -29399,13 +29383,29 @@ msgstr ""
 "Nevar izveidot dublējumu:\n"
 "%1"
 
-#: src/doc/kdenlivedoc.cpp:1690
+#: src/doc/kdenlivedoc.cpp:1238 src/doc/kdenlivedoc.cpp:2738
+#: src/project/dialogs/archivewidget.cpp:304
+#, kde-format
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#: src/doc/kdenlivedoc.cpp:1451
+#, kde-format
+msgid "The following effects were imported from the project:"
+msgstr "No projekta ir importēti šie efekti:"
+
+#: src/doc/kdenlivedoc.cpp:1484 src/doc/kdenlivedoc.cpp:1498
+#, kde-format
+msgid "Project Folder"
+msgstr "Projekta mape"
+
+#: src/doc/kdenlivedoc.cpp:1696
 #, kde-format
 msgid "Proxy clips are not intended for compositing or color grading."
 msgstr ""
 "Starpniekklipi nav paredzēti salikšanas un krāsu pielāgošanas darbībām."
 
-#: src/doc/kdenlivedoc.cpp:1692
+#: src/doc/kdenlivedoc.cpp:1698
 #, kde-format
 msgid "The clip has an alpha channel. "
 msgid_plural "The clips have an alpha channel. "
@@ -29413,7 +29413,7 @@ msgstr[0] "Klipam ir alfa kanāls. "
 msgstr[1] "Klipiem ir alfa kanāls. "
 msgstr[2] "Klipiem ir alfa kanāls. "
 
-#: src/doc/kdenlivedoc.cpp:1698
+#: src/doc/kdenlivedoc.cpp:1704
 #, kde-format
 msgid "You have a clip with an alpha channel. "
 msgid_plural "You have %1 clips with an alpha channel. "
@@ -29421,17 +29421,17 @@ msgstr[0] "Jums ir %1 klips ar alfa kanālu. "
 msgstr[1] "Jums ir %1 klipi ar alfa kanālu. "
 msgstr[2] "Jums ir %1 klipu ar alfa kanālu. "
 
-#: src/doc/kdenlivedoc.cpp:1700
+#: src/doc/kdenlivedoc.cpp:1706
 #, kde-format
 msgid "Proxy all clips"
 msgstr "Veidot starpniekklipu vidiem klipiem"
 
-#: src/doc/kdenlivedoc.cpp:1701
+#: src/doc/kdenlivedoc.cpp:1707
 #, kde-format
 msgid "Proxy clips without alpha only"
 msgstr "Veidot starpniekklipu tikai klipiem bez alfa"
 
-#: src/doc/kdenlivedoc.cpp:1717
+#: src/doc/kdenlivedoc.cpp:1723
 #, kde-format
 msgid "Add proxy clip"
 msgid_plural "Add proxy clips"
@@ -29439,7 +29439,7 @@ msgstr[0] "Pievienot starpniekklipu"
 msgstr[1] "Pievienot starpniekklipus"
 msgstr[2] "Pievienot starpniekklipus"
 
-#: src/doc/kdenlivedoc.cpp:1719
+#: src/doc/kdenlivedoc.cpp:1725
 #, kde-format
 msgid "Remove proxy clip"
 msgid_plural "Remove proxy clips"
@@ -29447,12 +29447,12 @@ msgstr[0] "Noņemt starpniekklipu"
 msgstr[1] "Noņemt starpniekklipus"
 msgstr[2] "Noņemt starpniekklipus"
 
-#: src/doc/kdenlivedoc.cpp:1765 src/doc/kdenlivedoc.cpp:1825
+#: src/doc/kdenlivedoc.cpp:1771 src/doc/kdenlivedoc.cpp:1831
 #, kde-format
 msgid "Clip type does not support proxies"
 msgstr "Clipa tips neatbalsta starpniekklipu"
 
-#: src/doc/kdenlivedoc.cpp:1976
+#: src/doc/kdenlivedoc.cpp:1982
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -29461,7 +29461,7 @@ msgid ""
 "discarded."
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:1985
+#: src/doc/kdenlivedoc.cpp:1991
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -29471,20 +29471,20 @@ msgid ""
 "these parameters:<br><code>%2<br>Extension: %3</code>"
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:1992
+#: src/doc/kdenlivedoc.cpp:1998
 #, fuzzy, kde-format
 #| msgid "Abort rendering"
 msgid "Abort Loading"
 msgstr "Atcelt renderēšanu"
 
-#: src/doc/kdenlivedoc.cpp:2019
+#: src/doc/kdenlivedoc.cpp:2025
 #, fuzzy, kde-format
 #| msgid "Warning"
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Brīdinājums"
 
-#: src/doc/kdenlivedoc.cpp:2021
+#: src/doc/kdenlivedoc.cpp:2027
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -29492,7 +29492,7 @@ msgid ""
 "b></code><br><br>These parameters will be discarded unless you allow them."
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:2113
+#: src/doc/kdenlivedoc.cpp:2119
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -29502,20 +29502,20 @@ msgstr ""
 "Projekts izmanto nestandarta kadru nomaiņas ātrumu (%1), tāpēc izveidosies "
 "nepareizi novietoti klipi un kadru nobīde."
 
-#: src/doc/kdenlivedoc.cpp:2124
+#: src/doc/kdenlivedoc.cpp:2130
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:2235
+#: src/doc/kdenlivedoc.cpp:2241
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr ""
 "Uzmanību: nestandarta kadru ātrums, koriģēts līdz tuvākajam veselam "
 "skaitlim. "
 
-#: src/doc/kdenlivedoc.cpp:2266
+#: src/doc/kdenlivedoc.cpp:2272
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -29524,43 +29524,43 @@ msgstr ""
 "Noklusējuma projektu profils ir „%1“, bet klipa profils („%2“) ir „%3“.\n"
 "Vai vēlaties mainīt noklusējuma profilu turpmākajiem projektiem?"
 
-#: src/doc/kdenlivedoc.cpp:2268
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default project profile"
 msgstr "Mainīt projektu noklusējuma profilu"
 
-#: src/doc/kdenlivedoc.cpp:2268
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default to %1"
 msgstr "Mainīt noklusējumu uz „%1“"
 
-#: src/doc/kdenlivedoc.cpp:2269
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Paturēt pašreizējo noklusējumu „%1“"
 
-#: src/doc/kdenlivedoc.cpp:2269
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Ask me later"
 msgstr "Jautāt vēlāk"
 
-#: src/doc/kdenlivedoc.cpp:2289
+#: src/doc/kdenlivedoc.cpp:2295
 #, kde-format
 msgid "Switch"
 msgstr "Mainīt"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2291 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2297 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Atcelt"
 
-#: src/doc/kdenlivedoc.cpp:2293
+#: src/doc/kdenlivedoc.cpp:2299
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Pārslēgt uz klipa („%1“) profilu „%2“?"
 
-#: src/doc/kdenlivedoc.cpp:2298
+#: src/doc/kdenlivedoc.cpp:2304
 #, kde-format
 msgid ""
 "\n"
@@ -29569,7 +29569,7 @@ msgstr ""
 "\n"
 "Profila kadru nomaiņās ātrums ir koriģēts no oriģināla „%1“"
 
-#: src/doc/kdenlivedoc.cpp:2302
+#: src/doc/kdenlivedoc.cpp:2308
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -29579,7 +29579,7 @@ msgstr ""
 "Izveidot un pārslēgties uz jauno profilu ( (%2×%3, %4 fps)?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3130 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3136 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -31595,12 +31595,12 @@ msgstr ""
 "projektu, bet pēc tam visas pagaidu datnes pārvietos no <br/><b>%1</b> uz <b>"
 "%2</b>,<br>un projektu pārlādēs"
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:635
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:643
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "Nevar izpildīt darbību, nederīgs dokumenta ID: %1"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:642
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:650
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "Nevar veikt darbību, mērķa mape jau pastāv: %1"
@@ -36356,7 +36356,8 @@ msgstr "Atvērt dublējuma datni…"
 msgid "Save changes to document?"
 msgstr "Vai saglabāt dokumenta izmaiņas?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1934
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1346
+#: src/project/projectmanager.cpp:1958
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -36365,17 +36366,17 @@ msgstr ""
 "Projekts <b>„%1“</b> ir izmainīts.\n"
 "Vai vēlaties izmaiņas saglabāt?"
 
-#: src/project/projectmanager.cpp:561
+#: src/project/projectmanager.cpp:569
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr "Projekta datnes <br><b>„%1“</B> saglabāšana neizdevās"
 
-#: src/project/projectmanager.cpp:608
+#: src/project/projectmanager.cpp:616
 #, kde-format
 msgid "Saving successful"
 msgstr "Saglabāšana izdevās"
 
-#: src/project/projectmanager.cpp:623
+#: src/project/projectmanager.cpp:631
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -36387,44 +36388,44 @@ msgstr ""
 "pārvietos visas pagaidu datnes no  <b>%1</b> uz <b>%2</b>, pēc tam projekta "
 "datne tiks pārlādēta"
 
-#: src/project/projectmanager.cpp:672
+#: src/project/projectmanager.cpp:680
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "Saglabāt kopiju"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:807
 #, kde-format
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "Pastāv automātiski saglabāta datne. Vai vēlaties atgūt no tās?"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:807
 #, kde-format
 msgid "File Recovery"
 msgstr "Datnes atgūšana"
 
-#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:953
+#: src/project/projectmanager.cpp:808 src/project/projectmanager.cpp:961
 #, kde-format
 msgid "Recover"
 msgstr "Atgūt"
 
-#: src/project/projectmanager.cpp:800
+#: src/project/projectmanager.cpp:808
 #, kde-format
 msgid "Do not recover"
 msgstr "Neatgūt"
 
-#: src/project/projectmanager.cpp:839
+#: src/project/projectmanager.cpp:847
 #, fuzzy, kde-format
 #| msgid "Marker category does not exist"
 msgid "File %1 does not exist"
 msgstr "Marķieru kategorija nepastāv"
 
-#: src/project/projectmanager.cpp:885
+#: src/project/projectmanager.cpp:893
 #, kde-format
 msgid "Opening file %1"
 msgstr "Atver datni „%1“"
 
-#: src/project/projectmanager.cpp:952
+#: src/project/projectmanager.cpp:960
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -36435,35 +36436,35 @@ msgstr ""
 "%1\n"
 "Vai vēlaties atvērt dublējuma datni?"
 
-#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1235
+#: src/project/projectmanager.cpp:961 src/project/projectmanager.cpp:1243
 #, kde-format
 msgid "Error opening file"
 msgstr "Kļūda, atverot datni"
 
-#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1236
+#: src/project/projectmanager.cpp:961 src/project/projectmanager.cpp:1244
 #, kde-format
 msgid "Open Backup"
 msgstr "Atvērt dublējumu"
 
-#: src/project/projectmanager.cpp:971
+#: src/project/projectmanager.cpp:979
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "Neizdevās atvērt projekta datnes dublējumu."
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:991
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Failed to open project file <b>%1</b>."
 msgstr "Nevar atvērt projekta datni „%1“"
 
-#: src/project/projectmanager.cpp:989
+#: src/project/projectmanager.cpp:997
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr ""
 "Jūsu projekts ir atjaunināts, nākamās saglabāšanas laikā tiks izveidots "
 "dublējums"
 
-#: src/project/projectmanager.cpp:991
+#: src/project/projectmanager.cpp:999
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
@@ -36471,17 +36472,17 @@ msgstr ""
 "Jūsu projekts ir izmainīts pēc atvēršanas, nākamās saglabāšanas laikā tiks "
 "izveidots dublējums."
 
-#: src/project/projectmanager.cpp:1066
+#: src/project/projectmanager.cpp:1074
 #, kde-format
 msgid "Loading timeline…"
 msgstr "Ielādē laika joslu…"
 
-#: src/project/projectmanager.cpp:1089
+#: src/project/projectmanager.cpp:1097
 #, kde-format
 msgid "Building sequences…"
 msgstr "Būvē sekvences…"
 
-#: src/project/projectmanager.cpp:1262
+#: src/project/projectmanager.cpp:1270
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -36490,7 +36491,7 @@ msgstr ""
 "Nevar atvērt projekta datni. Kļūda:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1302
+#: src/project/projectmanager.cpp:1310
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -36499,12 +36500,12 @@ msgstr ""
 "Šī darbība dzēsīs visas izmaiņas, ko veicāt pēc pēdējās projekta "
 "saglabāšanas. Vai tiešām vēlaties turpināt?"
 
-#: src/project/projectmanager.cpp:1303
+#: src/project/projectmanager.cpp:1311
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Atgriezties pie pēdējās saglabātās versijas"
 
-#: src/project/projectmanager.cpp:1414
+#: src/project/projectmanager.cpp:1438
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -36513,23 +36514,23 @@ msgstr ""
 "Projekts ir bojāts, to nevar dublēt. Aizveriet un no jauna atveriet projekta "
 "datni, lai atgūtu no pēdējā dublējuma."
 
-#: src/project/projectmanager.cpp:1635
+#: src/project/projectmanager.cpp:1659
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr "Kļūda, pārvietojot projekta mapi, nevar piekļūt kešatmiņas mapei"
 
-#: src/project/projectmanager.cpp:1673
+#: src/project/projectmanager.cpp:1697
 #, kde-format
 msgid "Moving project folder"
 msgstr "Pārvieto projekta mapi"
 
-#: src/project/projectmanager.cpp:1774 src/project/projectmanager.cpp:1830
-#: src/project/projectmanager.cpp:1834
+#: src/project/projectmanager.cpp:1798 src/project/projectmanager.cpp:1854
+#: src/project/projectmanager.cpp:1858
 #, kde-format
 msgid "Sequence 1"
 msgstr "Sekvence 1"
 
-#: src/project/projectmanager.cpp:1785
+#: src/project/projectmanager.cpp:1809
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -36537,13 +36538,13 @@ msgstr ""
 "Projekta datne ir bojāta — neizdevās ielādēt celiņus. Vai mēģināt atrast "
 "dublējuma datni?"
 
-#: src/project/projectmanager.cpp:1926 src/project/projectmanager.cpp:1939
-#: src/project/projectmanager.cpp:1963 src/project/projectmanager.cpp:1972
+#: src/project/projectmanager.cpp:1950 src/project/projectmanager.cpp:1963
+#: src/project/projectmanager.cpp:1987 src/project/projectmanager.cpp:1996
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "Projekta profila izmaiņas ir atceltas"
 
-#: src/project/projectmanager.cpp:2102
+#: src/project/projectmanager.cpp:2126
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -36552,12 +36553,12 @@ msgstr ""
 "Izvades datne „%1“ jau pastāv.\n"
 "Vai vēlaties to pārrakstīt?"
 
-#: src/project/projectmanager.cpp:2127
+#: src/project/projectmanager.cpp:2151
 #, kde-format
 msgid "Project profile changed"
 msgstr "Projekta profils ir nomainīts"
 
-#: src/project/projectmanager.cpp:2191
+#: src/project/projectmanager.cpp:2215
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -36566,59 +36567,59 @@ msgstr ""
 "Nevar izveidot laika joslu no šī klipa:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2280
+#: src/project/projectmanager.cpp:2304
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr "Importē sekvences klipu. Šī darbība šobrīd ir eksperimentālā stadijā"
 
-#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2538 src/project/projectmanager.cpp:2593
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "Atlasīt klipu, lai izveidotu sekvenci"
 
-#: src/project/projectmanager.cpp:2520 src/project/projectmanager.cpp:2527
-#: src/project/projectmanager.cpp:2577
+#: src/project/projectmanager.cpp:2544 src/project/projectmanager.cpp:2551
+#: src/project/projectmanager.cpp:2601
 #, fuzzy, kde-format
 #| msgid "Mask creation"
 msgid "Sequence creation failed"
 msgstr "Maskas izveide"
 
-#: src/project/projectmanager.cpp:2554
+#: src/project/projectmanager.cpp:2578
 #, fuzzy, kde-format
 #| msgid "You cannot insert a sequence containing itself"
 msgid "Cannot insert sequence in current timeline"
 msgstr "Nevarat ievietot sekvenci, kas satur pati sevi"
 
-#: src/project/projectmanager.cpp:2558
+#: src/project/projectmanager.cpp:2582
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "Izveidot sekvences klipu"
 
-#: src/project/projectmanager.cpp:2595
+#: src/project/projectmanager.cpp:2619
 #, fuzzy, kde-format
 #| msgid "Switch to next Sequence"
 msgid "Copy clips to new Sequence"
 msgstr "Pārslēgties uz nākamo sekvenci"
 
-#: src/project/projectmanager.cpp:2687
+#: src/project/projectmanager.cpp:2711
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2690
+#: src/project/projectmanager.cpp:2714
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2694
+#: src/project/projectmanager.cpp:2718
 #, fuzzy, kde-format
 #| msgid "Project profile changed"
 msgid "Project Already Opened"
 msgstr "Projekta profils ir nomainīts"
 
-#: src/project/projectmanager.cpp:2694
+#: src/project/projectmanager.cpp:2718
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Render Anyway"

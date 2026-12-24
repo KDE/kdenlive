@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"POT-Creation-Date: 2026-12-24 00:58+0000\n"
 "PO-Revision-Date: 2026-09-27 14:42+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -10210,7 +10210,7 @@ msgid "Simple color adjustment"
 msgstr "Enkel färgjustering"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:410
-#: src/doc/kdenlivedoc.cpp:2771 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2777 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -10220,7 +10220,7 @@ msgstr "Röd"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
 #: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:410
-#: src/doc/kdenlivedoc.cpp:2772 src/project/dialogs/guidecategories.cpp:115
+#: src/doc/kdenlivedoc.cpp:2778 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -10232,7 +10232,7 @@ msgstr "Grön"
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
 #: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:411
-#: src/doc/kdenlivedoc.cpp:2773 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2779 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -15173,7 +15173,7 @@ msgstr "<b><u>Färgtonsskift</u></b> röd"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
 #: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:411
-#: src/doc/kdenlivedoc.cpp:2774 src/project/dialogs/guidecategories.cpp:116
+#: src/doc/kdenlivedoc.cpp:2780 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
@@ -15181,7 +15181,7 @@ msgstr "Gul"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
 #: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:412
-#: src/doc/kdenlivedoc.cpp:2775 src/project/dialogs/guidecategories.cpp:117
+#: src/doc/kdenlivedoc.cpp:2781 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "Turkos"
@@ -22619,7 +22619,7 @@ msgstr "Saknar källklipp"
 msgid "Unable to write to file %1"
 msgstr "Kan inte skriva till fil %1"
 
-#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:789
+#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:791
 #, kde-format
 msgid ""
 "Your project file was modified by Kdenlive.\n"
@@ -22898,7 +22898,7 @@ msgstr "Spellista"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1795 src/project/projectmanager.cpp:1797
+#: src/project/projectmanager.cpp:1819 src/project/projectmanager.cpp:1821
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -24129,7 +24129,7 @@ msgid "Disable GPU processing"
 msgstr "Inaktivera behandling med grafikprocessor"
 
 #: src/core.cpp:278 src/core.cpp:321 src/core.cpp:587
-#: src/project/projectmanager.cpp:932
+#: src/project/projectmanager.cpp:940
 #, kde-format
 msgid "Loading project…"
 msgstr "Läser in projekt…"
@@ -24890,8 +24890,8 @@ msgid "Export Markers Data"
 msgstr "Exportera markördata"
 
 #: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2392
-#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:806
-#: src/doc/kdenlivedoc.cpp:812 src/doc/kdenlivedoc.cpp:1417
+#: src/dialogs/renderwidget.cpp:2422 src/doc/kdenlivedoc.cpp:808
+#: src/doc/kdenlivedoc.cpp:814 src/doc/kdenlivedoc.cpp:1444
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
@@ -24904,7 +24904,7 @@ msgstr "Exportera markördata"
 #: src/project/dialogs/archivewidget.cpp:1010
 #: src/project/dialogs/archivewidget.cpp:1022
 #: src/project/dialogs/archivewidget.cpp:1028
-#: src/project/projectmanager.cpp:2108 src/project/projectmanager.cpp:2114
+#: src/project/projectmanager.cpp:2132 src/project/projectmanager.cpp:2138
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
@@ -24997,7 +24997,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "Om osäker, prova:<br/><b>Unicode (UTF-8)</b>."
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1997
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:2021
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -28538,8 +28538,8 @@ msgstr "Följande filter och övertoningar togs bort från projektet:"
 msgid "Invalid file path"
 msgstr "Ogiltig filsökväg"
 
-#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:908
-#: src/project/projectmanager.cpp:967
+#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:916
+#: src/project/projectmanager.cpp:975
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "Kan inte återställa skadad fil."
@@ -28608,7 +28608,7 @@ msgstr "Kan inte skapa filen %1 för att spara automatiskt"
 msgid "Cannot write to file %1, scene list is corrupted."
 msgstr "Kan inte skriva till filen %1. Scenlistan är skadad."
 
-#: src/doc/kdenlivedoc.cpp:785
+#: src/doc/kdenlivedoc.cpp:787
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version.\n"
@@ -28618,7 +28618,7 @@ msgstr ""
 "För att vara säker på att du inte förlorar data har en säkerhetskopia vid "
 "namn %1 skapats."
 
-#: src/doc/kdenlivedoc.cpp:799
+#: src/doc/kdenlivedoc.cpp:801
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version, but "
@@ -28627,29 +28627,13 @@ msgstr ""
 "Projektfilen uppgraderades till den senaste Kdenlive-dokumentversion, men "
 "det var inte möjligt att skapa säkerhetskopian %1."
 
-#: src/doc/kdenlivedoc.cpp:1015 src/project/projectmanager.cpp:1659
-#: src/project/projectmanager.cpp:1703
+#: src/doc/kdenlivedoc.cpp:1017 src/project/projectmanager.cpp:1683
+#: src/project/projectmanager.cpp:1727
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "Fel när projektkatalogen skulle flyttas: %1"
 
-#: src/doc/kdenlivedoc.cpp:1211 src/doc/kdenlivedoc.cpp:2732
-#: src/project/dialogs/archivewidget.cpp:304
-#, kde-format
-msgid "Untitled"
-msgstr "Namnlös"
-
-#: src/doc/kdenlivedoc.cpp:1424
-#, kde-format
-msgid "The following effects were imported from the project:"
-msgstr "Följande effekter importerades från projektet:"
-
-#: src/doc/kdenlivedoc.cpp:1457 src/doc/kdenlivedoc.cpp:1471
-#, kde-format
-msgid "Project Folder"
-msgstr "Projektkatalog"
-
-#: src/doc/kdenlivedoc.cpp:1515 src/doc/kdenlivedoc.cpp:1532
+#: src/doc/kdenlivedoc.cpp:1122 src/doc/kdenlivedoc.cpp:1541
 #, kde-format
 msgid ""
 "Cannot create backup copy:\n"
@@ -28658,56 +28642,72 @@ msgstr ""
 "Kan inte skapa säkerhetskopia:\n"
 "%1"
 
-#: src/doc/kdenlivedoc.cpp:1690
+#: src/doc/kdenlivedoc.cpp:1238 src/doc/kdenlivedoc.cpp:2738
+#: src/project/dialogs/archivewidget.cpp:304
+#, kde-format
+msgid "Untitled"
+msgstr "Namnlös"
+
+#: src/doc/kdenlivedoc.cpp:1451
+#, kde-format
+msgid "The following effects were imported from the project:"
+msgstr "Följande effekter importerades från projektet:"
+
+#: src/doc/kdenlivedoc.cpp:1484 src/doc/kdenlivedoc.cpp:1498
+#, kde-format
+msgid "Project Folder"
+msgstr "Projektkatalog"
+
+#: src/doc/kdenlivedoc.cpp:1696
 #, kde-format
 msgid "Proxy clips are not intended for compositing or color grading."
 msgstr ""
 "Ersättningsklipp är inte avsedda för sammansättning eller färggradering."
 
-#: src/doc/kdenlivedoc.cpp:1692
+#: src/doc/kdenlivedoc.cpp:1698
 #, kde-format
 msgid "The clip has an alpha channel. "
 msgid_plural "The clips have an alpha channel. "
 msgstr[0] "Klippet har en alfakanal."
 msgstr[1] "Klippen har en alfakanal."
 
-#: src/doc/kdenlivedoc.cpp:1698
+#: src/doc/kdenlivedoc.cpp:1704
 #, kde-format
 msgid "You have a clip with an alpha channel. "
 msgid_plural "You have %1 clips with an alpha channel. "
 msgstr[0] "Du har ett klipp med en alfakanal."
 msgstr[1] "Du har ett %1 klipp med en alfakanal."
 
-#: src/doc/kdenlivedoc.cpp:1700
+#: src/doc/kdenlivedoc.cpp:1706
 #, kde-format
 msgid "Proxy all clips"
 msgstr "Ersätt alla klipp"
 
-#: src/doc/kdenlivedoc.cpp:1701
+#: src/doc/kdenlivedoc.cpp:1707
 #, kde-format
 msgid "Proxy clips without alpha only"
 msgstr "Bara ersättningsklipp utan alfa"
 
-#: src/doc/kdenlivedoc.cpp:1717
+#: src/doc/kdenlivedoc.cpp:1723
 #, kde-format
 msgid "Add proxy clip"
 msgid_plural "Add proxy clips"
 msgstr[0] "Lägg till ersättningsklipp"
 msgstr[1] "Lägg till ersättningsklipp"
 
-#: src/doc/kdenlivedoc.cpp:1719
+#: src/doc/kdenlivedoc.cpp:1725
 #, kde-format
 msgid "Remove proxy clip"
 msgid_plural "Remove proxy clips"
 msgstr[0] "Ta bort ersättningsklipp"
 msgstr[1] "Ta bort ersättningsklipp"
 
-#: src/doc/kdenlivedoc.cpp:1765 src/doc/kdenlivedoc.cpp:1825
+#: src/doc/kdenlivedoc.cpp:1771 src/doc/kdenlivedoc.cpp:1831
 #, kde-format
 msgid "Clip type does not support proxies"
 msgstr "Klipptypen stöder inte ersättning"
 
-#: src/doc/kdenlivedoc.cpp:1976
+#: src/doc/kdenlivedoc.cpp:1982
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -28720,7 +28720,7 @@ msgstr ""
 "color:white\"><b>%2 -i input.mp4 %3 out.%4</b></code><br><br>Parametrarna "
 "kastas."
 
-#: src/doc/kdenlivedoc.cpp:1985
+#: src/doc/kdenlivedoc.cpp:1991
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -28730,19 +28730,19 @@ msgid ""
 "these parameters:<br><code>%2<br>Extension: %3</code>"
 msgstr ""
 
-#: src/doc/kdenlivedoc.cpp:1992
+#: src/doc/kdenlivedoc.cpp:1998
 #, fuzzy, kde-format
 #| msgid "Abort rendering"
 msgid "Abort Loading"
 msgstr "Avbryt återgivning"
 
-#: src/doc/kdenlivedoc.cpp:2019
+#: src/doc/kdenlivedoc.cpp:2025
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Varning"
 
-#: src/doc/kdenlivedoc.cpp:2021
+#: src/doc/kdenlivedoc.cpp:2027
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -28753,7 +28753,7 @@ msgstr ""
 "ersättningar. Följande kommando kan köras:<br><br><code><b>%2 -i input.mp4 "
 "%3 out.%4</b></code><br>Parametrarna ignoreras om de inte tillåts."
 
-#: src/doc/kdenlivedoc.cpp:2113
+#: src/doc/kdenlivedoc.cpp:2119
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -28763,19 +28763,19 @@ msgstr ""
 "Projektet använder en bildhastighet (%1) som inte är standard, det "
 "resulterar i felplacerade klipp och bildförskjutning."
 
-#: src/doc/kdenlivedoc.cpp:2124
+#: src/doc/kdenlivedoc.cpp:2130
 #, fuzzy, kde-format
 #| msgid "Project profile was not found, using default profile."
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "Projektprofilen hittades inte. Använder standardprofil."
 
-#: src/doc/kdenlivedoc.cpp:2235
+#: src/doc/kdenlivedoc.cpp:2241
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr "Varning: bilder/s ej standardiserat, justerar till närmaste heltal. "
 
-#: src/doc/kdenlivedoc.cpp:2266
+#: src/doc/kdenlivedoc.cpp:2272
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -28784,43 +28784,43 @@ msgstr ""
 "Den förvalda projektprofilen är %1, men klippets profil (%2) är %3.\n"
 "Vill du ändra den förvalda profilen för framtida projekt?"
 
-#: src/doc/kdenlivedoc.cpp:2268
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default project profile"
 msgstr "Ändra förvald projektprofil"
 
-#: src/doc/kdenlivedoc.cpp:2268
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default to %1"
 msgstr "Ändra standardvärde till %1"
 
-#: src/doc/kdenlivedoc.cpp:2269
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Keep current default %1"
 msgstr "Behåll nuvarande förval %1"
 
-#: src/doc/kdenlivedoc.cpp:2269
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Ask me later"
 msgstr "Fråga igen senare"
 
-#: src/doc/kdenlivedoc.cpp:2289
+#: src/doc/kdenlivedoc.cpp:2295
 #, kde-format
 msgid "Switch"
 msgstr "Byt"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2291 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2297 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: src/doc/kdenlivedoc.cpp:2293
+#: src/doc/kdenlivedoc.cpp:2299
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "Byt till profil %2 för klipp (%1)?"
 
-#: src/doc/kdenlivedoc.cpp:2298
+#: src/doc/kdenlivedoc.cpp:2304
 #, kde-format
 msgid ""
 "\n"
@@ -28829,7 +28829,7 @@ msgstr ""
 "\n"
 "Profilens rutor/s justerad från originalet %1"
 
-#: src/doc/kdenlivedoc.cpp:2302
+#: src/doc/kdenlivedoc.cpp:2308
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -28839,7 +28839,7 @@ msgstr ""
 "Skapa och byt till ny profil (%2 x %3, %4 rutor/s)?%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3130 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3136 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -30823,12 +30823,12 @@ msgstr ""
 "sparas, därefter flyttas alla tillfälliga filer från <br/><b>%1</b> till <b>"
 "%2</b>,<br>och projektfilen läses in igen."
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:635
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:643
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "Kan inte utföra åtgärden. Ogiltigt dokumentidentifierare: %1"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:642
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:650
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "Kan inte utföra åtgärden. Målkatalogen finns redan: %1"
@@ -35441,7 +35441,8 @@ msgstr "Öppna säkerhetskopia…"
 msgid "Save changes to document?"
 msgstr "Spara ändringar i dokument?"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1934
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1346
+#: src/project/projectmanager.cpp:1958
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -35450,17 +35451,17 @@ msgstr ""
 "Projektet <b>\"%1\"</b> har ändrats.\n"
 "Vill du spara ändringarna?"
 
-#: src/project/projectmanager.cpp:561
+#: src/project/projectmanager.cpp:569
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr "Misslyckades spara projektfilen <br><b>%1</b>"
 
-#: src/project/projectmanager.cpp:608
+#: src/project/projectmanager.cpp:616
 #, kde-format
 msgid "Saving successful"
 msgstr "Spara lyckades"
 
-#: src/project/projectmanager.cpp:623
+#: src/project/projectmanager.cpp:631
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -35471,43 +35472,43 @@ msgstr ""
 "för att spara tillfälliga filer. Det flyttar alla tillfälliga filer från <b>"
 "%1</b> till <b>%2</b> och projektfilen läses därefter in igen."
 
-#: src/project/projectmanager.cpp:672
+#: src/project/projectmanager.cpp:680
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "Spara kopia"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:807
 #, kde-format
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "Det finns en automatiskt sparad fil. Vill du återställa den nu?"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:807
 #, kde-format
 msgid "File Recovery"
 msgstr "Återställning av filer"
 
-#: src/project/projectmanager.cpp:800 src/project/projectmanager.cpp:953
+#: src/project/projectmanager.cpp:808 src/project/projectmanager.cpp:961
 #, kde-format
 msgid "Recover"
 msgstr "Återställ"
 
-#: src/project/projectmanager.cpp:800
+#: src/project/projectmanager.cpp:808
 #, kde-format
 msgid "Do not recover"
 msgstr "Återställ inte"
 
-#: src/project/projectmanager.cpp:839
+#: src/project/projectmanager.cpp:847
 #, kde-format
 msgid "File %1 does not exist"
 msgstr "Filen %1 finns inte"
 
-#: src/project/projectmanager.cpp:885
+#: src/project/projectmanager.cpp:893
 #, kde-format
 msgid "Opening file %1"
 msgstr "Öppnar fil %1"
 
-#: src/project/projectmanager.cpp:952
+#: src/project/projectmanager.cpp:960
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35518,34 +35519,34 @@ msgstr ""
 "%1\n"
 "Vill du öppna en säkerhetskopia?"
 
-#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1235
+#: src/project/projectmanager.cpp:961 src/project/projectmanager.cpp:1243
 #, kde-format
 msgid "Error opening file"
 msgstr "Fel när filen skulle öppnas"
 
-#: src/project/projectmanager.cpp:953 src/project/projectmanager.cpp:1236
+#: src/project/projectmanager.cpp:961 src/project/projectmanager.cpp:1244
 #, kde-format
 msgid "Open Backup"
 msgstr "Öppna säkerhetskopia"
 
-#: src/project/projectmanager.cpp:971
+#: src/project/projectmanager.cpp:979
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "Kan inte öppna projektfilens säkerhetskopia."
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:991
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Failed to open project file <b>%1</b>."
 msgstr "Kan inte öppna projektfil %1"
 
-#: src/project/projectmanager.cpp:989
+#: src/project/projectmanager.cpp:997
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr ""
 "Projektet har uppgraderats, en säkerhetskopia skapas nästa gång det sparas"
 
-#: src/project/projectmanager.cpp:991
+#: src/project/projectmanager.cpp:999
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
@@ -35553,17 +35554,17 @@ msgstr ""
 "Projektet har ändrats när det öppnades, en säkerhetskopia skapas nästa gång "
 "det sparas"
 
-#: src/project/projectmanager.cpp:1066
+#: src/project/projectmanager.cpp:1074
 #, kde-format
 msgid "Loading timeline…"
 msgstr "Läser in tidslinje…"
 
-#: src/project/projectmanager.cpp:1089
+#: src/project/projectmanager.cpp:1097
 #, kde-format
 msgid "Building sequences…"
 msgstr "Bygger sekvenser…"
 
-#: src/project/projectmanager.cpp:1262
+#: src/project/projectmanager.cpp:1270
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -35572,7 +35573,7 @@ msgstr ""
 "Kan inte öppna projektfilen. Fel:\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1302
+#: src/project/projectmanager.cpp:1310
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
@@ -35581,12 +35582,12 @@ msgstr ""
 "Detta tar bort alla ändringar som gjorts sedan projektet senast sparades. Är "
 "du säker på att du vill fortsätta?"
 
-#: src/project/projectmanager.cpp:1303
+#: src/project/projectmanager.cpp:1311
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "Återgå till senast sparade version"
 
-#: src/project/projectmanager.cpp:1414
+#: src/project/projectmanager.cpp:1438
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -35595,24 +35596,24 @@ msgstr ""
 "Projektet är skadat, kan inte säkerhetskopiera. Stäng och öppna projektfilen "
 "igen för att återställa senaste säkerhetskopia."
 
-#: src/project/projectmanager.cpp:1635
+#: src/project/projectmanager.cpp:1659
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr ""
 "Fel när projektkatalogen skulle flyttas, kan inte komma åt cachekatalog"
 
-#: src/project/projectmanager.cpp:1673
+#: src/project/projectmanager.cpp:1697
 #, kde-format
 msgid "Moving project folder"
 msgstr "Flyttar projektkatalog"
 
-#: src/project/projectmanager.cpp:1774 src/project/projectmanager.cpp:1830
-#: src/project/projectmanager.cpp:1834
+#: src/project/projectmanager.cpp:1798 src/project/projectmanager.cpp:1854
+#: src/project/projectmanager.cpp:1858
 #, kde-format
 msgid "Sequence 1"
 msgstr "Sekvens 1"
 
-#: src/project/projectmanager.cpp:1785
+#: src/project/projectmanager.cpp:1809
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
@@ -35620,13 +35621,13 @@ msgstr ""
 "Projektfilen är skadad. Misslyckades läsa in spår. Försök hitta en "
 "säkerhetskopia?"
 
-#: src/project/projectmanager.cpp:1926 src/project/projectmanager.cpp:1939
-#: src/project/projectmanager.cpp:1963 src/project/projectmanager.cpp:1972
+#: src/project/projectmanager.cpp:1950 src/project/projectmanager.cpp:1963
+#: src/project/projectmanager.cpp:1987 src/project/projectmanager.cpp:1996
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "Projektprofil ändring avbruten"
 
-#: src/project/projectmanager.cpp:2102
+#: src/project/projectmanager.cpp:2126
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -35635,12 +35636,12 @@ msgstr ""
 "Utdatafilen %1 finns redan.\n"
 "Vill du skriva över den?"
 
-#: src/project/projectmanager.cpp:2127
+#: src/project/projectmanager.cpp:2151
 #, kde-format
 msgid "Project profile changed"
 msgstr "Projektprofil ändrad"
 
-#: src/project/projectmanager.cpp:2191
+#: src/project/projectmanager.cpp:2215
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -35649,57 +35650,57 @@ msgstr ""
 "Kan inte skapa en tidslinje från klippet:\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2280
+#: src/project/projectmanager.cpp:2304
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr ""
 "Importerar ett sekvensklipp, för närvarande i ett experimentellt tillstånd"
 
-#: src/project/projectmanager.cpp:2514 src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2538 src/project/projectmanager.cpp:2593
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "Markera ett klipp för att skapa sekvens"
 
-#: src/project/projectmanager.cpp:2520 src/project/projectmanager.cpp:2527
-#: src/project/projectmanager.cpp:2577
+#: src/project/projectmanager.cpp:2544 src/project/projectmanager.cpp:2551
+#: src/project/projectmanager.cpp:2601
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "Skapa sekvens misslyckades"
 
-#: src/project/projectmanager.cpp:2554
+#: src/project/projectmanager.cpp:2578
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "Kan inte infoga sekvens i aktuell tidslinje"
 
-#: src/project/projectmanager.cpp:2558
+#: src/project/projectmanager.cpp:2582
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "Skapa sekvensklipp"
 
-#: src/project/projectmanager.cpp:2595
+#: src/project/projectmanager.cpp:2619
 #, kde-format
 msgid "Copy clips to new Sequence"
 msgstr "Kopiera klipp till en ny sekvens"
 
-#: src/project/projectmanager.cpp:2687
+#: src/project/projectmanager.cpp:2711
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2690
+#: src/project/projectmanager.cpp:2714
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
 
-#: src/project/projectmanager.cpp:2694
+#: src/project/projectmanager.cpp:2718
 #, fuzzy, kde-format
 #| msgid "Project Tree"
 msgid "Project Already Opened"
 msgstr "Projektträd"
 
-#: src/project/projectmanager.cpp:2694
+#: src/project/projectmanager.cpp:2718
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Render Anyway"
