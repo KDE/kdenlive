@@ -208,8 +208,8 @@ void Splash::forgetFile(const QString &path)
 void Splash::forgetProfile(const QString &path)
 {
     KConfigGroup history(KSharedConfig::openConfig(), "Recent Profiles");
-    QStringList profileIds = history.readEntry("recentProfiles").split(QLatin1Char(','));
-    QStringList profileNames = history.readEntry("recentProfileNames").split(QLatin1Char(','));
+    QStringList profileIds = history.readEntry("recentProfiles", QStringList());
+    QStringList profileNames = history.readEntry("recentProfileNames", QStringList());
     int ix = profileIds.indexOf(path);
     if (ix > -1) {
         profileIds.removeAt(ix);
