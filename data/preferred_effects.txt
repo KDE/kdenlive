@@ -1,7 +1,7 @@
 affinerotate
 audiopan
 audiospectrum
-boxblur
+box_blur
 brightness
 charcoal
 crop

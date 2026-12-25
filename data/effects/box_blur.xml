@@ -2,28 +2,33 @@
 <!DOCTYPE kpartgui>
 <group xmlns="https://www.kdenlive.org">
 <effect tag="box_blur" id="box_blur" version="2">
-    <name>BoxBlur</name>
+    <name>Box Blur</name>
     <description>Box blur (separate horizontal and vertical blur)</description>
     <author>Meltytech, LLC</author>
     <parameter type="animated" name="hradius" max="1000" min="0" default="1" suffix="%" decimals="1">
-        <name>Horizontal multiplicator</name>
+        <name>Horizontal radius</name>
+        <comment>Strength of the horizontal blur, relative to the image width: 100% is a blur radius of 10% of the image width. 0% means no horizontal blur.</comment>
     </parameter>
     <parameter type="animated" name="vradius" max="1000" min="0" default="1" suffix="%" decimals="1">
-        <name>Vertical multiplicator</name>
+        <name>Vertical radius</name>
+        <comment>Strength of the vertical blur, also relative to the image width: 100% is a blur radius of 10% of the image width. 0% means no vertical blur.</comment>
     </parameter>
     <parameter type="bool" name="preserve_alpha" default="0" min="0" max="1">
         <name>Preserve alpha</name>
+        <comment>If enabled, the alpha channel (transparency) is not blurred.</comment>
     </parameter>
 </effect>
 <effect tag="box_blur" id="box_blur" version="1">
-    <name>BoxBlur</name>
+    <name>Box Blur</name>
     <description>Box blur (separate horizontal and vertical blur)</description>
     <author>Meltytech, LLC</author>
     <parameter type="animated" name="hradius" max="1000" min="0" default="1" suffix="%">
-        <name>Horizontal multiplicator</name>
+        <name>Horizontal radius</name>
+        <comment>Strength of the horizontal blur, relative to the image width: 100% is a blur radius of 10% of the image width. 0% means no horizontal blur.</comment>
     </parameter>
     <parameter type="animated" name="vradius" max="1000" min="0" default="1" suffix="%">
-        <name>Vertical multiplicator</name>
+        <name>Vertical radius</name>
+        <comment>Strength of the vertical blur, also relative to the image width: 100% is a blur radius of 10% of the image width. 0% means no vertical blur.</comment>
     </parameter>
 </effect>
 </group>
