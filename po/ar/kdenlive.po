@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:58+0000\n"
-"PO-Revision-Date: 2026-12-19 08:02+0400\n"
+"PO-Revision-Date: 2026-12-24 10:22+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -4840,14 +4840,9 @@ msgid "Set value which will be added to filtered result."
 msgstr "اضبط القيمة التي ستضاف إلى النتيجة المفلترة."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
-msgstr ""
-"لا يوجد,Y (السطوع),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,الكل,"
-"ألفا"
+msgstr "بلا،Y (السطوع)،U (التلون)،YU،V (التلون)،YV،UV،الكل"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -18189,22 +18184,18 @@ msgstr ""
 "ألفا للموارد (ملف) ستنسخ إلى قناة ألفا."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
 msgstr ""
-"يومض قناة ألفا إلى 0. تقوم العديد من المرشحات الأخرى بالكتابة فوق قناة ألفا، "
-"وفي هذه الحالة يجب أن يكون هذا هو الأخير."
+"كيفية دمج قناة ألفا للقناع مع قناة ألفا للمقطع. يُستخدم فقط عندما يكون خيار "
+"استخدام العتبة متوقفًا."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "استبدل,الأعلى,الأدنى,أضف,اطرح"
+msgstr "استبدال,أقصى,أدنى,جمع,طرح"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -18212,6 +18203,8 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"موضع المقطع الذي يبدأ عنده القناع. لا يُطبَّق التأثير قبله، ويُشغَّل قناع الفيديو "
+"من إطاره الأول عند هذا الموضع."
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
@@ -18219,6 +18212,8 @@ msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
 msgstr ""
+"موضع المقطع الذي ينتهي عنده القناع، محسوبًا بالرجوع من نهاية المقطع. لا يُطبَّق "
+"التأثير بعده."
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21022,10 +21017,9 @@ msgstr ""
 "جميع المقاطع في المجموعة."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "أنشئ أو حرر قناع لهذا المقطع"
+msgstr "أدر أقنعة الكائنات لهذا المقطع"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -25385,10 +25379,9 @@ msgstr[4] "%1 يومًا "
 msgstr[5] "%1 يوم "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (إطار %1 @ %2 إطار/ث)"
+msgstr " (الإطار %1 / %2 @ %3 إطار/ث)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -37688,15 +37681,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "لا يوجد عنصر تحت مؤشر الخط الزمني في المسار النشط"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "تعذّر إضافة تأثير %1 للمسار الرئيس"
+msgstr "يتعذر إضافة تركيب فيديو على هذا المسار"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr ""
+msgstr "يتعذر إضافة تركيب صوت على هذا المسار"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710

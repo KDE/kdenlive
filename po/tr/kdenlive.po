@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:58+0000\n"
-"PO-Revision-Date: 2026-12-20 13:23+0300\n"
+"PO-Revision-Date: 2026-12-24 18:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4914,10 +4914,7 @@ msgid "Set value which will be added to filtered result."
 msgstr "Süzülü değere eklenecek değeri ayarlayın."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
 msgstr "Yok,Y (Aydınlık),U (Kırmızı farkı),YU,V (Mavi farkı),YV,UV,Tümü,Alfa"
 
@@ -15593,6 +15590,8 @@ msgid ""
 "Single Band Parametric (LADSPA 1203)<br>\n"
 "   A single band of a parametric filter."
 msgstr ""
+"Tek Bantlı Parametrik (LADSPA 1203)<br>\n"
+"   Parametrik bir süzgecin tek bir bandı."
 
 #: data/effects/ladspa/ladspa_1203.xml:9
 #, kde-format
@@ -15627,7 +15626,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1203.xml:18
 #, kde-format
 msgid "Bandwidth (octaves)"
-msgstr ""
+msgstr "Bant genişliği (oktav)"
 
 #: data/effects/ladspa/ladspa_1203.xml:20
 #, kde-format
@@ -15650,6 +15649,10 @@ msgid ""
 "   Simply removes the DC (0 Hz) component from an audio signal, uses a high "
 "pass filter, so has some side effects, but they should be minimal."
 msgstr ""
+"DC Ofset Kaldırıcısı (LADSPA 1207)<br>\n"
+"   Bir ses sinyalinden DC (0 Hz) bileşenini kaldırır; yüksek geçiren bir "
+"süzgeç kullandığından kimi yan etkileri vardır; ancak bunlar çok az "
+"olmalıdır."
 
 #: data/effects/ladspa/ladspa_1213.xml:4
 #, kde-format
@@ -15664,6 +15667,10 @@ msgid ""
 "distortion. Probably should have a <i>DC Offset Remover</i> on the output, "
 "but it's not always necessary."
 msgstr ""
+"Katlanma Bozulması (LADSPA 1213)<br>\n"
+"   Lamba tarzı katlanma bozulmasının benzetimini yapmak için sinüs dalgası "
+"yaklaşımı kullanır. Çıkışta bir <i>DC Ofset Kaldırıcısı</i> bulunması iyi "
+"olur; ancak her zaman gerekli değildir."
 
 #: data/effects/ladspa/ladspa_1213.xml:9 data/effects/ladspa/ladspa_2158.xml:9
 #, kde-format
@@ -15678,7 +15685,7 @@ msgstr "Bozulmanın derecesini denetler."
 #: data/effects/ladspa/ladspa_1213.xml:13
 #, kde-format
 msgid "Skew"
-msgstr ""
+msgstr "Çarpıklık"
 
 #: data/effects/ladspa/ladspa_1213.xml:14
 #, kde-format
@@ -15697,6 +15704,8 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "consumer."
 msgstr ""
+"4 × 4 Kutuplu Tüm Geçiren (LADSPA 1218)<br>\n"
+"   Tüketicinin kanal sayısına ve örnekleme hızına kendiliğinden uyum sağlar."
 
 #: data/effects/ladspa/ladspa_1218.xml:9
 #, kde-format
@@ -15746,7 +15755,7 @@ msgstr "Otomatik Evreleyici"
 #: data/effects/ladspa/ladspa_1219.xml:5
 #, kde-format
 msgid "Auto Phaser (LADSPA 1219)"
-msgstr ""
+msgstr "Otomatik Evreleyici (LADSPA 1219)"
 
 #: data/effects/ladspa/ladspa_1219.xml:8
 #, kde-format
@@ -15772,17 +15781,17 @@ msgstr "Modülasyon Derinliği"
 #: data/effects/ladspa/ladspa_1219.xml:20
 #, kde-format
 msgid "Spread (octaves)"
-msgstr ""
+msgstr "Saçılma (oktav)"
 
 #: data/effects/ladspa/ladspa_1402.xml:4
 #, kde-format
 msgid "Delayorama"
-msgstr ""
+msgstr "Delayorama"
 
 #: data/effects/ladspa/ladspa_1402.xml:5
 #, kde-format
 msgid "Delayorama (LADSPA 1402)"
-msgstr ""
+msgstr "Delayorama (LADSPA 1402)"
 
 #: data/effects/ladspa/ladspa_1402.xml:10
 #, kde-format
@@ -15791,6 +15800,9 @@ msgid ""
 "      will be used to stagger the delays and amplitudes if random is turned "
 "up on them. Changing this forces the random values to be recalculated."
 msgstr ""
+"Gecikmeler ve genlikler için rastgelelik açılırsa<br>\n"
+"      onları dağıtmakta kullanılacak rastgele sayıları denetler. Bunu "
+"değiştirmek, rastgele değerlerin yeniden hesaplanmasına neden olur."
 
 #: data/effects/ladspa/ladspa_1402.xml:14
 #, kde-format
@@ -15800,7 +15812,7 @@ msgstr "Giriş sinyalının kazancını denetler."
 #: data/effects/ladspa/ladspa_1402.xml:18
 #, kde-format
 msgid "Controls the amount of output signal fed back into the input"
-msgstr ""
+msgstr "Girişe geri beslenen çıkış sinyali miktarını denetler."
 
 #: data/effects/ladspa/ladspa_1402.xml:21
 #, kde-format
@@ -15810,7 +15822,7 @@ msgstr "Dokunmaların sayısı"
 #: data/effects/ladspa/ladspa_1402.xml:22
 #, kde-format
 msgid "Controls the number of taps in the delay"
-msgstr ""
+msgstr "Gecikmedeki dokunma sayısını denetler."
 
 #: data/effects/ladspa/ladspa_1402.xml:25
 #, kde-format
@@ -15830,7 +15842,7 @@ msgstr "Gecikme Erimi"
 #: data/effects/ladspa/ladspa_1402.xml:30
 #, kde-format
 msgid "The time difference between the first and last delay"
-msgstr ""
+msgstr "İlk ve son gecikme arasındaki zaman farkı"
 
 #: data/effects/ladspa/ladspa_1402.xml:33
 #, kde-format
@@ -15840,7 +15852,7 @@ msgstr "Gecikme Değişimi"
 #: data/effects/ladspa/ladspa_1402.xml:34
 #, kde-format
 msgid "The scaling factor between one delay and the next"
-msgstr ""
+msgstr "Bir gecikme ile sonraki arasındaki ölçekleme çarpanı"
 
 #: data/effects/ladspa/ladspa_1402.xml:37
 #, kde-format
@@ -15860,7 +15872,7 @@ msgstr "Genlik Değişimi"
 #: data/effects/ladspa/ladspa_1402.xml:42
 #, kde-format
 msgid "The scaling factor between one amplitude and the next"
-msgstr ""
+msgstr "Bir genlik ile sonraki arasındaki ölçekleme çarpanı"
 
 #: data/effects/ladspa/ladspa_1402.xml:45
 #, kde-format
@@ -15903,6 +15915,8 @@ msgid ""
 "Controls the desired limit<br>\n"
 "      of the output signal"
 msgstr ""
+"Çıkış sinyali için istenen<br>\n"
+"      sınırı denetler."
 
 #: data/effects/ladspa/ladspa_1403.xml:13
 #: data/effects/ladspa/ladspa_1913.xml:19
@@ -15916,6 +15930,8 @@ msgid ""
 "Controls the time taken for<br>\n"
 "      the compressor to relax its gain control over the input signal"
 msgstr ""
+"Kompresörün giriş sinyali üzerindeki kazanç denetimini<br>\n"
+"      gevşetmesi için geçen süreyi denetler."
 
 #: data/effects/ladspa/ladspa_1403.xml:18
 #, kde-format
@@ -15930,7 +15946,7 @@ msgstr "Sıkıştırma Oranı"
 #: data/effects/ladspa/ladspa_1404.xml:4
 #, kde-format
 msgid "Crossover Distortion"
-msgstr ""
+msgstr "Geçiş Bozulması"
 
 #: data/effects/ladspa/ladspa_1404.xml:6
 #, kde-format
@@ -15939,6 +15955,9 @@ msgid ""
 "   This is a simulation of the distortion that happens in class B and AB "
 "power amps when the signal crosses 0."
 msgstr ""
+"Geçiş Bozulması (LADSPA 1404)<br>\n"
+"   B ve AB sınıfı güç yükselteçlerinde sinyal 0’dan geçerken oluşan "
+"bozulmanın benzetimidir."
 
 #: data/effects/ladspa/ladspa_1404.xml:9
 #, kde-format
@@ -15948,12 +15967,12 @@ msgstr "Geçiş Genliği"
 #: data/effects/ladspa/ladspa_1404.xml:10
 #, kde-format
 msgid "Controls the point at which the output signal becomes linear"
-msgstr ""
+msgstr "Çıkış sinyalinin doğrusallaştığı noktayı denetler."
 
 #: data/effects/ladspa/ladspa_1404.xml:14
 #, kde-format
 msgid "Controls degree of smoothing of the crossover point"
-msgstr ""
+msgstr "Geçiş noktasının yumuşatılma derecesini denetler."
 
 #: data/effects/ladspa/ladspa_1407.xml:4
 #, kde-format
@@ -15967,6 +15986,9 @@ msgid ""
 "   Simulates aliasing using nyquist frequency modulation. Produces wacky "
 "results if the blocks aren't even numbers of samples long."
 msgstr ""
+"Örtüşme (LADSPA 1407)<br>\n"
+"   Nyquist frekans modülasyonu kullanarak örtüşme benzetimi yapar. Blokların "
+"uzunluğu çift sayıda örnek değilse tuhaf sonuçlar üretir."
 
 #: data/effects/ladspa/ladspa_1407.xml:9
 #, kde-format
@@ -15976,12 +15998,12 @@ msgstr "Yumuşatma Düzeyi"
 #: data/effects/ladspa/ladspa_1407.xml:10
 #, kde-format
 msgid "Controls the amount of simulated aliasing in the output."
-msgstr ""
+msgstr "Çıkıştaki benzetilmiş örtüşme miktarını denetler."
 
 #: data/effects/ladspa/ladspa_1408.xml:4
 #, kde-format
 msgid "Barry's Satan Maximiser"
-msgstr ""
+msgstr "Barry’nin Satan Maximiser’ı"
 
 #: data/effects/ladspa/ladspa_1408.xml:6
 #, kde-format
@@ -15991,6 +16013,10 @@ msgid ""
 "and hard knee. Not really as a compressor, but good harsh (non-musical) "
 "distortion."
 msgstr ""
+"Barry’nin Satan Maximiser’ı (LADSPA 1408)<br>\n"
+"   Sinyalleri aşırı derecede kısa saldırma ve bozulma süreleri, sonsuz oran "
+"ve sert diz ile sıkıştırır. Kompresör olarak pek işe yaramaz; ancak iyi, "
+"sert (müzikal olmayan) bir bozulma sağlar."
 
 #: data/effects/ladspa/ladspa_1408.xml:9
 #, kde-format
@@ -16014,6 +16040,9 @@ msgid ""
 "      ie. the point above which the compression kicks in. 0 will have no "
 "effect, -90 will remove virtually all dynamic range."
 msgstr ""
+"Diz noktasını, yani sıkıştırmanın devreye girdiği<br>\n"
+"      noktayı denetler. 0 hiçbir etki yapmaz, −90 ise neredeyse tüm devingen "
+"erimi ortadan kaldırır."
 
 #: data/effects/ladspa/ladspa_1410.xml:4
 #, kde-format
@@ -16036,6 +16065,8 @@ msgid ""
 "Controls the cutoff of<br>\n"
 "      the low frequency filter (highpass)"
 msgstr ""
+"Düşük frekans süzgecinin (yüksek geçiren)<br>\n"
+"      kesme frekansını denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:13
 #, kde-format
@@ -16048,6 +16079,8 @@ msgid ""
 "Controls the cutoff of<br>\n"
 "      the high frequency filter (lowpass)"
 msgstr ""
+"Yüksek frekans süzgecinin (düşük geçişli)<br>\n"
+"      kesme frekansını denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:20
 #, kde-format
@@ -16055,6 +16088,8 @@ msgid ""
 "Controls the level at<br>\n"
 "      which the gate will open"
 msgstr ""
+"Kapının açılacağı<br>\n"
+"      düzeyi denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:25
 #, kde-format
@@ -16062,6 +16097,8 @@ msgid ""
 "Controls the time the<br>\n"
 "      gate will take to open fully"
 msgstr ""
+"Kapının tümüyle açılması için<br>\n"
+"      geçecek süreyi denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:28
 #, kde-format
@@ -16074,6 +16111,8 @@ msgid ""
 "Controls the minimum<br>\n"
 "      time the gate will stay open for"
 msgstr ""
+"Kapının açık kalacağı<br>\n"
+"      en az süreyi denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:35
 #, kde-format
@@ -16081,6 +16120,8 @@ msgid ""
 "Controls the time the<br>\n"
 "      gate will take to close fully"
 msgstr ""
+"Kapının tümüyle kapanması için<br>\n"
+"      geçecek süreyi denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:40
 #, kde-format
@@ -16088,6 +16129,8 @@ msgid ""
 "Controls the difference<br>\n"
 "      between the gate's open and closed state"
 msgstr ""
+"Kapının açık ve kapalı durumları<br>\n"
+"      arasındaki farkı denetler."
 
 #: data/effects/ladspa/ladspa_1410.xml:43
 #, kde-format
@@ -16102,7 +16145,7 @@ msgstr "Çıkış monitörünü denetler."
 #: data/effects/ladspa/ladspa_1410.xml:45
 #, kde-format
 msgid "Key (listen),Gate (normal output),Bypass"
-msgstr ""
+msgstr "Anahtar (dinle),Kapı (normal çıkış),Baypas"
 
 #: data/effects/ladspa/ladspa_1411.xml:4
 #, kde-format
@@ -16117,6 +16160,10 @@ msgid ""
 "intervals, skewed by f/2 Hz between the two outputs. Mixing the two outputs "
 "will get you exactly the input signal."
 msgstr ""
+"Tarak Bölücüsü (LADSPA 1411)<br>\n"
+"   Girişi, f Hz aralıklarla frekans tepeleri olan ve iki çıkış arasında f/2 "
+"Hz kaydırılmış iki parçaya böler. İki çıkışı karıştırdığınızda tam olarak "
+"giriş sinyalini elde edersiniz."
 
 #: data/effects/ladspa/ladspa_1411.xml:10
 #, kde-format
@@ -16160,6 +16207,8 @@ msgid ""
 "   Automatically adapts to the number of channels and sampling rate of the "
 "audio stream"
 msgstr ""
+"SWH Plaka Yankısı (LADSPA 1423)<br>\n"
+"   Ses akışının kanal sayısına ve örnekleme hızına kendiliğinden uyum sağlar."
 
 #: data/effects/ladspa/ladspa_1423.xml:9
 #, kde-format
@@ -16191,6 +16240,10 @@ msgid ""
 "signal rises more and more harmonics will for added to the output signal. "
 "The distortion control sets the sensitivity of the input."
 msgstr ""
+"Çebışev Bozulması (LADSPA 1430)<br>\n"
+"   Bu efekt, gelen sinyalin zarfından beslenir. Sinyalin düzeyi yükseldikçe "
+"çıkış sinyaline giderek daha çok armoni eklenir. Bozulma denetimi, girişin "
+"duyarlılığını ayarlar."
 
 #: data/effects/ladspa/ladspa_1430.xml:9
 #, kde-format
@@ -16219,6 +16272,14 @@ msgid ""
 "it uses a Hilbert Transformer, which is much simpler to implement in digital "
 "systems."
 msgstr ""
+"<b>Bode Frekans Kaydırıcısı</b> (LADSPA 1431)<br>\n"
+"   Bode/Moog Frekans Kaydırıcısı, bir giriş sinyalinin tüm frekanslarını "
+"belirtilen bir frekans kadar yukarı veya aşağı kaydırarak çalışan, sevilen "
+"bir analog sintisayzır modülüdür. Bu efekt aynı anda iki yöne de kaydırır; "
+"çünkü bunun neredeyse hiç ek yükü yoktur ve iki yönün de elde bulunması çoğu "
+"zaman yararlıdır. Çekirdeğinde Dome süzgeçleri kullanan analog Bode/Moog’dan "
+"farklı olarak, sayısal sistemlerde uygulaması çok daha kolay olan bir "
+"Hilbert Dönüştürücüsü kullanır."
 
 #: data/effects/ladspa/ladspa_1431.xml:9
 #, kde-format
@@ -16229,12 +16290,12 @@ msgstr "Frekans Kayması"
 #: data/effects/ladspa/ladspa_1432.xml:20
 #, kde-format
 msgid "Controls the frequency shift applied to the input signal"
-msgstr ""
+msgstr "Giriş sinyaline uygulanan frekans kaymasını denetler."
 
 #: data/effects/ladspa/ladspa_1432.xml:4
 #, kde-format
 msgid "Bode Frequency Shifter (CV)"
-msgstr ""
+msgstr "Bode Frekans Kaydırıcısı (CV)"
 
 #: data/effects/ladspa/ladspa_1432.xml:6
 #, kde-format
@@ -16248,6 +16309,14 @@ msgid ""
 "it uses a Hilbert Transformer, which is much simpler to implement in digital "
 "systems."
 msgstr ""
+"<b>Bode Frekans Kaydırıcısı (CV)</b> (LADSPA 1432)<br>\n"
+"   Bode/Moog Frekans Kaydırıcısı, bir giriş sinyalinin tüm frekanslarını "
+"belirtilen bir frekans kadar yukarı veya aşağı kaydırarak çalışan, sevilen "
+"bir analog sintisayzır modülüdür. Bu efekt aynı anda iki yöne de kaydırır; "
+"çünkü bunun neredeyse hiç ek yükü yoktur ve iki yönün de elde bulunması çoğu "
+"zaman yararlıdır. Çekirdeğinde Dome süzgeçleri kullanan analog Bode/Moog’dan "
+"farklı olarak, sayısal sistemlerde uygulaması çok daha kolay olan bir "
+"Hilbert Dönüştürücüsü kullanır."
 
 #: data/effects/ladspa/ladspa_1432.xml:9
 #, kde-format
@@ -16283,6 +16352,10 @@ msgid ""
 "the two readpointers according to the sine of the distance from the write "
 "pointer."
 msgstr ""
+"AM Perde Kaydırıcısı (LADSPA 1433)<br>\n"
+"   Bu efekt, bir halka ara bellek üzerinde tek bir yazma imleci (tekdüze) ve "
+"iki okuma imleci (perdeye göre ölçeklenmiş) çalıştırır. Çıkış, yazma "
+"imlecine olan uzaklığın sinüsüne göre iki okuma imleci arasında geçiş yapar."
 
 #: data/effects/ladspa/ladspa_1433.xml:9 data/effects/ladspa/ladspa_pitch.xml:4
 #, kde-format
@@ -16295,6 +16368,8 @@ msgid ""
 "The multiple of the output pitch.<br>\n"
 "      For example, 2.00 will increase the pitch by one octave."
 msgstr ""
+"Çıkış perdesinin çarpanı.<br>\n"
+"      Örneğin, 2,00 perdeyi bir oktav yükseltir."
 
 #: data/effects/ladspa/ladspa_1433.xml:14
 #, kde-format
@@ -16308,6 +16383,9 @@ msgid ""
 "      Small buffers will sound fluttery, large buffers will have flangy "
 "sounding echos."
 msgstr ""
+"Ara bellek boyutunun büyüklük derecesi.<br>\n"
+"      Küçük ara bellekler titrek, büyük ara bellekler ise flanjımsı "
+"yankılarla duyulur."
 
 #: data/effects/ladspa/ladspa_1438.xml:4
 #, kde-format
@@ -16335,6 +16413,9 @@ msgid ""
 "      it resets the phase of the LFO back to the start of the cycle. Used to "
 "sync the LFO to the track."
 msgstr ""
+"Kapalı durumdan açık duruma getirildiğinde<br>\n"
+"      LFO’nun evresini döngünün başına sıfırlar. LFO’yu iz ile eşzamanlamak "
+"için kullanılır."
 
 #: data/effects/ladspa/ladspa_1438.xml:14
 #, kde-format
@@ -16344,12 +16425,12 @@ msgstr "LFO periyodu"
 #: data/effects/ladspa/ladspa_1438.xml:15
 #, kde-format
 msgid "The cycle period of the LFO in seconds"
-msgstr ""
+msgstr "LFO’nun saniye türünden döngü süresi"
 
 #: data/effects/ladspa/ladspa_1438.xml:19
 #, kde-format
 msgid "The maximum delay the LFO will use to flange in milliseconds"
-msgstr ""
+msgstr "LFO’nun flanj için kullanacağı milisaniye türünden en çok gecikme"
 
 #: data/effects/ladspa/ladspa_1438.xml:23
 #, kde-format
@@ -16364,12 +16445,12 @@ msgstr "Üstel Sinyal Bozulması"
 #: data/effects/ladspa/ladspa_1886.xml:5
 #, kde-format
 msgid "Exponential Signal Decay (LADSPA 1886)"
-msgstr ""
+msgstr "Üstel Sinyal Sönümlenmesi (LADSPA 1886)"
 
 #: data/effects/ladspa/ladspa_1887.xml:4
 #, kde-format
 msgid "Comb Delay Line (linear interpolation)"
-msgstr ""
+msgstr "Tarak Gecikme Çizgisi (Doğrusal Aradeğerleme)"
 
 #: data/effects/ladspa/ladspa_1887.xml:6
 #, kde-format
@@ -16377,6 +16458,8 @@ msgid ""
 "Comb Delay Line (linear interpolation) (LADSPA 1887)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"Tarak Gecikme Çizgisi (Doğrusal Aradeğerleme) (LADSPA 1887)<br>\n"
+"   James McCartney’nin SuperCollider’daki çalışmasını temel alır."
 
 #: data/effects/ladspa/ladspa_1887.xml:9 data/effects/ladspa/ladspa_1888.xml:9
 #: data/effects/ladspa/ladspa_1889.xml:9 data/effects/ladspa/ladspa_1895.xml:9
@@ -16394,6 +16477,9 @@ msgid ""
 "Maximum delay.<br>\n"
 "      Used to set the delay buffer size upon activation. Cannot be modulated."
 msgstr ""
+"En çok gecikme.<br>\n"
+"      Etkinleştirme sırasında gecikme ara belleğinin boyutunu ayarlamak için "
+"kullanılır. Modüle edilemez."
 
 #: data/effects/ladspa/ladspa_1887.xml:14
 #: data/effects/ladspa/ladspa_1888.xml:14
@@ -16422,7 +16508,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1888.xml:4
 #, kde-format
 msgid "Comb Delay Line (cubic spline interpolation)"
-msgstr ""
+msgstr "Tarak Gecikme Çizgisi (Kübik Eğri Aradeğerlemesi)"
 
 #: data/effects/ladspa/ladspa_1888.xml:6
 #, kde-format
@@ -16430,11 +16516,13 @@ msgid ""
 "Comb Delay Line (cubic spline interpolation) (LADSPA 1888)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"Tarak Gecikme Çizgisi (Kübik Eğri Aradeğerlemesi) (LADSPA 1888)<br>\n"
+"   James McCartney’nin SuperCollider’daki çalışmasını temel alır."
 
 #: data/effects/ladspa/ladspa_1889.xml:4
 #, kde-format
 msgid "Comb Delay Line (non-interpolating)"
-msgstr ""
+msgstr "Tarak Gecikme Çizgisi (Aradeğerlemeyen)"
 
 #: data/effects/ladspa/ladspa_1889.xml:6
 #, kde-format
@@ -16442,6 +16530,8 @@ msgid ""
 "Comb Delay Line (non-interpolating) (LADSPA 1889)<br>\n"
 "   Based on work by James McCartney in SuperCollider."
 msgstr ""
+"Tarak Gecikme Çizgisi (Aradeğerlemeyen) (LADSPA 1889)<br>\n"
+"   James McCartney’nin SuperCollider’daki çalışmasını temel alır."
 
 #: data/effects/ladspa/ladspa_1890.xml:4
 #, kde-format
@@ -16483,6 +16573,8 @@ msgid ""
 "Every stage adds two more<br>\n"
 "      poles, which leads to a steeper dropoff."
 msgstr ""
+"Her etap iki kutup daha<br>\n"
+"      ekler; bu da daha dik bir düşüşe yol açar."
 
 #: data/effects/ladspa/ladspa_1891.xml:4
 #, kde-format
@@ -16497,6 +16589,10 @@ msgid ""
 "you to tweak the number of stages used for filtering. Every stage adds two "
 "more poles, which leads to a steeper dropoff."
 msgstr ""
+"GLAME Düşük Geçiş Süzgeci (LADSPA 1891)<br>\n"
+"   Çebışev katsayılarını temel alan IIR düşük geçişli süzgeç. Süzgeç, süzme "
+"işleminde kullanılan etap sayısını ayarlamanıza olanak tanır. Her etap iki "
+"kutup daha ekler; bu da daha dik bir düşüşe yol açar."
 
 #: data/effects/ladspa/ladspa_1892.xml:4
 #, kde-format
@@ -18360,10 +18456,7 @@ msgstr ""
 "kopyalanır."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
@@ -18372,10 +18465,9 @@ msgstr ""
 "üzerine yazar, bu durumda bunun en sonda olması gerekir."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "Temiz üzerine yaz,Azami,Asgari,Ekle,Çıkar"
+msgstr "Temiz üzerine yaz,En çok,En az,Ekle,Çıkar"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -18383,6 +18475,8 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"Klipte maskenin başladığı konum. Efekt bu konumdan önce uygulanmaz ve video "
+"maskesi ilk karesinden bu konumda oynamaya başlar."
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
@@ -18390,6 +18484,8 @@ msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
 msgstr ""
+"Klipte maskenin bittiği konum; klibin sonundan geriye doğru sayılır. Efekt "
+"bu konumdan sonra uygulanmaz."
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21234,10 +21330,9 @@ msgstr ""
 "silinmesi, gruptaki tüm klipleri de silecektir."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Bu klip için bir maske oluştur veya düzenle"
+msgstr "Bu klip için olan nesne maskelerini yönetin."
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -25597,10 +25692,9 @@ msgstr[0] "%1 gün "
 msgstr[1] "%1 gün "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (kare %1, @%2 fps)"
+msgstr " (kare %1 / %2 @ %3 FPS)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -37927,15 +38021,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "Etkin izde zaman akışı imlecinin altında öge yok"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "Ana ize %1 efekti eklenemiyor"
+msgstr "Bu iz üzerine bir video kompozisyonu eklenemiyor"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr ""
+msgstr "Bu iz üzerine bir ses kompozisyonu eklenemiyor"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710

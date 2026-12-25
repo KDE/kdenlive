@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:58+0000\n"
-"PO-Revision-Date: 2026-12-16 21:00+0100\n"
+"PO-Revision-Date: 2026-12-24 13:42+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4952,14 +4952,9 @@ msgid "Set value which will be added to filtered result."
 msgstr "Задаване на стойност, която ще бъде добавена към филтрирания резултат."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
-msgstr ""
-"Няма, Y (Яркост), U (Хрома разлика - червено), YU, V (Хрома разлика - "
-"синьо), YV, UV, Всички, Алфа"
+msgstr "Няма,Y (Яркост),U (Хрома),YU,V (Хрома),YV,UV,Всички"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -18560,22 +18555,18 @@ msgstr ""
 "стойността на яркостта или алфата на ресурса (файл) се копира в алфа канала."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
 msgstr ""
-"Стробоскопиране на алфа каналите до 0. Много други филтри презаписват алфа "
-"канала, в такъв случай този трябва да бъде последен."
+"Как да се комбинира алфа каналът на маската с алфа канала на клипа. Използва "
+"се само когато „Използване на праг“ е изключено."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "Запис върху прозрачно,Максимална,Минимална,Събиране,Изваждане"
+msgstr "Презаписване,Максимална,Минимална,Събиране,Изваждане"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -18583,6 +18574,8 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"Позиция в клипа, от която започва маската. Ефектът не се прилага преди нея, "
+"а видеомаската се възпроизвежда от първия си кадър на тази позиция."
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
@@ -18590,6 +18583,8 @@ msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
 msgstr ""
+"Позиция в клипа, където маската завършва, отброявана назад от края на клипа. "
+"Ефектът не се прилага след нея."
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21443,10 +21438,9 @@ msgstr ""
 "изтриването му от всички клипове в групата."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Създаване или редактиране на маска за този клип"
+msgstr "Управление на обектни маски за този клип"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -23880,10 +23874,9 @@ msgstr ""
 "Желаете ли да бъде презаписан?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Неуспешно създаване на временен файл за субтитри"
+msgstr "Неуспешно записване във файла за субтитри: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -25825,10 +25818,9 @@ msgstr[0] "%1 ден "
 msgstr[1] "%1 дни "
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (кадър %1 @ %2 fps)"
+msgstr " (кадър %1 / %2 @ %3 fps)"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -33053,15 +33045,14 @@ msgid "Video codec:"
 msgstr "Видео кодек:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color depth:"
-msgstr "Цветов модел"
+msgstr "Дълбочина на цвета:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1-битов"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -38266,15 +38257,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "Няма елемент под курсора на времевата линия в активния пътека"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "Не може да се добави ефект %1 към главната пътека"
+msgstr "Не може да се добави видеокомпозиция към тази пътека"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr ""
+msgstr "Не може да се добави звукова композиция на тази пътека"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710
@@ -44463,29 +44453,3 @@ msgstr "%1мин"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ч"
-
-#~ msgid "Create an object mask"
-#~ msgstr "Създаване на обектна маска"
-
-#~ msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
-#~ msgstr "Алфа,Y,U,V,Червено,Зелено,Синьо,Всички,"
-
-#~ msgid "All,Y,U,V,Alpha,Red,Green,Blue"
-#~ msgstr "Всички,Y,U,V,Алфа,Червено,Зелено,Синьо"
-
-#~ msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
-#~ msgstr ""
-#~ "Алфа, Y (Яркост), U (Цветност), V (Цветност), Червено, Зелено, Синьо, "
-#~ "Всички"
-
-#~ msgid "Start position for the mask file."
-#~ msgstr "Начална позиция за файла с маска."
-
-#~ msgid "End position for the mask file."
-#~ msgstr "Крайна позиция за файла с маска."
-
-#~ msgid "Sha&dow"
-#~ msgstr "Сянка&"
-
-#~ msgid "Sol&id color:"
-#~ msgstr "Единен цвя&т:"
