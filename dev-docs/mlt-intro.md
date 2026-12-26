@@ -12,7 +12,7 @@ At MLT’s core are its four basic services (or types of services):
 
 * **producers** are sources of individual audio and video frames. As we’ll see later, there are basic (simple) producers, as well as more complex ones.
 * **consumers** are the sinks for audio and video frames. Examples are a screen display such as Kdenlive’s monitors, or an audio/video encoder such as AAC/H.264 that writes video container files.
-* **filters** (in MLT parlance) sit somewhere in between the producers and consomers. These filters modify frames as they are passing through them. In Kdenlive’s user interface, you usually see filters as effects.
+* **filters** (in MLT parlance) sit somewhere in between the producers and consumers. These filters modify frames as they are passing through them. In Kdenlive’s user interface, you usually see filters as effects.
 * **transitions** (in MLT parlance) combine two input frames into a single new output frame. See below for more details.
 
 ### Producers
@@ -23,15 +23,15 @@ Alas, the producer services can be further divided into:
 
 * **basic producers** produce frames directly from audio/video sources; these sources may be files, devices, title clips, color clips, and other sources. See MLT basic producers for more details.
 * **playlists** are sequential containers for producers and optional intermediate blank spaces.
-* **tractors** are …
-* **multitracks** are …
+* **tractors** are the master coordinator that wraps around a multitrack, pulls frames from its parallel tracks, processes them, and pushes the final result out. [More info here](#tractors)
+* **multitracks** are parallel containers that holds multiple media sources (called producers).
 
 #### Basic Producers
 
 MLT comes with a lot of producers, which we cannot all tackle here. Instead, we’re just shining some light one what we think will be the most notable producers in the context of Kdenlive. These are (in order of appearance):
 
 * **avformat** and **avformat-novalidate** for reading the myriad of different audio/video media format using FFmpeg
-* **timewarp** for speeing up or slowing down audio/video media
+* **timewarp** for speeding up or slowing down audio/video media
 * **pixbuf** for reading and understanding the many different image formats
 * **kdenlivetitle** for rendering Kdenlive titles
 * **color/colour** producer for producing uni-color frames
@@ -86,11 +86,23 @@ An important element for pulling frames from producers on multiple (timeline) tr
 
 ### Consumers
 
-TODO
+A consumer is the end of an MLT network: it takes the finished audio and video frames and sends them somewhere (for e.g. the screen display). Because MLT uses a pull model, the consumer is also what drives playback or rendering by repeatedly asking for the next frame.
+
+Some notable consumers used by Kdenlive are:
+
+* **avformat** for encoding audio and video frames into media files (like MP4 or MKV) using FFmpeg.
+* **xml** for saving an MLT network as XML text instead of rendering pixels — this is how Kdenlive writes .kdenlive project files.
+* **audio/video output** (such as SDL-based audio and Kdenlive’s monitors) for real-time playback while editing.
+* **multi** for sending the same frames to multiple consumers at once (for example, previewing while recording).
+* **decklink** for outputting frames to Blackmagic DeckLink hardware.
 
 ### Filters
 
-TODO
+A filter sits between a producer and a consumer and changes (or inspects) a single stream of frames as it passes through. Unlike transitions, which mix two input streams together, a filter works on just one.
+
+Filters can be attached to a clip (producer), a track (playlist), or the whole timeline (tractor). In Kdenlive, most effects are MLT filters, though Kdenlive also uses some filters internally — for example, `volume` and `panner` for the audio mixer, `audiolevel` and `fft` for audio meters/scopes, and `avfilter.subtitles` for the subtitle track.
+
+MLT includes its own built-in filters (like `crop`, `affine`, and `boxblur`), and also wraps external filter collections under prefixes such as `avfilter.*` (FFmpeg) and `frei0r.*` (Frei0r).
 
 ### Transitions
 
