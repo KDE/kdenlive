@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:58+0000\n"
+"POT-Creation-Date: 2026-12-26 01:09+0000\n"
 "PO-Revision-Date: 2026-12-22 19:05+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -5292,7 +5292,8 @@ msgid "Pick median pixel from certain rectangle defined by radius."
 msgstr ""
 "Prende il pixel mediano da un certo rettangolo dato definito dal raggio."
 
-#: data/effects/avfilter/avfilter_median.xml:8
+#: data/effects/avfilter/avfilter_median.xml:8 data/effects/box_blur.xml:9
+#: data/effects/box_blur.xml:26
 #, kde-format
 msgid "Horizontal radius"
 msgstr "Raggio orizzontale"
@@ -5302,7 +5303,8 @@ msgstr "Raggio orizzontale"
 msgid "Set median radius"
 msgstr "Imposta il raggio mediano"
 
-#: data/effects/avfilter/avfilter_median.xml:12
+#: data/effects/avfilter/avfilter_median.xml:12 data/effects/box_blur.xml:13
+#: data/effects/box_blur.xml:30
 #, kde-format
 msgid "Vertical radius"
 msgstr "Raggio verticale"
@@ -7604,44 +7606,93 @@ msgstr "Genera i sottotitoli sul video"
 msgid "Subtitle file to apply"
 msgstr "File di sottotitoli da applicare"
 
-#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:19
+#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:22
 #, kde-format
-msgid "BoxBlur"
+msgid "Box Blur"
 msgstr "Rettangolo di sfocatura"
 
-#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:20
-#: data/effects/boxblur.xml:5
+#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:23
 #, kde-format
 msgid "Box blur (separate horizontal and vertical blur)"
 msgstr ""
 "Rettangolo di sfocatura (separa la sfocatura orizzontale da quella verticale)"
 
-#: data/effects/box_blur.xml:9 data/effects/box_blur.xml:23
-#: data/effects/boxblur.xml:8
-#, kde-format
-msgid "Horizontal multiplicator"
-msgstr "Moltiplicatore orizzontale"
+#: data/effects/box_blur.xml:10 data/effects/box_blur.xml:27
+#, no-c-format, kde-format
+msgid ""
+"Strength of the horizontal blur, relative to the image width: 100% is a blur "
+"radius of 10% of the image width. 0% means no horizontal blur."
+msgstr ""
 
-#: data/effects/box_blur.xml:12 data/effects/box_blur.xml:26
-#: data/effects/boxblur.xml:11
-#, kde-format
-msgid "Vertical multiplicator"
-msgstr "Moltiplicatore verticale"
+#: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
+#, no-c-format, kde-format
+msgid ""
+"Strength of the vertical blur, also relative to the image width: 100% is a "
+"blur radius of 10% of the image width. 0% means no vertical blur."
+msgstr ""
 
-#: data/effects/box_blur.xml:15
+#: data/effects/box_blur.xml:17
 #, kde-format
 msgid "Preserve alpha"
 msgstr "Mantieni alfa"
 
+#: data/effects/box_blur.xml:18
+#, fuzzy, kde-format
+#| msgid "Create an alpha channel (transparency) based on another resource"
+msgid "If enabled, the alpha channel (transparency) is not blurred."
+msgstr "Crea un canale alfa (trasparenza) basato su un'altra risorsa"
+
 #: data/effects/boxblur.xml:4
+#, fuzzy, kde-format
+#| msgid "Video Values (SUPERSEDED)"
+msgid "Box Blur (SUPERSEDED)"
+msgstr "Valori video (SOSTITUITO)"
+
+#: data/effects/boxblur.xml:6
+#, fuzzy, kde-format
+#| msgid ""
+#| "Measure video values.<br>\n"
+#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+msgid ""
+"Box blur (separate horizontal and vertical blur).<br>\n"
+"    This effect has been superseded by <em>box_blur</em>"
+msgstr ""
+"Misura i valori video.<br>\n"
+"    Questo effetto è stato sostituito da <em>frei0r.measure_pr0be</em>"
+
+#: data/effects/boxblur.xml:9
 #, kde-format
-msgid "Box Blur"
-msgstr "Rettangolo di sfocatura"
+msgid "Horizontal multiplicator"
+msgstr "Moltiplicatore orizzontale"
+
+#: data/effects/boxblur.xml:10
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the horizontal blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:13
+#, kde-format
+msgid "Vertical multiplicator"
+msgstr "Moltiplicatore verticale"
 
 #: data/effects/boxblur.xml:14
 #, kde-format
+msgid ""
+"Multiplied by the blur factor to get the vertical blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:17
+#, kde-format
 msgid "Blur factor"
 msgstr "Fattore di sfocatura"
+
+#: data/effects/boxblur.xml:18
+#, kde-format
+msgid ""
+"Base blur radius in pixels, multiplied by the horizontal and vertical "
+"multiplicators. 0 means no blur."
+msgstr ""
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -44718,6 +44769,9 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1o"
+
+#~ msgid "BoxBlur"
+#~ msgstr "Rettangolo di sfocatura"
 
 #~ msgid "Create an object mask"
 #~ msgstr "Crea una maschera dell'oggetto"

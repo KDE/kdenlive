@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:58+0000\n"
+"POT-Creation-Date: 2026-12-26 01:09+0000\n"
 "PO-Revision-Date: 2026-11-20 11:00+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -4999,7 +4999,8 @@ msgstr "חציוני"
 msgid "Pick median pixel from certain rectangle defined by radius."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_median.xml:8
+#: data/effects/avfilter/avfilter_median.xml:8 data/effects/box_blur.xml:9
+#: data/effects/box_blur.xml:26
 #, kde-format
 msgid "Horizontal radius"
 msgstr "רדיוס אופקי"
@@ -5009,7 +5010,8 @@ msgstr "רדיוס אופקי"
 msgid "Set median radius"
 msgstr "הגדרת רדיוס חציוני"
 
-#: data/effects/avfilter/avfilter_median.xml:12
+#: data/effects/avfilter/avfilter_median.xml:12 data/effects/box_blur.xml:13
+#: data/effects/box_blur.xml:30
 #, kde-format
 msgid "Vertical radius"
 msgstr "רדיוס אנכי"
@@ -7156,43 +7158,88 @@ msgstr "תיצוג כתוביות לתוך הסרטון"
 msgid "Subtitle file to apply"
 msgstr "קובץ כתוביות להחלה"
 
-#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:19
-#, kde-format
-msgid "BoxBlur"
-msgstr "טשטוש בתיבה"
-
-#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:20
-#: data/effects/boxblur.xml:5
-#, kde-format
-msgid "Box blur (separate horizontal and vertical blur)"
-msgstr "טשטוש בתיבה (הפרדת טשטוש אופקי ואנכי)"
-
-#: data/effects/box_blur.xml:9 data/effects/box_blur.xml:23
-#: data/effects/boxblur.xml:8
-#, kde-format
-msgid "Horizontal multiplicator"
-msgstr "מכפיל אופקי"
-
-#: data/effects/box_blur.xml:12 data/effects/box_blur.xml:26
-#: data/effects/boxblur.xml:11
-#, kde-format
-msgid "Vertical multiplicator"
-msgstr "מכפיל אנכי"
-
-#: data/effects/box_blur.xml:15
-#, kde-format
-msgid "Preserve alpha"
-msgstr "שימור אלפא"
-
-#: data/effects/boxblur.xml:4
+#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:22
 #, kde-format
 msgid "Box Blur"
 msgstr "טשטוש תיבה"
 
+#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:23
+#, kde-format
+msgid "Box blur (separate horizontal and vertical blur)"
+msgstr "טשטוש בתיבה (הפרדת טשטוש אופקי ואנכי)"
+
+#: data/effects/box_blur.xml:10 data/effects/box_blur.xml:27
+#, no-c-format, kde-format
+msgid ""
+"Strength of the horizontal blur, relative to the image width: 100% is a blur "
+"radius of 10% of the image width. 0% means no horizontal blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
+#, no-c-format, kde-format
+msgid ""
+"Strength of the vertical blur, also relative to the image width: 100% is a "
+"blur radius of 10% of the image width. 0% means no vertical blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:17
+#, kde-format
+msgid "Preserve alpha"
+msgstr "שימור אלפא"
+
+#: data/effects/box_blur.xml:18
+#, fuzzy, kde-format
+#| msgid "Create an alpha channel (transparency) based on another resource"
+msgid "If enabled, the alpha channel (transparency) is not blurred."
+msgstr "יצירת ערוץ אלפא על בסיס משאב אחר"
+
+#: data/effects/boxblur.xml:4
+#, fuzzy, kde-format
+#| msgid "Video Values (SUPERSEDED)"
+msgid "Box Blur (SUPERSEDED)"
+msgstr "ערכי וידאו (לא בשימוש עוד)"
+
+#: data/effects/boxblur.xml:6
+#, fuzzy, kde-format
+#| msgid "Box blur (separate horizontal and vertical blur)"
+msgid ""
+"Box blur (separate horizontal and vertical blur).<br>\n"
+"    This effect has been superseded by <em>box_blur</em>"
+msgstr "טשטוש בתיבה (הפרדת טשטוש אופקי ואנכי)"
+
+#: data/effects/boxblur.xml:9
+#, kde-format
+msgid "Horizontal multiplicator"
+msgstr "מכפיל אופקי"
+
+#: data/effects/boxblur.xml:10
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the horizontal blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:13
+#, kde-format
+msgid "Vertical multiplicator"
+msgstr "מכפיל אנכי"
+
 #: data/effects/boxblur.xml:14
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the vertical blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:17
 #, kde-format
 msgid "Blur factor"
 msgstr "מקדם טשטוש"
+
+#: data/effects/boxblur.xml:18
+#, kde-format
+msgid ""
+"Base blur radius in pixels, multiplied by the horizontal and vertical "
+"multiplicators. 0 means no blur."
+msgstr ""
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -43047,6 +43094,9 @@ msgstr "%1 דק׳"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 שע׳"
+
+#~ msgid "BoxBlur"
+#~ msgstr "טשטוש בתיבה"
 
 #~ msgid "Create an object mask"
 #~ msgstr "יצירת מסכת עצם"

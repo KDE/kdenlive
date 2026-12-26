@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:58+0000\n"
+"POT-Creation-Date: 2026-12-26 01:09+0000\n"
 "PO-Revision-Date: 2013-03-28 14:37+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -5089,7 +5089,8 @@ msgstr "संपादन"
 msgid "Pick median pixel from certain rectangle defined by radius."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_median.xml:8
+#: data/effects/avfilter/avfilter_median.xml:8 data/effects/box_blur.xml:9
+#: data/effects/box_blur.xml:26
 #, fuzzy, kde-format
 msgid "Horizontal radius"
 msgstr "आडवे"
@@ -5099,7 +5100,8 @@ msgstr "आडवे"
 msgid "Set median radius"
 msgstr "उभे"
 
-#: data/effects/avfilter/avfilter_median.xml:12
+#: data/effects/avfilter/avfilter_median.xml:12 data/effects/box_blur.xml:13
+#: data/effects/box_blur.xml:30
 #, fuzzy, kde-format
 msgid "Vertical radius"
 msgstr "उभे"
@@ -7280,47 +7282,89 @@ msgstr ""
 msgid "Subtitle file to apply"
 msgstr "शिर्षकहीन"
 
-#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:19
-#, fuzzy, kde-format
-#| msgid "Blur"
-msgid "BoxBlur"
-msgstr "पुसट"
-
-#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:20
-#: data/effects/boxblur.xml:5
-#, kde-format
-msgid "Box blur (separate horizontal and vertical blur)"
-msgstr ""
-
-#: data/effects/box_blur.xml:9 data/effects/box_blur.xml:23
-#: data/effects/boxblur.xml:8
-#, fuzzy, kde-format
-#| msgid "Horizontal Alignment"
-msgid "Horizontal multiplicator"
-msgstr "आडवे जुळवणे"
-
-#: data/effects/box_blur.xml:12 data/effects/box_blur.xml:26
-#: data/effects/boxblur.xml:11
-#, fuzzy, kde-format
-#| msgid "Vertical Alignment"
-msgid "Vertical multiplicator"
-msgstr "उभे जुळवणे"
-
-#: data/effects/box_blur.xml:15
-#, fuzzy, kde-format
-#| msgid "Alpha"
-msgid "Preserve alpha"
-msgstr "अल्फा"
-
-#: data/effects/boxblur.xml:4
+#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:22
 #, fuzzy, kde-format
 #| msgid "Blur"
 msgid "Box Blur"
 msgstr "पुसट"
 
+#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:23
+#, kde-format
+msgid "Box blur (separate horizontal and vertical blur)"
+msgstr ""
+
+#: data/effects/box_blur.xml:10 data/effects/box_blur.xml:27
+#, no-c-format, kde-format
+msgid ""
+"Strength of the horizontal blur, relative to the image width: 100% is a blur "
+"radius of 10% of the image width. 0% means no horizontal blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
+#, no-c-format, kde-format
+msgid ""
+"Strength of the vertical blur, also relative to the image width: 100% is a "
+"blur radius of 10% of the image width. 0% means no vertical blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:17
+#, fuzzy, kde-format
+#| msgid "Alpha"
+msgid "Preserve alpha"
+msgstr "अल्फा"
+
+#: data/effects/box_blur.xml:18
+#, kde-format
+msgid "If enabled, the alpha channel (transparency) is not blurred."
+msgstr ""
+
+#: data/effects/boxblur.xml:4
+#, fuzzy, kde-format
+#| msgid "Thumbnails"
+msgid "Box Blur (SUPERSEDED)"
+msgstr "लघुप्रतिमा"
+
+#: data/effects/boxblur.xml:6
+#, kde-format
+msgid ""
+"Box blur (separate horizontal and vertical blur).<br>\n"
+"    This effect has been superseded by <em>box_blur</em>"
+msgstr ""
+
+#: data/effects/boxblur.xml:9
+#, fuzzy, kde-format
+#| msgid "Horizontal Alignment"
+msgid "Horizontal multiplicator"
+msgstr "आडवे जुळवणे"
+
+#: data/effects/boxblur.xml:10
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the horizontal blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:13
+#, fuzzy, kde-format
+#| msgid "Vertical Alignment"
+msgid "Vertical multiplicator"
+msgstr "उभे जुळवणे"
+
 #: data/effects/boxblur.xml:14
 #, kde-format
+msgid ""
+"Multiplied by the blur factor to get the vertical blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:17
+#, kde-format
 msgid "Blur factor"
+msgstr ""
+
+#: data/effects/boxblur.xml:18
+#, kde-format
+msgid ""
+"Base blur radius in pixels, multiplied by the horizontal and vertical "
+"multiplicators. 0 means no blur."
 msgstr ""
 
 #: data/effects/brightness.xml:4
@@ -43280,6 +43324,11 @@ msgstr ""
 msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Blur"
+#~ msgid "BoxBlur"
+#~ msgstr "पुसट"
 
 #, fuzzy
 #~| msgid "Create Folder"

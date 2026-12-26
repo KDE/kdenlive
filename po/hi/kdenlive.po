@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:58+0000\n"
+"POT-Creation-Date: 2026-12-26 01:09+0000\n"
 "PO-Revision-Date: 2024-12-15 19:32+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -5233,7 +5233,8 @@ msgstr "मीडिया जानकारी:"
 msgid "Pick median pixel from certain rectangle defined by radius."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_median.xml:8
+#: data/effects/avfilter/avfilter_median.xml:8 data/effects/box_blur.xml:9
+#: data/effects/box_blur.xml:26
 #, fuzzy, kde-format
 #| msgctxt "Luma transition name"
 #| msgid "Horizontal Blinds"
@@ -5246,7 +5247,8 @@ msgstr "क्षैतिज अंधा"
 msgid "Set median radius"
 msgstr "ऊर्ध्वाधर मार्जिन"
 
-#: data/effects/avfilter/avfilter_median.xml:12
+#: data/effects/avfilter/avfilter_median.xml:12 data/effects/box_blur.xml:13
+#: data/effects/box_blur.xml:30
 #, fuzzy, kde-format
 #| msgid "Vertical margin"
 msgid "Vertical radius"
@@ -7527,43 +7529,88 @@ msgstr "वीडियो पर टाइमर ओवरले करें"
 msgid "Subtitle file to apply"
 msgstr "उपशीर्षक फ़ाइल:"
 
-#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:19
-#, kde-format
-msgid "BoxBlur"
-msgstr "बॉक्स ब्लर"
-
-#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:20
-#: data/effects/boxblur.xml:5
-#, kde-format
-msgid "Box blur (separate horizontal and vertical blur)"
-msgstr "बॉक्स धुंधलापन (अलग-अलग क्षैतिज और ऊर्ध्वाधर धुंधलापन)"
-
-#: data/effects/box_blur.xml:9 data/effects/box_blur.xml:23
-#: data/effects/boxblur.xml:8
-#, kde-format
-msgid "Horizontal multiplicator"
-msgstr "क्षैतिज गुणक"
-
-#: data/effects/box_blur.xml:12 data/effects/box_blur.xml:26
-#: data/effects/boxblur.xml:11
-#, kde-format
-msgid "Vertical multiplicator"
-msgstr "लंबवत गुणक"
-
-#: data/effects/box_blur.xml:15
-#, kde-format
-msgid "Preserve alpha"
-msgstr "अल्फा को संरक्षित करें"
-
-#: data/effects/boxblur.xml:4
+#: data/effects/box_blur.xml:5 data/effects/box_blur.xml:22
 #, kde-format
 msgid "Box Blur"
 msgstr "बॉक्स ब्लर"
 
+#: data/effects/box_blur.xml:6 data/effects/box_blur.xml:23
+#, kde-format
+msgid "Box blur (separate horizontal and vertical blur)"
+msgstr "बॉक्स धुंधलापन (अलग-अलग क्षैतिज और ऊर्ध्वाधर धुंधलापन)"
+
+#: data/effects/box_blur.xml:10 data/effects/box_blur.xml:27
+#, no-c-format, kde-format
+msgid ""
+"Strength of the horizontal blur, relative to the image width: 100% is a blur "
+"radius of 10% of the image width. 0% means no horizontal blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
+#, no-c-format, kde-format
+msgid ""
+"Strength of the vertical blur, also relative to the image width: 100% is a "
+"blur radius of 10% of the image width. 0% means no vertical blur."
+msgstr ""
+
+#: data/effects/box_blur.xml:17
+#, kde-format
+msgid "Preserve alpha"
+msgstr "अल्फा को संरक्षित करें"
+
+#: data/effects/box_blur.xml:18
+#, fuzzy, kde-format
+#| msgid "Create an alpha channel (transparency) based on another resource"
+msgid "If enabled, the alpha channel (transparency) is not blurred."
+msgstr "किसी अन्य संसाधन के आधार पर एक अल्फा चैनल (पारदर्शिता) बनाएं"
+
+#: data/effects/boxblur.xml:4
+#, fuzzy, kde-format
+#| msgid "Video Files"
+msgid "Box Blur (SUPERSEDED)"
+msgstr "वीडियो फ़ाइलें"
+
+#: data/effects/boxblur.xml:6
+#, fuzzy, kde-format
+#| msgid "Box blur (separate horizontal and vertical blur)"
+msgid ""
+"Box blur (separate horizontal and vertical blur).<br>\n"
+"    This effect has been superseded by <em>box_blur</em>"
+msgstr "बॉक्स धुंधलापन (अलग-अलग क्षैतिज और ऊर्ध्वाधर धुंधलापन)"
+
+#: data/effects/boxblur.xml:9
+#, kde-format
+msgid "Horizontal multiplicator"
+msgstr "क्षैतिज गुणक"
+
+#: data/effects/boxblur.xml:10
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the horizontal blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:13
+#, kde-format
+msgid "Vertical multiplicator"
+msgstr "लंबवत गुणक"
+
 #: data/effects/boxblur.xml:14
+#, kde-format
+msgid ""
+"Multiplied by the blur factor to get the vertical blur radius in pixels."
+msgstr ""
+
+#: data/effects/boxblur.xml:17
 #, kde-format
 msgid "Blur factor"
 msgstr "धुंधलापन कारक"
+
+#: data/effects/boxblur.xml:18
+#, kde-format
+msgid ""
+"Base blur radius in pixels, multiplied by the horizontal and vertical "
+"multiplicators. 0 means no blur."
+msgstr ""
 
 #: data/effects/brightness.xml:4
 #, fuzzy, kde-format
@@ -44713,6 +44760,9 @@ msgstr "%1मि"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1घंटा"
+
+#~ msgid "BoxBlur"
+#~ msgstr "बॉक्स ब्लर"
 
 #~ msgid "Sha&dow"
 #~ msgstr "छाया"
