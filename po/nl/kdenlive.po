@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nl\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-22 14:08+0100\n"
+"PO-Revision-Date: 2026-12-26 09:56+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -7571,6 +7571,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Sterkte van de horizontale vervaging, relatief ten opzichte van de breedte "
+"van de afbeelding: 100% staat gelijk aan een vervagingsstraal van 10% van de "
+"breedte van de afbeelding. 0% betekent geen horizontale vervaging."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7578,6 +7581,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Sterkte van de verticale vervaging, ook relatief ten opzichte van de breedte "
+"van de afbeelding: 100% staat gelijk aan een vervagingsstraal van 10% van de "
+"breedte van de afbeelding. 0% betekent geen verticale vervaging."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7585,29 +7591,24 @@ msgid "Preserve alpha"
 msgstr "Alfa behouden"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
 msgstr ""
-"Een alfa kanaal aanmaken (transparantie) gebaseerd op een andere hulpbron"
+"Indien ingeschakeld, wordt het alfa-kanaal (transparantie) niet vervaagd."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Video Waarden (OVERTROFFEN)"
+msgstr "Vak-vervaging (OVERTROFFEN)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Meet video waarden.<br>\n"
-"        Dit effect is overtroffen door <em>frei0r.measure_pr0be</em>."
+"Vak-vervaging (afzonderlijke horizontale en verticale vervaging).<br>\n"
+"    Dit effect is vervangen door <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7619,6 +7620,8 @@ msgstr "Horizontale vermenigvuldiger"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Vermenigvuldigd met de vervagingsfactor om de horizontale vervagingsstraal "
+"in pixels te verkrijgen."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7630,6 +7633,8 @@ msgstr "Verticaal vermenigvuldigen"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Vermenigvuldigd met de vervagingsfactor om de verticale vervagingsstraal in "
+"pixels te verkrijgen."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7642,6 +7647,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Basisstraal voor vervaging in pixels, vermenigvuldigd met de horizontale en "
+"verticale vermenigvuldigingsfactoren. 0 betekent geen vervaging."
 
 #: data/effects/brightness.xml:4
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-22 07:08+0100\n"
+"PO-Revision-Date: 2026-12-26 06:41+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -7298,28 +7298,23 @@ msgid "Preserve alpha"
 msgstr "ალფას შენარჩუნება"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "ალფა არხის (გამჭვირვალობის) შექმნა სხვა რესურსზე დაყრდნობით"
+msgstr "თუ ჩართულია, ალფა არხი (გამჭვირვალობის) დაბინდული არაა."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "ვიდეოს მნიშვნელობები (ჩანაცვლებულია)"
+msgstr "ველის დაბინდვა (ჩანაცვლებულია)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"ვიდეოს მნიშვნელობების გაზომვა.<br>\n"
-"    ეს ეფექტი ჩაანაცვლა ეფექტმა <em>frei0r.measure_pr0be</em>"
+"ველის დაბინდვა (ცალ-ცალკე ჰორიზონტალური და ვერტიკალური დაბინდვა.<br>\n"
+"    ეს ეფექტი ჩაანაცვლა ეფექტმა <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format

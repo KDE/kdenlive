@@ -4787,14 +4787,9 @@ msgid "Set value which will be added to filtered result."
 msgstr "设定过滤结果需加上的值。"
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
-msgstr ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-"Alpha"
+msgstr "无，Y（亮度），U（色度），YU，V（色度），YV，UV，全部"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -7322,28 +7317,21 @@ msgid "Preserve alpha"
 msgstr "保持透明度"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "创建一个基于其他资源的透明度通道"
+msgstr ""
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "视频亮度 (已被取代)  "
+msgstr ""
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"测量视频数值。<br>\n"
-"    此效果已被 <em>frei0r.measure_pr0be</em> 取代。"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -17951,22 +17939,18 @@ msgstr ""
 "度将被复制到透明度通道。"
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
 msgstr ""
-"将透明度通道选通至 0。某些其他过滤器会覆盖透明度通道，如果您使用了这样的过滤"
-"器，本效果必须放在效果堆栈的最后。"
+"如何将遮罩的 Alpha 通道与片段的 Alpha 通道进行混合。仅在关闭“使用阈值”时生"
+"效。"
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "清除时写入,最大值,最小值,添加,减去"
+msgstr "覆盖，最大值，最小值，相加，相减"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -17974,13 +17958,15 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"遮罩开始的片段位置。在此位置之前不会应用该效果，并且视频遮罩将在此位置从其第"
+"一帧开始播放。"
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
 msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
-msgstr ""
+msgstr "遮罩结束的片段位置，从片段末尾倒数计算。在此位置之后不会应用该效果。"
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -20759,10 +20745,9 @@ msgstr ""
 "同方式更改参数。删除某个效果将把它从该分组中所有剪辑中删除。"
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "创建或编辑此片段的蒙版"
+msgstr "管理此片段的对象遮罩"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -23137,10 +23122,9 @@ msgstr ""
 "您想要覆盖它吗？"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "无法创建临时字幕文件"
+msgstr "无法写入字幕文件：%1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -23440,7 +23424,7 @@ msgstr "通过 %1 进行监听"
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
 #, kde-format
 msgid "Cannot record to %1: %2"
-msgstr ""
+msgstr "无法录制到 %1：%2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
@@ -23464,17 +23448,17 @@ msgstr "捕获"
 #: src/capture/wavfilewriter.cpp:54
 #, kde-format
 msgid "A file is already open"
-msgstr ""
+msgstr "文件已经打开"
 
 #: src/capture/wavfilewriter.cpp:61
 #, kde-format
 msgid "Unsupported audio format"
-msgstr ""
+msgstr "不支持的音频格式"
 
 #: src/capture/wavfilewriter.cpp:193
 #, kde-format
 msgid "%1 already exists"
-msgstr ""
+msgstr "%1 已存在"
 
 #: src/core.cpp:176
 #, kde-format
@@ -25034,10 +25018,9 @@ msgid_plural "%1 days "
 msgstr[0] "%1 天"
 
 #: src/dialogs/renderwidget.cpp:1750
-#, fuzzy, kde-format
-#| msgid " (frame %1 @ %2 fps)"
+#, kde-format
 msgid " (frame %1 / %2 @ %3 fps)"
-msgstr " (帧 %1 @ %2 fps)"
+msgstr "（帧 %1 / %2 @ %3 fps）"
 
 #: src/dialogs/renderwidget.cpp:1752
 #, kde-format
@@ -32025,15 +32008,14 @@ msgid "Video codec:"
 msgstr "视频编解码器："
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
-#, fuzzy, kde-format
-#| msgid "Color Model"
+#, kde-format
 msgid "Color depth:"
-msgstr "色彩模型"
+msgstr "色深："
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1 位"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -37073,15 +37055,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "活动轨道的时间轴光标下不含项目"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "无法添加效果 %1 到主轨道"
+msgstr "无法在此轨道上添加视频合成"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr ""
+msgstr "无法在此轨道上添加音频合成"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710
@@ -37553,12 +37534,12 @@ msgstr "无缩略图"
 #: src/timeline2/view/timelinewidget.cpp:265
 #, kde-format
 msgid "Apply to All Video Tracks"
-msgstr ""
+msgstr "应用到所有视频音轨"
 
 #: src/timeline2/view/timelinewidget.cpp:266
 #, kde-format
 msgid "Use the thumbnails display of this track on all video tracks"
-msgstr ""
+msgstr "在所有视频曲目上使用此曲目的缩略图"
 
 #: src/timeline2/view/timelinewidget.cpp:493
 #, kde-format
@@ -42771,13 +42752,13 @@ msgstr "渐变(&G)："
 #: src/ui/titlewidget_ui.ui:1004
 #, kde-format
 msgid "Solid color:"
-msgstr ""
+msgstr "实时颜色："
 
 #. i18n: ectx: property (title), widget (QGroupBox, typewriterBox)
 #: src/ui/titlewidget_ui.ui:1034
 #, kde-format
 msgid "Typewriter effect"
-msgstr ""
+msgstr "打字机效果(&T)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_variation)
 #: src/ui/titlewidget_ui.ui:1046
@@ -43174,24 +43155,3 @@ msgstr "%1 分"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 小时"
-
-#~ msgid "BoxBlur"
-#~ msgstr "BoxBlur - 矩形模糊"
-
-#~ msgid "Create an object mask"
-#~ msgstr "创建对象蒙版"
-
-#~ msgid "Alpha,Y,U,V,Red,Green,Blue,All,"
-#~ msgstr "Alpha,Y,U,V,Red,Green,Blue,All,"
-
-#~ msgid "All,Y,U,V,Alpha,Red,Green,Blue"
-#~ msgstr "All,Y,U,V,Alpha,Red,Green,Blue"
-
-#~ msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
-#~ msgstr "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
-
-#~ msgid "Start position for the mask file."
-#~ msgstr "蒙版文件的开始位置。"
-
-#~ msgid "End position for the mask file."
-#~ msgstr "蒙版文件的结束位置。"

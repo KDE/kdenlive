@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-24 18:57+0300\n"
+"PO-Revision-Date: 2026-12-26 21:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -7527,6 +7527,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Görüntü genişliğine göre yatay bulanıklığın gücü: %​100, görüntü genişliğinin "
+"%​10’u kadar bulanıklık yarıçapıdır. %​0, yatay bulanıklığın olmadığı anlamına "
+"gelir."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7534,6 +7537,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Görüntü genişliğine göre dikey bulanıklığın gücü: %​100, görüntü genişliğinin "
+"%​10’u kadar bulanıklık yarıçapıdır. %​0, dikey bulanıklığın olmadığı anlamına "
+"gelir."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7541,50 +7547,49 @@ msgid "Preserve alpha"
 msgstr "Alfayı koru"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Başka bir kaynağa göre bir alfa kanalı (saydamlık) oluşturun"
+msgstr "Etkinleştirilirse alfa kanalı (saydamlık) bulanıklaştırılmaz."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Video Değerleri (YERİNE GEÇİLMİŞ)"
+msgstr "Kutu Bulanıklaştırma (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Video değerlerini ölçün.<br>\n"
-"    Bu efektin yerini <em>frei0r.measure_pr0be</em> almıştır."
+"Kutu bulanıklaştırma (ayrı yatak ve dikey bulanıklaştırma) efekti.<br>\n"
+"    Bu efektin yerini <em>box_blur</em> almıştır."
 
 #: data/effects/boxblur.xml:9
 #, kde-format
 msgid "Horizontal multiplicator"
-msgstr "Yatay çarpılan"
+msgstr "Yatay çarpan"
 
 #: data/effects/boxblur.xml:10
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Yatay bulanıklık yarıçapını piksel türünden elde etmek için bulanıklık "
+"faktörüyle çarpılır."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
 msgid "Vertical multiplicator"
-msgstr "Dikey çarpılan"
+msgstr "Dikey çarpan"
 
 #: data/effects/boxblur.xml:14
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Dikey bulanıklık yarıçapını piksel cinsinden elde etmek için bulanıklık "
+"faktörüyle çarpılır."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7597,6 +7602,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Piksel türünden taban bulanıklık yarıçapının yatay ve dikey çarpanlarla "
+"çarpımı. 0, bulanıklık olmadığı anlamına gelir."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -8440,7 +8447,7 @@ msgstr "Yanarsönerin hızı (0 ila 8 kare arasında)"
 #: data/effects/frei0r/frei0r_alpha0ps.xml:31
 #, kde-format
 msgid "Alpha Operations (SUPERSEDED)"
-msgstr "Alfa İşlemleri (YERİNE GEÇİLMİŞ)"
+msgstr "Alfa İşlemleri (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_alpha0ps.xml:7
 #, kde-format
@@ -8686,7 +8693,7 @@ msgstr "Geçiş genişliği"
 #: data/effects/frei0r/frei0r_alphagrad.xml:4
 #, kde-format
 msgid "Alpha Gradient (SUPERSEDED)"
-msgstr "Alfa Gradyanı (YERİNE GEÇİLMİŞ)"
+msgstr "Alfa Gradyanı (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_alphagrad.xml:6
 #, kde-format
@@ -8700,7 +8707,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_alphaspot.xml:4
 #, kde-format
 msgid "Alpha Shapes (SUPERSEDED)"
-msgstr "Alfa Şekilleri (YERİNE GEÇİLMİŞ)"
+msgstr "Alfa Şekilleri (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_alphaspot.xml:6
 #, kde-format
@@ -11437,7 +11444,7 @@ msgstr "Aydınlık ekseninde gri noktanın bulunduğu nokta"
 #: data/effects/frei0r/frei0r_hqdn3d.xml:4
 #, kde-format
 msgid "Denoiser (SUPERSEDED)"
-msgstr "Gürültü Kaldırıcısı (YERİNE GEÇİLMİŞ)"
+msgstr "Gürültü Kaldırıcısı (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_hqdn3d.xml:6
 #, kde-format
@@ -13064,7 +13071,7 @@ msgstr "Kanal başına renk değerlerinin sayısı"
 #: data/effects/frei0r/frei0r_pr0be.xml:4
 #, kde-format
 msgid "Video Values (SUPERSEDED)"
-msgstr "Video Değerleri (YERİNE GEÇİLMİŞ)"
+msgstr "Video Değerleri (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_pr0be.xml:6
 #, kde-format
@@ -13078,7 +13085,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_pr0file.xml:4
 #, kde-format
 msgid "Oscilloscope (advanced) (SUPERSEDED)"
-msgstr "Salınımölçer (Gelişmiş) (YERİNE GEÇİLMİŞ)"
+msgstr "Salınımölçer (Gelişmiş) (YÜRÜRLÜKTEN KALDIRILDI)"
 
 #: data/effects/frei0r/frei0r_pr0file.xml:6
 #, kde-format

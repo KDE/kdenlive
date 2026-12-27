@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-22 09:12+0100\n"
+"PO-Revision-Date: 2026-12-26 20:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -7624,6 +7624,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"La intensitat del difuminat horitzontal, en relació amb l'amplada de la "
+"imatge: 100% és un radi de difuminat del 10% de l'amplada de la imatge. 0% "
+"significa sense difuminat horitzontal."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7631,6 +7634,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"La intensitat del difuminat vertical, també en relació amb l'amplada de la "
+"imatge: 100% és un radi de difuminat del 10% de l'amplada de la imatge. 0% "
+"significa sense difuminat vertical."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7638,28 +7644,23 @@ msgid "Preserve alpha"
 msgstr "Conserva l'alfa"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Crea un canal alfa (transparència) basat en un altre recurs"
+msgstr "Si està activat, el canal alfa (transparència) no es difumina."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Valors del vídeo (SUBSTITUÏT)"
+msgstr "Difuminat en quadre (SUBSTITUÏT)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Mesura els valors del vídeo.<br>\n"
-"    Aquest efecte s'ha substituït pel <em>frei0r.measure_pr0be</em>"
+"Difuminat en quadre (separa el difuminat horitzontal i el vertical).<br>\n"
+"    Aquest efecte s'ha substituït per <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7671,6 +7672,8 @@ msgstr "Multiplicador horitzontal"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Multiplicat pel factor de difuminat per a obtenir el radi de difuminat "
+"horitzontal en píxels."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7682,6 +7685,8 @@ msgstr "Multiplicador vertical"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Multiplicat pel factor de difuminat per a obtenir el radi de difuminat "
+"vertical en píxels."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7694,6 +7699,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Radi base de difuminat en píxels, multiplicat pels multiplicadors "
+"horitzontals i verticals. 0 significa sense difuminat."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -9227,7 +9234,7 @@ msgid ""
 "    \t(nose moves from side to side)."
 msgstr ""
 "La quantitat a girar la imatge<br>\n"
-"    \t(la cara es mou de costat a costat)."
+"    \t(el nas es mou de costat a costat)."
 
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:15
 #: data/effects/frei0r/frei0r_bigsh0t_transform_360.xml:15
@@ -9237,7 +9244,7 @@ msgid ""
 "    \t(nose up or down)."
 msgstr ""
 "La quantitat a girar la imatge<br>\n"
-"    \t(la cara es mou amunt o avall)."
+"    \t(el nas es mou amunt o avall)."
 
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_rect.xml:20
 #: data/effects/frei0r/frei0r_bigsh0t_transform_360.xml:20

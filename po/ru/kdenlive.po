@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-22 07:44+0200\n"
+"PO-Revision-Date: 2026-12-26 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -7620,6 +7620,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Сила размытия по горизонтали относительно ширины изображения: 100 % "
+"соответствует радиусу размытия в 10 % ширины изображения. При 0 % размытия "
+"по горизонтали нет."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7627,6 +7630,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Сила размытия по вертикали, также относительно ширины изображения: 100 % "
+"соответствует радиусу размытия в 10 % ширины изображения. При 0 % размытия "
+"по вертикали нет."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7634,50 +7640,49 @@ msgid "Preserve alpha"
 msgstr "Сохранить альфа-канал"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Создание альфа-канала (прозрачности) на основе другого ресурса"
+msgstr "Если флажок установлен, альфа-канал (прозрачность) не размывается."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Значения видео (ЗАМЕНЕНО)"
+msgstr "Размытие по рамке (ЗАМЕНЕНО)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Измерение значений видео.<br>\n"
-"    Этот эффект был заменён на <em>frei0r.measure_pr0be</em>."
+"Размытие по рамке (горизонтальное и вертикальное отдельно).<br>\n"
+"    Этот эффект был заменён на <em>box_blur</em>."
 
 #: data/effects/boxblur.xml:9
 #, kde-format
 msgid "Horizontal multiplicator"
-msgstr "Горизонтальный мультипликатор"
+msgstr "Горизонтальный множитель"
 
 #: data/effects/boxblur.xml:10
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Умножается на коэффициент размытия, чтобы получить радиус размытия по "
+"горизонтали в пикселах."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
 msgid "Vertical multiplicator"
-msgstr "Вертикальный мультипликатор"
+msgstr "Вертикальный множитель"
 
 #: data/effects/boxblur.xml:14
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Умножается на коэффициент размытия, чтобы получить радиус размытия по "
+"вертикали в пикселах."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7690,6 +7695,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Базовый радиус размытия в пикселах, который умножается на горизонтальный и "
+"вертикальный множители. 0 — без размытия."
 
 #: data/effects/brightness.xml:4
 #, kde-format

@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-25 13:04+0100\n"
+"PO-Revision-Date: 2026-12-26 09:53+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -7531,6 +7531,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Jakost vodoravne zabrisanosti glede na širino slike: 100 % pomeni polmer "
+"zabrisanosti, ki znaša 10 % širine slike. 0 % pomeni, da vodoravne "
+"zabrisanosti ni."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7538,6 +7541,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Jakost navpične zabrisanosti glede na širino slike: 100 % pomeni polmer "
+"zabrisanosti, ki znaša 10 % širine slike. 0 % pomeni, da navpične "
+"zabrisanosti ni."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7545,28 +7551,23 @@ msgid "Preserve alpha"
 msgstr "Ohrani alfo"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Ustvari alfa kanal (transparentnost) na podlagi drugega vira"
+msgstr "Če je potrjeno, kanal alfa (prosojnost) ne bo zabrisan."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Vrednosti videoposnetka (NADOMEŠČEN)"
+msgstr "Pravokotna zabrisanost (NADOMEŠČENO)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Izmerite vrednosti videa.<br>\n"
-"    Ta učinek je nadomestil nov učinek <em>frei0r.measure_pr0be</em>"
+"Pravokotna zabrisanost (ločena vodoravna in navpična zabrisanost).<br>\n"
+"    Ta učinek je nadomestil nov učinek <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7578,6 +7579,8 @@ msgstr "Vodoravni pomnoževalnik"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Pomnoženo s faktorjem zabrisanosti, da dobimo polmer vodoravne zabrisanosti "
+"v slik. točkah."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7589,6 +7592,8 @@ msgstr "Navpični pomnoževalnik"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Pomnoženo s faktorjem zabrisanosti, da dobimo polmer navpične zabrisanosti v "
+"slik. točkah."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7601,6 +7606,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Temeljni polmer zabrisanosti v slik. točkah, pomnožen z vodoravnimi in "
+"navpičnimi množitelji. 0 pomeni brez zabrisanosti."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -11186,7 +11193,7 @@ msgid "The amount of variation in brightness between frames"
 msgstr "Nastavi količino variacije svetlosti med sličicami."
 
 #: data/effects/frei0r/frei0r_flarefx.xml:4
-#, fuzzy, kde-format
+#, kde-format
 msgid "FlareFX"
 msgstr "FlareFX"
 
@@ -12643,9 +12650,9 @@ msgid "Select mode"
 msgstr "Izberite način"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:10
-#, fuzzy, kde-format
+#, kde-format
 msgid "Negative overlay,Absolute difference,Motion mask"
-msgstr "Negativni prekrivni sloj,Absolutna razlika,Maska gibanja"
+msgstr "Negativno prekrivanje,Absolutna razlika,Maska gibanja"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:13
 #, kde-format
@@ -13372,7 +13379,7 @@ msgid "Soften"
 msgstr "Zmehčaj"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:4
-#, fuzzy, kde-format
+#, kde-format
 msgid "Shadert0y"
 msgstr "Shadert0y"
 
@@ -13405,9 +13412,9 @@ msgid "Time multiplier. Negative values reverse time."
 msgstr "Časovni množitelj. Negativne vrednosti obrnejo čas."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:16
-#, fuzzy, kde-format
+#, kde-format
 msgid "Flip Video Y"
-msgstr "Preobrni video po Y"
+msgstr "Preobrni video prek Y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:17
 #, kde-format
@@ -13415,9 +13422,9 @@ msgid "Flip input video vertically."
 msgstr "Navpično obrnite vhodni video."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:20
-#, fuzzy, kde-format
+#, kde-format
 msgid "Use Shader Alpha"
-msgstr "Uporabi alfo senčilnika/Uporabi senčilnik alfe"
+msgstr "Uporabi alfo senčilnika"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:21
 #, kde-format
@@ -13739,32 +13746,32 @@ msgid "Sharpness of transfer."
 msgstr "Nadzoruje ostrino prenosa."
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:4
-#, fuzzy, kde-format
+#, kde-format
 msgid "Slit Scan"
-msgstr "Primerjava na deljenem prikazu/Pregled z režo"
+msgstr "Prelet z režo"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:6
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Slit Scan filter with Scan and Stargate modes.<br>\n"
 "    Every frame contributes only the pixels under a thin slit, and the slits "
 "of consecutive frames are laid side by side, so one axis of the image "
 "becomes time."
 msgstr ""
-"Filter Pregled z režo z načinoma Pregled in Zvezdna vrata.<br>\n"
+"Filter Prelet z režo z načinoma Prelet in Zvezdna vrata.<br>\n"
 "    Vsaka sličica prispeva le slikovne točke, ki se nahajajo pod ozko režo; "
 "reže zaporednih sličic so postavljene druga ob drugo, tako da ena od osi "
 "slike postane čas."
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:10
-#, fuzzy, kde-format
+#, kde-format
 msgid "Scan or Stargate"
-msgstr "Preglej ali Zvezdna vrata"
+msgstr "Prelet ali Zvezdna vrata"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:11
-#, fuzzy, kde-format
+#, kde-format
 msgid "Scan,Stargate"
-msgstr "Preglej,Zvezdna vrata"
+msgstr "Prelet,Zvezdna vrata"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:16
 #, kde-format
@@ -13796,16 +13803,16 @@ msgstr ""
 "        se slika pomakne na posamezno sličico"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:30
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Scan: new slits enter at the<br>\n"
 "        left/top edge; Stargate: slits flow inwards"
 msgstr ""
-"Skeniranje: nove reže vstopajo na<br>\n"
-"        levi/zgornji rob; Zvezdna vrata: reže tečejo navznoter"
+"Prelet: nove reže vstopajo prek<br>\n"
+"        levega/zgornjega roba; Zvezdna vrata: reže tečejo navznoter"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:35
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Stargate: how far the tunnel<br>\n"
 "        reaches (size of the dark hole in the middle)"
@@ -13819,7 +13826,7 @@ msgid "Fade"
 msgstr "Pojemanje"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:40
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Stargate: darken the walls with<br>\n"
 "        distance, as in a long exposure."
@@ -44368,6 +44375,3 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1u"
-
-#~ msgid "BoxBlur"
-#~ msgstr "Pravokotna zabrisanost"
