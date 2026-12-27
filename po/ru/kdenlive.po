@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 03:01+0000\n"
-"PO-Revision-Date: 2026-12-19 08:59+0200\n"
+"PO-Revision-Date: 2026-12-26 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -7626,13 +7626,13 @@ msgstr "Размытие по рамке (горизонтальное и вер
 #: data/effects/boxblur.xml:8
 #, kde-format
 msgid "Horizontal multiplicator"
-msgstr "Горизонтальный мультипликатор"
+msgstr "Горизонтальный множитель"
 
 #: data/effects/box_blur.xml:12 data/effects/box_blur.xml:26
 #: data/effects/boxblur.xml:11
 #, kde-format
 msgid "Vertical multiplicator"
-msgstr "Вертикальный мультипликатор"
+msgstr "Вертикальный множитель"
 
 #: data/effects/box_blur.xml:15
 #, kde-format
