@@ -10,6 +10,7 @@
 #include "definitions.h"
 #include "doc/docundostack.hpp"
 #include "doc/kdenlivedoc.h"
+#include <QTemporaryDir>
 #include <qjsonarray.h>
 
 using namespace fakeit;
@@ -162,6 +163,27 @@ TEST_CASE("Read subtitle file", "[Subtitles]")
         QString subtitleFile = sourcesPath + "/dataset/01.vtt";
         subtitleModel->importSubtitle(subtitleFile);
         // Ensure the 2 dialogues are loaded
+        REQUIRE(subtitleModel->rowCount() == 2);
+        subtitleModel->removeAllSubtitles();
+        REQUIRE(subtitleModel->rowCount() == 0);
+    }
+
+    SECTION("Load subtitle files with an uppercase extension")
+    {
+        QTemporaryDir dir;
+        REQUIRE(dir.isValid());
+        const QString srtFile = dir.filePath(QStringLiteral("Movie.SRT"));
+        REQUIRE(QFile::copy(sourcesPath + "/dataset/01.srt", srtFile));
+        subtitleModel->importSubtitle(srtFile);
+        // Ensure the 3 dialogues are loaded
+        REQUIRE(subtitleModel->rowCount() == 3);
+        subtitleModel->removeAllSubtitles();
+        REQUIRE(subtitleModel->rowCount() == 0);
+
+        const QString assFile = dir.filePath(QStringLiteral("Movie.ASS"));
+        REQUIRE(QFile::copy(sourcesPath + "/dataset/subs-with-commas.ass", assFile));
+        subtitleModel->importSubtitle(assFile);
+        // Ensure the 2 lines are loaded
         REQUIRE(subtitleModel->rowCount() == 2);
         subtitleModel->removeAllSubtitles();
         REQUIRE(subtitleModel->rowCount() == 0);

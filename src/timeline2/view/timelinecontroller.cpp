@@ -5638,7 +5638,7 @@ void TimelineController::urlDropped(QStringList droppedFile, int frame, int tid)
         return;
     }
     qDebug() << "=== GOT DROPPED FILED: " << droppedFile << "\n======";
-    if (droppedFile.first().endsWith(QLatin1String(".ass")) || droppedFile.first().endsWith(QLatin1String(".srt"))) {
+    if (droppedFile.first().endsWith(QLatin1String(".ass"), Qt::CaseInsensitive) || droppedFile.first().endsWith(QLatin1String(".srt"), Qt::CaseInsensitive)) {
         // Subtitle dropped, import
         pCore->window()->showSubtitleTrack();
         importSubtitle(QUrl(droppedFile.first()).toLocalFile());

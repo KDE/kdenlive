@@ -18,6 +18,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QApplication>
+#include <QFileInfo>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
@@ -225,13 +226,14 @@ void SubtitleModel::importSubtitle(const QString &filePath, int offset, bool ext
         m_subtitleStyles["Default"].setMarginV(fontMargin);
     }
 
-    if (filePath.endsWith(".srt") || filePath.endsWith(".vtt") || filePath.endsWith(".sbv")) {
-        // if (!filePath.endsWith(".vtt") || !filePath.endsWith(".sbv")) {defaultTurn = -10;}
-        if (filePath.endsWith(".vtt") || filePath.endsWith(".sbv")) {
+    // The format is given by the extension, whatever its case (for example Movie.SRT)
+    const QString extension = QFileInfo(filePath).suffix().toLower();
+    if (extension == QLatin1String("srt") || extension == QLatin1String("vtt") || extension == QLatin1String("sbv")) {
+        if (extension == QLatin1String("vtt") || extension == QLatin1String("sbv")) {
             defaultTurn = -10;
             turn = defaultTurn;
         }
-        endIndex = filePath.endsWith(".sbv") ? 1 : 2;
+        endIndex = extension == QLatin1String("sbv") ? 1 : 2;
         QFile srtFile(filePath);
         if (!srtFile.exists() || !srtFile.open(QIODevice::ReadOnly)) {
             qDebug() << " File not found " << filePath;
@@ -249,7 +251,7 @@ void SubtitleModel::importSubtitle(const QString &filePath, int offset, bool ext
         QString line;
         QStringList srtTime;
         static const QRegularExpression rx("([0-9]{1,2}):([0-9]{2})");
-        QLatin1Char separator = filePath.endsWith(".sbv") ? QLatin1Char(',') : QLatin1Char(' ');
+        QLatin1Char separator = extension == QLatin1String("sbv") ? QLatin1Char(',') : QLatin1Char(' ');
         while (stream.readLineInto(&line)) {
             line = line.trimmed();
             if (!line.isEmpty()) {
@@ -299,7 +301,7 @@ void SubtitleModel::importSubtitle(const QString &filePath, int offset, bool ext
             addSubtitle({0, startPos + subtitleOffset}, SubtitleEvent(true, endPos + subtitleOffset, "Default", "", 0, 0, 0, "", comment), undo, redo, false);
         }
         srtFile.close();
-    } else if (filePath.endsWith(QLatin1String(".ass"))) {
+    } else if (extension == QLatin1String("ass")) {
         qDebug() << "ass File";
         QString startTime, endTime;
         QString section;
