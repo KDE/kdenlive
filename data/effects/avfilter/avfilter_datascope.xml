@@ -16,7 +16,7 @@
     </parameter>
     <parameter type="list" name="av.components" default="7" paramlist="0;1;2;3;4;5;6;7;8">
         <name>Components</name>
-        <paramlistdisplay>None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,Alpha</paramlistdisplay>
+        <paramlistdisplay>None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,Alpha</paramlistdisplay>
     </parameter>
     <parameter type="list" name="av.m" default="mono" paramlist="mono;color;color2">
         <name>Mode</name>
