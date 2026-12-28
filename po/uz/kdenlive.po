@@ -4869,12 +4869,9 @@ msgid "Set value which will be added to filtered result."
 msgstr "Filtrlangan natijaga qöşiladigan qiymatni belgilaş."
 
 #: data/effects/avfilter/avfilter_kirsch.xml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid "None,Y (Luminance),U (Chroma),YU,V (Chroma),YV,UV,All"
-msgstr "Yöq,Y (Yoruğlik),U (Qizil-farq),YU,V (Kök-farq),YV,UV,Barçasi,Alfa"
+msgstr "Yöq,Y (Yoruğlik),U (Xroma),YU,V (Xroma),YV,UV,Barçasi"
 
 #: data/effects/avfilter/avfilter_lagfun.xml:4
 #, kde-format
@@ -7490,6 +7487,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Gorizontal xiralaştiriş kuçi, rasm kengligiga nisbatan: 100% rasm "
+"kengligining 10% xiralaştiriş radiusiga teng. 0% gorizontal xiralaştiriş "
+"yöqligini bildiradi."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7497,6 +7497,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Vertikal xiralaştiriş kuçi, şu bilan birga rasm kengligiga nisbatan: 100% "
+"rasm kengligining 10% xiralaştiriş radiusiga teng. 0% vertikal xiralaştiriş "
+"yöqligini bildiradi."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7504,28 +7507,23 @@ msgid "Preserve alpha"
 msgstr "Alfani saqlaş"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Boqsa manba asosida alfa kanali (şaffoflik) yaratiş"
+msgstr "Agar yoqilsa, alfa kanali (şaffoflik) xiralaştirilmaydi."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Video qiymatlari (ESKIRGAN)"
+msgstr "Qutisimon xiralaştiriş (ESKIRGAN)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Video qiymatlarini ölçaş.<br>\n"
-"    Bu effekt <em>frei0r.measure_pr0be</em> bilan almaştirilgan"
+"Qutisimon xiralaştiriş (alohida gorizontal va vertikal xiralaştiriş).<br>\n"
+"    Uşbu effekt <em>box_blur</em> bilan almaştirilgan"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7537,6 +7535,8 @@ msgstr "Gorizontal köpaytuvçi"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Piksellarda gorizontal xiralaştiriş radiusini oliş uçun xiralaştiriş omiliga "
+"köpaytiriladi."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7548,6 +7548,8 @@ msgstr "Vertikal köpaytuvçi"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Piksellarda vertikal xiralaştiriş radiusini oliş uçun xiralaştiriş omiliga "
+"köpaytiriladi."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7560,6 +7562,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Piksellarda asosiy xiralaştiriş radiusi, gorizontal va vertikal "
+"köpaytuvçilarga köpaytiriladi. 0 xiralaştiriş yöqligini bildiradi."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -18485,22 +18489,18 @@ msgstr ""
 "nusxalanadi."
 
 #: data/effects/mask_start_shape.xml:35 data/effects/shape.xml:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
-#| "channel, in that case this needs to be last."
+#, kde-format
 msgid ""
 "How to combine the alpha channel of the mask with the alpha channel of the "
 "clip. Only used when Use Threshold is off."
 msgstr ""
-"Alfa kanalini 0 ga stroboskop qiladi. Köp boqsa filtrlar alfa kanalini qayta "
-"yozadi, bunday holda bu oxirgi bölişi kerak."
+"Niqobning alfa kanalini klipning alfa kanali bilan qanday birlaştiriş. Faqat "
+"Boşağadan foydalaniş öçirilganda işlatiladi."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
-#, fuzzy, kde-format
-#| msgid "Write on clear,Maximum,Minimum,Add,Subtract"
+#, kde-format
 msgid "Overwrite,Maximum,Minimum,Add,Subtract"
-msgstr "Tozaga yoziş,Maksimum,Minimum,Qöşiş,Ayiriş"
+msgstr "Ustidan yoziş,Maksimum,Minimum,Qöşiş,Ayiriş"
 
 #: data/effects/mask_start_shape.xml:40 data/effects/shape.xml:37
 #, kde-format
@@ -18508,6 +18508,8 @@ msgid ""
 "Clip position where the mask starts. The effect is not applied before it, "
 "and a video mask plays from its first frame at this position."
 msgstr ""
+"Niqob boşlanadigan klip joylaşuvi. Undan oldin effekt qöllanilmaydi va video "
+"niqob uşbu joylaşuvda özining birinçi kadridan öynaladi."
 
 #: data/effects/mask_start_shape.xml:44 data/effects/shape.xml:41
 #, kde-format
@@ -18515,6 +18517,8 @@ msgid ""
 "Clip position where the mask ends, counted back from the end of the clip. "
 "The effect is not applied after it."
 msgstr ""
+"Niqob tugaydigan klip joylaşuvi, klip oxiridan orqaga hisoblanadi. Undan "
+"keyin effekt qöllanilmaydi."
 
 #: data/effects/mirror.xml:4
 #, kde-format
@@ -21363,10 +21367,9 @@ msgstr ""
 "barça kliplardan öçiradi."
 
 #: src/assets/assetpanel.cpp:97
-#, fuzzy, kde-format
-#| msgid "Create or edit a mask for this clip"
+#, kde-format
 msgid "Manage object masks for this clip"
-msgstr "Uşbu klip uçun niqob yaratiş yoki tahrirlaş"
+msgstr "Uşbu klip uçun obyekt niqoblarini boşqariş"
 
 #: src/assets/assetpanel.cpp:104
 #, kde-kuit-format
@@ -38073,15 +38076,14 @@ msgid "No item under timeline cursor in active track"
 msgstr "Faol trekdagi vaqt şkalasi kursori ostida element yöq"
 
 #: src/timeline2/view/timelinecontroller.cpp:573
-#, fuzzy, kde-format
-#| msgid "Cannot add effect %1 to master track"
+#, kde-format
 msgid "Cannot add a video composition on this track"
-msgstr "%1 effektini asosiy trekka qöşib bölmaydi"
+msgstr "Uşbu trekka video kompozitsiya qöşib bölmaydi"
 
 #: src/timeline2/view/timelinecontroller.cpp:575
 #, kde-format
 msgid "Cannot add an audio composition on this track"
-msgstr ""
+msgstr "Uşbu trekka audio kompozitsiya qöşib bölmaydi"
 
 #: src/timeline2/view/timelinecontroller.cpp:686
 #: src/timeline2/view/timelinecontroller.cpp:710

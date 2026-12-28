@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-24 22:10+0100\n"
+"PO-Revision-Date: 2026-12-26 21:06+0100\n"
 "Last-Translator: Gabriel Gazzán <gabcorreo@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -7655,6 +7655,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Intensidad del desenfoque horizontal, relativa al ancho de la imagen: 100% "
+"representará un radio de desenfoque del 10% del ancho de la imagen. 0% la "
+"ausencia de desenfoque horizontal."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7662,6 +7665,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Intensidad del desenfoque vertical, relativa a la altura de la imagen: 100% "
+"representará un radio de desenfoque del 10% de la altura de la imagen. 0% la "
+"ausencia de desenfoque vertical."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7669,29 +7675,23 @@ msgid "Preserve alpha"
 msgstr "Preservar alfa"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Permite crear un canal alfa para un clip, basado en un archivo externo"
+msgstr "En caso de estar activa, el canal alfa (opacidad) no será desenfocado."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Valores del video (reemplazado)"
+msgstr "Desenfoque de cuadro (obsoleto)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Permite medir los valores del video.<br>\n"
-"    Este efecto ha sido reemplazado por el efecto <em>frei0r.measure_pr0be</"
-"em>"
+"Permite definir independientemente desenfoques horizontal y vertical.<br>\n"
+"    Ha sido reemplazado por el efecto <em>Desenfoque de cuadro</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7703,6 +7703,8 @@ msgstr "Multiplicador horizontal"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Multiplicado por el Factor de desenfoque, para obtener el radio efectivo de "
+"desenfoque horizontal, en píxeles."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7714,6 +7716,8 @@ msgstr "Multiplicador vertical"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Multiplicado por el Factor de desenfoque, para obtener el radio efectivo de "
+"desenfoque vertical, en píxeles."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7726,6 +7730,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Radio base del desenfoque, en píxeles, multiplicado luego por los "
+"Multiplicadores horizontal y vertical. 0 significa ausencia de desenfoque."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -44815,6 +44821,3 @@ msgstr "%1m"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
-
-#~ msgid "BoxBlur"
-#~ msgstr "Desenfoque de cuadro"
