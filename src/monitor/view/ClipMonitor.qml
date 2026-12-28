@@ -183,7 +183,7 @@ Item {
                 id: audioView
                 monitorController: root.controller
                 timeScale: clipMonitorRuler.timeScale
-                forceVisible: thumbTimer.running || root.inLowerThird
+                forceVisible: thumbTimer.running || (root.inLowerThird && (root.controller.clipHasAV || root.controller.clipType === K.ClipType.Audio))
                 duration: root.duration
                 onZoomInRuler: xpos => clipMonitorRuler.zoomInRuler(xpos)
                 onZoomOutRuler: xpos => clipMonitorRuler.zoomOutRuler(xpos)
