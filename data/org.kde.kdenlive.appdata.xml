@@ -110,7 +110,7 @@
     <p xml:lang="it">Kdenlive è un'applicazione di editing video che supporta molti formati audio e video. Offre funzionalità avanzate di modifica, un assortimento di effetti e transizioni, correzione del colore, strumenti per la post-produzione audio e la sottotitolazione. In aggiunta, fornisce la flessibilità di produrre praticamente in qualsiasi formato tu desideri.</p>
     <p xml:lang="ka">Kdenlive ვიდეორედაქტორია ბევრი აუდიო და ვიდეოფორმატების მხარდაჭერით. ის გთავაზობთ დამატებითი ჩასწორების ფუნქციებს, მრავალ ეფექტსა და გადასვლას, ფერის შესწორებას, აუდიოს პოსტ-პროდაქშენს და სუბტიტრების მორგებას. დამატებით, ის გაძლევთ საშუალებას, დაარენდეროთ პრაქტიკულად ნებისმიერ ფორმატში, რომელსაც აირჩევთ.</p>
     <p xml:lang="lo">Kdenlive ແມ່ນແອັບພລິເຄຊັນຕັດຕໍ່ວິດີໂອທີ່ຮອງຮັບຮູບແບບສຽງ ແລະ ວິດີໂອທີ່ຫຼາກຫຼາຍ. ມັນມີຄຸນສົມບັດການຕັດຕໍ່ຂັ້ນສູງ, ເອັບເຟັກ ແລະ ການປ່ຽນຜ່ານ (transitions) ທີ່ຫຼາກຫຼາຍ, ການປັບແກ້ສີ, ການປັບແຕ່ງສຽງຫຼັງການຜະລິດ ແລະ ເຄື່ອງມືໃສ່ຄຳບັນຍາຍ. ນອກຈາກນັ້ນ, ມັນຍັງມີຄວາມຢືດຢຸ່ນໃນການເຣັນເດີ (render) ເປັນຮູບແບບຕ່າງໆແທບທຸກປະເພດຕາມທີ່ທ່ານຕ້ອງການ.</p>
-    <p xml:lang="lv">„Kdenlive“ ir video rediģēšanas programma ar daudzu audio un video formātu atbalstu. Tā sniedz plašas rediģēšanas iespējas, dažādus efektus un pārejas, krāsu korekcijas iespējas, skaņas pēcapstrādes un subtitru rīkus. Turklāt „Kdenlive“ ļauj renderēt praktiski jebkurā formātā pēc jūsu izvēles.</p>
+    <p xml:lang="lv">„Kdenlive“ ir video rediģēšanas lietotne ar daudzu audio un video formātu atbalstu. Tā sniedz plašas rediģēšanas iespējas, dažādus efektus un pārejas, krāsu korekcijas iespējas, skaņas pēcapstrādes un subtitru rīkus. Turklāt „Kdenlive“ ļauj renderēt praktiski jebkurā formātā pēc jūsu izvēles.</p>
     <p xml:lang="nl">Kdenlive is een toepassing voor video bewerken met ondersteuning voor vele audio- en videoformaten. Het biedt geavanceerde bewerkingsfuncties, een verscheidenheid aan effecten en transities, kleurcorrectie, audio nabewerking en hulpmiddelen voor ondertiteling. Bovendien levert het de flexibiliteit om te renderen in praktisch elk formaat van uw keuze.</p>
     <p xml:lang="pl">Kdenlive jest aplikacją do edytowania wideo z obsługą wielu formatów dźwięku i obrazu. Daje rozbudowane możliwości, wiele efektów i przejść, poprawianie barw, po-produkcję dźwięki oraz narzędzia do napisów. Dodatkowo, zapewnia możliwość zapisania do właściwie dowolnego formatu jaki sobie wybierzesz.</p>
     <p xml:lang="pt-BR">Kdenlive é um aplicativo de edição de vídeo com suporte para vários formatos de áudio e vídeo. Ele oferece recursos avançados de edição, uma variedade de efeitos e transições, correção de cores, pós-produção de áudio e ferramentas de legenda. Além disso, fornece a flexibilidade para renderizar em praticamente qualquer formato que você escolher.</p>
@@ -190,7 +190,7 @@
       <li xml:lang="it">Sequenze annidate</li>
       <li xml:lang="ka">ერთმანეთში ჩალაგებული მიმდევრობები</li>
       <li xml:lang="lo">ລຳດັບພາບຊ້ອນ (Nested Sequences)</li>
-      <li xml:lang="lv">Ievietotas sekvences</li>
+      <li xml:lang="lv">Ligzdotas sekvences</li>
       <li xml:lang="nl">Geneste sequenties</li>
       <li xml:lang="pl">Osadzone odcinki</li>
       <li xml:lang="pt-BR">Sequências aninhadas</li>
@@ -420,10 +420,12 @@
         <p xml:lang="he">שיפורים ויכולות חדשות:</p>
         <p xml:lang="it">Miglioramenti e nuove funzionalità:</p>
         <p xml:lang="ka">გაუმჯობესებანი და ახალი ფუნქციები:</p>
+        <p xml:lang="lv">Uzlabojumi un jaunas iespējas:</p>
         <p xml:lang="nl">Verbeteringen en nieuwe mogelijkheden:</p>
         <p xml:lang="pt-BR">Melhorias e novas funcionalidades:</p>
         <p xml:lang="ru">Улучшения и новые возможности:</p>
         <p xml:lang="sk">Vylepšenia a nové funkcie:</p>
+        <p xml:lang="sl">Izboljšave in nove funkcije:</p>
         <p xml:lang="tr">İyileştirmeler ve yeni özellikler:</p>
         <p xml:lang="uk">Удосконалення і нові можливості:</p>
         <p xml:lang="uz">Yaxşilanişlar va yangi funksiyalar:</p>
@@ -437,10 +439,12 @@
           <li xml:lang="he">עורך הכותרות: נוספה תמיכה בהסגה/ביצוע מחדש, העתקה/הדבקה וגרירת תמונות</li>
           <li xml:lang="it">Titolatrice: aggiunta del supporto Annulla/rifai, copia/incolla e rilascia immagine</li>
           <li xml:lang="ka">სუბტიტრები: დაემატა გაუქმება/გამეორების მხარდაჭერა, კოპირება/ჩასმა და გამოსახულების დაგდება</li>
+          <li xml:lang="lv">Titru redaktors: pievienots atsaukšanas/atkārtošanas atbalsts, kopēšana/ielīmēšana un attēlu nomešana</li>
           <li xml:lang="nl">Titelmaker: ongedaan maken/opnieuw doen, kopiëren/plakken en afbeelding loslaten toevoegen</li>
           <li xml:lang="pt-BR">Titulador: adição de suporte a desfazer/refazer, copiar/colar e inserção de imagens por arrastar e soltar</li>
           <li xml:lang="ru">Титры: добавлены отмена и повтор действий, копирование, вставка и перетаскивание изображений;</li>
           <li xml:lang="sk">Titulkovač: pridaná podpora vrátenia/opakovania, kopírovanie/vkladanie a pustenie obrázkov</li>
+          <li xml:lang="sl">Urejevalnik napisov: dodana podpora za razveljavitev/ponovitev, kopiranje/lepljenje in vstavljanje slik</li>
           <li xml:lang="tr">Başlıkçı: Geri Al/Yinele desteği, Kopyala/Yapıştır ve görsel sürükleme</li>
           <li xml:lang="uk">Титрування: додано підтримку скасовуванні і повторення дій, копіювання і встановлення, а також скидання зображення</li>
           <li xml:lang="uz">Sarlavha muharriri: bekor qiliş/qaytariş, nusxalaş/qöşiş va tasvir taşlaş qöllab-quvvatlovi qöşildi</li>
@@ -453,10 +457,12 @@
           <li xml:lang="he">עורך הכותרות: לאפשר מגוון סגנונות באותו מקטע טקסט</li>
           <li xml:lang="it">Titolatrice: permetti l'uso di più stili in ogni blocco di testo</li>
           <li xml:lang="ka">სუბტიტრები: ერთზე მეტი სტილის დაშვება თითოეულ ტექსტურ ბლოკში</li>
+          <li xml:lang="lv">Titru redaktors: atļauti vairāki stili katrā teksta blokā</li>
           <li xml:lang="nl">Titelmaker: meerdere stijlen in elk tekstblok toestaan</li>
           <li xml:lang="pt-BR">Titulador: permitir múltiplos estilos em cada bloco de texto</li>
           <li xml:lang="ru">Титры: поддержка нескольких стилей в каждом текстовом блоке;</li>
           <li xml:lang="sk">Titulkovač: viacero štýlov v každom textovom bloku</li>
+          <li xml:lang="sl">Urejevalnik napisov: omogočanje več slogov v posameznem besedilnem bloku</li>
           <li xml:lang="tr">Başlıkçı: Her bir metin blokunda birden çok stil</li>
           <li xml:lang="uk">Титрування: уможливлено декілька стилів у кожному текстовому блоці</li>
           <li xml:lang="uz">Sarlavha muharriri: har bir matn blokida bir neçta uslubga ruxsat berildi</li>
@@ -469,10 +475,12 @@
           <li xml:lang="he">עורך הכותרות: נתיבים יחסיים לתמונות</li>
           <li xml:lang="it">Titolatrice: percorsi relativi per le immagini</li>
           <li xml:lang="ka">სუბტიტრები: ფარდობითი ბილიკები გამოსახულებებისთვის</li>
+          <li xml:lang="lv">Titru redaktors: relatīvi ceļi attēliem</li>
           <li xml:lang="nl">Titelmaker: relatief pad voor afbeeldingen</li>
           <li xml:lang="pt-BR">Titulador: caminhos relativos para imagens</li>
           <li xml:lang="ru">Титры: относительные пути к изображениям;</li>
           <li xml:lang="sk">Titulkovač: relatívne cesty k obrázkom</li>
+          <li xml:lang="sl">Urejevalnik napisov: relativne poti slik</li>
           <li xml:lang="tr">Başlıkçı: Görseller için göreceli yollar</li>
           <li xml:lang="uk">Титрування: відносні шляхи до зображень</li>
           <li xml:lang="uz">Sarlavha muharriri: tasvirlar uçun nisbiy yöllar</li>
@@ -485,10 +493,12 @@
           <li xml:lang="he">קובץ מיזם: תמיכה משופרת בתיקיית מיזם</li>
           <li xml:lang="it">File di progetto: supporto migliorato per la cartella del progetto</li>
           <li xml:lang="ka">პროექტის ფაილი: გაუმჯობესდა პროექტის საქაღალდის მხარდაჭერა</li>
+          <li xml:lang="lv">Projekta datne: uzlabots projekta mapes atbalsts</li>
           <li xml:lang="nl">Projectbestand: verbeterde ondersteuning voor projectmap</li>
           <li xml:lang="pt-BR">Arquivo de projeto: suporte aprimorado para a pasta do projeto</li>
           <li xml:lang="ru">Файл проекта: улучшена поддержка папки проекта;</li>
           <li xml:lang="sk">Súbor projektu: vylepšená podpora priečinka projektu</li>
+          <li xml:lang="sl">Projektna datoteka: izboljšana podpora za projektno mapo</li>
           <li xml:lang="tr">Proje dosyası: Proje klasörü için iyileştirilmiş destek</li>
           <li xml:lang="uk">Файл проєкту: удосконалено підтримку теки проєкту</li>
           <li xml:lang="uz">Loyiha fayli: loyiha jildi uçun yaxşilangan qöllab-quvvatlaş</li>
@@ -501,10 +511,12 @@
           <li xml:lang="he">קובץ מיזם: נתיבים יחסיים לכל המדיה</li>
           <li xml:lang="it">File di progetto: percorsi relativi per tutti i file multimediali</li>
           <li xml:lang="ka">პროექტის ფაილი: ფარდობითი ბილიკები ყველა მედიისთვის</li>
+          <li xml:lang="lv">Projekta datne: relatīvi ceļi visai multividei</li>
           <li xml:lang="nl">Projectbestand: relatieve paden voor alle media</li>
           <li xml:lang="pt-BR">Arquivo de projeto: caminhos relativos para todas as mídias</li>
           <li xml:lang="ru">Файл проекта: относительные пути для всех медиафайлов;</li>
           <li xml:lang="sk">Súbor projektu: relatívne cesty pre všetky médiá</li>
+          <li xml:lang="sl">Projektna datoteka: relativne poti za vse medijske datoteke</li>
           <li xml:lang="tr">Proje dosyası: Tüm ortamlar için göreceli yollar</li>
           <li xml:lang="uk">Файл проєкту: відносні шляхи для усіх мультимедійних даних</li>
           <li xml:lang="uz">Loyiha fayli: barça media uçun nisbiy yöllar</li>
@@ -517,10 +529,12 @@
           <li xml:lang="he">קובץ מיזם: נתיבים יחסיים לכל המדיה</li>
           <li xml:lang="it">File di progetto: percorsi relativi per tutti i file multimediali</li>
           <li xml:lang="ka">პროექტის ფაილი: ფარდობითი ბილიკები ყველა მედიისთვის</li>
+          <li xml:lang="lv">Projekta datne: relatīvi ceļi visai multividei</li>
           <li xml:lang="nl">Projectbestand: relatieve paden voor alle media</li>
           <li xml:lang="pt-BR">Arquivo de projeto: caminhos relativos para todas as mídias</li>
           <li xml:lang="ru">Файл проекта: относительные пути для всех медиафайлов;</li>
           <li xml:lang="sk">Súbor projektu: relatívne cesty pre všetky médiá</li>
+          <li xml:lang="sl">Projektna datoteka: relativne poti za vse medijske datoteke</li>
           <li xml:lang="tr">Proje dosyası: Tüm ortamlar için göreceli yollar</li>
           <li xml:lang="uk">Файл проєкту: відносні шляхи для усіх мультимедійних даних</li>
           <li xml:lang="uz">Loyiha fayli: barça media uçun nisbiy yöllar</li>
@@ -533,10 +547,12 @@
           <li xml:lang="he">ציר זמן: נוסף מעברון התכופפות אוטומטי</li>
           <li xml:lang="it">Linea temporale: aggiunta della transizione Abbassamento automatico</li>
           <li xml:lang="ka">ქრონოლოგია: დაემატა ავტოდაქინგის გადასვლა</li>
+          <li xml:lang="lv">Laika josla: pievienota automātiskās pieklusināšanas (auto duck) pāreja</li>
           <li xml:lang="nl">Tijdlijn: automatische ducking-overgang toevoegen</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar transição de atenuação automática</li>
           <li xml:lang="ru">Монтажный стол: добавлен переход с автоматическим приглушением звука;</li>
           <li xml:lang="sk">Časová os: pridaný prechod automatického stlmenia</li>
+          <li xml:lang="sl">Časovnica: dodano samodejno umerjanje glasnosti</li>
           <li xml:lang="tr">Zaman akışı: Otomatik ses kısma geçişi</li>
           <li xml:lang="uk">Монтажний стіл: додано перехід автоматичного пірнання</li>
           <li xml:lang="uz">Vaqt şkalasi: avto pasaytiriş ötişi qöşildi</li>
@@ -549,10 +565,12 @@
           <li xml:lang="he">אפקטים: התאמת יחס של מקומות תמוניות מפתח</li>
           <li xml:lang="it">Effetti: ridimensiona le posizioni dei fotogrammi chiave</li>
           <li xml:lang="ka">ეფექტები: საკვანძო კადრის მდებარეობების თავიდან მასშტაბი</li>
+          <li xml:lang="lv">Efekti: atslēgkadru pozīciju pārmērogošana</li>
           <li xml:lang="nl">Effecten: posities van keyframe herschalen</li>
           <li xml:lang="pt-BR">Efeitos: redimensionar posições de quadros-chave</li>
           <li xml:lang="ru">Эффекты: масштабирование позиций ключевых кадров;</li>
           <li xml:lang="sk">Efekty: preškálovanie pozícií kľúčových snímok</li>
+          <li xml:lang="sl">Učinki: prilagodi položaje ključnih sličic</li>
           <li xml:lang="tr">Efektler: Anahtar kare konumlarını yeniden ölçekleme</li>
           <li xml:lang="uk">Ефекти: реалізовано перемасштабування позицій ключових кадрів</li>
           <li xml:lang="uz">Effektlar: kalit kadrlar joylaşuvini qayta masştablaş</li>
@@ -565,10 +583,12 @@
           <li xml:lang="he">ביצועים: מגוון שיפורים משמעותיים בפעולות על תמוניות מפתח והסגה/ביצוע מחדש</li>
           <li xml:lang="it">Prestazioni: numerosi miglioramenti significativi nelle prestazioni relative alle operazioni sui fotogrammi chiave e alle funzioni annulla/rifai</li>
           <li xml:lang="ka">წარმადობა: მრავალი შესამჩნევი წარმადობის გაუმჯობესება საკვანძო კადრის ოპერაციებზე და გაუქმება/გამეორებაზე</li>
+          <li xml:lang="lv">Veiktspēja: vairāki ievērojami veiktspējas uzlabojumi atslēgkadru darbībās un atsaukšanā/atkārtošanā</li>
           <li xml:lang="nl">Prestaties: diverse aanzienlijke prestatieverbeteringen bij keyframe-bewerkingen en de functionaliteit ongedaan maken/opnieuw doen</li>
           <li xml:lang="pt-BR">Desempenho: diversas melhorias notáveis ​​de desempenho em operações com quadros-chave e nas funções desfazer/refazer</li>
           <li xml:lang="ru">Производительность: заметно ускорены операции с ключевыми кадрами, отмена и повтор действий;</li>
           <li xml:lang="sk">Výkon: viacero výrazných zlepšení výkonu pri operáciách s kľúčovými snímkami a vrátení/opakovaní</li>
+          <li xml:lang="sl">Hitrost delovanja: več opaznih pohitritev pri operacijah s ključnimi sličicami in razveljavi/ponovi</li>
           <li xml:lang="tr">Başarım: Anahtar kare işlemleri ve Geri Al/Yinele işlemlerinde birden çok kayda değer başarım iyileştirmeleri</li>
           <li xml:lang="uk">Швидкодія: декілька помітних удосконалень швидкодії у діях із ключовими кадрами та скасування і повторення дій</li>
           <li xml:lang="uz">Samaradorlik: kalit kadr amallari va bekor qiliş/qaytarişda bir neçta sezilarli tezlik yaxşilanişlari</li>
@@ -590,6 +610,7 @@
         <p xml:lang="he">מהדורה שעיקרה תיקון תקלות ושיפור שימושיות, הנה כמה מהשיפורים</p>
         <p xml:lang="it">È principalmente una versione dedicata alla correzione di bug e al miglioramento dell'usabilità; ecco alcuni dei miglioramenti</p>
         <p xml:lang="ka">ძირითადად შეცდომების გამოსწორება და გამოყენებადობის გამოშვება, აქ არის რამდენიმე გაუმჯობესება</p>
+        <p xml:lang="lv">Galvenokārt kļūdu labojumu un lietojamības laidiens, te ir daži no uzlabojumiem</p>
         <p xml:lang="nl">Dit is voornamelijk een uitgave gericht op reparaties van fouten en gebruiksvriendelijkheid; hier zijn enkele van de verbeteringen</p>
         <p xml:lang="pt-BR">Esta é uma atualização focada principalmente em correções de bugs e usabilidade. Aqui estão algumas das melhorias:</p>
         <p xml:lang="ru">Этот выпуск в основном содержит исправления ошибок и изменения, делающие работу с программной удобнее. Далее перечислены некоторые из них.</p>
@@ -609,6 +630,7 @@
           <li xml:lang="he">ציר זמן: מתן אפשרות להעביר רצועות ולמעלה ולמטה</li>
           <li xml:lang="it">Linea temporale: viene permesso lo spostamento delle tracce in su e in giù</li>
           <li xml:lang="ka">ქრონოლოგია: ტრეკების ატანა/ჩამოტანის დაშვება</li>
+          <li xml:lang="lv">Laika josla: celiņus var pārvietot augšup un lejup</li>
           <li xml:lang="nl">Tijdlijn: tracks omhoog en omlaag verplaatsen</li>
           <li xml:lang="pt-BR">Linha do tempo: permitir mover faixas para cima e para baixo</li>
           <li xml:lang="ru">Монтажный стол: возможность перемещать дорожки вверх и вниз;</li>
@@ -627,6 +649,7 @@
           <li xml:lang="he">ציר זמן: להוסיף סמני טווח במרווחים</li>
           <li xml:lang="it">Linea temporale: i marcatori di intervallo vengono aggiunti automaticamente negli spazi vuoti</li>
           <li xml:lang="ka">ქრონოლოგია: შუალედის მარკერების ავტომატური დამატება</li>
+          <li xml:lang="lv">Laika josla: automātiski pievieno diapazona marķierus spraugās</li>
           <li xml:lang="nl">Tijdlijn: automatisch bereikmarkeringen toevoegen bij hiaten</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar automaticamente marcadores de intervalo nas lacunas</li>
           <li xml:lang="ru">Монтажный стол: автоматическое добавление маркеров диапазона в промежутках;</li>
@@ -645,6 +668,7 @@
           <li xml:lang="he">ציר זמן: נוספה אפשרות להוסיף סרטון באמצעות קוד הזמן המובנה שלו</li>
           <li xml:lang="it">Linea temporale: è stata aggiunto l'inserimento di una clip utilizzando il suo codice temporale incorporato</li>
           <li xml:lang="ka">ქრონოლოგია: დაემატა კლიპის ჩასმა მისი ჩაშენებული დროის კოდით</li>
+          <li xml:lang="lv">Laika josla: pievienota klipa ievietošana, izmantojot tajā iegulto laika kodu</li>
           <li xml:lang="nl">Tijdlijn: voeg een clip in met gebruik van de ingebedde tijdcode</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar clipe de inserção usando seu código de tempo incorporado</li>
           <li xml:lang="ru">Монтажный стол: возможность вставки клипа по его встроенному тайм-коду;</li>
@@ -663,6 +687,7 @@
           <li xml:lang="he">ציר זמן: נוספה אפשרות להחזיר את ראש הנגינה להתחלה לאחר עצירה</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per riportare l'indicatore di riproduzione nella posizione iniziale al termine</li>
           <li xml:lang="ka">ქრონოლოგია: დაემატა პარამეტრი გაჩერებისას დაკვრის მაჩვენებლის დასაწყისში გადასატანად</li>
+          <li xml:lang="lv">Laika josla: pievienota opcija apturot atgriezt atskaņošanas vietu sākuma pozīcijā</li>
           <li xml:lang="nl">Tijdlijn: optie toevoegen om de afspeelkop bij het stoppen naar de startpositie terug te zetten</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar opção para retornar o cursor de reprodução à posição inicial ao parar</li>
           <li xml:lang="ru">Монтажный стол: опция возврата указателя воспроизведения в начальную позицию при остановке;</li>
@@ -681,6 +706,7 @@
           <li xml:lang="he">ציר זמן: נוספה אפשרות לשכפל סרטון</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per duplicare una clip</li>
           <li xml:lang="ka">ქრონოლოგია: დაემატა პარამეტრი კლიპის დუბლირებისთვის</li>
+          <li xml:lang="lv">Laika josla: pievienota opcija dublēt klipu</li>
           <li xml:lang="nl">Tijdlijn: optie toevoegen om een ​​clip te dupliceren</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar opção para duplicar clipe</li>
           <li xml:lang="ru">Монтажный стол: опция дублирования клипа;</li>
@@ -699,6 +725,7 @@
           <li xml:lang="he">ציר זמן: מתן אפשרות להעביר סמני סרטונים עם העכבר</li>
           <li xml:lang="it">Linea temporale: viene permesso lo spostamento dei marcatori delle tracce col mouse</li>
           <li xml:lang="ka">ქრონოლოგია: კლიპის მარკერების თაგუნათი გადაადგილების ხარდაჭერა</li>
+          <li xml:lang="lv">Laika josla: klipu marķierus var pārvietot ar peli</li>
           <li xml:lang="nl">Tijdlijn: verplaatsen van clipmarkeringen met de muis mogelijk maken</li>
           <li xml:lang="pt-BR">Linha do tempo: permitir mover marcadores de clipe com o mouse</li>
           <li xml:lang="ru">Монтажный стол: возможность перемещения маркеров клипа с помощью мыши;</li>
@@ -717,6 +744,7 @@
           <li xml:lang="he">ציר זמן: נוספה אפשרות להעתיק את הבחירה לרצף חדש (מבלי לשנות את המקורי)</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per copiare la selezione in una nuova sequenza (senza modificare l'originale)</li>
           <li xml:lang="ka">ქრონოლოგია: დაემატა პარამეტრი მონიშნულის დასაკოპირებლად ახალ მიმდევრობაში (ორიგინალის ცვლილების გარეშე)</li>
+          <li xml:lang="lv">Laika josla: pievienota opcija kopēt atlasi uz jaunu sekvenci (nemainot oriģinālu)</li>
           <li xml:lang="nl">Tijdlijn: optie toevoegen om selectie naar een nieuwe sequentie te kopiëren (zonder het origineel te wijzigen)</li>
           <li xml:lang="pt-BR">Linha do tempo: adicionar opção de copiar a seleção para uma nova sequência (sem modificar a original)</li>
           <li xml:lang="ru">Монтажный стол: опция копирования выбранного в новую последовательность (без изменения оригинала);</li>
@@ -735,6 +763,7 @@
           <li xml:lang="he">ציר זמן: מעברון ברירת המחדל הוחלף להתמוססות מעתה כשהוא יודע לטפל בשקיפות בצורה נכונה</li>
           <li xml:lang="it">Linea temporale: la transizione predefinita passa a dissolvenza, dato che adesso alfa viene gestito correttamente </li>
           <li xml:lang="ka">ქრონოლოგია: ნაგულისხმევი გადასვლის გადართვა, რომ გაქრეს, რადგან ის ახლა ალფას სწორად აღიქვამს</li>
+          <li xml:lang="lv">Laika josla: noklusējuma pāreja nomainīta uz izšķīšanu, jo tā tagad pareizi apstrādā alfa kanālu</li>
           <li xml:lang="nl">Tijdlijn: wijzig de standaardovergang naar oplossen, nu deze correct met alfa omgaat.</li>
           <li xml:lang="pt-BR">Linha do tempo: alterar a transição padrão para "dissolver", agora que ela lida corretamente com o canal alfa</li>
           <li xml:lang="ru">Монтажный стол: использование перехода с наплывом по умолчанию (теперь прозрачность обрабатывается корректно);</li>
@@ -753,6 +782,7 @@
           <li xml:lang="he">מערבל שמע: shift ולחיצה כדי להאזין למגוון רצועות שנבחרו במצב פרטני</li>
           <li xml:lang="it">Mixer audio: in modalità solitaria fai clic tenendo premuto il tasto Maiusc per ascoltare più brani selezionati</li>
           <li xml:lang="ka">აუდიოს მიქსერი: Shift+წკაპი ერთზე მეტი მონიშნული ტრეკის სოლო რეჟიმში მოსასმენად</li>
+          <li xml:lang="lv">Audio mikseris: ar Shift+klikšķi var solo režīmā klausīties vairākus atlasītos celiņus</li>
           <li xml:lang="nl">Audiomixer: Shift-klik om naar meerdere geselecteerde sporen in solomodus te luisteren</li>
           <li xml:lang="pt-BR">Mixer de áudio: clicar com Shift para ouvir várias faixas selecionadas no modo solo</li>
           <li xml:lang="ru">Звуковой микшер: Shift + щелчок для прослушивания нескольких выбранных дорожек в режиме соло;</li>
@@ -771,6 +801,7 @@
           <li xml:lang="he">אפקטים: נוסף avfilter.curves (עקומות), מה שמאפשר לכוון את כל הערוצים באפקט אחד</li>
           <li xml:lang="it">Effetti: è stato aggiunto avfilter.curves, che permette di regolare tutti i canali in un unico effetto</li>
           <li xml:lang="ka">ეფექტი: დაემატა avfilter.curves. საშუალებას გაძლევთ, ყველა არხი ერთ ეფექტში გაასწოროთ</li>
+          <li xml:lang="lv">Efekti: pievienots avfilter.curves, kas ļauj vienā efektā regulēt visus kanālus</li>
           <li xml:lang="nl">Effecten: avfilter.curves toegevoegd, waarmee alle kanalen in één effect kunnen worden aangepast</li>
           <li xml:lang="pt-BR">Efeitos: adição do avfilter.curves, permitindo ajustar todos os canais em um único efeito</li>
           <li xml:lang="ru">Эффекты: добавлен эффект «avfilter.curves», позволяющий настроить все каналы в одном эффекте;</li>
@@ -789,6 +820,7 @@
           <li xml:lang="he">אפקטים: מסנן מפת מדרגים השתפר, מאפשר עד 32 נקודות עצירה במדרג</li>
           <li xml:lang="it">Effetti: è stato migliorato il filtro gradientmap, che permette fino a 32 punto di arresto del gradiente</li>
           <li xml:lang="ka">ეფექტები: გაუმჯობესდა ფილტრი gradientmap. ახლა მას შეუძლია 32 გაჩერება გრადიენტში</li>
+          <li xml:lang="lv">Efekti: uzlabots gradientmap filtrs, krāsu pārejā atļaujot līdz 32 pieturpunktiem</li>
           <li xml:lang="nl">Effecten: verbetering van het kleurverloopfilter, waardoor tot 32 stops in het verloop mogelijk zijn.</li>
           <li xml:lang="pt-BR">Efeitos: aprimoramento do filtro de mapa de gradiente, permitindo até 32 pontos de parada no gradiente</li>
           <li xml:lang="ru">Эффекты: улучшен фильтр карты градиента (допускается до 32 узлов градиента);</li>
@@ -807,6 +839,7 @@
           <li xml:lang="he">עורך הכותרות: נוספה העתקת/הדבקת פריטים</li>
           <li xml:lang="it">Titolatrice: sono state aggiunte la copia e l'incollaggio degli elementi</li>
           <li xml:lang="ka">სათაური: ელემენტების ჩასმა/კოპირება</li>
+          <li xml:lang="lv">Titru redaktors: pievienota vienumu kopēšana/ielīmēšana</li>
           <li xml:lang="nl">Titelmaker: kopiëren/plakken van items toevoegen</li>
           <li xml:lang="pt-BR">Titulador: adicionado recurso de copiar/colar itens</li>
           <li xml:lang="ru">Титры: добавлены копирование и вставка элементов;</li>
@@ -825,6 +858,7 @@
           <li xml:lang="he">עורך הכותרות: נוספה הצמדה לעצמים אחרים</li>
           <li xml:lang="it">Titolatrice: è stato aggiunto l'aggancio agli altri oggetti</li>
           <li xml:lang="ka">სათაური: სხვა ობიექტებზე მიმაგრების მხარდაჭერა</li>
+          <li xml:lang="lv">Titru redaktors: pievienota pielipšana pie citiem objektiem</li>
           <li xml:lang="nl">Titelmaker: uitlijning op andere objecten toevoegen</li>
           <li xml:lang="pt-BR">Titulador: adicionado ajuste (snapping) a outros objetos</li>
           <li xml:lang="ru">Титры: добавлена привязка к другим объектам;</li>
@@ -843,6 +877,7 @@
           <li xml:lang="he">עורך הכותרות: נוספו מרובעים עם פינות מעוגלות</li>
           <li xml:lang="it">Titolatrice: sono stati aggiunti dei rettangoli con gli angoli arrotondati</li>
           <li xml:lang="ka">სათაური: დაემატა მართკუთხედები მომრგვალებული კუთხეებით</li>
+          <li xml:lang="lv">Titru redaktors: pievienoti taisnstūri ar noapaļotiem stūriem</li>
           <li xml:lang="nl">Titelmaker: rechthoeken met afgeronde hoeken toevoegen</li>
           <li xml:lang="pt-BR">Titulador: adicionado retângulos com cantos arredondados</li>
           <li xml:lang="ru">Титры: добавлены прямоугольники со скруглёнными углами;</li>
@@ -861,6 +896,7 @@
           <li xml:lang="he">עורך הכותרות: בעת עריכת כותרת בציר הזמן, יש אפשרות לשמור אותה ככותרת חדשה בסל כדי לשנות את זאת בקלות</li>
           <li xml:lang="it">Titolatrice: nella modifica di un titolo nella linea temporale adesso è possibile salvarlo come titolo nel contenitore, per poterlo modificare facilmente</li>
           <li xml:lang="ka">სათაური: ქრონოლოგიის სათაურის ჩასწორებისას ახალ სათაურად შენახვის მხარდაჭერა, რომ მისი ჩასწორება იოლი იყოს</li>
+          <li xml:lang="lv">Titru redaktors: rediģējot laika joslas titru, to var saglabāt kā jaunu lādes titru, lai viegli mainītu tikai šo vienu</li>
           <li xml:lang="nl">Titelmaker: maak het bij het bewerken van een tijdlijntitel mogelijk deze als nieuwe titel in de opslagmap op te slaan, zodat alleen deze titel eenvoudig kan worden aangepast</li>
           <li xml:lang="pt-BR">Titulador: ao editar um título da linha do tempo, permitir salvá-lo como um novo título na cesta para modificar facilmente apenas essa instância</li>
           <li xml:lang="ru">Титры: при редактировании титра на монтажном столе его можно сохранить как новый титр из корзины, что позволяет с лёгкостью изменить только его.</li>
@@ -956,6 +992,7 @@
         <p xml:lang="he">זאת מהדורת תיקוני התקלות הראשונה לגרסת 24.02. חלק מהתיקונים שהכי ראוי לציין:</p>
         <p xml:lang="it">Questa è la prima versione di correzione dei bug per la versione 24.02. Alcune delle correzioni più importanti:</p>
         <p xml:lang="ka">ეს პირველი შეცდომების გასწორების გამოცემაა ვერსიისთვის 24.02. ზოგიერთი შესამჩნევი გასწორებული შეცდომაა:</p>
+        <p xml:lang="lv">Šis ir pirmais 24.02 versijas kļūdu labojumu laidiens. Daži no svarīgākajiem labojumiem:</p>
         <p xml:lang="nl">Dit is de eerste uitgave met reparaties van bugs voor versie 24.02. Enkele van de meest opvallende oplossingen:</p>
         <p xml:lang="pt-BR">Esta é a primeira versão de correção de bugs para a versão 24.02. Algumas das correções mais notáveis:</p>
         <p xml:lang="ru">Это первый выпуск с исправлениями для версии 24.02. Наиболее значимые исправления:</p>
@@ -978,6 +1015,7 @@
           <li xml:lang="he">תוקן גופן מעוות בחלקים מסוימים בממשק המשתמש</li>
           <li xml:lang="it">Correzione dei caratteri distorti in alcune parti dell'interfaccia utente</li>
           <li xml:lang="ka">გასწორდა დამახინჯებული ფონტი ინტერფეისის ზოგიერთ ნაწილში</li>
+          <li xml:lang="lv">Labots izkropļots fonts dažās saskarnes daļās</li>
           <li xml:lang="nl">Vervormde lettertypen in sommige delen van de gebruikersinterface corrigeren</li>
           <li xml:lang="pt-BR">Corrigido problema de distorção de fonte em algumas partes da interface do usuário</li>
           <li xml:lang="ru">Исправлено искажение шрифта в некоторых элементах интерфейса;</li>
@@ -998,6 +1036,7 @@
           <li xml:lang="he">תוקנה קריסה בעת עריכת מדרגים בעורך הכותרות</li>
           <li xml:lang="it">Correzione del crash durante la modifica dei gradienti nella titolatrice</li>
           <li xml:lang="ka">გასწორდა ავარიული დასრულება სუბტიტრებში გრადიენტების ჩასწორებისას</li>
+          <li xml:lang="lv">Labota avārija, rediģējot krāsu pārejas titru redaktorā</li>
           <li xml:lang="nl">Los het probleem op dat het bewerken van kleurverlopen in de titelpagina vastloopt</li>
           <li xml:lang="pt-BR">Corrigido o problema de travamento ao editar gradientes no editor de títulos</li>
           <li xml:lang="ru">Исправлено аварийное завершение при редактировании градиентов в титрах;</li>
@@ -1018,6 +1057,7 @@
           <li xml:lang="he">תוקנה בעיה שהוספת סרטונים מקובצים הייתה עלולה להזיז חיתוך קיים</li>
           <li xml:lang="it">Correzione all'aggiunta di una miscela alle clip raggruppate, che poteva spostare il taglio esistente</li>
           <li xml:lang="ka">გასწორდა შეცდომა, როცა დაჯგუფებული კლიპების დამატებას არსებული ამოჭრის გადაადგილება შეეძლო</li>
+          <li xml:lang="lv">Labots: sajaukšanas pievienošana grupētam klipam varēja pārvietot esošo griezumu</li>
           <li xml:lang="nl">Het probleem is opgelost dat het toevoegen van een mix aan een gegroepeerde clip de bestaande knipsel kon verschuiven.</li>
           <li xml:lang="pt-BR">Corrigido o problema em que adicionar uma mixagem a um clipe agrupado podia mover um corte existente</li>
           <li xml:lang="ru">Исправлено перемещение существующего разреза при добавлении микшера к сгруппированному клипу;</li>
@@ -1038,6 +1078,7 @@
           <li xml:lang="he">תוקנה העברה ומחיקה של פריט בודד בקבוצה</li>
           <li xml:lang="it">Correzione dello spostamento e dell'eliminazione di un singolo elemento in un gruppo</li>
           <li xml:lang="ka">გასწორდა ჯგუფში ერთი ელემენტის გადაადგილება და წაშლა</li>
+          <li xml:lang="lv">Labota atsevišķa vienuma pārvietošana un dzēšana grupā</li>
           <li xml:lang="nl">Het probleem met het verplaatsen en verwijderen van een enkel item in een groep is verholpen</li>
           <li xml:lang="pt-BR">Corrigido problema ao mover e excluir um único item em um grupo</li>
           <li xml:lang="ru">Исправлено перемещение и удаление одного элемента в группе;</li>
@@ -1058,6 +1099,7 @@
           <li xml:lang="he">תוקנה קריסה בכלי ריווח עם כתוביות מקובצות</li>
           <li xml:lang="it">Correzione del crash nello strumento spaziatore con i sottotitoli raggruppati</li>
           <li xml:lang="ka">გასწორდა ავარიული დასრულება დაჯგუფებული სუბტიტრების ხელსაწყოში</li>
+          <li xml:lang="lv">Labota avārija atstarpes rīkā ar grupētiem subtitriem</li>
           <li xml:lang="nl">Verhelp een crash in het hulpmiddel spacer bij het gebruik van gegroepeerde ondertitels</li>
           <li xml:lang="pt-BR">Corrigido problema que causava o fechamento inesperado do programa na ferramenta de espaçamento com legendas agrupadas</li>
           <li xml:lang="ru">Исправлено аварийное завершение при использовании инструмента «Интервал» с группированными субтитрами;</li>
@@ -1078,6 +1120,7 @@
           <li xml:lang="he">תוקנו מגוון תקלות על סרטוני רצף (שמירה שגויה של שינויים, כתוביות לא משוכפלות)</li>
           <li xml:lang="it">Correzione di vari problemi relativi alle sequenza di clip (salvataggio errato delle modifiche, sottotitoli non duplicati)</li>
           <li xml:lang="ka">გასწორდა ბევრი პრობლემა კლიპების განლაგებაზე (ცვლილებების არასწორი შენახვა, სუბტიტრების დუბლირების გარეშე)</li>
+          <li xml:lang="lv">Labotas vairākas problēmas ar sekvences klipiem (nepareizi saglabātas izmaiņas, nedublēti subtitri)</li>
           <li xml:lang="nl">Diverse problemen met sequentieclips opgelost (wijzigingen werden onjuist opgeslagen, ondertitels werden niet gedupliceerd)</li>
           <li xml:lang="pt-BR">Corrigidos diversos problemas em clipes de sequência (salvamento incorreto de alterações, legendas não duplicadas)</li>
           <li xml:lang="ru">Исправлены проблемы с клипами последовательности: некорректное сохранение изменений и недублируемые субтитры;</li>
@@ -1099,6 +1142,7 @@
           <li xml:lang="he">תוקנו מגוון תקלות עם כתוביות (ריבוי רצועות כתוביות לא נשמרו או הוצגו כראוי)</li>
           <li xml:lang="it">Correzione di vari problemi relativi ai sottotitoli (tracce multiple di sottotitoli non salvate, o non visualizzate correttamente)</li>
           <li xml:lang="ka">გასწორდა ბევრი პრობლემა სუბტიტრებთან (ერთზე მეტი სუბტიტრის ტრეკის შენახვა და ჩვენება არასწორად ხდებოდა)</li>
+          <li xml:lang="lv">Labotas vairākas problēmas ar subtitriem (vairāki subtitru celiņi netika pareizi saglabāti vai parādīti)</li>
           <li xml:lang="nl">Diverse problemen met ondertitels opgelost (meerdere ondertitelsporen werden niet correct opgeslagen of weergegeven).</li>
           <li xml:lang="pt-BR">Corrigidos diversos problemas com legendas (várias faixas de legendas não salvas ou exibidas corretamente)</li>
           <li xml:lang="ru">Исправлены различные проблемы с субтитрами:</li>
@@ -1339,7 +1383,7 @@
       <caption xml:lang="it">Modifica del tempo e transizioni nella stessa traccia</caption>
       <caption xml:lang="ka">დროის თავიდან ასახვა და გადასვლები იგივე ტრეკში</caption>
       <caption xml:lang="lo">ການປັບຄວາມໄວເວລາ ແລະ ການປ່ຽນຜ່ານໃນແທຣັກດຽວກັນ</caption>
-      <caption xml:lang="lv">Laika pārkartēšana ar viena celiņa pārejām</caption>
+      <caption xml:lang="lv">Laika pārkartēšana un viena celiņa pārejas</caption>
       <caption xml:lang="nl">Snelheid van video wijzigen (time remapping) en overgangen in dezelfde track</caption>
       <caption xml:lang="pl">Przemapowywanie czasu oraz przejścia w obrębie jednej ścieżki</caption>
       <caption xml:lang="pt-BR">Remapeamento de tempo e transições na mesma trilha</caption>
