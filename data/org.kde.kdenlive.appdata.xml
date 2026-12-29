@@ -677,7 +677,7 @@
           <li xml:lang="sv">Tidslinje: lägg till infoga klipp med dess inbäddade tidskod</li>
           <li xml:lang="tr">Zaman akışı: Klibi gömülü zaman kodunu kullanarak ekle/yerleştir</li>
           <li xml:lang="uk">Монтажний стіл: реалізовано додавання вставленого кліпу з використанням його вбудованої часової позначки</li>
-          <li xml:lang="uz">Vaqt şkalasi: ömatilgan taymkoddan foydalanib klip qöşiş imkoniyati qöşildi</li>
+          <li xml:lang="uz">Vaqt şkalasi: örnatilgan taymkoddan foydalanib klip qöşiş imkoniyati qöşildi</li>
           <li>Timeline: add option to return playhead to start position on stop</li>
           <li xml:lang="ar">الخط الزمني: إضافة خيار لإعادة مؤشر التشغيل إلى موضع البداية عند التوقف</li>
           <li xml:lang="bg">Времева линия: опция за връщане на курсора на възпроизвеждане в начална позиция при спиране</li>
@@ -867,7 +867,7 @@
           <li xml:lang="sv">Titelverktyg: lägg till låsning till andra objekt</li>
           <li xml:lang="tr">Başlıkçı: Diğer ögelere tutturmaya olanak tanı</li>
           <li xml:lang="uk">Титрування: додано прилипання до інших об'єктів</li>
-          <li xml:lang="uz">Sarlavha muharriri: boqsa obyektlarga yopişiş qöşildi</li>
+          <li xml:lang="uz">Sarlavha muharriri: boşqa obyektlarga yopişiş qöşildi</li>
           <li>Titler: add rectangles with rounded corners</li>
           <li xml:lang="ar">برنامج إضافة العناوين: إضافة مستطيلات ذات زوايا مدورة</li>
           <li xml:lang="bg">Редактор на заглавия: добавяне на правоъгълници с заоблени ъгли</li>
