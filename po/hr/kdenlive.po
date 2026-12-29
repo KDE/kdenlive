@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDENLIVE 0.7.2.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
 "PO-Revision-Date: 2009-05-21 12:03+0200\n"
 "Last-Translator:  <dbuday>\n"
 "Language-Team: Croatian <kde-i18n-doc@kde.org>\n"
@@ -2682,7 +2682,7 @@ msgstr "Komentar"
 #: data/effects/avfilter/avfilter_sobel.xml:9
 #, kde-format
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
 

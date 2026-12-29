@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bosnianuniversetranslation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
 "PO-Revision-Date: 2015-01-09 12:00+0100\n"
 "Last-Translator: Samir Ribic <samir.ribic@etf.unsa.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -2682,7 +2682,7 @@ msgstr "Komponente"
 #: data/effects/avfilter/avfilter_sobel.xml:9
 #, kde-format
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
 

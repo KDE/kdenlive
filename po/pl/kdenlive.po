@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
 "PO-Revision-Date: 2026-07-12 09:49+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -2702,11 +2702,14 @@ msgstr "Składniki"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Alpha,Y (Luminance),U (Chroma),V (Chroma),Red,Green,Blue,All"
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
+"Alfa,Y (Luminancja),U (Chroma),V (Chroma),Czerwony,Zielony,Niebieski,"
+"Wszystkie"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
 #, kde-format

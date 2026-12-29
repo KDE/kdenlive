@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
 "PO-Revision-Date: 2026-02-13 18:05+0100\n"
 "Last-Translator: anon <emil@wechler.eu>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -2765,11 +2765,12 @@ msgstr "Komponenten"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Red,Green,Blue,Luma"
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
-msgstr ""
+msgstr "Rot, Grün, Blau, Luma"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
 #, kde-format

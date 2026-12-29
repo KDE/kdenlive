@@ -9,10 +9,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nl\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
-"PO-Revision-Date: 2026-12-26 09:56+0100\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
+"PO-Revision-Date: 2026-12-28 18:04+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
-"Language-Team: \n"
+"Language-Team: Dutch <kde-i18n-nl@kde.org>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2718,9 +2718,12 @@ msgstr "Componenten"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+#| "Alpha"
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
 "Geen,Y (Lichtheid),U (Chroma rood-diff),YU,V (Chroma blauw-diff),YV,UV,Alles,"
@@ -34781,7 +34784,7 @@ msgstr "Back-up-bestanden voor %1 tonen"
 #: src/project/dialogs/guidecategories.cpp:31
 #, kde-format
 msgid "Project Bin Tags"
-msgstr "Project-bin Tags"
+msgstr "Projectmaptags"
 
 #: src/project/dialogs/guidecategories.cpp:34
 #, kde-format
@@ -34791,22 +34794,22 @@ msgstr "Tag verwijderen"
 #: src/project/dialogs/guidecategories.cpp:36
 #, kde-format
 msgid "Add a Project Bin tag"
-msgstr "Project-bin Tag toevoegen"
+msgstr "Projectmaptag toevoegen"
 
 #: src/project/dialogs/guidecategories.cpp:37
 #, kde-format
 msgid "Edit the selected Project Bin tag"
-msgstr "Bewerk geselecteerde Project-bin Tag"
+msgstr "Bewerk geselecteerde Projectmaptag"
 
 #: src/project/dialogs/guidecategories.cpp:38
 #, kde-format
 msgid "Delete the selected Project Bin tag"
-msgstr "Verwijder geselecteerde Project-bin Tag"
+msgstr "Verwijder geselecteerde Projectmaptag"
 
 #: src/project/dialogs/guidecategories.cpp:52
 #, kde-format
 msgid "Edit Project Bin Tag"
-msgstr "Bewerk Project-bin Tag"
+msgstr "Bewerk Projectmaptag"
 
 #: src/project/dialogs/guidecategories.cpp:52
 #, kde-format
@@ -34836,7 +34839,7 @@ msgstr "Categorie %1"
 #: src/project/dialogs/guidecategories.cpp:194
 #, kde-format
 msgid "Delete Project Bin Tag"
-msgstr "Verwijder Project-bin Tag"
+msgstr "Verwijder Projectmaptag"
 
 #: src/project/dialogs/guidecategories.cpp:194
 #, kde-format

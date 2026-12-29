@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-29 00:58+0000\n"
 "PO-Revision-Date: 2026-12-03 12:55+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -75,7 +75,7 @@ msgstr "Audio darajasini vizualizatsiya qiliş filtri"
 msgid ""
 "An audio visualization filter that draws an audio level meter on the image."
 msgstr ""
-"Tasvirga audio darajasi ölçagiçini çizatigan audio vizualizatsiya filtri."
+"Tasvirga audio darajasi ölçagiçini çizadigan audio vizualizatsiya filtri."
 
 #: data/effects/audiolevelgraph.xml:8 data/effects/audiospectrum.xml:9
 #: data/effects/gpsgraphic.xml:32
@@ -101,7 +101,7 @@ msgstr "Segment,Ustun"
 #: src/monitor/monitor.cpp:444
 #, kde-format
 msgid "Background Color"
-msgstr "Qöşimça orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #: data/effects/audiolevelgraph.xml:14
 #, kde-format
@@ -183,7 +183,7 @@ msgstr "Tölqin şakllari çiziladigan töğri törtburçakni belgilaydi."
 #: data/effects/avfilter/avfilter_waveform.xml:20
 #, kde-format
 msgid "Mirror"
-msgstr "Gorizontal aks ettiriş"
+msgstr "Aks ettiriş"
 
 #: data/effects/audiolevelgraph.xml:42 data/effects/audiospectrum.xml:39
 #, kde-format
@@ -329,7 +329,7 @@ msgstr "Audio spektri filtri"
 #, kde-format
 msgid ""
 "An audio visualization filter that draws an audio spectrum on the image."
-msgstr "Tasvirga audio spektrini çizatigan audio vizualizatsiya filtri."
+msgstr "Tasvirga audio spektrini çizadigan audio vizualizatsiya filtri."
 
 #: data/effects/audiospectrum.xml:10
 #, kde-format
@@ -407,14 +407,16 @@ msgstr ""
 #: data/effects/audiospectrum.xml:50
 #, kde-format
 msgid "Points"
-msgstr "Oçkolar"
+msgstr "Nuqtalar"
 
 #: data/effects/audiospectrum.xml:51
 #, kde-format
 msgid ""
 "The number of bands to draw in the spectrum. Each band shows up as a data "
 "point in the graph."
-msgstr "Spektrda çiziladigan diapazonlar soni."
+msgstr ""
+"Spektrda çiziladigan diapazonlar soni. Har bir diapazon grafikda maʼlumot "
+"nuqtasi sifatida körsatiladi."
 
 #: data/effects/audiospectrum.xml:54 data/effects/dance.xml:8
 #, kde-format
@@ -464,7 +466,12 @@ msgid ""
 "be buffered from previous frames to fill the window. The buffering is "
 "performed as a sliding window so that the most recent samples are always "
 "transformed."
-msgstr "FFT bajariladigan namunalar soni."
+msgstr ""
+"FFT bajariladigan namunalar soni. Agar oyna ölçami kadrdagi namunalar "
+"sonidan kam bölsa, ortiqça namunalar eʼtiborga olinmaydi. Agar oyna ölçami "
+"kadrdagi namunalar sonidan köp bölsa, oynani töldiriş uçun avvalgi "
+"kadrlardan namunalar buferlanadi. Buferlaş sirpanuvçi oyna sifatida "
+"bajariladi, şuning uçun har doim eng sönggi namunalar özgartiriladi."
 
 #: data/effects/audiowave.xml:4
 #, kde-format
@@ -783,13 +790,13 @@ msgstr "LFO tezligi"
 #: data/effects/avfilter/avfilter_limiter.xml:4
 #, kde-format
 msgid "Limiter"
-msgstr "Çeklagię (Limiter)"
+msgstr "Çeklagiç (Limiter)"
 
 #: data/effects/avfilter/avfilter_alimiter.xml:5
 #: data/effects/avfilter/avfilter_aphaser.xml:5
 #, kde-format
 msgid "Audio lookahead limiter."
-msgstr "Oldindan köradigan audio çeklagię."
+msgstr "Oldindan köradigan audio çeklagiç."
 
 #: data/effects/avfilter/avfilter_alimiter.xml:23
 #, kde-format
@@ -818,7 +825,9 @@ msgid ""
 "all-pass filter changes the audio’s frequency to phase relationship without "
 "changing its frequency to amplitude relationship."
 msgstr ""
-"Markaziy çastota va filtr kengligiga ega ikki qutbli all-pass filtrni qöllaş."
+"Markaziy çastota va filtr kengligiga ega ikki qutbli all-pass filtrni "
+"qöllaş. All-pass filtri audioning çastota-amplituda nisbatini özgartirmasdan "
+"çastota-faza nisbatini özgartiradi."
 
 #: data/effects/avfilter/avfilter_allpass.xml:8
 #: data/effects/avfilter/avfilter_bandpass.xml:8
@@ -1185,8 +1194,11 @@ msgid ""
 "gain = Q) instead of the default: constant 0dB peak gain. The filter roll "
 "off at 6dB per octave (20dB per decade). "
 msgstr ""
-"Markaziy çastota va tarmoqli kenglikka ega ikki qutbli Battervort diapazon "
-"ötkazuvçi filtrini qöllaş. "
+"Markaziy çastota va (3 dB nuqtali) tarmoqli kenglikka ega ikki qutbli "
+"Battervort diapazon ötkazuvçi filtrini qöllaş. CSG parametri sukut böyiça "
+"doimiy 0 dB çöqqi kuçaytirişi örniga doimiy etak kuçaytirişini (çöqqi "
+"kuçaytirişi = Q) tanlaydi. Filtr oktavasiga 6 dB (dekadasiga 20 dB) "
+"pasayadi. "
 
 #: data/effects/avfilter/avfilter_bandpass.xml:11
 #, kde-format
@@ -1205,8 +1217,9 @@ msgid ""
 "(3dB-point) band-width. The filter roll off at 6dB per octave (20dB per "
 "decade)."
 msgstr ""
-"Markaziy çastota va tarmoqli kenglikka ega ikki qutbli Battervort diapazon "
-"tösuvçi filtrini qöllaş."
+"Markaziy çastota va (3 dB nuqtali) tarmoqli kenglikka ega ikki qutbli "
+"Battervort diapazon tösuvçi filtrini qöllaş. Filtr oktavasiga 6 dB "
+"(dekadasiga 20 dB) pasayadi."
 
 #: data/effects/avfilter/avfilter_bass.xml:4
 #, kde-format
@@ -1220,8 +1233,9 @@ msgid ""
 "shelving filter with a response similar to that of a standard hi-fi’s tone-"
 "controls. This is also known as shelving equalisation (EQ)"
 msgstr ""
-"Audioning bas (past) çastotalarini ikki qutbli tokça filtri yordamida "
-"kuçaytiriş yoki pasaytiriş (EQ)."
+"Standart hi-fi ohang boşqaruvi javobiga öxşaş xususiyatga ega ikki qutbli "
+"tokça filtri yordamida audioning bas (past) çastotalarini kuçaytiriş yoki "
+"pasaytiriş. Bu tokçali ekvalayzer (EQ) sifatida ham tanilgan."
 
 #: data/effects/avfilter/avfilter_bass.xml:8
 #: data/effects/avfilter/avfilter_compand.xml:20
@@ -1358,7 +1372,7 @@ msgstr "Rang kuçi"
 #: data/effects/avfilter/avfilter_boxblur.xml:21
 #, kde-format
 msgid "How many times should the boxblur be applied to chroma"
-msgstr "Ranggga quti xiralaşi neça marta qöllanişi kerak"
+msgstr "Rangga quti xiralaşi neça marta qöllanişi kerak"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:24
 #, kde-format
@@ -1459,12 +1473,12 @@ msgstr "Barça kadrlarni,Faqat çiziqli kadrlarni"
 #: data/effects/avfilter/avfilter_cas.xml:4
 #, kde-format
 msgid "Contrast Adaptive Sharpen"
-msgstr "Kontrastga moslaşuvçan keskinlaştiş"
+msgstr "Kontrastga moslaşuvçan keskinlaştiriş"
 
 #: data/effects/avfilter/avfilter_cas.xml:5
 #, kde-format
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
-msgstr "Video oqimga kontrastga moslaşuvçan keskinlaştiş filtrini qöllaş."
+msgstr "Video oqimga kontrastga moslaşuvçan keskinlaştiriş filtrini qöllaş."
 
 #: data/effects/avfilter/avfilter_cas.xml:8
 #: data/effects/avfilter/avfilter_crossfeed.xml:10
@@ -1486,7 +1500,7 @@ msgstr "Kuç"
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
 msgid "Set the sharpening strength."
-msgstr "Keskinlaştiş kuçini belgilaş."
+msgstr "Keskinlaştiriş kuçini belgilaş."
 
 #: data/effects/avfilter/avfilter_chromahold.xml:4
 #, kde-format
@@ -2365,8 +2379,15 @@ msgid ""
 "specified number of attacks and decays is lower than number of channels, the "
 "last set attack/decay will be used for all remaining channels."
 msgstr ""
-"Har bir kanal uçun soniyalardagi hujum va söniş vaqtlari röyxati. Odatiy "
-"qiymat: hujum 0.3 s, söniş 0.8 s."
+"Kiriş signalining oniy darajasi tovuş balandligini aniqlaş uçun "
+"örtaçalanadigan har bir kanal uçun soniyalardagi vaqtlar röyxati. Hujum "
+"tovuş balandligining oşişini, söniş esa pasayişini anglatadi. Köpinça "
+"holatlarda hujum vaqti (audioning balandroq bölişiga reaksiya) söniş "
+"vaqtidan qisqaroq bölişi kerak, çunki inson quloği tösatdan baland audioning "
+"paydo bölişiga tösatdan pasayişdan köra sezgirroqdir. Hujum uçun odatiy "
+"qiymat 0.3 soniya, söniş uçun esa 0.8 soniya. Agar belgilangan hujum va "
+"sönişlar soni kanallar sonidan kam bölsa, qolgan barça kanallar uçun oxirgi "
+"örnatilgan hujum/söniş qiymati işlatiladi."
 
 #: data/effects/avfilter/avfilter_compand.xml:12
 #, kde-format
@@ -2390,7 +2411,7 @@ msgid ""
 "function. This allows for easy adjustment of the overall gain."
 msgstr ""
 "Uzatiş funksiyasining barça nuqtalariga qöllanadigan dB dagi qöşimça "
-"kuçaytirişni belgilaş."
+"kuçaytirişni belgilaş. Bu umumiy kuçaytirişni oson sozlaş imkonini beradi."
 
 #: data/effects/avfilter/avfilter_compand.xml:24
 #, kde-format
@@ -2406,8 +2427,11 @@ msgid ""
 "before the companding has begun to operate. A typical value for audio which "
 "is initially quiet is -90 dB."
 msgstr ""
-"Filtrlaş boşlanganda har bir kanal uçun dB dagi boşlanğiç tovuş balandligini "
-"belgilaş (odatda -90 dB)."
+"Filtrlaş boşlanganda har bir kanal uçun qabul qilinadigan dB dagi boşlanğiç "
+"tovuş balandligini belgilaş. Bu foydalanuvçiga dastlab nominal darajani "
+"kiritiş imkonini beradi, masalan, kompandlaş işlay boşlaşidan oldin "
+"boşlanğiç signal darajalariga juda katta kuçaytiriş qöllanilmasligi uçun. "
+"Dastlab jim bölgan audio uçun odatiy qiymat -90 dB ni taşkil qiladi."
 
 #: data/effects/avfilter/avfilter_compensationdelay.xml:4
 #, kde-format
@@ -2472,7 +2496,9 @@ msgstr "Santimetr masofa"
 #, kde-format
 msgid ""
 "Set cm distance. This is compensation distance for tightening distance setup."
-msgstr "Santimetr masofani belgilaş."
+msgstr ""
+"Santimetr masofani belgilaş. Bu masofani aniqroq sozlaş uçun kompensatsiya "
+"masofasidir."
 
 #: data/effects/avfilter/avfilter_compensationdelay.xml:19
 #, kde-format
@@ -2483,7 +2509,9 @@ msgstr "Metr masofa"
 #, kde-format
 msgid ""
 "Set meters distance. This is compensation distance for hard distance setup."
-msgstr "Metr masofani belgilaş."
+msgstr ""
+"Metr masofani belgilaş. Bu masofani qattiq sozlaş uçun kompensatsiya "
+"masofasidir."
 
 #: data/effects/avfilter/avfilter_compensationdelay.xml:23
 #, kde-format
@@ -2666,9 +2694,12 @@ msgstr "Komponentlar"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+#| "Alpha"
 msgid ""
-"None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
+"None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr "Yöq,Y (Yoruğlik),U (Qizil-farq),YU,V (Kök-farq),YV,UV,Barçasi,Alfa"
 
@@ -2702,7 +2733,7 @@ msgstr "Şaffoflik"
 #: data/effects/avfilter/avfilter_datascope.xml:32 data/effects/timer.xml:56
 #, kde-format
 msgid "Format"
-msgstr "Format qiliş"
+msgstr "Format"
 
 #: data/effects/avfilter/avfilter_datascope.xml:33
 #, kde-format
@@ -2786,12 +2817,14 @@ msgstr ""
 msgid ""
 "Set the DC shift, allowed range is [-1, 1]. It indicates the amount to shift "
 "the audio."
-msgstr "DC siljişini belgilaş, ruxsat etilgan diapazon [-1, 1]."
+msgstr ""
+"DC siljişini belgilaş, ruxsat etilgan diapazon [-1, 1]. U audioni qançaga "
+"siljitişni körsatadi."
 
 #: data/effects/avfilter/avfilter_dcshift.xml:14
 #, kde-format
 msgid "Limiter gain"
-msgstr "Çeklagię kuçaytirişi"
+msgstr "Çeklagiç kuçaytirişi"
 
 #: data/effects/avfilter/avfilter_dcshift.xml:15
 #, kde-format
@@ -2799,8 +2832,8 @@ msgid ""
 "Optional. It should have a value much less than 1 (e.g. 0.05 or 0.02) and is "
 "used to prevent clipping."
 msgstr ""
-"Ixtiyoriy. Kesilişning oldini oliş uçun 1 dan ança kiçik bölişi kerak "
-"(masalan, 0.05)."
+"Ixtiyoriy. Kesilişning oldini oliş uçun 1 dan ança kiçik qiymatga ega bölişi "
+"kerak (masalan, 0.05 yoki 0.02)."
 
 #: data/effects/avfilter/avfilter_dctdnoiz.xml:4
 #, kde-format
@@ -2843,7 +2876,10 @@ msgstr "Zolaqlanişni olib taşlaş (Deband)"
 msgid ""
 "Remove banding artifacts from input video. It works by replacing banded "
 "pixels with average value of referenced pixels"
-msgstr "Kiriş videodan zolaqlaniş artefaktlarini olib taşlaş."
+msgstr ""
+"Kiriş videodan zolaqlaniş artefaktlarini olib taşlaş. U zolaqlangan "
+"piksellarni tayanç piksellarning örtaça qiymati bilan almaştiriş orqali "
+"işlaydi."
 
 #: data/effects/avfilter/avfilter_deband.xml:8
 #, kde-format
@@ -2911,7 +2947,7 @@ msgid ""
 "direction 0°, -180°, or -360° will pick only pixels on same row and -90° "
 "will pick only pixels on same column"
 msgstr ""
-"Törtta piksel soliştiladigan yönalişni darajalarda belgilaydi.<br>\n"
+"Törtta piksel soliştiriladigan yönalişni darajalarda belgilaydi.<br>\n"
 "Agar musbat bölsa, 0 dan belgilangan yönalişgaça tasodifiy yönaliş "
 "tanlanadi. Agar manfiy bölsa, aniq mutlaq qiymat tanlanadi. Masalan, 0°, "
 "-180° yoki -360° yönalişi faqat bir qatordagi piksellarni, -90° esa faqat "
@@ -2976,7 +3012,7 @@ msgstr "Filtr kuçi"
 #: data/effects/avfilter/avfilter_deblock.xml:9
 #, kde-format
 msgid "Weak,Strong"
-msgstr "Kuşsiz,Kuçli"
+msgstr "Kuçsiz,Kuçli"
 
 #: data/effects/avfilter/avfilter_deblock.xml:15
 #: data/effects/avfilter/avfilter_smartblur.xml:48
@@ -3033,12 +3069,12 @@ msgstr "Vaqtli Luma çegarasi"
 #: data/effects/avfilter/avfilter_dedot.xml:18
 #, kde-format
 msgid "Temporal Chroma Variation"
-msgstr "Vaqtli Chroma özgarişi"
+msgstr "Vaqtli Xroma özgarişi"
 
 #: data/effects/avfilter/avfilter_dedot.xml:21
 #, kde-format
 msgid "Temporal Chroma Threshold"
-msgstr "Vaqtli Chroma çegarasi"
+msgstr "Vaqtli Xroma çegarasi"
 
 #: data/effects/avfilter/avfilter_deesser.xml:4
 #, kde-format
@@ -3172,7 +3208,7 @@ msgstr "Neyron tarmoqlar asosida kiriş rasm/videodagi yomğirni olib taşlaş"
 #: data/effects/avfilter/avfilter_sr.xml:8
 #, kde-format
 msgid "DNN Backend"
-msgstr "DNN orqa foni"
+msgstr "DNN bekendi"
 
 #: data/effects/avfilter/avfilter_derain.xml:9
 #: data/effects/avfilter/avfilter_sr.xml:9
@@ -3654,7 +3690,7 @@ msgid ""
 msgstr ""
 "Ikki qutbli çöqqi ekvalayzer (EQ) filtrini qöllaydi. Bu filtr yordamida "
 "tanlangan çastota va uning atrofidagi signal darajasini oşiriş yoki "
-"pasaytiriş mumkin, boqsa barça çastotalar esa (tasmali ötkazuvçi va tasmali "
+"pasaytiriş mumkin, boşqa barça çastotalar esa (tasmali ötkazuvçi va tasmali "
 "töxtatuvçi filtrlardan farqli ravişda) özgarişsiz qoladi."
 
 #: data/effects/avfilter/avfilter_equalizer.xml:11
@@ -3796,7 +3832,7 @@ msgid ""
 "Add <em>previous</em> frame<br>\n"
 "        for temporal denoising"
 msgstr ""
-"Vaqtinça şovqinni pasaytiriş uçun<br>\n"
+"Vaqtli şovqinni pasaytiriş uçun<br>\n"
 "        <em>avvalgi</em> kadrni qöşiş"
 
 #: data/effects/avfilter/avfilter_fftdnoiz.xml:36
@@ -3805,7 +3841,7 @@ msgid ""
 "Add <em>next</em> frame<br>\n"
 "        for temporal denoising"
 msgstr ""
-"Vaqtinça şovqinni pasaytiriş uçun<br>\n"
+"Vaqtli şovqinni pasaytiriş uçun<br>\n"
 "        <em>keyingi</em> kadrni qöşiş"
 
 #: data/effects/avfilter/avfilter_fftfilt.xml:4
@@ -3816,7 +3852,7 @@ msgstr "FFT asosidagi FIR"
 #: data/effects/avfilter/avfilter_fftfilt.xml:5
 #, kde-format
 msgid "Apply arbitrary expressions to samples in frequency domain"
-msgstr "Çastota sohasidagi namunalarğa ixtiyoriy ifodalarni qöllaş"
+msgstr "Çastota sohasidagi namunalarga ixtiyoriy ifodalarni qöllaş"
 
 #: data/effects/avfilter/avfilter_fftfilt.xml:8
 #, kde-format
@@ -4056,7 +4092,7 @@ msgstr "Har N kadrda bitta kadrni tanlaş"
 #: data/effects/avfilter/avfilter_framestep.xml:8
 #, kde-format
 msgid "One frame every"
-msgstr "Har bir kadr oraligi"
+msgstr "Har bir kadr oraliği"
 
 #: data/effects/avfilter/avfilter_fspp.xml:4
 #, kde-format
@@ -4498,12 +4534,12 @@ msgstr "Fazoviy rangdorlik kuçi"
 #: data/effects/avfilter/avfilter_hqdn3d.xml:14
 #, kde-format
 msgid "Temporal Luma Strength"
-msgstr "Vaqtinça yorqinlik kuçi"
+msgstr "Vaqtli yorqinlik kuçi"
 
 #: data/effects/avfilter/avfilter_hqdn3d.xml:17
 #, kde-format
 msgid "Temporal Chroma Strength"
-msgstr "Vaqtinça rangdorlik kuçi"
+msgstr "Vaqtli rangdorlik kuçi"
 
 #: data/effects/avfilter/avfilter_hqx.xml:4
 #, kde-format
@@ -4828,7 +4864,7 @@ msgstr "Ikki tomonlama keskinlaştirişni yoqiş"
 #: data/effects/avfilter/avfilter_kirsch.xml:4
 #, kde-format
 msgid "Kirsch"
-msgstr "Kirsch"
+msgstr "Kirsç"
 
 #: data/effects/avfilter/avfilter_kirsch.xml:5
 #, kde-format
@@ -5595,7 +5631,7 @@ msgstr "Ötkazib yuboriş"
 #: data/effects/avfilter/avfilter_photosensitivity.xml:17
 #, kde-format
 msgid "Set pixels to skip when sampling frames"
-msgstr "Kadrlardan namuna olişda ötkaşib yuboriladigan piksellarni belgilaş"
+msgstr "Kadrlardan namuna olişda ötkazib yuboriladigan piksellarni belgilaş"
 
 #: data/effects/avfilter/avfilter_photosensitivity.xml:20
 #, kde-format
@@ -6305,7 +6341,7 @@ msgid ""
 "Acoustics Research Institute (ARI) of the Austrian Academy of Sciences. "
 msgstr ""
 "SOFAlizer quloqçinlar orqali binaural tinglaş uçun foydalanuvçi atrofida "
-"virtual karnaylar yaratişda boşa oid uzatiş funksiyalaridan (HRTF) "
+"virtual karnaylar yaratişda boşga oid uzatiş funksiyalaridan (HRTF) "
 "foydalanadi (9 kanalgaça bölgan audio formatlar qöllab-quvvatlanadi). HRTF-"
 "lar SOFA fayllarida saqlanadi (maʼlumotlar bazasi uçun http://www."
 "sofacoustics.org/ ga qarang). SOFAlizer Avstriya Fanlar Akademiyasining "
@@ -6469,7 +6505,7 @@ msgid ""
 "converting M/S stereo recordings to L/R signal while having control over the "
 "parameters or spreading the stereo image of master track. "
 msgstr ""
-"Bu filtr stereo signallarni boqariş, parametrlarni nazorat qilgan holda M/S "
+"Bu filtr stereo signallarni boşqariş, parametrlarni nazorat qilgan holda M/S "
 "stereo yozuvlarini L/R signaliga aylantiriş yoki asosiy trekning stereo "
 "tasvirini kengaytiriş uçun qulay vositalarga ega. "
 
@@ -7395,8 +7431,7 @@ msgstr ""
 #, kde-format
 msgid "Send frame,Send field,Send frame nospatial,Send field nospatial"
 msgstr ""
-"Kadr yuboriş,Maydon yuboriş,Fazoviy bösiz kadr yuboriş,Fazoviy bösiz maydon "
-"yuboriş"
+"Kadr yuboriş,Maydon yuboriş,Fazosiz kadr yuboriş,Fazosiz maydon yuboriş"
 
 #: data/effects/avfilter/avfilter_yadif.xml:13
 #, kde-format
@@ -7421,7 +7456,7 @@ msgstr "Yaqinlaştiriş va panorama effektini qöllaş"
 #: src/project/dialogs/slideshowclip.cpp:66 src/titler/titlewidget.cpp:420
 #, kde-format
 msgid "Zoom"
-msgstr "Massştab"
+msgstr "Masştab"
 
 #: data/effects/avfilter/avfilter_zoompan.xml:11
 #: data/effects/frei0r/frei0r_flarefx.xml:8
@@ -7603,7 +7638,7 @@ msgstr "Stereodan monoga"
 #: data/effects/channelcopy.xml:5
 #, kde-format
 msgid "Copy one channel to another"
-msgstr "Bir kanalni boqasiga nusxalaş"
+msgstr "Bir kanalni boşqasiga nusxalaş"
 
 #. i18n: ectx: property (text), widget (QLabel, fromLabel)
 #. i18n: ectx: property (text), widget (QLabel, caption_convert_framerate_label2)
@@ -7708,7 +7743,7 @@ msgstr "Kanallarni stereoga nusxalaş"
 #: data/effects/copychannelstostereo.xml:5
 #, kde-format
 msgid "Copy one audio channel to another."
-msgstr "Bir audio kanalni boqasiga nusxalaş."
+msgstr "Bir audio kanalni boşqasiga nusxalaş."
 
 #: data/effects/copychannelstostereo.xml:8
 #, kde-format
@@ -8875,7 +8910,7 @@ msgstr ""
 #: src/ui/wipeval_ui.ui:172
 #, kde-format
 msgid "End"
-msgstr "End"
+msgstr "Yakuni"
 
 #: data/effects/frei0r/frei0r_bigsh0t_eq_cap.xml:24
 #, kde-format
@@ -10517,7 +10552,7 @@ msgstr "Defish (Baliq közini tuzatiş)"
 #: data/effects/frei0r/frei0r_defish0r.xml:5
 #, kde-format
 msgid "Non rectilinear lens mappings"
-msgstr "Töğri çiziqli bölmağan linza xaritalari"
+msgstr "Töğri çiziqli bölmagan linza xaritalari"
 
 #: data/effects/frei0r/frei0r_defish0r.xml:11
 #, kde-format
@@ -10535,7 +10570,7 @@ msgstr "Ekvidistant,Ortografik,Teng maydonli,Stereografik"
 #: src/ui/colorplaneexport_ui.ui:78 src/widgets/dragvalue.cpp:730
 #, kde-format
 msgid "Scaling"
-msgstr "Massştablaş"
+msgstr "Masştablaş"
 
 #: data/effects/frei0r/frei0r_defish0r.xml:19
 #, kde-format
@@ -10645,13 +10680,13 @@ msgstr "Fazoviy filtrlaş miqdori"
 #: data/effects/frei0r/frei0r_hqdn3d.xml:13
 #, kde-format
 msgid "Temporal"
-msgstr "Vaqtinça"
+msgstr "Vaqt böyiça"
 
 #: data/effects/frei0r/frei0r_denoise_hqdn3d.xml:13
 #: data/effects/frei0r/frei0r_hqdn3d.xml:14
 #, kde-format
 msgid "Amount of temporal filtering"
-msgstr "Vaqtinça filtrlaş miqdori"
+msgstr "Vaqt böyiça filtrlaş miqdori"
 
 #: data/effects/frei0r/frei0r_distort0r.xml:4
 #, kde-format
@@ -10745,7 +10780,7 @@ msgid ""
 "Non-edge brightness<br>\n"
 "        downscaling multiplier"
 msgstr ""
-"Çet bölmağan yorqinlikni<br>\n"
+"Çet bölmagan yorqinlikni<br>\n"
 "        pasaytiriş köpaytuvçisi"
 
 #: data/effects/frei0r/frei0r_elastic_scale.xml:4
@@ -11003,7 +11038,7 @@ msgstr "Alfa"
 msgid ""
 "Set the alpha channel of the shape area to a percentage of fully opaque."
 msgstr ""
-"Şakl sohasining alfa kanalini töliq şaffof bölmağanlik foiziga örnatiş."
+"Şakl sohasining alfa kanalini töliq şaffof bölmaganlik foiziga örnatiş."
 
 #: data/effects/frei0r/frei0r_facedetect.xml:36
 #, kde-format
@@ -12086,7 +12121,7 @@ msgid ""
 "parameter.)"
 msgstr ""
 "(Hisoblangan) fon tasvirining kuçi. Uni 100 ga örnatiş, agar video «toza» "
-"fon tasviri bilan başlansa, tasvirdagi rasm çizayotgan odamsiz yoruğlik "
+"fon tasviri bilan boşlansa, tasvirdagi rasm çizayotgan odamsiz yoruğlik "
 "niqobini töğridan-töğri fon ustiga çizadi. (α parametriga qarang.)"
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:44
@@ -12140,7 +12175,7 @@ msgstr ""
 "beradi.<br/>\n"
 "            Masalan: Yorqinlik çegarasini sozlaş uçun uşbu katakçani "
 "belgilang va butun yoruğlik manbasi ajratib körsatilgunça çegarani sozlang. "
-"Boqsa parametrlar bilan ham xuddi şunday takrorlang. Faqat <em>barça</em> "
+"Boşqa parametrlar bilan ham xuddi şunday takrorlang. Faqat <em>barça</em> "
 "çegaralarda ajratib körsatilgan qismlar yoruğlik manbasi sifatida "
 "hisoblanadi."
 
@@ -12164,7 +12199,7 @@ msgid ""
 "paint the light mask over a completely different video."
 msgstr ""
 "Fonni şaffof qiladi, bu esa kompozit effektni qöllaş va yoruğlik niqobini "
-"mutlaqo boqsa video ustiga çiziş imkonini beradi."
+"mutlaqo boşqa video ustiga çiziş imkonini beradi."
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:68
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:140
@@ -13445,7 +13480,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:46
 #, kde-format
 msgid "File 1"
-msgstr "1-fayl"
+msgstr "Fayl 1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:47
 #, kde-format
@@ -13458,7 +13493,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:51
 #, kde-format
 msgid "File 2"
-msgstr "2-fayl"
+msgstr "Fayl 2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:52
 #, kde-format
@@ -13768,7 +13803,7 @@ msgid ""
 "        reaches (size of the dark hole in the middle)"
 msgstr ""
 "Stargate: tunnel qançalik uzoqqa<br>\n"
-"        çozilişi (örtadagi qoronği teşik ölçami)"
+"        çözilişi (örtadagi qoronği teşik ölçami)"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:38
 #, kde-format
@@ -14146,7 +14181,7 @@ msgstr "Tus miqdori"
 #, kde-format
 msgctxt "Transparency"
 msgid "Transparency"
-msgstr "Şaffoflik (Şaffoflik/Tiniqlik)"
+msgstr "Şaffoflik"
 
 #: data/effects/frei0r/frei0r_transparency.xml:5
 #, kde-format
@@ -15425,7 +15460,7 @@ msgstr "Filtrlar çöqqilari örtasidagi masofani boşqaradi"
 #: data/effects/ladspa/ladspa_phaser.xml:14
 #, kde-format
 msgid "Feedback"
-msgstr "Fikr-mulohaza"
+msgstr "Qayta aloqa"
 
 #: data/effects/ladspa/ladspa_1190.xml:13
 #, kde-format
@@ -15534,7 +15569,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1196.xml:4
 #, kde-format
 msgid "Fast Overdrive"
-msgstr "Tez overdraiv"
+msgstr "Tez overdrayv"
 
 #: data/effects/ladspa/ladspa_1196.xml:6
 #, kde-format
@@ -15543,8 +15578,8 @@ msgid ""
 "   A simple overdrive. Compresses the extreme peaks to make a sound similar "
 "to an overdriven amplifier."
 msgstr ""
-"Tez overdraiv (LADSPA 1196)<br>\n"
-"   Oddiy overdraiv. Haddan taşqari yuklangan kuçaytirgiçga öxşaş tovuş hosil "
+"Tez overdrayv (LADSPA 1196)<br>\n"
+"   Oddiy overdrayv. Haddan taşqari yuklangan kuçaytirgiçga öxşaş tovuş hosil "
 "qiliş uçun keskin çöqqilarni siqadi."
 
 #: data/effects/ladspa/ladspa_1196.xml:9
@@ -16379,7 +16414,7 @@ msgstr ""
 "   Bu effekt halqa bufer böylab bitta yoziş körsatkiçi (monoton) va ikkita "
 "öqiş körsatkiçini (ton masştablangan) işga tuşiriş orqali işlaydi. Çiqiş "
 "yoziş körsatkiçidan masofaning sinusiga köra ikkita öqiş körsatkiçi örtasida "
-"silliq ölçanadi."
+"silliq ötkaziladi."
 
 #: data/effects/ladspa/ladspa_1433.xml:9 data/effects/ladspa/ladspa_pitch.xml:4
 #, kde-format
@@ -16514,7 +16549,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1900.xml:12
 #, kde-format
 msgid "Delay Time"
-msgstr "Kutiş vaqti"
+msgstr "Keçikiş vaqti"
 
 #: data/effects/ladspa/ladspa_1887.xml:20
 #: data/effects/ladspa/ladspa_1888.xml:20
@@ -17122,7 +17157,7 @@ msgid ""
 "usually result in an even smoother reverb effect."
 msgstr ""
 "HD — <i>High Density</i> (Yuqori ziçlik) degani.<br>\n"
-"      HD li reverberatsiya turlari boqsa turlarning yaxşilangan versiyalari "
+"      HD li reverberatsiya turlari boşqa turlarning yaxşilangan versiyalari "
 "bölib, odatda yanada tekisroq reverberatsiya effektini beradi."
 
 #: data/effects/ladspa/ladspa_2142.xml:33
@@ -17607,7 +17642,7 @@ msgid ""
 "bass and just about any other instrument on them."
 msgstr ""
 "TAP Fraktal ikkilantirgiç (LADSPA 2156)<br>\n"
-"    Vokal, akustik/elektrogitara, bas va deyarli har qanday boqsa asboblar "
+"    Vokal, akustik/elektrogitara, bas va deyarli har qanday boşqa asboblar "
 "bölgan treklarni ikkilantiriş uçun mos keladi."
 
 #: data/effects/ladspa/ladspa_2156.xml:9
@@ -17679,7 +17714,7 @@ msgid ""
 "signal."
 msgstr ""
 "TAP Sigmoidal kuçaytirgiç (LADSPA 2157)<br>\n"
-"   Signalga vaqtga boğliq bölmağan noçiziqli amplituda uzatiş funksiyasini "
+"   Signalga vaqtga boğliq bölmagan noçiziqli amplituda uzatiş funksiyasini "
 "qöllaydi."
 
 #: data/effects/ladspa/ladspa_2157.xml:9
@@ -18024,7 +18059,7 @@ msgstr "LADSPA tonni özgartiriş audio effekti"
 #: data/effects/ladspa/ladspa_pitch.xml:8 data/effects/sox/sox_pitch.xml:8
 #, kde-format
 msgid "Shift"
-msgstr "Shift"
+msgstr "Siljiş"
 
 #: data/effects/ladspa/ladspa_pitch_scale.xml:4
 #, kde-format
@@ -18054,7 +18089,7 @@ msgstr "LADSPA tezlik masştabi audio effekti"
 #: data/effects/ladspa/ladspa_rate_scale.xml:8
 #, kde-format
 msgid "Rate"
-msgstr "Nisbat"
+msgstr "Tezlik"
 
 #: data/effects/ladspa/ladspa_reverb.xml:4
 #, kde-format
@@ -18117,22 +18152,22 @@ msgstr "Yuza qiyşayişi"
 #: data/effects/lift_gamma_gain.xml:4
 #, kde-format
 msgid "Lift/gamma/gain"
-msgstr "Kötarişi/gamma/kuçayiş"
+msgstr "Kötariş/gamma/kuçayiş"
 
 #: data/effects/lift_gamma_gain.xml:7
 #, kde-format
 msgid "Lift: Red"
-msgstr "Kötarişi: Qizil"
+msgstr "Kötariş: Qizil"
 
 #: data/effects/lift_gamma_gain.xml:10
 #, kde-format
 msgid "Lift: Green"
-msgstr "Kötarişi: Yaşil"
+msgstr "Kötariş: Yaşil"
 
 #: data/effects/lift_gamma_gain.xml:13
 #, kde-format
 msgid "Lift: Blue"
-msgstr "Kötarişi: Kök"
+msgstr "Kötariş: Kök"
 
 #: data/effects/lift_gamma_gain.xml:16
 #, kde-format
@@ -18304,14 +18339,14 @@ msgid ""
 "Filter can be used to apply lift, gain, and gamma correction to luma values "
 "of image."
 msgstr ""
-"Filtr tasvirning yorqinlik qiymatlariga kötarişi (lift), kuçayiş (gain) va "
+"Filtr tasvirning yorqinlik qiymatlariga kötariş (lift), kuçayiş (gain) va "
 "gamma tuzatişini qöllaş uçun işlatilişi mumkin."
 
 #: data/effects/lumaliftgaingamma.xml:8
 #: src/assets/view/widgets/lumaliftgainparam.cpp:26
 #, kde-format
 msgid "Lift"
-msgstr "Kötarişi (Lift)"
+msgstr "Kötariş (Lift)"
 
 #: data/effects/mask_apply.xml:4
 #, kde-format
@@ -18428,7 +18463,7 @@ msgid ""
 "frame's image over the snapshot. The typical use case is to add effects in "
 "the following sequence: this effect, zero or more effects, mask_apply."
 msgstr ""
-"Bu filtr boqsa manba asosida alfa kanali (şaffoflik) yaratilişidan oldin "
+"Bu filtr boşqa manba asosida alfa kanali (şaffoflik) yaratilişidan oldin "
 "kadrning suratini oladi. Uni joriy kadr tasvirini surat ustiga kompozitsiya "
 "qiliş uçun ötişdan foydalanadigan mask_apply effekti bilan birga işlating. "
 "Odatiy foydalaniş holati effektlarni quyidagi ketma-ketlikda qöşişdir: uşbu "
@@ -18495,7 +18530,7 @@ msgid ""
 "clip. Only used when Use Threshold is off."
 msgstr ""
 "Niqobning alfa kanalini klipning alfa kanali bilan qanday birlaştiriş. Faqat "
-"Boşağadan foydalaniş öçirilganda işlatiladi."
+"Çegaradan foydalaniş öçirilganda işlatiladi."
 
 #: data/effects/mask_start_shape.xml:36 data/effects/shape.xml:33
 #, kde-format
@@ -18524,7 +18559,7 @@ msgstr ""
 #, kde-format
 msgctxt "Mirror Effect Name"
 msgid "Mirror"
-msgstr "Gorizontal aks ettiriş"
+msgstr "Közguda aks ettiriş"
 
 #: data/effects/mirror.xml:5
 #, kde-format
@@ -19171,7 +19206,7 @@ msgstr "Şakl alfasi"
 #: data/effects/shape.xml:5
 #, kde-format
 msgid "Create an alpha channel (transparency) based on another resource"
-msgstr "Boqsa manba asosida alfa kanali (şaffoflik) yaratiş"
+msgstr "Boşqa manba asosida alfa kanali (şaffoflik) yaratiş"
 
 #: data/effects/shear.xml:4
 #, kde-format
@@ -19432,7 +19467,7 @@ msgid ""
 "Strobes the alpha channel to 0. Many other filters overwrite the alpha "
 "channel, in that case this needs to be last."
 msgstr ""
-"Alfa kanalini 0 ga stroboskop qiladi. Köp boqsa filtrlar alfa kanalini qayta "
+"Alfa kanalini 0 ga stroboskop qiladi. Köp boşqa filtrlar alfa kanalini qayta "
 "yozadi, bunday holda bu oxirgi bölişi kerak."
 
 #: data/effects/strobe.xml:9
@@ -19571,7 +19606,7 @@ msgstr ""
 #: src/ui/wipeval_ui.ui:27
 #, kde-format
 msgid "Start"
-msgstr "Işga tuşiriş"
+msgstr "Boşlaniş"
 
 #: data/effects/timer.xml:82
 #, kde-format
@@ -20892,12 +20927,12 @@ msgstr ""
 #: data/transitions/frei0r/frei0r_wipe-barn-door-h.xml:4
 #, kde-format
 msgid "Horizontal Barn Door Wipe"
-msgstr "Gorizontal eçiklar supurişi"
+msgstr "Gorizontal eşiklar supurişi"
 
 #: data/transitions/frei0r/frei0r_wipe-barn-door-h.xml:5
 #, kde-format
 msgid "Horizontal barn door wipe."
-msgstr "Gorizontal eçiklar supurişi."
+msgstr "Gorizontal eşiklar supurişi."
 
 #: data/transitions/frei0r/frei0r_wipe-barn-door-h.xml:8
 #: data/transitions/frei0r/frei0r_wipe-barn-door-v.xml:8
@@ -20908,12 +20943,12 @@ msgstr "Çetlar joylaşuvi"
 #: data/transitions/frei0r/frei0r_wipe-barn-door-v.xml:4
 #, kde-format
 msgid "Vertical Barn Door Wipe"
-msgstr "Vertikal eçiklar supurişi"
+msgstr "Vertikal eşiklar supurişi"
 
 #: data/transitions/frei0r/frei0r_wipe-barn-door-v.xml:5
 #, kde-format
 msgid "Vertical barn door wipe."
-msgstr "Vertikal eçiklar supurişi."
+msgstr "Vertikal eşiklar supurişi."
 
 #: data/transitions/frei0r/frei0r_wipe-circle.xml:4
 #, kde-format
@@ -21050,7 +21085,7 @@ msgstr "Mintaqalaştiriş"
 #: data/transitions/region.xml:5
 #, kde-format
 msgid "Use alpha channel of another clip to create a transition."
-msgstr "Ötiş yaratiş uçun boqsa klipning alfa kanalidan foydalaniş."
+msgstr "Ötiş yaratiş uçun boşqa klipning alfa kanalidan foydalaniş."
 
 #: data/transitions/region.xml:8
 #, kde-format
@@ -21081,7 +21116,7 @@ msgstr "Suriş"
 #: data/transitions/slide.xml:5
 #, kde-format
 msgid "Slide image from one side to another."
-msgstr "Tasvirni bir tomondan boqsa tomonga siljitiş."
+msgstr "Tasvirni bir tomondan boşqa tomonga siljitiş."
 
 #: data/transitions/vqm.xml:4
 #, kde-format
@@ -21097,7 +21132,7 @@ msgid ""
 "placed below the top half of the A frame for visual comparison."
 msgstr ""
 "Bu B kadrlarini A tayanç kadri bilan taqqoslaş orqali PSNR va SSIM video "
-"sifati ölçovlarini bajaradi. Boqsa vosita tomonidan oson öqilişi uçun "
+"sifati ölçovlarini bajaradi. Boşqa vosita tomonidan oson öqilişi uçun "
 "raqamlarni stdout ga böşliq bilan ajratilgan formatda çiqaradi. Vizual "
 "taqqoslaş uçun B kadrining pastki yarmi A kadrining yuqori yarmi ostiga "
 "joylaştiriladi."
@@ -21391,7 +21426,7 @@ msgstr "Effektlar stekini saqlaş…"
 msgctxt "@info:whatsthis"
 msgid "Saves the entire effect stack as an XML file for use in other projects."
 msgstr ""
-"Boqsa loyihalarda foydalaniş uçun butun effektlar stekini XML fayl sifatida "
+"Boşqa loyihalarda foydalaniş uçun butun effektlar stekini XML fayl sifatida "
 "saqlaydi."
 
 #: src/assets/assetpanel.cpp:116
@@ -22891,7 +22926,7 @@ msgstr "AV klip"
 #: src/bin/bin.cpp:3376
 #, kde-format
 msgid "Mute Video"
-msgstr "Ovozsis video"
+msgstr "Ovozsiz video"
 
 #. i18n: file: data/layouts/audio.json
 #. i18n: ectx: property (title), widget (QGroupBox, audio_box)
@@ -23168,7 +23203,7 @@ msgstr "Klipga effekt qöşib bölmadi"
 #: src/bin/bin.cpp:5232 src/effects/effectstack/model/effectstackmodel.cpp:717
 #, kde-format
 msgid "Paste effect"
-msgstr "Effektni qöşiş"
+msgstr "Effektni qöyiş"
 
 #: src/bin/bin.cpp:5269 src/bin/bin.cpp:5276
 #, kde-format
@@ -23599,7 +23634,7 @@ msgstr "Oldindan köriş panelini körsatiş"
 #: src/ui/slideshowclip_ui.ui:47
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #: src/bin/mediabrowser.cpp:231
 #, kde-format
@@ -23963,7 +23998,7 @@ msgstr "Klipga niqob qöşildi"
 #: src/bin/projectclip.cpp:3294
 #, kde-format
 msgid "Missing clip for mask"
-msgstr "Niqob uçun klip yetişmayapti"
+msgstr "Niqob uçun klip topilmadi"
 
 #: src/bin/projectfolder.cpp:131
 #, kde-format
@@ -24110,7 +24145,7 @@ msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
 "end."
 msgstr ""
-"Audio kuzatilmoqda. Yozişni boşlaş/toxtatib turiş uçun <b>Probel</b>, "
+"Audio kuzatilmoqda. Yozişni boşlaş/töxtatib turiş uçun <b>Probel</b>, "
 "tugatiş uçun <b>Esc</b> ni bosing."
 
 #: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
@@ -24204,7 +24239,7 @@ msgid ""
 "settings, in the environment page."
 msgstr ""
 "Tizimingizda fayl deskriptorlari tugab bormoqda (%1 ta mavjud). Bu "
-"dasturning qulaşiga olib kelişi mumkin. Resurslarni tejash uçun barça fayl "
+"dasturning qulaşiga olib kelişi mumkin. Resurslarni tejaş uçun barça fayl "
 "monitoringi töxtatildi. Tizimdagi çeklovni oşiriş mumkinligini tekşiring "
 "yoki boşqa ilovalarni yoping. Fayl deskriptorlari tekşiruvini Kdenlive "
 "sozlamalarining muhit sahifasidan öçirişingiz mumkin."
@@ -24659,7 +24694,7 @@ msgstr "Parametrlar sintaksisini tekşiring (qöştirnoqlar soni notöğri)"
 #: src/dialogs/clipjobmanager.cpp:256
 #, kde-format
 msgid "Missing executable"
-msgstr "Bajariluvçi fayl yetişmayapti"
+msgstr "Bajariluvçi fayl topilmadi"
 
 #: src/dialogs/clipjobmanager.cpp:259
 #, kde-format
@@ -25089,12 +25124,12 @@ msgstr "Qatlamni nusxalaş uçun subtitr faylini tanlang:"
 #: src/dialogs/managesubtitles.cpp:130 src/dialogs/managesubtitles.cpp:211
 #, kde-format
 msgid "Move To..."
-msgstr "Köçiriş joyi..."
+msgstr "Qayerga köçiriş..."
 
 #: src/dialogs/managesubtitles.cpp:133 src/dialogs/managesubtitles.cpp:214
 #, kde-format
 msgid "Copy To..."
-msgstr "Nusxa oliş joyi..."
+msgstr "Qayerga nusxalaş..."
 
 #: src/dialogs/managesubtitles.cpp:168 src/dialogs/managesubtitles.cpp:587
 #, kde-format
@@ -25474,7 +25509,7 @@ msgstr "Çiziqli aralaştiriş (tez)"
 #: src/dialogs/renderwidget.cpp:399 src/monitor/monitormanager.cpp:640
 #, kde-format
 msgid "YADIF - temporal only (good)"
-msgstr "YADIF - faqat vaqtinça (yaxşi)"
+msgstr "YADIF - faqat vaqt böyiça (yaxşi)"
 
 #: src/dialogs/renderwidget.cpp:400
 #, kde-format
@@ -25882,7 +25917,7 @@ msgstr "Renderlaşdan oldin vaqt şkalasiga kliplar qöşing"
 #: src/dialogs/renderwidget.cpp:2605
 #, kde-format
 msgid "Output location is not writable, please select another one"
-msgstr "Çiqiş joyiga yozib bölmaydi, iltimos boqsa joy tanlang"
+msgstr "Çiqiş joyiga yozib bölmaydi, iltimos boşqa joy tanlang"
 
 #: src/dialogs/renderwidget.cpp:2610
 #, kde-format
@@ -26758,7 +26793,7 @@ msgstr "Nemisça"
 #: src/pythoninterfaces/speechtotextwhisper.cpp:89
 #, kde-format
 msgid "Greek"
-msgstr "Yunon yozuvi"
+msgstr "Yunonça"
 
 #: src/dialogs/speechdialog.cpp:530
 #: src/pythoninterfaces/speechtotextwhisper.cpp:90
@@ -27005,7 +27040,7 @@ msgstr "Serb"
 #: src/pythoninterfaces/speechtotextwhisper.cpp:140
 #, kde-format
 msgid "Shona"
-msgstr "Shona"
+msgstr "Şona"
 
 #: src/dialogs/speechdialog.cpp:575
 #: src/pythoninterfaces/speechtotextwhisper.cpp:141
@@ -27326,7 +27361,7 @@ msgstr "<b>Standart loyiha profili</b>"
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
 #, kde-format
 msgid "Resolution"
-msgstr "Ruxsat"
+msgstr "Aniqlik"
 
 #: src/dialogs/Splash.qml:986
 #, kde-format
@@ -27785,7 +27820,7 @@ msgid ""
 "Another recognition job is already running. It will be aborted in favor of "
 "the new job. Do you want to proceed?"
 msgstr ""
-"Boqsa aniqlaş vazifasi allaqaçon işlamoqda. Yangi vazifa foydasiga u "
+"Boşqa aniqlaş vazifasi allaqaçon işlamoqda. Yangi vazifa foydasiga u "
 "töxtatiladi. Davom etişni xohlaysizmi?"
 
 #: src/dialogs/textbasededit.cpp:1102
@@ -27864,7 +27899,7 @@ msgstr "Yangi ijro röyxati yölini kiriting"
 #: src/dialogs/timeremap.cpp:529 src/dialogs/timeremap.cpp:734
 #, kde-format
 msgid "Cannot move last source keyframe past clip end"
-msgstr "Oxirgi manba kalit kadrini klip oxiridan ötkaşib bölmaydi"
+msgstr "Oxirgi manba kalit kadrini klip oxiridan ötkazib bölmaydi"
 
 #: src/dialogs/timeremap.cpp:538 src/dialogs/timeremap.cpp:738
 #, kde-format
@@ -28357,7 +28392,7 @@ msgstr "Sarlavha tasviri"
 #: src/doc/documentchecker.cpp:2026
 #, kde-format
 msgid "Clip"
-msgstr "Clip"
+msgstr "Klip"
 
 #: src/doc/documentchecker.cpp:2028
 #, kde-format
@@ -28399,7 +28434,7 @@ msgstr "Buzilgan ketma-ketlik"
 #, kde-format
 msgctxt "status of a missing clip; fixed as in repaired"
 msgid "Fixed"
-msgstr "Qatʼiy"
+msgstr "Tuzatilgan"
 
 #: src/doc/documentchecker.cpp:2056
 #, kde-format
@@ -28560,13 +28595,13 @@ msgid ""
 msgstr ""
 "Loyiha fayli baʼzi GPU effektlaridan foydalanadi. Hozirda GPU tezlaşuvi "
 "yoqilmagan.\n"
-"Loyihani GPU bölmağan versiyaga ötkazişni xohlaysizmi?\n"
+"Loyihani GPU bölmagan versiyaga ötkazişni xohlaysizmi?\n"
 "Bu maʼlumotlar yöqolişiga olib kelişi mumkin."
 
 #: src/doc/documentvalidator.cpp:2681
 #, kde-format
 msgid "The following filters/transitions were converted to non GPU versions:"
-msgstr "Quyidagi filtrlar/ötişlar GPU bölmağan versiyalarga ötkazildi:"
+msgstr "Quyidagi filtrlar/ötişlar GPU bölmagan versiyalarga ötkazildi:"
 
 #: src/doc/documentvalidator.cpp:2684
 #, kde-format
@@ -28920,7 +28955,7 @@ msgid ""
 " Try another name?"
 msgstr ""
 "%1 effekt nomi allaqaçon mavjud.\n"
-" Boqsa nom sinab körilsinmi?"
+" Boşqa nom sinab körilsinmi?"
 
 #: src/effects/effectlist/view/effectlistwidget.cpp:149
 #, kde-format
@@ -29296,7 +29331,7 @@ msgstr "AI modeli yordamida fonni olib taşlaş"
 #: src/effects/effectstack/view/effectstackview.cpp:1073
 #, kde-format
 msgid "Flip"
-msgstr "Vertikal aks ettiriş"
+msgstr "Aks ettiriş"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #, kde-format
@@ -29338,12 +29373,12 @@ msgstr ""
 #: src/effects/effectstack/view/maskmanager.cpp:249
 #, kde-format
 msgid "Another transcode task is running, try later."
-msgstr "Boqsa qayta kodlaş vazifasi bajarilmoqda, keyinroq urinib köring."
+msgstr "Boşqa qayta kodlaş vazifasi bajarilmoqda, keyinroq urinib köring."
 
 #: src/effects/effectstack/view/maskmanager.cpp:254
 #, kde-format
 msgid "Another mask task is running, try later."
-msgstr "Boqsa niqob vazifasi bajarilmoqda, keyinroq urinib köring."
+msgstr "Boşqa niqob vazifasi bajarilmoqda, keyinroq urinib köring."
 
 #: src/effects/effectstack/view/maskmanager.cpp:263
 #, kde-format
@@ -29417,7 +29452,7 @@ msgstr "Kdenlive fayllari"
 #: src/filefilter.cpp:137
 #, kde-format
 msgid "Other Files"
-msgstr "Boqsa fayllar"
+msgstr "Boşqa fayllar"
 
 #: src/filefilter.cpp:141
 #, kde-format
@@ -30480,7 +30515,7 @@ msgstr "Bruno Santos"
 #: src/main.cpp:330
 #, kde-format
 msgid "Testing"
-msgstr "Sinovdagi"
+msgstr "Sinov"
 
 #: src/main.cpp:331
 #, kde-format
@@ -30997,7 +31032,7 @@ msgstr ""
 #: src/mainwindow.cpp:2384
 #, kde-format
 msgid "Select"
-msgstr "Tanlang"
+msgstr "Tanlaş"
 
 #: src/mainwindow.cpp:2386
 #, kde-kuit-format
@@ -31080,7 +31115,7 @@ msgstr "Köp kamerali"
 #: src/mainwindow.cpp:2424
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöşiş"
 
 #: src/mainwindow.cpp:2656 src/mainwindow.cpp:2658
 #, kde-format
@@ -31371,7 +31406,7 @@ msgid ""
 "Toggles between using the timeline zone for inserting (on) or not (off)."
 msgstr ""
 "Qöşiş uçun vaqt şkalasi zonasidan foydalanişni (yoqilgan) yoki "
-"foydalanmaslikni (öçirilgan) almastiradi."
+"foydalanmaslikni (öçirilgan) almaştiradi."
 
 #: src/mainwindow_actions.cpp:232
 #, kde-format
@@ -31416,12 +31451,12 @@ msgstr "Audio tölqin şakli masştab darajalarini aylantiriş"
 #: src/mainwindow_actions.cpp:279 src/project/dialogs/slideshowclip.cpp:85
 #, kde-format
 msgid "hh:mm:ss:ff"
-msgstr "ss:dd:ss:kk"
+msgstr "hh:mm:ss:ff"
 
 #: src/mainwindow_actions.cpp:280 src/project/dialogs/slideshowclip.cpp:86
 #, kde-format
 msgid "Frames"
-msgstr "Ramkalar"
+msgstr "Kadrlar"
 
 #: src/mainwindow_actions.cpp:292
 #, kde-format
@@ -31582,7 +31617,7 @@ msgstr "Marker izohlarini körsatiş"
 #: src/mainwindow_actions.cpp:485
 #, kde-format
 msgid "Snap"
-msgstr "Snap"
+msgstr "Yopişiş"
 
 #: src/mainwindow_actions.cpp:486
 #, kde-kuit-format
@@ -31750,7 +31785,7 @@ msgstr "Loyihani arxivlaş…"
 #: src/mainwindow_actions.cpp:679
 #, kde-format
 msgid "Switch Monitor"
-msgstr "Monitorni almaşiş"
+msgstr "Monitorni almaştiriş"
 
 #: src/mainwindow_actions.cpp:680
 #, kde-format
@@ -32226,7 +32261,7 @@ msgstr "Element oxirini özgartiriş"
 #: src/mainwindow_actions.cpp:981
 #, kde-format
 msgid "Paste Effects"
-msgstr "Effektlarni qöşiş"
+msgstr "Effektlarni qöyiş"
 
 #: src/mainwindow_actions.cpp:984
 #, kde-format
@@ -33656,7 +33691,7 @@ msgstr "Avtomatik kalit kadrlar"
 #: src/monitor/view/SceneToolBar.qml:114
 #, kde-format
 msgid "Move Toolbar"
-msgstr "Yuriş asboblar paneli"
+msgstr "Asboblar panelini köçiriş"
 
 #: src/monitor/view/EffectToolBar.qml:172
 #, kde-format
@@ -34365,7 +34400,7 @@ msgstr "Ijro röyxati kliplari"
 #: src/project/dialogs/archivewidget.cpp:135
 #, kde-format
 msgid "Other Clips"
-msgstr "Boqsa kliplar"
+msgstr "Boşqa kliplar"
 
 #: src/project/dialogs/archivewidget.cpp:139
 #, kde-format
@@ -34448,7 +34483,7 @@ msgstr ""
 #: src/project/dialogs/archivewidget.cpp:428
 #, kde-format
 msgid "Archive contains an unsafe path or symbolic link"
-msgstr "Arxivda xavfsiz bölmağan yöl yoki ramziy havola mavjud"
+msgstr "Arxivda xavfsiz bölmagan yöl yoki ramziy havola mavjud"
 
 #: src/project/dialogs/archivewidget.cpp:452
 #, kde-format
@@ -34642,7 +34677,7 @@ msgstr "Marker toifasini tahrirlaş"
 #: src/project/dialogs/guidecategories.cpp:67
 #, kde-format
 msgid "This color is already used in another category"
-msgstr "Uşbu rang allaqaçon boqsa toifada işlatilgan"
+msgstr "Uşbu rang allaqaçon boşqa toifada işlatilgan"
 
 #: src/project/dialogs/guidecategories.cpp:158
 #, kde-format
@@ -35082,7 +35117,7 @@ msgstr "Ijro röyxati kliplari"
 #: src/project/dialogs/projectsettings.cpp:428
 #, kde-format
 msgid "Other clips"
-msgstr "Boqsa kliplar"
+msgstr "Boşqa kliplar"
 
 #: src/project/dialogs/projectsettings.cpp:549
 #, kde-format
@@ -35422,7 +35457,7 @@ msgid ""
 "Creates markers in the timeline from the selected timecodes (doesn’t matter "
 "if other text is selected too)."
 msgstr ""
-"Tanlangan taymkodlardan vaqt şkalasida markerlar yaratadi (boqsa matn ham "
+"Tanlangan taymkodlardan vaqt şkalasida markerlar yaratadi (boşqa matn ham "
 "tanlangan bölsa ham farqi yöq)."
 
 #: src/project/notesplugin.cpp:214
@@ -35707,7 +35742,7 @@ msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
 "session.%2<br><br>Opening it in two sessions can cause data loss."
 msgstr ""
-"<b>\"%1\"</b> loyihasi allaqaçon boqsa Kdenlive seansida oçilgan körinadi."
+"<b>\"%1\"</b> loyihasi allaqaçon boşqa Kdenlive seansida oçilgan körinadi."
 "%2<br><br>Uni ikkita seansda oçiş maʼlumotlar yöqolişiga olib kelişi mumkin."
 
 #: src/project/projectmanager.cpp:2718
@@ -36109,7 +36144,7 @@ msgstr "Gavayi"
 #: src/pythoninterfaces/speechtotextwhisper.cpp:108
 #, kde-format
 msgid "Latin"
-msgstr "Lotin yozuvi"
+msgstr "Lotin"
 
 #: src/pythoninterfaces/speechtotextwhisper.cpp:109
 #, kde-format
@@ -37135,7 +37170,7 @@ msgstr "Almaşiş buferini qöşiş uçun treklar yetarli emas"
 #: src/timeline2/model/timelinefunctions.cpp:2064
 #, kde-format
 msgid "Another paste operation is in progress"
-msgstr "Boqsa qöşiş amali bajarilmoqda"
+msgstr "Boşqa qöşiş amali bajarilmoqda"
 
 #: src/timeline2/model/timelinefunctions.cpp:2077
 #, kde-format
@@ -37947,7 +37982,7 @@ msgstr "Körsatiş"
 #: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
 #, kde-format
 msgid "Hide"
-msgstr "Yarişiriş"
+msgstr "Yaşiriş"
 
 #: src/timeline2/view/qml/Timeline.qml:920
 #: src/timeline2/view/qml/Timeline.qml:930
@@ -37976,7 +38011,7 @@ msgstr "Siljiş: %1, Joylaşuv: %2"
 #: src/timeline2/view/qml/Timeline.qml:2398
 #, kde-format
 msgid "Recording"
-msgstr "Ekran yozuvi"
+msgstr "Yozib olinmoqda"
 
 #: src/timeline2/view/qml/Timeline.qml:2516
 #, kde-format
@@ -38265,7 +38300,7 @@ msgstr "Tekislaşga urinişdan oldin taymkod tayançini belgilang"
 #, kde-format
 msgid "All streams already assigned, deselect another audio target first"
 msgstr ""
-"Barça oqimlar allaqaçon tayinlangan, avval boqsa audio maqsadini bekor qiling"
+"Barça oqimlar allaqaçon tayinlangan, avval boşqa audio maqsadini bekor qiling"
 
 #: src/timeline2/view/timelinecontroller.cpp:4398
 #, kde-format
@@ -38364,7 +38399,7 @@ msgid ""
 "clips after the current position or choose a different track"
 msgstr ""
 "Bu yerda yozib oliş imkonsiz: yozuv kliplarning ustiga yozilib ketişi "
-"mumkin. Iltimos, joriy joylaşuvdan keyingi kliplarni olib taşlang yoki boqsa "
+"mumkin. Iltimos, joriy joylaşuvdan keyingi kliplarni olib taşlang yoki boşqa "
 "trek tanlang"
 
 #: src/timeline2/view/timelinecontroller.cpp:5710
@@ -38493,7 +38528,7 @@ msgid ""
 msgstr ""
 "<b>%1</b> vaqt şkalasi ketma-ketligi qisqartirildi.<br/>Boşqa vaqt "
 "şkalalaridagi barça nusxalar ölçami özgartirilsinmi?<br>Ölçamni "
-"özgartirmaslik boqsa barça ketma-ketliklarda joriy davomiylikni vaqtinça "
+"özgartirmaslik boşqa barça ketma-ketliklarda joriy davomiylikni vaqtinça "
 "saqlab qoladi."
 
 #: src/timeline2/view/timelinetabs.cpp:187
@@ -38587,7 +38622,7 @@ msgstr "Gradient %1"
 #: src/titler/titledocument.cpp:600
 #, kde-format
 msgid "This title clip was created with a different frame size."
-msgstr "Uşbu sarlavha klipi boqsa kadr ölçami bilan yaratilgan."
+msgstr "Uşbu sarlavha klipi boşqa kadr ölçami bilan yaratilgan."
 
 #: src/titler/titledocument.cpp:600
 #, kde-format
@@ -38663,7 +38698,7 @@ msgstr " piksel"
 #, kde-format
 msgctxt "Font style"
 msgid "Light"
-msgstr "Oç"
+msgstr "Inçka (Light)"
 
 #: src/titler/titlewidget.cpp:333
 #, kde-format
@@ -38722,7 +38757,7 @@ msgstr "Obyektni eng pastga tuşiriş"
 #: src/titler/titlewidget.cpp:384
 #, kde-format
 msgid "Select All"
-msgstr "Yangi jild"
+msgstr "Hammasini tanlaş"
 
 #: src/titler/titlewidget.cpp:390
 #, kde-format
@@ -39888,7 +39923,7 @@ msgstr "Bajariladigan fayl"
 #: src/ui/clipjobmanager_ui.ui:70
 #, kde-format
 msgid "Arguments"
-msgstr "depending on main option - Argumentlar — asosiy parametrga qarab"
+msgstr "Argumentlar"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, info_message)
 #: src/ui/clipjobmanager_ui.ui:80
@@ -42439,7 +42474,7 @@ msgstr "Fayllar"
 #: src/ui/managesubtitles_ui.ui:71
 #, kde-format
 msgid "Path"
-msgstr "Qöyiş"
+msgstr "Yöl"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonNewFile)
 #: src/ui/managesubtitles_ui.ui:101
@@ -43143,7 +43178,7 @@ msgstr "&Marker zonasi"
 #: src/ui/renderwidget_ui.ui:376
 #, kde-format
 msgid "to"
-msgstr "dan"
+msgstr "gaça"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonRender)
 #: src/ui/renderwidget_ui.ui:415
@@ -44130,7 +44165,7 @@ msgid ""
 "use \"%1\" to reference other spinbox's value"
 msgstr ""
 "Oddiy matematik ifodalarni qöllab-quvvatlaş\n"
-"boqsa hisoblagiç qiymatiga murojaat qiliş uçun \"%1\" dan foydalaning"
+"boşqa hisoblagiç qiymatiga murojaat qiliş uçun \"%1\" dan foydalaning"
 
 #: src/widgets/dragvalue.cpp:731
 #, kde-format
@@ -44194,7 +44229,7 @@ msgstr "Tomonlar nisbatini qulflaş"
 #, kde-format
 msgctxt "Image Height"
 msgid "H"
-msgstr "H"
+msgstr "B"
 
 #: src/widgets/geometrywidget.cpp:121
 #, kde-format
