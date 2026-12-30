@@ -88,7 +88,6 @@ void RotatedRectHelper::slotUpdateRotationFromMonitorData(double rotation)
     if (!rotationIndex.isValid()) {
         return;
     }
-    m_model->setParameter(QLatin1String("rotation"), QString::number(rotation), true, rotationIndex);
     Q_EMIT updateKeyframeData(rotationIndex, QVariant(rotation));
 }
 
