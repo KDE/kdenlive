@@ -265,6 +265,9 @@ void SubtitleModel::importSubtitle(const QString &filePath, int offset, bool ext
                     timeLine += line;
                     srtTime = timeLine.split(separator);
                     if (srtTime.count() > endIndex) {
+                        // Lines before the timing are a cue identifier (optional in vtt), not part of the text
+                        comment.clear();
+                        r = 0;
                         start = srtTime.at(0);
                         startPos = SubtitleEvent::stringtoTime(start, pCore->getCurrentFps(), transformMult);
                         end = srtTime.at(endIndex);

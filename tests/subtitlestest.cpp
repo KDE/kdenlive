@@ -168,6 +168,25 @@ TEST_CASE("Read subtitle file", "[Subtitles]")
         REQUIRE(subtitleModel->rowCount() == 0);
     }
 
+    SECTION("Load VTT subtitle file with cue identifiers")
+    {
+        QTemporaryDir dir;
+        REQUIRE(dir.isValid());
+        const QString subtitleFile = dir.filePath(QStringLiteral("cue-ids.vtt"));
+        QFile file(subtitleFile);
+        REQUIRE(file.open(QIODevice::WriteOnly | QIODevice::Text));
+        file.write("WEBVTT\n\n1\n00:00:00.600 --> 00:00:02.000\nThis is the first title\n\nintro-2\n00:00:02.400 --> 00:00:04.400\nThis is the end\n");
+        file.close();
+        subtitleModel->importSubtitle(subtitleFile);
+        // Ensure the 2 dialogues are loaded, without their identifier
+        REQUIRE(subtitleModel->rowCount() == 2);
+        const auto allSubs = subtitleModel->getAllSubtitles();
+        CHECK(allSubs.at(0).second.text() == QStringLiteral("This is the first title"));
+        CHECK(allSubs.at(1).second.text() == QStringLiteral("This is the end"));
+        subtitleModel->removeAllSubtitles();
+        REQUIRE(subtitleModel->rowCount() == 0);
+    }
+
     SECTION("Load subtitle files with an uppercase extension")
     {
         QTemporaryDir dir;
