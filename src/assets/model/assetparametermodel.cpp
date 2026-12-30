@@ -578,7 +578,7 @@ void AssetParameterModel::internalSetParameter(const QString name, const QString
     }
 }
 
-void AssetParameterModel::processFakeRect(const QString &name, const QModelIndex &paramIndex)
+QStringList AssetParameterModel::processFakeRect(const QString &name, const QModelIndex &paramIndex)
 {
     QStringList xAnim;
     QStringList yAnim;
@@ -614,28 +614,34 @@ void AssetParameterModel::processFakeRect(const QString &name, const QModelIndex
         }
     }
     qDebug() << "::::::::\n\nUPDATED PARAMS:\nX = " << xAnim << "\nY = " << yAnim << "\nW = " << wAnim << "\nH= " << hAnim << "\n\n:::::::::::::::::::";
+    QStringList destNames;
     for (auto i = mappedParams.cbegin(), end = mappedParams.cend(); i != end; ++i) {
         const AssetRectInfo paramInfo = i.value().value<AssetRectInfo>();
         switch (paramInfo.positionForTarget()) {
         case 0:
             m_asset->set(paramInfo.destName.toUtf8().constData(), xAnim.join(QLatin1Char(';')).toUtf8().constData());
+            destNames << paramInfo.destName;
             break;
         case 1:
             m_asset->set(paramInfo.destName.toUtf8().constData(), yAnim.join(QLatin1Char(';')).toUtf8().constData());
+            destNames << paramInfo.destName;
             break;
         case 2:
             m_asset->set(paramInfo.destName.toUtf8().constData(), wAnim.join(QLatin1Char(';')).toUtf8().constData());
+            destNames << paramInfo.destName;
             break;
         case 3:
             m_asset->set(paramInfo.destName.toUtf8().constData(), hAnim.join(QLatin1Char(';')).toUtf8().constData());
+            destNames << paramInfo.destName;
             break;
         default:
             qWarning() << "::: UNEXPECTED FAKE RECT INDEX: " << paramInfo.positionForTarget();
         }
     }
+    return destNames;
 }
 
-void AssetParameterModel::processFakePoint(const QString &name, const QModelIndex &paramIndex)
+QStringList AssetParameterModel::processFakePoint(const QString &name, const QModelIndex &paramIndex)
 {
     Mlt::Animation anim = m_asset->get_animation(name.toLatin1().constData());
     AssetPointInfo paramInfo = data(paramIndex, FakePointRole).value<AssetPointInfo>();
@@ -652,6 +658,7 @@ void AssetParameterModel::processFakePoint(const QString &name, const QModelInde
     }
     m_asset->set(paramInfo.destNameX.toUtf8().constData(), xAnim.join(QLatin1Char(';')).toUtf8().constData());
     m_asset->set(paramInfo.destNameY.toUtf8().constData(), yAnim.join(QLatin1Char(';')).toUtf8().constData());
+    return {paramInfo.destNameX, paramInfo.destNameY};
 }
 
 const QChar AssetParameterModel::getKeyframeType(const QString keyframeString)
@@ -736,6 +743,15 @@ void AssetParameterModel::refreshParameter(const QString &name, QModelIndex para
         paramIndex = index(m_rows.indexOf(name), 0);
     }
     QStringList paramName = {name};
+    if (m_params.count(name) > 0) {
+        // When refreshing a fake parameter, ensure we update the real MLT values
+        ParamType type = m_params.at(name).type;
+        if (type == ParamType::AnimatedFakeRect) {
+            paramName << processFakeRect(name, paramIndex);
+        } else if (type == ParamType::AnimatedFakePoint) {
+            paramName << processFakePoint(name, paramIndex);
+        }
+    }
     if (m_builtIn) {
         bool isDisabled = m_asset->get_int("disable") == 1;
         if (!isDisabled) {
