@@ -5311,7 +5311,7 @@ void TimelineController::slotMultitrackView(bool enable, bool refresh)
 
 void TimelineController::updateMultiTrack()
 {
-    QStringList trackNames = TimelineFunctions::enableMultitrackView(m_model, true, true);
+    QStringList trackNames = TimelineFunctions::enableMultitrackView(m_model, true, true, m_multitrackMonitorSize);
     pCore->monitorManager()->projectMonitor()->slotShowEffectScene(SceneType::MonitorSplitTrack, false, QVariant(trackNames));
 }
 

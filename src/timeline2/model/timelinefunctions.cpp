@@ -1494,20 +1494,33 @@ QStringList TimelineFunctions::enableMultitrackView(const std::shared_ptr<Timeli
         const int trackCount = int(videoTracks.size());
         const QSize profileSize = pCore->getCurrentFrameSize();
         const double profileAspect = profileSize.width() > 0 && profileSize.height() > 0 ? double(profileSize.width()) / profileSize.height() : (16.0 / 9.0);
-        const double viewAspect = monitorSize.width() > 0 && monitorSize.height() > 0 ? double(monitorSize.width()) / monitorSize.height() : profileAspect;
-        // Keep the current grid at the project's native aspect ratio, then
-        // add columns as the monitor becomes wider (and rows as it gets taller).
-        const double aspectScale = std::sqrt(viewAspect / profileAspect);
-        int gridColumns = 1;
-        if (trackCount > 0) {
-            gridColumns = qBound(1, int(std::ceil(std::sqrt(double(trackCount)) * aspectScale)), trackCount);
-        }
-        const int gridRows = qMax(1, (trackCount + gridColumns - 1) / gridColumns);
         const double layoutWidth = monitorSize.width() > 0 ? monitorSize.width() : profileSize.width();
 
         const double layoutHeight = monitorSize.height() > 0 ? monitorSize.height() : profileSize.height();
 
         const double cameraDAR = profileAspect;
+
+        // All cells have the same size, on at most 3 rows. Pick the column count giving the
+        // largest picture. On a tie: fewer empty cells, then a squarer grid, then more columns.
+        // Keep in sync with MonitorSplitTracks.qml
+        int gridColumns = 1;
+        double bestHeight = 0;
+        int bestEmpty = 0;
+        int bestSkew = 0;
+        for (int columns = qMax(1, (trackCount + 2) / 3); columns <= trackCount; columns++) {
+            const int rows = (trackCount + columns - 1) / columns;
+            const double tileHeight = qMin(layoutHeight / rows, layoutWidth / columns / cameraDAR);
+            const int empty = rows * columns - trackCount;
+            const int skew = qAbs(columns - rows);
+            const bool tie = qAbs(tileHeight - bestHeight) <= 0.5;
+            if (tileHeight > bestHeight + 0.5 || (tie && (empty < bestEmpty || (empty == bestEmpty && skew <= bestSkew)))) {
+                bestHeight = tileHeight;
+                bestEmpty = empty;
+                bestSkew = skew;
+                gridColumns = columns;
+            }
+        }
+        const int gridRows = qMax(1, (trackCount + gridColumns - 1) / gridColumns);
 
         for (int tid : videoTracks) {
             int b_track = timeline->getTrackMltIndex(tid);
@@ -1524,9 +1537,7 @@ QStringList TimelineFunctions::enableMultitrackView(const std::shared_ptr<Timeli
             const int row = count / gridColumns;
             const int column = count % gridColumns;
 
-            const int itemsInRow = qMin(gridColumns, trackCount - row * gridColumns);
-
-            const double cellWidth = 100.0 / itemsInRow;
+            const double cellWidth = 100.0 / gridColumns;
             const double cellHeight = 100.0 / gridRows;
 
             const double cellX = column * cellWidth;

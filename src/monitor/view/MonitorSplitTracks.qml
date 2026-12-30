@@ -81,8 +81,28 @@ Item {
             model: root.tracks
 	    property real viewportHeight: Math.max(1, root.height - root.controller.rulerHeight)
 	    property real profileAspect: root.profile.x > 0 && root.profile.y > 0 ? root.profile.x / root.profile.y : (16 / 9)
-	    property real viewportAspect: root.width > 0 && root.height > root.controller.rulerHeight ? root.width / viewportHeight : profileAspect
-	    property int columns: trackSeparators.count > 0 ? Math.min(trackSeparators.count, Math.max(1, Math.ceil(Math.sqrt(trackSeparators.count) * Math.sqrt(viewportAspect / profileAspect)))) : 1
+	    // Same grid as TimelineFunctions::enableMultitrackView, keep in sync
+	    property int columns: {
+	        const count = trackSeparators.count
+	        let best = 1
+	        let bestHeight = 0
+	        let bestEmpty = 0
+	        let bestSkew = 0
+	        for (let c = Math.max(1, Math.ceil(count / 3)); c <= count; c++) {
+	            const r = Math.ceil(count / c)
+	            const tileHeight = Math.min(viewportHeight / r, root.width / c / profileAspect)
+	            const empty = r * c - count
+	            const skew = Math.abs(c - r)
+	            const tie = Math.abs(tileHeight - bestHeight) <= 0.5
+	            if (tileHeight > bestHeight + 0.5 || (tie && (empty < bestEmpty || (empty === bestEmpty && skew <= bestSkew)))) {
+	                bestHeight = tileHeight
+	                bestEmpty = empty
+	                bestSkew = skew
+	                best = c
+	            }
+	        }
+	        return best
+	    }
 	    property int rows: trackSeparators.count > 0 ? Math.ceil(trackSeparators.count / columns) : 1
 	    
             Rectangle {
@@ -91,9 +111,8 @@ Item {
                 required property string modelData
 		property int rowIndex: Math.floor(index / trackSeparators.columns)
 		property int columnIndex: index % trackSeparators.columns
-		property int itemsInRow: Math.min(trackSeparators.columns, trackSeparators.count - rowIndex * trackSeparators.columns)
 
-		width: parent.width / itemsInRow
+		width: parent.width / trackSeparators.columns
 		height: parent.height / trackSeparators.rows
 		x: width * columnIndex
 		y: height * rowIndex
