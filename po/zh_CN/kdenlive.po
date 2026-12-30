@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 03:01+0000\n"
+"POT-Creation-Date: 2026-12-30 03:48+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -9882,8 +9882,8 @@ msgstr "RGB 调整"
 msgid "Simple color adjustment"
 msgstr "简易色彩调整"
 
-#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2763 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/frei0r/frei0r_coloradj_rgb.xml:8 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2777 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:231
 #: src/scopes/colorscopes/colorplaneexport.cpp:259
 #, kde-format
@@ -9892,8 +9892,8 @@ msgstr "红"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:11
 #: data/effects/hsl_primaries.xml:18 data/effects/hsl_primaries.xml:36
-#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:402
-#: src/doc/kdenlivedoc.cpp:2764 src/project/dialogs/guidecategories.cpp:115
+#: data/effects/hsl_primaries.xml:54 src/doc/kdenlivedoc.cpp:410
+#: src/doc/kdenlivedoc.cpp:2778 src/project/dialogs/guidecategories.cpp:115
 #: src/scopes/colorscopes/colorplaneexport.cpp:232
 #: src/scopes/colorscopes/colorplaneexport.cpp:260
 #: src/scopes/colorscopes/vectorscope.cpp:68
@@ -9904,8 +9904,8 @@ msgstr "绿"
 
 #: data/effects/frei0r/frei0r_coloradj_rgb.xml:14
 #: data/effects/hsl_primaries.xml:24 data/effects/hsl_primaries.xml:42
-#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2765 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:60 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2779 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/colorplaneexport.cpp:233
 #: src/scopes/colorscopes/colorplaneexport.cpp:261
 #, kde-format
@@ -14679,16 +14679,16 @@ msgid "<b><u>Hue Shift</u></b> Red"
 msgstr "<b><u>色相偏移</u></b> 红色"
 
 #: data/effects/hsl_primaries.xml:15 data/effects/hsl_primaries.xml:33
-#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:403
-#: src/doc/kdenlivedoc.cpp:2766 src/project/dialogs/guidecategories.cpp:116
+#: data/effects/hsl_primaries.xml:51 src/doc/kdenlivedoc.cpp:411
+#: src/doc/kdenlivedoc.cpp:2780 src/project/dialogs/guidecategories.cpp:116
 #: src/scopes/colorscopes/waveform.cpp:47
 #, kde-format
 msgid "Yellow"
 msgstr "黄"
 
 #: data/effects/hsl_primaries.xml:21 data/effects/hsl_primaries.xml:39
-#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:404
-#: src/doc/kdenlivedoc.cpp:2767 src/project/dialogs/guidecategories.cpp:117
+#: data/effects/hsl_primaries.xml:57 src/doc/kdenlivedoc.cpp:412
+#: src/doc/kdenlivedoc.cpp:2781 src/project/dialogs/guidecategories.cpp:117
 #, kde-format
 msgid "Cyan"
 msgstr "青"
@@ -20768,7 +20768,7 @@ msgstr "轨道 %1 效果"
 msgid "Bin %1 effects"
 msgstr "项目素材箱 %1 效果"
 
-#: src/assets/assetpanel.cpp:526 src/bin/bin.cpp:4935
+#: src/assets/assetpanel.cpp:529 src/bin/bin.cpp:4935
 #: src/dialogs/speechdialog.cpp:50 src/dialogs/textbasededit.cpp:765
 #: src/effects/effectstack/view/maskmanager.cpp:115
 #: src/monitor/recmanager.cpp:41
@@ -20776,19 +20776,19 @@ msgstr "项目素材箱 %1 效果"
 msgid "Show log"
 msgstr "显示日志"
 
-#: src/assets/assetpanel.cpp:528 src/bin/bin.cpp:4938
+#: src/assets/assetpanel.cpp:531 src/bin/bin.cpp:4938
 #: src/dialogs/textbasededit.cpp:766
 #: src/effects/effectstack/view/maskmanager.cpp:117
 #, kde-format
 msgid "Detailed log"
 msgstr "详细日志"
 
-#: src/assets/assetpanel.cpp:613
+#: src/assets/assetpanel.cpp:616
 #, kde-format
 msgid "You have a mask job running. Abort the task ?"
 msgstr "您有一个蒙版任务正在运行。您想要终止该任务吗？"
 
-#: src/assets/assetpanel.cpp:614
+#: src/assets/assetpanel.cpp:617
 #, kde-format
 msgctxt "@action:button"
 msgid "Abort Mask Task"
@@ -20920,12 +20920,12 @@ msgstr "更新关键帧"
 msgid "Delete all keyframes"
 msgstr "删除所有关键帧"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1342
+#: src/assets/keyframes/model/keyframemodel.cpp:1341
 #, kde-format
 msgid "effect"
 msgstr "效果"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1351
+#: src/assets/keyframes/model/keyframemodel.cpp:1350
 #, kde-format
 msgid "Reset %1"
 msgstr "重置 %1"
@@ -20941,7 +20941,7 @@ msgid "Delete keyframes"
 msgstr "删除关键帧"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:803
-#: src/assets/model/assetparametermodel.cpp:1869
+#: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "更新效果"
@@ -21032,13 +21032,13 @@ msgstr "编辑 %1 关键帧"
 msgid "Update %1"
 msgstr "更新 %1"
 
-#: src/assets/model/assetparametermodel.cpp:1706
-#: src/assets/model/assetparametermodel.cpp:1753
+#: src/assets/model/assetparametermodel.cpp:1761
+#: src/assets/model/assetparametermodel.cpp:1808
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "无法打开预设文件 %1"
 
-#: src/assets/model/assetparametermodel.cpp:1843
+#: src/assets/model/assetparametermodel.cpp:1898
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -21510,7 +21510,7 @@ msgid "No audio"
 msgstr "无音频"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
 #: src/mltcontroller/clippropertiescontroller.cpp:1046
 #, kde-format
 msgid "dB"
@@ -21671,12 +21671,12 @@ msgstr ""
 "双击、拖放\n"
 "或点击%1以导入媒体"
 
-#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:550 src/bin/bin.cpp:918 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only audio to timeline"
 msgstr "拖动以向时间轴中添加纯音频"
 
-#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:525
+#: src/bin/bin.cpp:554 src/bin/bin.cpp:922 src/monitor/view/ClipMonitor.qml:526
 #, kde-format
 msgid "Drag to add only video to timeline"
 msgstr "拖动以向时间轴中添加纯视频"
@@ -21911,7 +21911,7 @@ msgstr "缺少来源素材"
 msgid "Unable to write to file %1"
 msgstr "无法写入到文件 %1"
 
-#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:781
+#: src/bin/bin.cpp:2671 src/bin/bin.cpp:3479 src/doc/kdenlivedoc.cpp:791
 #, kde-format
 msgid ""
 "Your project file was modified by Kdenlive.\n"
@@ -22090,7 +22090,7 @@ msgid "Duplicating sequence failed"
 msgstr "创建序列副本失败"
 
 #: src/bin/bin.cpp:3173 src/bin/bin.cpp:3188
-#: src/timeline2/view/timelinecontroller.cpp:970
+#: src/timeline2/view/timelinecontroller.cpp:985
 #, kde-format
 msgid "Duplicate clip"
 msgstr "创建片段副本"
@@ -22179,7 +22179,7 @@ msgstr "播放列表"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/bin/bin.cpp:3396 src/bin/clipcreator.cpp:259 src/bin/clipcreator.cpp:261
-#: src/project/projectmanager.cpp:1787 src/project/projectmanager.cpp:1789
+#: src/project/projectmanager.cpp:1817 src/project/projectmanager.cpp:1819
 #: src/ui/managecache_ui.ui:192
 #, kde-format
 msgid "Sequences"
@@ -22211,13 +22211,13 @@ msgstr "文件夹"
 msgid "Create bin folder"
 msgstr "创建项目素材箱文件夹"
 
-#: src/bin/bin.cpp:3643 src/bin/bin.cpp:3656 src/bin/bin.cpp:4822
+#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4822
 #: src/timeline2/model/timelinemodel.cpp:2658
 #, kde-format
 msgid "Delete Clip"
 msgstr "删除片段"
 
-#: src/bin/bin.cpp:3645 src/bin/bin.cpp:3658
+#: src/bin/bin.cpp:3648 src/bin/bin.cpp:3661
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -22225,17 +22225,17 @@ msgid ""
 "timeline."
 msgstr "删除项目素材箱和时间轴中的当前选中片段。"
 
-#: src/bin/bin.cpp:3646 src/bin/bin.cpp:3659 src/bin/bin.cpp:4798
+#: src/bin/bin.cpp:3649 src/bin/bin.cpp:3662 src/bin/bin.cpp:4798
 #, kde-format
 msgid "Proxy Clip"
 msgstr "代理片段"
 
-#: src/bin/bin.cpp:3650
+#: src/bin/bin.cpp:3653
 #, kde-format
 msgid "Delete Folder"
 msgstr "删除文件夹"
 
-#: src/bin/bin.cpp:3651
+#: src/bin/bin.cpp:3654
 #, kde-format
 msgid "Proxy Folder"
 msgstr "代理文件夹"
@@ -22401,8 +22401,8 @@ msgstr[0] "移动片段"
 msgid "No valid clip to insert"
 msgstr "无可供插入的有效片段"
 
-#: src/bin/bin.cpp:5122 src/timeline2/view/timelinecontroller.cpp:1893
-#: src/timeline2/view/timelinecontroller.cpp:4055
+#: src/bin/bin.cpp:5122 src/timeline2/view/timelinecontroller.cpp:1908
+#: src/timeline2/view/timelinecontroller.cpp:4074
 #, kde-format
 msgid "Select a clip to apply an effect"
 msgstr "选择要应用效果的片段"
@@ -22468,7 +22468,7 @@ msgid "Please set a default application to open video files"
 msgstr "请设置用于打开视频文件的默认程序"
 
 #: src/bin/bin.cpp:5872 src/core.cpp:716 src/core.cpp:744
-#: src/doc/kdenlivedoc.cpp:171 src/jobs/cliploadtask.cpp:494
+#: src/doc/kdenlivedoc.cpp:173 src/jobs/cliploadtask.cpp:494
 #: src/jobs/cliploadtask.cpp:506 src/jobs/filtertask.cpp:100
 #: src/jobs/filtertask.cpp:141 src/layouts/layoutmanagerdialog.cpp:212
 #: src/profiles/profilerepository.cpp:205
@@ -22586,7 +22586,7 @@ msgid ""
 "tracks ?"
 msgstr "此项目需要更多音频轨道来处理所有流。添加 %1 条音频轨道吗？"
 
-#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1806
+#: src/bin/bin.cpp:6737 src/mainwindow.cpp:1809
 #, kde-format
 msgid "Cannot find clip to add marker"
 msgstr "无法找到要添加标记的片段"
@@ -22596,8 +22596,8 @@ msgstr "无法找到要添加标记的片段"
 #. i18n: ectx: property (windowTitle), widget (QDialog, MultipleMarkerDialog_UI)
 #: src/bin/bin.cpp:6751 src/bin/model/markerlistmodel.cpp:909
 #: src/definitions.cpp:82 src/definitions.cpp:107
-#: src/timeline2/view/timelinecontroller.cpp:1541
-#: src/timeline2/view/timelinecontroller.cpp:1857
+#: src/timeline2/view/timelinecontroller.cpp:1556
+#: src/timeline2/view/timelinecontroller.cpp:1872
 #: src/ui/exportguidesdialog_ui.ui:18 src/ui/markerdialog_ui.ui:24
 #: src/ui/multiplemarkerdialog_ui.ui:18
 #, kde-format
@@ -22683,7 +22683,7 @@ msgstr "删除效果 %1"
 msgid "Project Bin"
 msgstr "项目素材箱"
 
-#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3858
+#: src/bin/bin.cpp:7710 src/bin/bin.cpp:7713 src/mainwindow.cpp:3861
 #, kde-format
 msgid "Project Bin %1"
 msgstr "项目素材箱 %1"
@@ -22911,8 +22911,8 @@ msgid "Delete marker"
 msgstr "删除标记"
 
 #: src/bin/model/markerlistmodel.cpp:437
-#: src/timeline2/view/timelinecontroller.cpp:1708
-#: src/timeline2/view/timelinecontroller.cpp:1712
+#: src/timeline2/view/timelinecontroller.cpp:1723
+#: src/timeline2/view/timelinecontroller.cpp:1727
 #, kde-format
 msgid "Move marker"
 msgstr "移动标记"
@@ -22945,7 +22945,7 @@ msgstr "删除所有标记"
 #: src/bin/model/markerlistmodel.cpp:1076
 #: src/bin/model/markerlistmodel.cpp:1118
 #: src/bin/model/markerlistmodel.cpp:1148
-#: src/timeline2/view/timelinecontroller.cpp:1847
+#: src/timeline2/view/timelinecontroller.cpp:1862
 #, kde-format
 msgid "No marker found at current position"
 msgstr "当前位置未找到标记"
@@ -23001,21 +23001,21 @@ msgid "Edit global subtitle style"
 msgstr "编辑全局字幕样式"
 
 #: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1645 src/bin/model/subtitlemodel.cpp:2249
-#: src/bin/model/subtitlemodel.cpp:2316 src/bin/model/subtitlemodel.cpp:2349
-#: src/bin/model/subtitlemodel.cpp:2382 src/bin/model/subtitlemodel.cpp:2415
-#: src/bin/model/subtitlemodel.cpp:2448
+#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
+#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
+#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
+#: src/bin/model/subtitlemodel.cpp:2452
 #, kde-format
 msgid "Edit subtitle"
 msgstr "编辑字幕"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1744
+#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "分割片段"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1668
+#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
@@ -23029,7 +23029,7 @@ msgstr "移动字幕"
 
 #: src/bin/model/subtitlemodel.cpp:1262
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
-#: src/effects/effectstack/view/effectstackview.cpp:783
+#: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:972
 #: src/project/dialogs/archivewidget.cpp:982 src/render/renderrequest.cpp:383
 #, kde-format
@@ -23040,44 +23040,50 @@ msgstr ""
 "文件 %1 已经存在。\n"
 "您想要覆盖它吗？"
 
-#: src/bin/model/subtitlemodel.cpp:1680 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1318
+#, fuzzy, kde-format
+#| msgid "Could not create temporary subtitle file"
+msgid "Could not write to subtitles file: %1"
+msgstr "无法创建临时字幕文件"
+
+#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "添加文本"
 
-#: src/bin/model/subtitlemodel.cpp:1705 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "添加字幕"
 
-#: src/bin/model/subtitlemodel.cpp:1768 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "删除字幕"
 
-#: src/bin/model/subtitlemodel.cpp:1840
+#: src/bin/model/subtitlemodel.cpp:1844
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "删除字幕图层"
 
-#: src/bin/model/subtitlemodel.cpp:1867
+#: src/bin/model/subtitlemodel.cpp:1871
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "创建字幕图层"
 
-#: src/bin/model/subtitlemodel.cpp:1979 src/bin/model/subtitlemodel.cpp:1982
+#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "字幕 %1"
 
-#: src/bin/model/subtitlemodel.cpp:2093
+#: src/bin/model/subtitlemodel.cpp:2097
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "无法创建超过 %1 个字幕图层。"
 
-#: src/bin/model/subtitlemodel.cpp:2285
+#: src/bin/model/subtitlemodel.cpp:2289
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "分配新样式到字幕。"
@@ -23172,7 +23178,7 @@ msgstr "无效"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:137
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1580
+#: src/timeline2/model/timelinefunctions.cpp:1582
 #, kde-format
 msgid "File already exists"
 msgstr "文件已存在"
@@ -23315,27 +23321,33 @@ msgstr "添加标签"
 msgid "New tag"
 msgstr "新标签"
 
-#: src/capture/mediacapture.cpp:110 src/capture/mediacapture.cpp:316
+#: src/capture/mediacapture.cpp:142
 #, kde-format
 msgid "No audio device found"
 msgstr "未找到音频设备"
 
-#: src/capture/mediacapture.cpp:120
+#: src/capture/mediacapture.cpp:152
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "录制格式已调整为 %1 声道，%2 Hz。"
 
-#: src/capture/mediacapture.cpp:192
+#: src/capture/mediacapture.cpp:224
 #, kde-format
 msgid "Error accessing %1"
 msgstr "访问 %1 时出错"
 
-#: src/capture/mediacapture.cpp:201
+#: src/capture/mediacapture.cpp:233
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "通过 %1 进行监听"
 
-#: src/capture/mediacapture.cpp:262
+#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#, fuzzy, kde-format
+#| msgid "Cannot read folder %1"
+msgid "Cannot record to %1: %2"
+msgstr "无法读取文件夹 %1"
+
+#: src/capture/mediacapture.cpp:323
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23343,7 +23355,12 @@ msgid ""
 msgstr ""
 "正在监听音频。按<b>空格键</b>以开始/暂停录制，按 <b>Esc</b> 键结束监听。"
 
-#: src/capture/mediacapture.cpp:425 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "启用从混音器到录音的音频监视"
+
+#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
@@ -23364,7 +23381,7 @@ msgid "Disable GPU processing"
 msgstr "禁用 GPU 处理功能"
 
 #: src/core.cpp:277 src/core.cpp:320 src/core.cpp:494
-#: src/project/projectmanager.cpp:930
+#: src/project/projectmanager.cpp:938
 #, kde-format
 msgid "Loading project…"
 msgstr "正在加载项目…"
@@ -24086,13 +24103,13 @@ msgid "Export Markers Data"
 msgstr "导出标记数据"
 
 #: src/dialogs/exportguidesdialog.cpp:91 src/dialogs/renderwidget.cpp:2388
-#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:798
-#: src/doc/kdenlivedoc.cpp:804 src/doc/kdenlivedoc.cpp:1409
+#: src/dialogs/renderwidget.cpp:2418 src/doc/kdenlivedoc.cpp:808
+#: src/doc/kdenlivedoc.cpp:814 src/doc/kdenlivedoc.cpp:1444
 #: src/effects/effectlist/model/effecttreemodel.cpp:309
 #: src/effects/effectlist/model/effecttreemodel.cpp:331
 #: src/effects/effectsrepository.cpp:433
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:811
-#: src/effects/effectstack/view/effectstackview.cpp:818
+#: src/effects/effectstack/view/effectstackview.cpp:825
 #: src/layouts/layoutmanagerdialog.cpp:316
 #: src/profiles/profilerepository.cpp:222
 #: src/project/dialogs/archivewidget.cpp:876
@@ -24100,12 +24117,12 @@ msgstr "导出标记数据"
 #: src/project/dialogs/archivewidget.cpp:990
 #: src/project/dialogs/archivewidget.cpp:1002
 #: src/project/dialogs/archivewidget.cpp:1008
-#: src/project/projectmanager.cpp:2100 src/project/projectmanager.cpp:2106
+#: src/project/projectmanager.cpp:2130 src/project/projectmanager.cpp:2136
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:5995
-#: src/timeline2/view/timelinecontroller.cpp:6000
+#: src/timeline2/view/timelinecontroller.cpp:6018
+#: src/timeline2/view/timelinecontroller.cpp:6023
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -24193,7 +24210,7 @@ msgid "If unsure,try :<br/><b>Unicode (UTF-8)</b>."
 msgstr "如果不确定，请尝试：<br/><b>Unicode (UTF-8)</b>"
 
 #: src/dialogs/importsubtitle.cpp:45 src/dialogs/importsubtitle.cpp:78
-#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:1989
+#: src/project/dialogs/guideslist.cpp:404 src/project/projectmanager.cpp:2019
 #: src/renderpresets/renderpresetrepository.cpp:361
 #, kde-format
 msgid "Cannot read file %1"
@@ -24639,9 +24656,9 @@ msgstr "YADIF (较高画质)"
 msgid "BWDIF (best)"
 msgstr "BWDIF (最高画质)"
 
-#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1561
-#: src/dialogs/subtitleedit.cpp:1578 src/dialogs/subtitleedit.cpp:1592
-#: src/dialogs/subtitleedit.cpp:1632 src/project/dialogs/slideshowclip.cpp:59
+#: src/dialogs/renderwidget.cpp:411 src/dialogs/subtitleedit.cpp:1565
+#: src/dialogs/subtitleedit.cpp:1582 src/dialogs/subtitleedit.cpp:1596
+#: src/dialogs/subtitleedit.cpp:1636 src/project/dialogs/slideshowclip.cpp:59
 #, kde-format
 msgid "None"
 msgstr "无"
@@ -24929,7 +24946,7 @@ msgstr "中止任务"
 #: src/onlineresources/resourcewidget.cpp:50 src/project/cliptranscode.cpp:193
 #: src/project/cliptranscode.cpp:227 src/project/dialogs/archivewidget.cpp:853
 #: src/project/dialogs/archivewidget.cpp:1389
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:298
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:311
 #, kde-format
 msgid "Abort"
 msgstr "中止"
@@ -26712,36 +26729,36 @@ msgstr "清除所有自定义格式"
 msgid "Simple Editor"
 msgstr "简易编辑器"
 
-#: src/dialogs/subtitleedit.cpp:618
+#: src/dialogs/subtitleedit.cpp:622
 #, kde-format
 msgid "Manage Styles…"
 msgstr "管理样式…"
 
-#: src/dialogs/subtitleedit.cpp:770 src/dialogs/subtitleedit.cpp:793
-#: src/dialogs/subtitleedit.cpp:795
+#: src/dialogs/subtitleedit.cpp:774 src/dialogs/subtitleedit.cpp:797
+#: src/dialogs/subtitleedit.cpp:799
 #, kde-format
 msgid "Cursor: %1, total: <b>%2</b>"
 msgstr "光标：%1，总计：<b>%2</b>"
 
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1694 src/dialogs/subtitleedit.cpp:1708
 #, kde-format
 msgid "Set Position X"
 msgstr "设置位置 X"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: src/dialogs/subtitleedit.cpp:1690 src/dialogs/subtitleedit.cpp:1704
+#: src/dialogs/subtitleedit.cpp:1694 src/dialogs/subtitleedit.cpp:1708
 #: src/ui/titlewidget_ui.ui:535
 #, kde-format
 msgid "X:"
 msgstr "X："
 
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1696 src/dialogs/subtitleedit.cpp:1710
 #, kde-format
 msgid "Set Position Y"
 msgstr "设置位置 Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: src/dialogs/subtitleedit.cpp:1692 src/dialogs/subtitleedit.cpp:1706
+#: src/dialogs/subtitleedit.cpp:1696 src/dialogs/subtitleedit.cpp:1710
 #: src/ui/titlewidget_ui.ui:558
 #, kde-format
 msgid "Y:"
@@ -27603,7 +27620,7 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "字幕文件：<br/>%1<br/>已存在。您想要覆盖它吗？"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
+#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2424
 #, kde-format
 msgid "Overwrite"
 msgstr "覆盖"
@@ -27630,18 +27647,18 @@ msgstr "下列滤镜/转场已被转换为非 GPU 版本："
 msgid "The following filters/transitions were deleted from the project:"
 msgstr "下列滤镜/转场已被从项目中删除："
 
-#: src/doc/kdenlivedoc.cpp:163
+#: src/doc/kdenlivedoc.cpp:164
 #, kde-format
 msgid "Invalid file path"
 msgstr "无效文件路径 "
 
-#: src/doc/kdenlivedoc.cpp:217 src/project/projectmanager.cpp:907
-#: src/project/projectmanager.cpp:959
+#: src/doc/kdenlivedoc.cpp:221 src/project/projectmanager.cpp:915
+#: src/project/projectmanager.cpp:973
 #, kde-format
 msgid "Could not recover corrupted file."
 msgstr "无法恢复损坏的文件。"
 
-#: src/doc/kdenlivedoc.cpp:225
+#: src/doc/kdenlivedoc.cpp:229
 #, kde-format
 msgid ""
 "Cannot open file %1:\n"
@@ -27650,17 +27667,17 @@ msgstr ""
 "无法打开文件 %1：\n"
 "%2 (第 %3 行，第 %4 列)"
 
-#: src/doc/kdenlivedoc.cpp:236
+#: src/doc/kdenlivedoc.cpp:244
 #, kde-format
 msgid "File %1 is not a Kdenlive project file"
 msgstr "文件 %1 不是 Kdenlive 项目文件"
 
-#: src/doc/kdenlivedoc.cpp:243
+#: src/doc/kdenlivedoc.cpp:251
 #, kde-format
 msgid "File %1 is not a valid Kdenlive project file."
 msgstr "文件 %1 不是有效的 Kdenlive 项目文件。"
 
-#: src/doc/kdenlivedoc.cpp:256
+#: src/doc/kdenlivedoc.cpp:264
 #, kde-format
 msgid ""
 "GPU acceleration is turned off in Kdenlive settings, but is required for "
@@ -27668,7 +27685,7 @@ msgid ""
 msgstr ""
 "GPU 加速在 Kdenlive 设置中被关闭，但此项目的 Movit 滤镜需要使用 GPU 加速。"
 
-#: src/doc/kdenlivedoc.cpp:299
+#: src/doc/kdenlivedoc.cpp:307
 #, kde-format
 msgid ""
 "The project directory %1, is not writable.\n"
@@ -27679,7 +27696,7 @@ msgstr ""
 "请检查权限。\n"
 "默认使用系统文件夹"
 
-#: src/doc/kdenlivedoc.cpp:301
+#: src/doc/kdenlivedoc.cpp:309
 #, kde-format
 msgid ""
 "Document project folder:\n"
@@ -27690,17 +27707,17 @@ msgstr ""
 "%1\n"
 "无效，使用系统默认文件夹"
 
-#: src/doc/kdenlivedoc.cpp:615 src/doc/kdenlivedoc.cpp:625
+#: src/doc/kdenlivedoc.cpp:623 src/doc/kdenlivedoc.cpp:633
 #, kde-format
 msgid "Cannot create autosave file %1"
 msgstr "无法创建自动保存文件 %1"
 
-#: src/doc/kdenlivedoc.cpp:620 src/doc/kdenlivedoc.cpp:757
+#: src/doc/kdenlivedoc.cpp:628 src/doc/kdenlivedoc.cpp:765
 #, kde-format
 msgid "Cannot write to file %1, scene list is corrupted."
 msgstr "无法写入文件 %1，场景列表已损坏。"
 
-#: src/doc/kdenlivedoc.cpp:777
+#: src/doc/kdenlivedoc.cpp:787
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version.\n"
@@ -27709,7 +27726,7 @@ msgstr ""
 "您的项目文件已升级到最新的 Kdenlive 文件版本。\n"
 "为了确保不发生数据丢失，已创建了一份名为 %1 的备份。"
 
-#: src/doc/kdenlivedoc.cpp:791
+#: src/doc/kdenlivedoc.cpp:801
 #, kde-format
 msgid ""
 "Your project file was upgraded to the latest Kdenlive document version, but "
@@ -27717,29 +27734,13 @@ msgid ""
 msgstr ""
 "您的项目文件已被升级到最新的 Kdenlive 项目文件版本，但是无法创建备份副本 %1。"
 
-#: src/doc/kdenlivedoc.cpp:1007 src/project/projectmanager.cpp:1651
-#: src/project/projectmanager.cpp:1695
+#: src/doc/kdenlivedoc.cpp:1017 src/project/projectmanager.cpp:1681
+#: src/project/projectmanager.cpp:1725
 #, kde-format
 msgid "Error moving project folder: %1"
 msgstr "移动项目文件夹时出错：%1"
 
-#: src/doc/kdenlivedoc.cpp:1203 src/doc/kdenlivedoc.cpp:2724
-#: src/project/dialogs/archivewidget.cpp:304
-#, kde-format
-msgid "Untitled"
-msgstr "未命名"
-
-#: src/doc/kdenlivedoc.cpp:1416
-#, kde-format
-msgid "The following effects were imported from the project:"
-msgstr "以下效果已从项目导入："
-
-#: src/doc/kdenlivedoc.cpp:1449 src/doc/kdenlivedoc.cpp:1463
-#, kde-format
-msgid "Project Folder"
-msgstr "项目文件夹"
-
-#: src/doc/kdenlivedoc.cpp:1507 src/doc/kdenlivedoc.cpp:1524
+#: src/doc/kdenlivedoc.cpp:1122 src/doc/kdenlivedoc.cpp:1541
 #, kde-format
 msgid ""
 "Cannot create backup copy:\n"
@@ -27748,51 +27749,67 @@ msgstr ""
 "无法创建备份副本：\n"
 "%1"
 
-#: src/doc/kdenlivedoc.cpp:1682
+#: src/doc/kdenlivedoc.cpp:1238 src/doc/kdenlivedoc.cpp:2738
+#: src/project/dialogs/archivewidget.cpp:304
+#, kde-format
+msgid "Untitled"
+msgstr "未命名"
+
+#: src/doc/kdenlivedoc.cpp:1451
+#, kde-format
+msgid "The following effects were imported from the project:"
+msgstr "以下效果已从项目导入："
+
+#: src/doc/kdenlivedoc.cpp:1484 src/doc/kdenlivedoc.cpp:1498
+#, kde-format
+msgid "Project Folder"
+msgstr "项目文件夹"
+
+#: src/doc/kdenlivedoc.cpp:1696
 #, kde-format
 msgid "Proxy clips are not intended for compositing or color grading."
 msgstr "代理片段不应被用于进行合成或调色。"
 
-#: src/doc/kdenlivedoc.cpp:1684
+#: src/doc/kdenlivedoc.cpp:1698
 #, kde-format
 msgid "The clip has an alpha channel. "
 msgid_plural "The clips have an alpha channel. "
 msgstr[0] "片段包含一条透明度通道。 "
 
-#: src/doc/kdenlivedoc.cpp:1690
+#: src/doc/kdenlivedoc.cpp:1704
 #, kde-format
 msgid "You have a clip with an alpha channel. "
 msgid_plural "You have %1 clips with an alpha channel. "
 msgstr[0] "您有 %1 条带有透明度通道的片段。 "
 
-#: src/doc/kdenlivedoc.cpp:1692
+#: src/doc/kdenlivedoc.cpp:1706
 #, kde-format
 msgid "Proxy all clips"
 msgstr "代理全部片段"
 
-#: src/doc/kdenlivedoc.cpp:1693
+#: src/doc/kdenlivedoc.cpp:1707
 #, kde-format
 msgid "Proxy clips without alpha only"
 msgstr "仅代理无透明度通道的片段"
 
-#: src/doc/kdenlivedoc.cpp:1709
+#: src/doc/kdenlivedoc.cpp:1723
 #, kde-format
 msgid "Add proxy clip"
 msgid_plural "Add proxy clips"
 msgstr[0] "添加代理片段"
 
-#: src/doc/kdenlivedoc.cpp:1711
+#: src/doc/kdenlivedoc.cpp:1725
 #, kde-format
 msgid "Remove proxy clip"
 msgid_plural "Remove proxy clips"
 msgstr[0] "移除代理片段"
 
-#: src/doc/kdenlivedoc.cpp:1757 src/doc/kdenlivedoc.cpp:1817
+#: src/doc/kdenlivedoc.cpp:1771 src/doc/kdenlivedoc.cpp:1831
 #, kde-format
 msgid "Clip type does not support proxies"
 msgstr "片段类型不支持代理片段"
 
-#: src/doc/kdenlivedoc.cpp:1968
+#: src/doc/kdenlivedoc.cpp:1982
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains suspicious proxy parameters. This command "
@@ -27804,7 +27821,7 @@ msgstr ""
 "<br><br><code style=\"background-color:darkred;color:white\"><b>%2 -i input."
 "mp4 %3 out.%4</b></code><br><br>这些参数将被丢弃。"
 
-#: src/doc/kdenlivedoc.cpp:1977
+#: src/doc/kdenlivedoc.cpp:1991
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains an unknown proxy profile, it will be "
@@ -27817,18 +27834,18 @@ msgstr ""
 "辑。如果您确实需要保留此配置文件，并且了解 ffmpeg 语法和潜在的安全风险，请在"
 "项目设置中使用以下参数创建新的代理配置文件：<br><code>%2<br>扩展名: %3</code>"
 
-#: src/doc/kdenlivedoc.cpp:1984
+#: src/doc/kdenlivedoc.cpp:1998
 #, kde-format
 msgid "Abort Loading"
 msgstr "中止加载"
 
-#: src/doc/kdenlivedoc.cpp:2011
+#: src/doc/kdenlivedoc.cpp:2025
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "警告"
 
-#: src/doc/kdenlivedoc.cpp:2013
+#: src/doc/kdenlivedoc.cpp:2027
 #, kde-format
 msgid ""
 "Project file <b>%1</b> contains unexpected parameters for proxy creation. "
@@ -27839,7 +27856,7 @@ msgstr ""
 "<br><br><code><b>%2 -i input.mp4 %3 out.%4</b></code><br><br>除非您明确允许，"
 "否则将丢弃这些参数。"
 
-#: src/doc/kdenlivedoc.cpp:2105
+#: src/doc/kdenlivedoc.cpp:2119
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -27847,18 +27864,18 @@ msgid ""
 "misplaced clips and frame offset."
 msgstr "此项目使用了非标准的帧率 (%1)，这将导致片段错位和帧偏移。"
 
-#: src/doc/kdenlivedoc.cpp:2116
+#: src/doc/kdenlivedoc.cpp:2130
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Project's video profile is corrupted, using default one"
 msgstr "项目的视频配置文件已损坏，使用默认配置"
 
-#: src/doc/kdenlivedoc.cpp:2227
+#: src/doc/kdenlivedoc.cpp:2241
 #, kde-format
 msgid "Warning: non standard fps, adjusting to closest integer. "
 msgstr "警告：非标准 FPS，将调整为最接近的整数值。 "
 
-#: src/doc/kdenlivedoc.cpp:2258
+#: src/doc/kdenlivedoc.cpp:2272
 #, kde-format
 msgid ""
 "Your default project profile is %1, but your clip's profile (%2) is %3.\n"
@@ -27867,43 +27884,43 @@ msgstr ""
 "您的默认项目编码方案为 %1，但片段的编码方案 (%2) 为 %3。\n"
 "您想要为将来的项目更改默认编码方案吗？"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default project profile"
 msgstr "更改默认编码方案"
 
-#: src/doc/kdenlivedoc.cpp:2260
+#: src/doc/kdenlivedoc.cpp:2274
 #, kde-format
 msgid "Change default to %1"
 msgstr "更改默认方案为 %1"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Keep current default %1"
 msgstr "保持当前默认方案 %1"
 
-#: src/doc/kdenlivedoc.cpp:2261
+#: src/doc/kdenlivedoc.cpp:2275
 #, kde-format
 msgid "Ask me later"
 msgstr "稍后询问"
 
-#: src/doc/kdenlivedoc.cpp:2281
+#: src/doc/kdenlivedoc.cpp:2295
 #, kde-format
 msgid "Switch"
 msgstr "切换"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancelButton)
-#: src/doc/kdenlivedoc.cpp:2283 src/ui/titlewidget_ui.ui:186
+#: src/doc/kdenlivedoc.cpp:2297 src/ui/titlewidget_ui.ui:186
 #, kde-format
 msgid "Cancel"
 msgstr "取消"
 
-#: src/doc/kdenlivedoc.cpp:2285
+#: src/doc/kdenlivedoc.cpp:2299
 #, kde-format
 msgid "Switch to clip (%1) profile %2?"
 msgstr "切换到片段 (%1) 编码方案 %2？"
 
-#: src/doc/kdenlivedoc.cpp:2290
+#: src/doc/kdenlivedoc.cpp:2304
 #, kde-format
 msgid ""
 "\n"
@@ -27912,7 +27929,7 @@ msgstr ""
 "\n"
 "编码方案 fps 调整自原始文件 %1"
 
-#: src/doc/kdenlivedoc.cpp:2294
+#: src/doc/kdenlivedoc.cpp:2308
 #, kde-format
 msgid ""
 "No profile found for your clip %1.\n"
@@ -27922,7 +27939,7 @@ msgstr ""
 "创建并切换到新编码方案 (%2x%3, %4fps) 吗？%5"
 
 #. i18n: ectx: property (text), widget (QLabel, label_category)
-#: src/doc/kdenlivedoc.cpp:3122 src/ui/markerdialog_ui.ui:121
+#: src/doc/kdenlivedoc.cpp:3136 src/ui/markerdialog_ui.ui:121
 #: src/ui/multiplemarkerdialog_ui.ui:68
 #, kde-format
 msgid "Category"
@@ -28029,7 +28046,7 @@ msgstr "效果 %1 不能被添加两次。"
 
 #: src/effects/effectstack/model/effectstackmodel.cpp:733
 #: src/effects/effectstack/view/effectstackview.cpp:229
-#: src/timeline2/model/timelinemodel.cpp:5516
+#: src/timeline2/model/timelinemodel.cpp:5661
 #, kde-format
 msgid "Add effect %1"
 msgstr "添加效果 %1"
@@ -28248,8 +28265,8 @@ msgid "No name provided, effect not saved."
 msgstr "未提供名称，效果未保存。"
 
 #: src/effects/effectstack/view/effectstackview.cpp:334
-#: src/effects/effectstack/view/effectstackview.cpp:965
-#: src/effects/effectstack/view/effectstackview.cpp:1052
+#: src/effects/effectstack/view/effectstackview.cpp:972
+#: src/effects/effectstack/view/effectstackview.cpp:1059
 #, kde-format
 msgid "Remove Background"
 msgstr "移除背景"
@@ -28259,47 +28276,47 @@ msgstr "移除背景"
 msgid "Exporting…"
 msgstr "正在导出…"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
-#: src/timeline2/view/timelinecontroller.cpp:3901
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3920
 #, kde-format
 msgid "Enable Effect Stack"
 msgstr "启用效果堆栈"
 
-#: src/effects/effectstack/view/effectstackview.cpp:693
-#: src/timeline2/view/timelinecontroller.cpp:3901
+#: src/effects/effectstack/view/effectstackview.cpp:699
+#: src/timeline2/view/timelinecontroller.cpp:3920
 #, kde-format
 msgid "Disable Effect Stack"
 msgstr "禁用效果堆栈"
 
-#: src/effects/effectstack/view/effectstackview.cpp:732
+#: src/effects/effectstack/view/effectstackview.cpp:738
 #, kde-format
 msgid "No effect selected."
 msgstr "未选择效果。"
 
-#: src/effects/effectstack/view/effectstackview.cpp:746
+#: src/effects/effectstack/view/effectstackview.cpp:753
 #, kde-format
 msgctxt "@title:window"
 msgid "Save current Effect Stack"
 msgstr "保存当前效果堆栈"
 
-#: src/effects/effectstack/view/effectstackview.cpp:751
+#: src/effects/effectstack/view/effectstackview.cpp:758
 #, kde-format
 msgid "Name for saved stack:"
 msgstr "保存效果堆栈名称："
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: src/effects/effectstack/view/effectstackview.cpp:752
+#: src/effects/effectstack/view/effectstackview.cpp:759
 #: src/ui/configtranscode_ui.ui:56 src/ui/profiledialog_ui.ui:82
 #, kde-format
 msgid "Description:"
 msgstr "描述："
 
-#: src/effects/effectstack/view/effectstackview.cpp:764
+#: src/effects/effectstack/view/effectstackview.cpp:771
 #, kde-format
 msgid "No name provided, effect stack not saved."
 msgstr "未提供名称，效果堆栈未保存。"
 
-#: src/effects/effectstack/view/effectstackview.cpp:771
+#: src/effects/effectstack/view/effectstackview.cpp:778
 #, kde-format
 msgid ""
 "No description provided. \n"
@@ -28308,28 +28325,28 @@ msgstr ""
 "没有提供描述。\n"
 "您想要保存不含描述的效果吗？"
 
-#: src/effects/effectstack/view/effectstackview.cpp:962
-#: src/effects/effectstack/view/effectstackview.cpp:988
+#: src/effects/effectstack/view/effectstackview.cpp:969
+#: src/effects/effectstack/view/effectstackview.cpp:995
 #, kde-format
 msgid "Abort Mask Creation"
 msgstr "中止蒙板创建"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1035
+#: src/effects/effectstack/view/effectstackview.cpp:1042
 #, kde-format
 msgid "Horizontal Flip"
 msgstr "水平翻转"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1041
+#: src/effects/effectstack/view/effectstackview.cpp:1048
 #, kde-format
 msgid "Vertical Flip"
 msgstr "垂直翻转"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1053
+#: src/effects/effectstack/view/effectstackview.cpp:1060
 #, kde-format
 msgid "Remove background using AI model"
 msgstr "使用 AI 模型移除背景"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
+#: src/effects/effectstack/view/effectstackview.cpp:1073
 #, kde-format
 msgid "Flip"
 msgstr "翻转"
@@ -28657,7 +28674,7 @@ msgstr "图片太小，无法代理。"
 msgid "FFmpeg not found, please set path in Kdenlive's settings Environment"
 msgstr "找不到 FFmpeg，请在配置 Kdenlive 对话框的系统环境页面设置其路径。"
 
-#: src/jobs/proxytask.cpp:437 src/jobs/proxytask.cpp:451
+#: src/jobs/proxytask.cpp:439 src/jobs/proxytask.cpp:453
 #, kde-format
 msgid "Failed to create proxy clip."
 msgstr "无法创建代理片段。"
@@ -28791,7 +28808,7 @@ msgid "Generators"
 msgstr "生成器"
 
 #. i18n: ectx: Menu (extract_audio)
-#: src/kdenliveui.rc:71 src/mainwindow.cpp:2761
+#: src/kdenliveui.rc:71 src/mainwindow.cpp:2764
 #, kde-format
 msgid "Extract Audio"
 msgstr "提取音频"
@@ -28889,45 +28906,45 @@ msgid "Seek"
 msgstr "时移"
 
 #. i18n: ectx: Menu (monitor_config_overlay)
-#: src/kdenliveui.rc:284
+#: src/kdenliveui.rc:285
 #, kde-format
 msgid "Current Monitor Overlay"
 msgstr "当前监视器叠加"
 
 #. i18n: ectx: Menu (monitor_scaling)
-#: src/kdenliveui.rc:293 src/mainwindow_actions.cpp:722
+#: src/kdenliveui.rc:294 src/mainwindow_actions.cpp:722
 #, kde-format
 msgid "Preview Resolution"
 msgstr "预览分辨率"
 
 #. i18n: ectx: Menu (monitor_config)
-#: src/kdenliveui.rc:302
+#: src/kdenliveui.rc:303
 #, kde-format
 msgid "Monitor Config"
 msgstr "监视器配置"
 
 #. i18n: ectx: Menu (markers)
 #. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: src/kdenliveui.rc:312 src/mainwindow.cpp:294
+#: src/kdenliveui.rc:313 src/mainwindow.cpp:294
 #: src/timeline2/view/timelinewidget.cpp:128 src/ui/projectsettings_ui.ui:598
 #, kde-format
 msgid "Markers"
 msgstr "标记"
 
 #. i18n: ectx: Menu (marker_category_menu)
-#: src/kdenliveui.rc:317 src/timeline2/view/timelinewidget.cpp:132
+#: src/kdenliveui.rc:318 src/timeline2/view/timelinewidget.cpp:132
 #, kde-format
 msgid "Add Markers by Category"
 msgstr "添加标记 (按类别)"
 
 #. i18n: ectx: ToolBar (timelineToolBar)
-#: src/kdenliveui.rc:356
+#: src/kdenliveui.rc:357
 #, kde-format
 msgid "Timeline Toolbar"
 msgstr "时间轴工具栏"
 
 #. i18n: ectx: ToolBar (extraToolBar)
-#: src/kdenliveui.rc:383
+#: src/kdenliveui.rc:384
 #, kde-format
 msgid "Extra Toolbar"
 msgstr "额外工具栏"
@@ -29798,7 +29815,7 @@ msgstr "立刻处理它们"
 msgid "Delete them"
 msgstr "删除它们"
 
-#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2553
+#: src/mainwindow.cpp:985 src/timeline2/view/timelinecontroller.cpp:2568
 #, kde-format
 msgid "Select a clip to compare effect"
 msgstr "选择一段片段以比较效果"
@@ -29853,12 +29870,12 @@ msgstr ""
 "当前项目尚未保存。<br/>此操作将首先保存项目，然后将所有临时文件从 <br/><b>"
 "%1</b> 移动到 <b>%2</b>，<br>最后重新加载项目文件。"
 
-#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:634
+#: src/mainwindow.cpp:1247 src/project/projectmanager.cpp:642
 #, kde-format
 msgid "Cannot perform operation, invalid document id: %1"
 msgstr "无法执行操作，无效文档 ID：%1"
 
-#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:641
+#: src/mainwindow.cpp:1252 src/project/projectmanager.cpp:649
 #, kde-format
 msgid "Cannot perform operation, target directory already exists: %1"
 msgstr "无法执行操作，目标目录已经存在：%1"
@@ -29873,95 +29890,95 @@ msgstr "此操作将移除项目中所有未使用片段。"
 msgid "Clean up project"
 msgstr "清理项目"
 
-#: src/mainwindow.cpp:1530
+#: src/mainwindow.cpp:1533
 #, kde-format
 msgid "Download New Keyboard Schemes…"
 msgstr "下载新的快捷键方案…"
 
-#: src/mainwindow.cpp:1574
+#: src/mainwindow.cpp:1577
 #, kde-format
 msgctxt "general keyboard shortcuts"
 msgid "General"
 msgstr "常规"
 
-#: src/mainwindow.cpp:1651
+#: src/mainwindow.cpp:1654
 #, kde-format
 msgid ""
 "This will delete Kdenlive's configuration file and restart the application. "
 "Do you want to proceed?"
 msgstr "此操作将删除 Kdenlive 的配置文件并重新启动应用程序。您想要继续吗？"
 
-#: src/mainwindow.cpp:1652
+#: src/mainwindow.cpp:1655
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "重置配置"
 
-#: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
+#: src/mainwindow.cpp:1827 src/mainwindow.cpp:1854
 #, kde-format
 msgid "Cannot find clip to remove marker"
 msgstr "无法找到要移除标记的片段"
 
-#: src/mainwindow.cpp:1834 src/mainwindow.cpp:1890
+#: src/mainwindow.cpp:1837 src/mainwindow.cpp:1893
 #, kde-format
 msgid "No marker found at cursor time"
 msgstr "光标时间上找不到标记"
 
-#: src/mainwindow.cpp:1856 src/mainwindow.cpp:1866
+#: src/mainwindow.cpp:1859 src/mainwindow.cpp:1869
 #, kde-format
 msgid "An error occurred while deleting markers"
 msgstr "删除标记时出错"
 
-#: src/mainwindow.cpp:1883 src/timeline2/view/timelinecontroller.cpp:1467
-#: src/timeline2/view/timelinecontroller.cpp:1475
-#: src/timeline2/view/timelinecontroller.cpp:1496
-#: src/timeline2/view/timelinecontroller.cpp:1536
-#: src/timeline2/view/timelinecontroller.cpp:1571
-#: src/timeline2/view/timelinecontroller.cpp:1591
+#: src/mainwindow.cpp:1886 src/timeline2/view/timelinecontroller.cpp:1482
+#: src/timeline2/view/timelinecontroller.cpp:1490
+#: src/timeline2/view/timelinecontroller.cpp:1511
+#: src/timeline2/view/timelinecontroller.cpp:1551
+#: src/timeline2/view/timelinecontroller.cpp:1586
+#: src/timeline2/view/timelinecontroller.cpp:1606
 #, kde-format
 msgid "Cannot find clip to edit marker"
 msgstr "无法找到要编辑标记的片段"
 
-#: src/mainwindow.cpp:1935
+#: src/mainwindow.cpp:1938
 #, kde-format
 msgid "Marker category does not exist"
 msgstr "标记类别不存在"
 
-#: src/mainwindow.cpp:2070 src/timeline2/model/timelinefunctions.cpp:895
-#: src/timeline2/view/timelinecontroller.cpp:3732
+#: src/mainwindow.cpp:2073 src/timeline2/model/timelinefunctions.cpp:897
+#: src/timeline2/view/timelinecontroller.cpp:3751
 #, kde-format
 msgid "Overwrite zone"
 msgstr "覆盖区段"
 
-#: src/mainwindow.cpp:2072 src/mainwindow.cpp:2091
-#: src/timeline2/model/timelinefunctions.cpp:897
-#: src/timeline2/view/timelinecontroller.cpp:3734
+#: src/mainwindow.cpp:2075 src/mainwindow.cpp:2094
+#: src/timeline2/model/timelinefunctions.cpp:899
+#: src/timeline2/view/timelinecontroller.cpp:3753
 #, kde-format
 msgid "Could not insert zone"
 msgstr "无法插入区段"
 
-#: src/mainwindow.cpp:2082
+#: src/mainwindow.cpp:2085
 #, kde-format
 msgid "No clip selected in project bin"
 msgstr "项目素材箱中没有选中片段"
 
-#: src/mainwindow.cpp:2089 src/timeline2/model/timelinefunctions.cpp:895
-#: src/timeline2/view/timelinecontroller.cpp:3732
+#: src/mainwindow.cpp:2092 src/timeline2/model/timelinefunctions.cpp:897
+#: src/timeline2/view/timelinecontroller.cpp:3751
 #, kde-format
 msgid "Insert zone"
 msgstr "插入区段"
 
-#: src/mainwindow.cpp:2156
+#: src/mainwindow.cpp:2159
 #, kde-format
 msgid "Cannot add effect to active item"
 msgstr "无法添加特效到活动项目"
 
-#: src/mainwindow.cpp:2218
+#: src/mainwindow.cpp:2221
 #, kde-format
 msgid "Zoom Level: %1/%2"
 msgstr "缩放级别：%1/%2"
 
-#: src/mainwindow.cpp:2372
+#: src/mainwindow.cpp:2375
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29973,7 +29990,7 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Meta + 拖动</shortcut>移动分组片段到另一条轨道，"
 "<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2376
+#: src/mainwindow.cpp:2379
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -29986,24 +30003,24 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Meta + Alt + 拖动</shortcut>移动分组片段到另一条"
 "轨道，<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2379
+#: src/mainwindow.cpp:2382
 #, kde-format
 msgid "Select"
 msgstr "选择"
 
-#: src/mainwindow.cpp:2381
+#: src/mainwindow.cpp:2384
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "<shortcut>Shift</shortcut> to preview cut frame"
 msgstr "<shortcut>按住 Shift</shortcut> 预览剪切帧"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_1)
-#: src/mainwindow.cpp:2382 src/ui/configtools_ui.ui:21
+#: src/mainwindow.cpp:2385 src/ui/configtools_ui.ui:21
 #, kde-format
 msgid "Razor"
 msgstr "分割"
 
-#: src/mainwindow.cpp:2386
+#: src/mainwindow.cpp:2389
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30013,12 +30030,12 @@ msgstr ""
 "<shortcut>按住 Ctrl</shortcut> 仅应用到当前轨道，<shortcut>按住 Shift</"
 "shortcut> 同时移动辅助线。两个修饰键可以同时使用。"
 
-#: src/mainwindow.cpp:2387
+#: src/mainwindow.cpp:2390
 #, kde-format
 msgid "Spacer"
 msgstr "间隙"
 
-#: src/mainwindow.cpp:2389
+#: src/mainwindow.cpp:2392
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30028,13 +30045,13 @@ msgstr ""
 "<shortcut>点击</shortcut>项目进行滑动，<shortcut>Shift + 点击</shortcut>进行"
 "多选"
 
-#: src/mainwindow.cpp:2390
+#: src/mainwindow.cpp:2393
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Slip"
 msgstr "滑移"
 
-#: src/mainwindow.cpp:2395
+#: src/mainwindow.cpp:2398
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30046,13 +30063,13 @@ msgstr ""
 "shortcut>进行多选，<shortcut>Alt + 点击</shortcut>选择分组中的项目，"
 "<shortcut>Ctrl + 拖动</shortcut>平移视图"
 
-#: src/mainwindow.cpp:2397
+#: src/mainwindow.cpp:2400
 #, kde-format
 msgctxt "Timeline Tool"
 msgid "Ripple"
 msgstr "波纹编辑"
 
-#: src/mainwindow.cpp:2403
+#: src/mainwindow.cpp:2406
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -30062,144 +30079,144 @@ msgstr ""
 "<shortcut>点击</shortcut>项目监视器中的一个轨道视图即可对活动轨道以外的轨道执"
 "行提升操作。"
 
-#: src/mainwindow.cpp:2404 src/mainwindow_actions.cpp:547
+#: src/mainwindow.cpp:2407 src/mainwindow_actions.cpp:547
 #, kde-format
 msgid "Multicam"
 msgstr "多机位"
 
-#: src/mainwindow.cpp:2419
+#: src/mainwindow.cpp:2422
 #, kde-format
 msgid "Insert"
 msgstr "插入"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
+#: src/mainwindow.cpp:2654 src/mainwindow.cpp:2656
 #, kde-format
 msgid "Scopes"
 msgstr "范围"
 
-#: src/mainwindow.cpp:2658
+#: src/mainwindow.cpp:2661
 #, kde-format
 msgid "Project Bins"
 msgstr "项目素材箱"
 
-#: src/mainwindow.cpp:2735
+#: src/mainwindow.cpp:2738
 #, kde-format
 msgid "Clip Jobs"
 msgstr "片段任务"
 
-#: src/mainwindow.cpp:2754
+#: src/mainwindow.cpp:2757
 #, kde-format
 msgid "Configure Clip Jobs…"
 msgstr "配置片段任务…"
 
-#: src/mainwindow.cpp:2760
+#: src/mainwindow.cpp:2763
 #, kde-format
 msgid "Transcoders"
 msgstr "转码器"
 
-#: src/mainwindow.cpp:2827
+#: src/mainwindow.cpp:2830
 #, kde-format
 msgid "-merged"
 msgstr "-merged"
 
-#: src/mainwindow.cpp:2830
+#: src/mainwindow.cpp:2833
 #, kde-format
 msgid "-stream-%1"
 msgstr "-stream-%1"
 
-#: src/mainwindow.cpp:2863 src/mainwindow.cpp:3201
+#: src/mainwindow.cpp:2866 src/mainwindow.cpp:3204
 #, kde-format
 msgid "Interface"
 msgstr "接口"
 
-#: src/mainwindow.cpp:2934
+#: src/mainwindow.cpp:2937
 #, kde-format
 msgctxt "@title:window"
 msgid "Files to Transcode"
 msgstr "要转码的文件"
 
-#: src/mainwindow.cpp:3108
+#: src/mainwindow.cpp:3111
 #, kde-format
 msgid "Project file could not be saved for archiving."
 msgstr "无法为压缩任务保存项目文件。"
 
-#: src/mainwindow.cpp:3116
+#: src/mainwindow.cpp:3119
 #, kde-format
 msgid "Archiving project"
 msgstr "正在压缩项目"
 
-#: src/mainwindow.cpp:3215
+#: src/mainwindow.cpp:3218
 #, kde-format
 msgid "Raise %1"
 msgstr "提升 %1"
 
-#: src/mainwindow.cpp:3286
+#: src/mainwindow.cpp:3289
 #, kde-format
 msgid "Icon Size"
 msgstr "图标大小"
 
-#: src/mainwindow.cpp:3290
+#: src/mainwindow.cpp:3293
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
 msgstr "默认"
 
-#: src/mainwindow.cpp:3311 src/mainwindow.cpp:3339
+#: src/mainwindow.cpp:3314 src/mainwindow.cpp:3342
 #, kde-format
 msgid "Small (%1x%2)"
 msgstr "小 (%1x%2)"
 
-#: src/mainwindow.cpp:3313 src/mainwindow.cpp:3341
+#: src/mainwindow.cpp:3316 src/mainwindow.cpp:3344
 #, kde-format
 msgid "Medium (%1x%2)"
 msgstr "中 (%1x%2)"
 
-#: src/mainwindow.cpp:3315 src/mainwindow.cpp:3343
+#: src/mainwindow.cpp:3318 src/mainwindow.cpp:3346
 #, kde-format
 msgid "Large (%1x%2)"
 msgstr "大 (%1x%2)"
 
-#: src/mainwindow.cpp:3317 src/mainwindow.cpp:3345
+#: src/mainwindow.cpp:3320 src/mainwindow.cpp:3348
 #, kde-format
 msgid "Huge (%1x%2)"
 msgstr "特大 (%1x%2)"
 
-#: src/mainwindow.cpp:3401
+#: src/mainwindow.cpp:3404
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing Ctrl"
 "+M."
 msgstr "这将完全隐藏菜单栏。按 Ctrl+M 可以重新显示。"
 
-#: src/mainwindow.cpp:3401
+#: src/mainwindow.cpp:3404
 #, kde-format
 msgid "Hide menu bar"
 msgstr "隐藏菜单栏"
 
-#: src/mainwindow.cpp:4035
+#: src/mainwindow.cpp:4038
 #, kde-format
 msgid "Go to download page"
 msgstr "访问下载页面"
 
-#: src/mainwindow.cpp:4041
+#: src/mainwindow.cpp:4044
 #, kde-format
 msgid "Never check again"
 msgstr "不再检查"
 
-#: src/mainwindow.cpp:4044
+#: src/mainwindow.cpp:4047
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 1 year, we strongly encourage you to "
 "upgrade"
 msgstr "此 Kdenlive 已经是 1 年前的版本了，我们强烈建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4048
+#: src/mainwindow.cpp:4051
 #, kde-format
 msgid ""
 "Your Kdenlive version is older than 6 months, we encourage you to upgrade"
 msgstr "此 Kdenlive 已经是 6 个月前的版本了，我们建议您升级为最新版本。"
 
-#: src/mainwindow.cpp:4090
+#: src/mainwindow.cpp:4093
 #, kde-format
 msgid "Checking cached data size"
 msgstr "检查缓存的数据大小"
@@ -31077,7 +31094,7 @@ msgid "Edit Marker…"
 msgstr "编辑标记…"
 
 #: src/mainwindow_actions.cpp:914
-#: src/timeline2/model/timelinefunctions.cpp:1336
+#: src/timeline2/model/timelinefunctions.cpp:1338
 #, kde-format
 msgid "Restore Audio"
 msgstr "还原音频"
@@ -31280,7 +31297,7 @@ msgid "Fit all Tracks in View"
 msgstr "视图缩放至适合所有轨道"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5720
+#: src/timeline2/view/timelinecontroller.cpp:5743
 #, kde-format
 msgid "Sequence effects"
 msgstr "序列效果"
@@ -32080,7 +32097,7 @@ msgstr "自由缩放"
 #. i18n: ectx: property (text), item, widget (QComboBox, bgBox)
 #: src/monitor/monitor.cpp:451 src/scopes/colorscopes/vectorscope.cpp:72
 #: src/scopes/colorscopes/vectorscope.cpp:107
-#: src/timeline2/view/timelinecontroller.cpp:298 src/ui/titlewidget_ui.ui:140
+#: src/timeline2/view/timelinecontroller.cpp:299 src/ui/titlewidget_ui.ui:140
 #, kde-format
 msgid "Black"
 msgstr "黑"
@@ -32165,7 +32182,7 @@ msgid "Cannot change zone when creating a mask"
 msgstr "创建蒙版时无法更改区段"
 
 #: src/monitor/monitor.cpp:998 src/monitor/monitor.cpp:1034
-#: src/timeline2/view/timelinecontroller.cpp:2172
+#: src/timeline2/view/timelinecontroller.cpp:2187
 #, kde-format
 msgid "Set Zone"
 msgstr "设置区段"
@@ -32240,7 +32257,7 @@ msgid "Cannot get producer for Clip Monitor"
 msgstr "无法获取片段监视器的生产来源"
 
 #: src/monitor/monitor.cpp:3501 src/monitor/monitor.cpp:3532
-#: src/timeline2/view/timelinecontroller.cpp:6519
+#: src/timeline2/view/timelinecontroller.cpp:6542
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "未定义有效的区段。请先设置输入/输出点。"
@@ -32251,13 +32268,13 @@ msgid "Create Range Marker from Zone"
 msgstr "从区段创建范围标记"
 
 #: src/monitor/monitor.cpp:3517 src/monitor/monitor.cpp:3538
-#: src/timeline2/view/timelinecontroller.cpp:6534
+#: src/timeline2/view/timelinecontroller.cpp:6557
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "从区段创建的范围标记"
 
 #: src/monitor/monitor.cpp:3519 src/monitor/monitor.cpp:3540
-#: src/timeline2/view/timelinecontroller.cpp:6537
+#: src/timeline2/view/timelinecontroller.cpp:6560
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "从区域创建范围标记失败"
@@ -32404,7 +32421,7 @@ msgid "Go to Zone End"
 msgstr "跳转到区段结尾"
 
 #: src/monitor/monitorproxy.cpp:816
-#: src/timeline2/view/timelinecontroller.cpp:6526
+#: src/timeline2/view/timelinecontroller.cpp:6549
 #, kde-format
 msgid "Zone marker"
 msgstr "区域标记"
@@ -32475,17 +32492,17 @@ msgstr "MLT 必须使用 libfftw3 构建才能启用音频频谱图"
 msgid "Enable Audio Spectrum"
 msgstr "启用音频频谱图"
 
-#: src/monitor/videowidget.cpp:1237
+#: src/monitor/videowidget.cpp:1241
 #, kde-format
 msgid "Select a zone to play"
 msgstr "选择要播放的区段"
 
-#: src/monitor/videowidget.cpp:1246
+#: src/monitor/videowidget.cpp:1250
 #, kde-format
 msgid "Select a clip to play"
 msgstr "选择要播放的片段"
 
-#: src/monitor/videowidget.cpp:1352
+#: src/monitor/videowidget.cpp:1356
 #, kde-format
 msgid ""
 "Could not create the video preview window.\n"
@@ -32495,37 +32512,37 @@ msgstr ""
 "无法创建视频预览窗口。\n"
 "您的 Kdenlive 安装状态或驱动程序设置可能不正常。请检查并修复这些问题。"
 
-#: src/monitor/view/AudioView.qml:341
+#: src/monitor/view/AudioView.qml:350
 #, kde-format
 msgid "Click to refresh audio waveform"
 msgstr "点击刷新音频波形"
 
-#: src/monitor/view/ClipMonitor.qml:338 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
 #, kde-format
 msgid "%1fps"
 msgstr "%1fps"
 
-#: src/monitor/view/ClipMonitor.qml:377 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
 #, kde-format
 msgid "In Point"
 msgstr "入点"
 
-#: src/monitor/view/ClipMonitor.qml:377
+#: src/monitor/view/ClipMonitor.qml:378
 #, kde-format
 msgid "In/Out Point"
 msgstr "入/出点"
 
-#: src/monitor/view/ClipMonitor.qml:400 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
 #, kde-format
 msgid "Out Point"
 msgstr "出点"
 
-#: src/monitor/view/ClipMonitor.qml:563
+#: src/monitor/view/ClipMonitor.qml:564
 #, kde-format
 msgid "Terminate Job"
 msgstr "终止任务"
 
-#: src/monitor/view/ClipMonitor.qml:640
+#: src/monitor/view/ClipMonitor.qml:641
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -33762,7 +33779,7 @@ msgid "Select some timecodes to reassign"
 msgstr "选择时间码以重新分配"
 
 #: src/project/dialogs/noteswidget.cpp:259
-#: src/timeline2/view/timelinecontroller.cpp:4697
+#: src/timeline2/view/timelinecontroller.cpp:4717
 #, kde-format
 msgid "No clip selected in timeline"
 msgstr "时间线中没有选中片段"
@@ -34349,7 +34366,8 @@ msgstr "打开备份文件…"
 msgid "Save changes to document?"
 msgstr "保存更改到文件吗？"
 
-#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1926
+#: src/project/projectmanager.cpp:439 src/project/projectmanager.cpp:1344
+#: src/project/projectmanager.cpp:1956
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> has been changed.\n"
@@ -34358,17 +34376,17 @@ msgstr ""
 "项目<b>”%1“</b>已经更改。\n"
 "您想要保存更改吗？"
 
-#: src/project/projectmanager.cpp:560
+#: src/project/projectmanager.cpp:568
 #, kde-format
 msgid "Saving project file <br><b>%1</B> failed"
 msgstr "保存项目文件 <br><b>%1</B> 失败"
 
-#: src/project/projectmanager.cpp:607
+#: src/project/projectmanager.cpp:615
 #, kde-format
 msgid "Saving successful"
 msgstr "保存成功"
 
-#: src/project/projectmanager.cpp:622
+#: src/project/projectmanager.cpp:630
 #, kde-format
 msgid ""
 "The location of the project file changed. You selected to use the location "
@@ -34378,43 +34396,43 @@ msgstr ""
 "项目文件的位置已更改。您已选择使用项目文件的位置来保存临时文件。这将把所有临"
 "时文件从 <b>%1</b> 移动到 <b>%2</b>，然后重新加载项该目文件。"
 
-#: src/project/projectmanager.cpp:671
+#: src/project/projectmanager.cpp:679
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Copy"
 msgstr "保存副本"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:806
 #, kde-format
 msgid "Auto-saved file exists. Do you want to recover now?"
 msgstr "自动保存文件已经存在。您想要进行恢复吗？"
 
-#: src/project/projectmanager.cpp:798
+#: src/project/projectmanager.cpp:806
 #, kde-format
 msgid "File Recovery"
 msgstr "文件恢复"
 
-#: src/project/projectmanager.cpp:799 src/project/projectmanager.cpp:945
+#: src/project/projectmanager.cpp:807 src/project/projectmanager.cpp:959
 #, kde-format
 msgid "Recover"
 msgstr "恢复"
 
-#: src/project/projectmanager.cpp:799
+#: src/project/projectmanager.cpp:807
 #, kde-format
 msgid "Do not recover"
 msgstr "不恢复"
 
-#: src/project/projectmanager.cpp:838
+#: src/project/projectmanager.cpp:846
 #, kde-format
 msgid "File %1 does not exist"
 msgstr "文件 %1 不存在"
 
-#: src/project/projectmanager.cpp:884
+#: src/project/projectmanager.cpp:892
 #, kde-format
 msgid "Opening file %1"
 msgstr "正在打开文件 %1"
 
-#: src/project/projectmanager.cpp:944
+#: src/project/projectmanager.cpp:958
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -34425,48 +34443,48 @@ msgstr ""
 "%1\n"
 "您想要打开备份文件吗？"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1227
+#: src/project/projectmanager.cpp:959 src/project/projectmanager.cpp:1241
 #, kde-format
 msgid "Error opening file"
 msgstr "打开文件时出错"
 
-#: src/project/projectmanager.cpp:945 src/project/projectmanager.cpp:1228
+#: src/project/projectmanager.cpp:959 src/project/projectmanager.cpp:1242
 #, kde-format
 msgid "Open Backup"
 msgstr "打开备份"
 
-#: src/project/projectmanager.cpp:963
+#: src/project/projectmanager.cpp:977
 #, kde-format
 msgid "Could not open the backup project file."
 msgstr "无法打开备份项目文件"
 
-#: src/project/projectmanager.cpp:975
+#: src/project/projectmanager.cpp:989
 #, kde-format
 msgid "Failed to open project file <b>%1</b>."
 msgstr "无法打开项目文件 <b>%1</b>。"
 
-#: src/project/projectmanager.cpp:981
+#: src/project/projectmanager.cpp:995
 #, kde-format
 msgid "Your project was upgraded, a backup will be created on next save"
 msgstr "您的项目文件已经升级，下次保存时将创建备份"
 
-#: src/project/projectmanager.cpp:983
+#: src/project/projectmanager.cpp:997
 #, kde-format
 msgid ""
 "Your project was modified on opening, a backup will be created on next save"
 msgstr "您的项目在打开时已被修改，下次保存时将创建备份"
 
-#: src/project/projectmanager.cpp:1058
+#: src/project/projectmanager.cpp:1072
 #, kde-format
 msgid "Loading timeline…"
 msgstr "正在加载时间轴…"
 
-#: src/project/projectmanager.cpp:1081
+#: src/project/projectmanager.cpp:1095
 #, kde-format
 msgid "Building sequences…"
 msgstr "正在构建序列…"
 
-#: src/project/projectmanager.cpp:1254
+#: src/project/projectmanager.cpp:1268
 #, kde-format
 msgid ""
 "Cannot open the project file. Error:\n"
@@ -34475,19 +34493,19 @@ msgstr ""
 "无法打开项目文件。错误：\n"
 "%1\n"
 
-#: src/project/projectmanager.cpp:1294
+#: src/project/projectmanager.cpp:1308
 #, kde-format
 msgid ""
 "This will delete all changes made since you last saved your project. Are you "
 "sure you want to continue?"
 msgstr "此操作将删除您最后一次保存项目之后的所有更改，您确定要继续吗？"
 
-#: src/project/projectmanager.cpp:1295
+#: src/project/projectmanager.cpp:1309
 #, kde-format
 msgid "Revert to last saved version"
 msgstr "恢复到最后保存的版本"
 
-#: src/project/projectmanager.cpp:1406
+#: src/project/projectmanager.cpp:1436
 #, kde-format
 msgid ""
 "Project was corrupted, cannot backup. Please close and reopen your project "
@@ -34496,35 +34514,35 @@ msgstr ""
 "项目已经损坏，无法备份。请先关闭您的项目文件，然后重新打开它以恢复到最近一次"
 "备份。"
 
-#: src/project/projectmanager.cpp:1627
+#: src/project/projectmanager.cpp:1657
 #, kde-format
 msgid "Error moving project folder, cannot access cache folder"
 msgstr "移动项目文件夹时出错，无法访问缓存文件夹"
 
-#: src/project/projectmanager.cpp:1665
+#: src/project/projectmanager.cpp:1695
 #, kde-format
 msgid "Moving project folder"
 msgstr "正在移动项目文件夹"
 
-#: src/project/projectmanager.cpp:1766 src/project/projectmanager.cpp:1822
-#: src/project/projectmanager.cpp:1826
+#: src/project/projectmanager.cpp:1796 src/project/projectmanager.cpp:1852
+#: src/project/projectmanager.cpp:1856
 #, kde-format
 msgid "Sequence 1"
 msgstr "序列 1"
 
-#: src/project/projectmanager.cpp:1777
+#: src/project/projectmanager.cpp:1807
 #, kde-format
 msgid ""
 "Project file is corrupted - failed to load tracks. Try to find a backup file?"
 msgstr "项目文件已经损坏 - 无法加载轨道。您想要尝试查找它的备份文件吗？"
 
-#: src/project/projectmanager.cpp:1918 src/project/projectmanager.cpp:1931
-#: src/project/projectmanager.cpp:1955 src/project/projectmanager.cpp:1964
+#: src/project/projectmanager.cpp:1948 src/project/projectmanager.cpp:1961
+#: src/project/projectmanager.cpp:1985 src/project/projectmanager.cpp:1994
 #, kde-format
 msgid "Project profile change aborted"
 msgstr "项目编码方案更改已中止"
 
-#: src/project/projectmanager.cpp:2094
+#: src/project/projectmanager.cpp:2124
 #, kde-format
 msgid ""
 "Output file %1 already exists.\n"
@@ -34533,12 +34551,12 @@ msgstr ""
 "输出文件 %1 已经存在。\n"
 "您想要覆盖它吗？"
 
-#: src/project/projectmanager.cpp:2119
+#: src/project/projectmanager.cpp:2149
 #, kde-format
 msgid "Project profile changed"
 msgstr "项目编码方案已更改"
 
-#: src/project/projectmanager.cpp:2183
+#: src/project/projectmanager.cpp:2213
 #, kde-format
 msgid ""
 "Cannot create a timeline from this clip:\n"
@@ -34547,43 +34565,43 @@ msgstr ""
 "无法从此片段创建时间轴：\n"
 "%1"
 
-#: src/project/projectmanager.cpp:2272
+#: src/project/projectmanager.cpp:2302
 #, kde-format
 msgid "Importing a sequence clip, this is currently in experimental state"
 msgstr "导入一个序列片段，此功能目前仍在实验阶段。"
 
-#: src/project/projectmanager.cpp:2506 src/project/projectmanager.cpp:2561
+#: src/project/projectmanager.cpp:2536 src/project/projectmanager.cpp:2591
 #, kde-format
 msgid "Select a clip to create sequence"
 msgstr "选择一个片段以创建序列"
 
-#: src/project/projectmanager.cpp:2512 src/project/projectmanager.cpp:2519
-#: src/project/projectmanager.cpp:2569
+#: src/project/projectmanager.cpp:2542 src/project/projectmanager.cpp:2549
+#: src/project/projectmanager.cpp:2599
 #, kde-format
 msgid "Sequence creation failed"
 msgstr "序列创建失败"
 
-#: src/project/projectmanager.cpp:2546
+#: src/project/projectmanager.cpp:2576
 #, kde-format
 msgid "Cannot insert sequence in current timeline"
 msgstr "无法在当前时间线中插入序列"
 
-#: src/project/projectmanager.cpp:2550
+#: src/project/projectmanager.cpp:2580
 #, kde-format
 msgid "Create Sequence Clip"
 msgstr "创建序列片段"
 
-#: src/project/projectmanager.cpp:2587
+#: src/project/projectmanager.cpp:2617
 #, kde-format
 msgid "Copy clips to new Sequence"
 msgstr "复制片段至新序列"
 
-#: src/project/projectmanager.cpp:2679
+#: src/project/projectmanager.cpp:2709
 #, kde-format
 msgid "<br>Lock owner: process %1 on %2."
 msgstr "<br>锁定者：%2 上的进程 %1。"
 
-#: src/project/projectmanager.cpp:2682
+#: src/project/projectmanager.cpp:2712
 #, kde-format
 msgid ""
 "The project <b>\"%1\"</b> seems to be already opened in another Kdenlive "
@@ -34592,12 +34610,12 @@ msgstr ""
 "项目 <b>\"%1\"</b> 似乎已在另一个 Kdenlive 会话中打开。%2<br><br>在两个会话中"
 "同时打开它可能会导致数据丢失。"
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2716
 #, kde-format
 msgid "Project Already Opened"
 msgstr "项目已打开"
 
-#: src/project/projectmanager.cpp:2686
+#: src/project/projectmanager.cpp:2716
 #, kde-format
 msgid "Open Anyway"
 msgstr "仍要打开"
@@ -35819,201 +35837,201 @@ msgstr "已修复视频轨道中被标记为无视频的片段 %1 "
 msgid "Insert Clips"
 msgstr "插入片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:358
+#: src/timeline2/model/timelinefunctions.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot cut overlapping subtitles"
 msgstr "无法剪切重叠的字幕"
 
-#: src/timeline2/model/timelinefunctions.cpp:446
-#: src/timeline2/model/timelinefunctions.cpp:466
+#: src/timeline2/model/timelinefunctions.cpp:448
+#: src/timeline2/model/timelinefunctions.cpp:468
 #, kde-format
 msgid "Failed to cut clip"
 msgstr "分割片段失败"
 
-#: src/timeline2/model/timelinefunctions.cpp:457
+#: src/timeline2/model/timelinefunctions.cpp:459
 #, kde-format
 msgid "All tracks are locked"
 msgstr "所有轨道已被锁定"
 
-#: src/timeline2/model/timelinefunctions.cpp:477
+#: src/timeline2/model/timelinefunctions.cpp:479
 #, kde-format
 msgid "No clips to cut"
 msgstr "没有可以分割的片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:479
+#: src/timeline2/model/timelinefunctions.cpp:481
 #, kde-format
 msgid "Cut all clips"
 msgstr "分割所有片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:774
-#: src/timeline2/view/timelinecontroller.cpp:1818
+#: src/timeline2/model/timelinefunctions.cpp:776
+#: src/timeline2/view/timelinecontroller.cpp:1833
 #, kde-format
 msgid "Insert space"
 msgstr "插入空白区域"
 
-#: src/timeline2/model/timelinefunctions.cpp:776
-#: src/timeline2/view/timelinecontroller.cpp:1820
+#: src/timeline2/model/timelinefunctions.cpp:778
+#: src/timeline2/view/timelinecontroller.cpp:1835
 #, kde-format
 msgid "Remove space"
 msgstr "移除空白区域"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
-#: src/timeline2/view/timelinecontroller.cpp:3537
+#: src/timeline2/model/timelinefunctions.cpp:862
+#: src/timeline2/view/timelinecontroller.cpp:3552
 #, kde-format
 msgid "Lift zone"
 msgstr "提升区段"
 
-#: src/timeline2/model/timelinefunctions.cpp:860
-#: src/timeline2/view/timelinecontroller.cpp:827
-#: src/timeline2/view/timelinecontroller.cpp:3537
-#: src/timeline2/view/timelinecontroller.cpp:3610
+#: src/timeline2/model/timelinefunctions.cpp:862
+#: src/timeline2/view/timelinecontroller.cpp:835
+#: src/timeline2/view/timelinecontroller.cpp:3552
+#: src/timeline2/view/timelinecontroller.cpp:3629
 #, kde-format
 msgid "Extract zone"
 msgstr "提取区段"
 
-#: src/timeline2/model/timelinefunctions.cpp:931
+#: src/timeline2/model/timelinefunctions.cpp:933
 #, kde-format
 msgid "Please activate a track by clicking on a track's label"
 msgstr "请点击轨道名称标签以激活轨道"
 
-#: src/timeline2/model/timelinefunctions.cpp:1080
-#: src/timeline2/view/timelinecontroller.cpp:955
-#: src/timeline2/view/timelinecontroller.cpp:1365
-#: src/timeline2/view/timelinecontroller.cpp:1445
-#: src/timeline2/view/timelinecontroller.cpp:1455
-#: src/timeline2/view/timelinecontroller.cpp:1484
-#: src/timeline2/view/timelinecontroller.cpp:1524
-#: src/timeline2/view/timelinecontroller.cpp:1559
-#: src/timeline2/view/timelinecontroller.cpp:1584
-#: src/timeline2/view/timelinecontroller.cpp:1640
-#: src/timeline2/view/timelinecontroller.cpp:2752
-#: src/timeline2/view/timelinecontroller.cpp:3555
-#: src/timeline2/view/timelinecontroller.cpp:3619
-#: src/timeline2/view/timelinecontroller.cpp:3863
-#: src/timeline2/view/timelinecontroller.cpp:3909
-#: src/timeline2/view/timelinecontroller.cpp:3955
-#: src/timeline2/view/timelinecontroller.cpp:3962
-#: src/timeline2/view/timelinecontroller.cpp:3990
-#: src/timeline2/view/timelinecontroller.cpp:4064
-#: src/timeline2/view/timelinecontroller.cpp:4081
-#: src/timeline2/view/timelinecontroller.cpp:4343
-#: src/timeline2/view/timelinecontroller.cpp:4358
-#: src/timeline2/view/timelinecontroller.cpp:4383
-#: src/timeline2/view/timelinecontroller.cpp:4398
-#: src/timeline2/view/timelinecontroller.cpp:4452
-#: src/timeline2/view/timelinecontroller.cpp:4505
-#: src/timeline2/view/timelinecontroller.cpp:4528
+#: src/timeline2/model/timelinefunctions.cpp:1082
+#: src/timeline2/view/timelinecontroller.cpp:970
+#: src/timeline2/view/timelinecontroller.cpp:1380
+#: src/timeline2/view/timelinecontroller.cpp:1460
+#: src/timeline2/view/timelinecontroller.cpp:1470
+#: src/timeline2/view/timelinecontroller.cpp:1499
+#: src/timeline2/view/timelinecontroller.cpp:1539
+#: src/timeline2/view/timelinecontroller.cpp:1574
+#: src/timeline2/view/timelinecontroller.cpp:1599
+#: src/timeline2/view/timelinecontroller.cpp:1655
+#: src/timeline2/view/timelinecontroller.cpp:2767
+#: src/timeline2/view/timelinecontroller.cpp:3570
+#: src/timeline2/view/timelinecontroller.cpp:3638
+#: src/timeline2/view/timelinecontroller.cpp:3882
+#: src/timeline2/view/timelinecontroller.cpp:3928
+#: src/timeline2/view/timelinecontroller.cpp:3974
+#: src/timeline2/view/timelinecontroller.cpp:3981
+#: src/timeline2/view/timelinecontroller.cpp:4009
+#: src/timeline2/view/timelinecontroller.cpp:4083
+#: src/timeline2/view/timelinecontroller.cpp:4100
+#: src/timeline2/view/timelinecontroller.cpp:4362
+#: src/timeline2/view/timelinecontroller.cpp:4377
+#: src/timeline2/view/timelinecontroller.cpp:4402
+#: src/timeline2/view/timelinecontroller.cpp:4417
+#: src/timeline2/view/timelinecontroller.cpp:4471
+#: src/timeline2/view/timelinecontroller.cpp:4524
+#: src/timeline2/view/timelinecontroller.cpp:4547
 #, kde-format
 msgid "No clip selected"
 msgstr "未选择片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:1150
+#: src/timeline2/model/timelinefunctions.cpp:1152
 #, kde-format
 msgid "Cannot move selected group"
 msgstr "无法移动所选组合"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Enable clips"
 msgstr "启用剪辑"
 
-#: src/timeline2/model/timelinefunctions.cpp:1243
+#: src/timeline2/model/timelinefunctions.cpp:1245
 #, kde-format
 msgid "Disable clips"
 msgstr "禁用剪辑"
 
-#: src/timeline2/model/timelinefunctions.cpp:1259
+#: src/timeline2/model/timelinefunctions.cpp:1261
 #, kde-format
 msgid "Cannot change clip state"
 msgstr "无法更改片段状态"
 
-#: src/timeline2/model/timelinefunctions.cpp:1288
+#: src/timeline2/model/timelinefunctions.cpp:1290
 #, kde-format
 msgid "One or more clips do not have audio, or are already audio"
 msgstr "一个或多个片段不含音频，或者它们本身是音频"
 
-#: src/timeline2/model/timelinefunctions.cpp:1313
-#: src/timeline2/model/timelinefunctions.cpp:1329
+#: src/timeline2/model/timelinefunctions.cpp:1315
+#: src/timeline2/model/timelinefunctions.cpp:1331
 #, kde-format
 msgid "Audio restore failed"
 msgstr "音频还原失败"
 
-#: src/timeline2/model/timelinefunctions.cpp:1368
+#: src/timeline2/model/timelinefunctions.cpp:1370
 #, kde-format
 msgid "No available video track for restore operation"
 msgstr "无视频轨道可用于还原操作"
 
-#: src/timeline2/model/timelinefunctions.cpp:1376
-#: src/timeline2/model/timelinefunctions.cpp:1389
+#: src/timeline2/model/timelinefunctions.cpp:1378
+#: src/timeline2/model/timelinefunctions.cpp:1391
 #, kde-format
 msgid "Video restore failed"
 msgstr "视频还原失败"
 
-#: src/timeline2/model/timelinefunctions.cpp:1395
+#: src/timeline2/model/timelinefunctions.cpp:1397
 #, kde-format
 msgid "Restore Video"
 msgstr "还原视频"
 
-#: src/timeline2/model/timelinefunctions.cpp:1447
+#: src/timeline2/model/timelinefunctions.cpp:1449
 #, kde-format
 msgid "Change Composition Track"
 msgstr "更改合成轨道"
 
-#: src/timeline2/model/timelinefunctions.cpp:1466
+#: src/timeline2/model/timelinefunctions.cpp:1468
 #, kde-format
 msgid "Cannot enable multitrack view on a single track"
 msgstr "无法在单轨道上启用多轨道视图"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "添加片段到素材库"
 
-#: src/timeline2/model/timelinefunctions.cpp:1572
+#: src/timeline2/model/timelinefunctions.cpp:1574
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "输入该片段在素材库中的名称"
 
-#: src/timeline2/model/timelinefunctions.cpp:1972
+#: src/timeline2/model/timelinefunctions.cpp:1981
 #, kde-format
 msgid "Paste clips"
 msgstr "粘贴片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:1986
-#: src/timeline2/model/timelinefunctions.cpp:2160
-#: src/timeline2/model/timelinefunctions.cpp:2183
-#: src/timeline2/model/timelinefunctions.cpp:2220
-#: src/timeline2/model/timelinefunctions.cpp:2641
+#: src/timeline2/model/timelinefunctions.cpp:1995
+#: src/timeline2/model/timelinefunctions.cpp:2169
+#: src/timeline2/model/timelinefunctions.cpp:2192
+#: src/timeline2/model/timelinefunctions.cpp:2229
+#: src/timeline2/model/timelinefunctions.cpp:2650
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "没有足够的轨道来粘贴剪贴板内容"
 
-#: src/timeline2/model/timelinefunctions.cpp:2055
+#: src/timeline2/model/timelinefunctions.cpp:2064
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "另一个粘贴操作正在进行中"
 
-#: src/timeline2/model/timelinefunctions.cpp:2068
+#: src/timeline2/model/timelinefunctions.cpp:2077
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "剪贴板中不含有效数据"
 
-#: src/timeline2/model/timelinefunctions.cpp:2106
+#: src/timeline2/model/timelinefunctions.cpp:2115
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr "没有足够的轨道以粘贴剪贴板内容 (需要 %1 条音频轨道，%2 条视频轨道)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2249
-#: src/timeline2/model/timelinefunctions.cpp:2270
-#: src/timeline2/model/timelinefunctions.cpp:2301
-#: src/timeline2/model/timelinefunctions.cpp:2306
+#: src/timeline2/model/timelinefunctions.cpp:2258
+#: src/timeline2/model/timelinefunctions.cpp:2279
+#: src/timeline2/model/timelinefunctions.cpp:2310
+#: src/timeline2/model/timelinefunctions.cpp:2315
 #, kde-format
 msgid "Pasted clips"
 msgstr "已粘贴片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2299
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -36022,73 +36040,73 @@ msgstr ""
 "源项目帧率 (%1fps) 与您的当前项目不同。<br/>片段或者关键帧的位置可能会因此发"
 "生混乱。"
 
-#: src/timeline2/model/timelinefunctions.cpp:2292
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #, kde-format
 msgid "Pasting Warning"
 msgstr "粘贴警告"
 
-#: src/timeline2/model/timelinefunctions.cpp:2292
+#: src/timeline2/model/timelinefunctions.cpp:2301
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/timeline2/model/timelinefunctions.cpp:2425
-#: src/timeline2/model/timelinefunctions.cpp:2549
-#: src/timeline2/model/timelinefunctions.cpp:2577
+#: src/timeline2/model/timelinefunctions.cpp:2434
+#: src/timeline2/model/timelinefunctions.cpp:2558
+#: src/timeline2/model/timelinefunctions.cpp:2586
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "无法添加项目素材箱片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:2633
+#: src/timeline2/model/timelinefunctions.cpp:2642
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "存在复制失败的片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:2689
-#: src/timeline2/model/timelinefunctions.cpp:2870
+#: src/timeline2/model/timelinefunctions.cpp:2698
+#: src/timeline2/model/timelinefunctions.cpp:2879
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "无法粘贴项目到时间轴"
 
-#: src/timeline2/model/timelinefunctions.cpp:2894
+#: src/timeline2/model/timelinefunctions.cpp:2903
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "粘贴时间轴片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:3116
+#: src/timeline2/model/timelinefunctions.cpp:3125
 #, kde-format
 msgid "Remove space on track"
 msgstr "移除轨道中的空白"
 
-#: src/timeline2/model/timelinefunctions.cpp:3152
+#: src/timeline2/model/timelinefunctions.cpp:3161
 #, kde-format
 msgid "Delete clips on track"
 msgstr "删除轨道中的片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:3173
+#: src/timeline2/model/timelinefunctions.cpp:3182
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "时间轴中未找到片段"
 
-#: src/timeline2/model/timelinefunctions.cpp:3202
+#: src/timeline2/model/timelinefunctions.cpp:3211
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "时间轴中未发现间隙"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
-#: src/timeline2/model/timelinefunctions.cpp:3243
+#: src/timeline2/model/timelinefunctions.cpp:3220
+#: src/timeline2/model/timelinefunctions.cpp:3252
 #, kde-format
 msgid "Gap"
 msgstr "间隙"
 
-#: src/timeline2/model/timelinefunctions.cpp:3236
+#: src/timeline2/model/timelinefunctions.cpp:3245
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "所选轨道中未发现间隙"
 
 #: src/timeline2/model/timelineitemmodel.cpp:157
-#: src/timeline2/model/timelinemodel.cpp:4891
+#: src/timeline2/model/timelinemodel.cpp:5031
 #, kde-format
 msgctxt "@action"
 msgid "Insert Track"
@@ -36164,7 +36182,7 @@ msgid "Not enough frames at clip %1 to apply the mix"
 msgstr "片段 %1 没有足够的帧以应用该混合"
 
 #: src/timeline2/model/timelinemodel.cpp:1344
-#: src/timeline2/view/timelinecontroller.cpp:2049
+#: src/timeline2/view/timelinecontroller.cpp:2064
 #, kde-format
 msgid "No active track"
 msgstr "无活动轨道"
@@ -36191,7 +36209,7 @@ msgstr "移动片段"
 #: src/timeline2/model/timelinemodel.cpp:2273
 #: src/timeline2/model/timelinemodel.cpp:2286
 #: src/timeline2/model/timelinemodel.cpp:2294
-#: src/timeline2/view/timelinecontroller.cpp:3940
+#: src/timeline2/view/timelinecontroller.cpp:3959
 #, kde-format
 msgid "No available track for insert operation"
 msgstr "没有可用于插入操作的轨道"
@@ -36249,7 +36267,7 @@ msgstr "删除合成"
 
 #: src/timeline2/model/timelinemodel.cpp:2867
 #: src/timeline2/model/timelinemodel.cpp:3141
-#: src/timeline2/view/timelinecontroller.cpp:5015
+#: src/timeline2/view/timelinecontroller.cpp:5035
 #, kde-format
 msgid "Move group"
 msgstr "移动组合"
@@ -36299,153 +36317,153 @@ msgstr "调整片段大小"
 msgid "Resize composition"
 msgstr "调整合成大小"
 
-#: src/timeline2/model/timelinemodel.cpp:4509
+#: src/timeline2/model/timelinemodel.cpp:4544
 #, kde-format
 msgid "Ripple resize clip"
 msgstr "波纹调整片段大小"
 
-#: src/timeline2/model/timelinemodel.cpp:4511
+#: src/timeline2/model/timelinemodel.cpp:4546
 #, kde-format
 msgid "Ripple resize composition"
 msgstr "波纹调整合成大小"
 
-#: src/timeline2/model/timelinemodel.cpp:4513
+#: src/timeline2/model/timelinemodel.cpp:4548
 #, kde-format
 msgid "Ripple resize subtitle"
 msgstr "波纹调整字幕大小"
 
-#: src/timeline2/model/timelinemodel.cpp:4664
+#: src/timeline2/model/timelinemodel.cpp:4804
 #, kde-format
 msgctxt "Undo/Redo menu text"
 msgid "Slip clip"
 msgid_plural "Slip clips"
 msgstr[0] "滑移片段"
 
-#: src/timeline2/model/timelinemodel.cpp:4699
+#: src/timeline2/model/timelinemodel.cpp:4839
 #, kde-format
 msgid "Slip clip"
 msgstr "滑移片段"
 
-#: src/timeline2/model/timelinemodel.cpp:4734
+#: src/timeline2/model/timelinemodel.cpp:4874
 #, kde-format
 msgid "Group clips"
 msgstr "创建片段组合"
 
-#: src/timeline2/model/timelinemodel.cpp:4819
-#: src/timeline2/model/timelinemodel.cpp:4835
+#: src/timeline2/model/timelinemodel.cpp:4959
+#: src/timeline2/model/timelinemodel.cpp:4975
 #, kde-format
 msgid "Ungroup clips"
 msgstr "取消片段组合"
 
-#: src/timeline2/model/timelinemodel.cpp:5000
-#: src/timeline2/view/timelinecontroller.cpp:1052
+#: src/timeline2/model/timelinemodel.cpp:5140
+#: src/timeline2/view/timelinecontroller.cpp:1067
 #, kde-format
 msgid "Delete Track"
 msgstr "删除轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5010
+#: src/timeline2/model/timelinemodel.cpp:5150
 #, kde-format
 msgid "Cannot delete last track in timeline"
 msgstr "无法删除时间轴中的最后一条轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5112
+#: src/timeline2/model/timelinemodel.cpp:5252
 #, kde-format
 msgid "Move Track"
 msgstr "移动轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5437
+#: src/timeline2/model/timelinemodel.cpp:5582
 #, kde-format
 msgid "Cannot add effect %1 to master track"
 msgstr "无法添加效果 %1 到主轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5444
+#: src/timeline2/model/timelinemodel.cpp:5589
 #, kde-format
 msgid "Cannot add effect %1 to selected track"
 msgstr "无法添加效果 %1 到所选轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5465
+#: src/timeline2/model/timelinemodel.cpp:5610
 #, kde-format
 msgid "Cannot paste effect to master track"
 msgstr "无法粘贴效果到主轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5471
+#: src/timeline2/model/timelinemodel.cpp:5616
 #, kde-format
 msgid "Cannot paste effect to selected track"
 msgstr "无法粘贴效果到所选轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:5519
+#: src/timeline2/model/timelinemodel.cpp:5664
 #, kde-format
 msgid "Cannot add effect %1 to selected clip"
 msgstr "无法粘贴特效 %1 到所选素材"
 
-#: src/timeline2/model/timelinemodel.cpp:5543
+#: src/timeline2/model/timelinemodel.cpp:5688
 #, kde-format
 msgid "Adjust Fade"
 msgstr "调整渐隐渐显"
 
-#: src/timeline2/model/timelinemodel.cpp:5918
+#: src/timeline2/model/timelinemodel.cpp:6063
 #, kde-format
 msgid "Insert Composition"
 msgstr "插入合成"
 
-#: src/timeline2/model/timelinemodel.cpp:6167
+#: src/timeline2/model/timelinemodel.cpp:6312
 #, kde-format
 msgid "Move composition"
 msgstr "移动合成"
 
-#: src/timeline2/model/timelinemodel.cpp:7039
+#: src/timeline2/model/timelinemodel.cpp:7184
 #, kde-format
 msgid "Enable time remap"
 msgstr "启用时间重新映射"
 
-#: src/timeline2/model/timelinemodel.cpp:7117
+#: src/timeline2/model/timelinemodel.cpp:7262
 #, kde-format
 msgid "Change speed failed"
 msgstr "更改速度失败"
 
-#: src/timeline2/model/timelinemodel.cpp:7127
-#: src/timeline2/view/timelinecontroller.cpp:3455
+#: src/timeline2/model/timelinemodel.cpp:7272
+#: src/timeline2/view/timelinecontroller.cpp:3470
 #, kde-format
 msgid "Change clip speed"
 msgstr "更改片段速度"
 
-#: src/timeline2/model/timelinemodel.cpp:7582
+#: src/timeline2/model/timelinemodel.cpp:7727
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Lock track"
 msgstr "锁定轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:7587
+#: src/timeline2/model/timelinemodel.cpp:7732
 #: src/timeline2/view/qml/SubtitleTrackHead.qml:144
 #: src/timeline2/view/qml/TrackHead.qml:427
 #, kde-format
 msgid "Unlock track"
 msgstr "解锁轨道"
 
-#: src/timeline2/model/timelinemodel.cpp:7621
-#: src/timeline2/model/timelinemodel.cpp:7683
+#: src/timeline2/model/timelinemodel.cpp:7766
+#: src/timeline2/model/timelinemodel.cpp:7828
 #, kde-format
 msgid "Change composition"
 msgstr "更改合成"
 
-#: src/timeline2/model/timelinemodel.cpp:7635
+#: src/timeline2/model/timelinemodel.cpp:7780
 #, kde-format
 msgid "Cannot operate on grouped composition, please ungroup"
 msgstr "无法对组合后的合成进行操作，请先取消组合"
 
-#: src/timeline2/model/timelinemodel.cpp:7712
-#: src/timeline2/model/timelinemodel.cpp:7928
+#: src/timeline2/model/timelinemodel.cpp:7857
+#: src/timeline2/model/timelinemodel.cpp:8073
 #, kde-format
 msgid "Resize mix"
 msgstr "调整混合大小"
 
-#: src/timeline2/model/timelinemodel.cpp:7868
+#: src/timeline2/model/timelinemodel.cpp:8013
 #, kde-format
 msgid "Cannot resize mix"
 msgstr "无法调整混合大小"
 
-#: src/timeline2/model/timelinemodel.cpp:8046
+#: src/timeline2/model/timelinemodel.cpp:8191
 #, kde-format
 msgid "Error initializing timeline preview"
 msgstr "初始化时间轴预览出错"
@@ -36483,17 +36501,17 @@ msgstr "编辑 %1 条片段的持续时间。"
 msgid "Resizing in Ripple mode."
 msgstr "在波纹模式中调整大小。"
 
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:296
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:309
 #, kde-format
 msgid "Resize All to Same Duration"
 msgstr "将所有剪辑调整为相同持续时间"
 
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:297
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:310
 #, kde-format
 msgid "Resize Each Clip Using Available Space"
 msgstr "使用可用空间调整每个剪辑的大小"
 
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:302
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:315
 #, kde-format
 msgid ""
 "There is not enough space to reach the requested duration for all clips.\n"
@@ -36511,12 +36529,12 @@ msgstr ""
 "\n"
 "使用波纹模式推开其他剪辑\n"
 
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:306
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:319
 #, kde-format
 msgid "Not Enough Space"
 msgstr "空间不足"
 
-#: src/timeline2/view/dialogs/clipdurationdialog.cpp:432
+#: src/timeline2/view/dialogs/clipdurationdialog.cpp:448
 #, kde-format
 msgid "Edit item"
 msgstr "编辑项目"
@@ -36878,243 +36896,243 @@ msgstr "<b>Shift</b>以显示/隐藏所有同类轨道 (音频/视频)"
 msgid "Edit track name"
 msgstr "编辑轨道名称"
 
-#: src/timeline2/view/timelinecontroller.cpp:295
+#: src/timeline2/view/timelinecontroller.cpp:296
 #, kde-format
 msgid "unknown"
 msgstr "未知"
 
-#: src/timeline2/view/timelinecontroller.cpp:400
+#: src/timeline2/view/timelinecontroller.cpp:401
 #, kde-format
 msgid "Hide Track"
 msgstr "隐藏轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:400
+#: src/timeline2/view/timelinecontroller.cpp:401
 #, kde-format
 msgid "Enable Track"
 msgstr "启用轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:463
+#: src/timeline2/view/timelinecontroller.cpp:464
 #, kde-format
 msgid "No item under timeline cursor in active track"
 msgstr "活动轨道的时间轴光标下不含项目"
 
-#: src/timeline2/view/timelinecontroller.cpp:674
-#: src/timeline2/view/timelinecontroller.cpp:698
+#: src/timeline2/view/timelinecontroller.cpp:675
+#: src/timeline2/view/timelinecontroller.cpp:699
 #, kde-format
 msgid "Could not add composition at selected position"
 msgstr "无法添加合成到所选位置"
 
-#: src/timeline2/view/timelinecontroller.cpp:773
-#: src/timeline2/view/timelinecontroller.cpp:1249
-#: src/timeline2/view/timelinecontroller.cpp:1266
-#: src/timeline2/view/timelinecontroller.cpp:1290
-#: src/timeline2/view/timelinecontroller.cpp:1374
+#: src/timeline2/view/timelinecontroller.cpp:774
+#: src/timeline2/view/timelinecontroller.cpp:1264
+#: src/timeline2/view/timelinecontroller.cpp:1281
+#: src/timeline2/view/timelinecontroller.cpp:1305
+#: src/timeline2/view/timelinecontroller.cpp:1389
 #, kde-format
 msgid "Cannot perform operation while dragging in timeline"
 msgstr "拖动时间轴时无法进行操作"
 
-#: src/timeline2/view/timelinecontroller.cpp:971
+#: src/timeline2/view/timelinecontroller.cpp:986
 #, kde-format
 msgid "Could not duplicate clip"
 msgstr "无法复制剪辑"
 
-#: src/timeline2/view/timelinecontroller.cpp:1029
-#: src/timeline2/view/timelinecontroller.cpp:5883
+#: src/timeline2/view/timelinecontroller.cpp:1044
+#: src/timeline2/view/timelinecontroller.cpp:5906
 #, kde-format
 msgid "Could not insert track"
 msgstr "无法插入轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:1052
+#: src/timeline2/view/timelinecontroller.cpp:1067
 #, kde-format
 msgid "Delete Tracks"
 msgstr "删除轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:1117
+#: src/timeline2/view/timelinecontroller.cpp:1132
 #, kde-format
 msgid "Select an audio track to display record controls"
 msgstr "选择音频轨道以显示录制控制选项"
 
-#: src/timeline2/view/timelinecontroller.cpp:1254
+#: src/timeline2/view/timelinecontroller.cpp:1269
 #, kde-format
 msgid "Select at least 2 items to group"
 msgstr "请选择至少 2 个项目进行组合"
 
-#: src/timeline2/view/timelinecontroller.cpp:1601
+#: src/timeline2/view/timelinecontroller.cpp:1616
 #, kde-format
 msgid "No range marker found at position"
 msgstr "在位置没有找到范围标记"
 
-#: src/timeline2/view/timelinecontroller.cpp:1773
+#: src/timeline2/view/timelinecontroller.cpp:1788
 #, kde-format
 msgid "No marker at frame %1"
 msgstr "帧 %1 中没有标记"
 
-#: src/timeline2/view/timelinecontroller.cpp:2133
+#: src/timeline2/view/timelinecontroller.cpp:2148
 #, kde-format
 msgid "No item selected in timeline"
 msgstr "时间轴中没有选中的项目"
 
-#: src/timeline2/view/timelinecontroller.cpp:2271
+#: src/timeline2/view/timelinecontroller.cpp:2286
 #, kde-format
 msgid "No clip to cut"
 msgstr "没有可以分割的片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:2671
+#: src/timeline2/view/timelinecontroller.cpp:2686
 #, kde-format
 msgid "In:%1, Out:%2 (%3%4)"
 msgstr "入点：%1，出点：%2 (%3%4)"
 
-#: src/timeline2/view/timelinecontroller.cpp:2759
+#: src/timeline2/view/timelinecontroller.cpp:2774
 #, kde-format
 msgid "Slip can only be performed on video, audio or animation clips"
 msgstr "滑移只能在视频、音频或动画片段上进行"
 
-#: src/timeline2/view/timelinecontroller.cpp:3166
+#: src/timeline2/view/timelinecontroller.cpp:3181
 #, kde-format
 msgid "No clips found to insert space"
 msgstr "没有要插入空白区域的片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:3184
+#: src/timeline2/view/timelinecontroller.cpp:3199
 #, kde-format
 msgid "Cannot remove space at given position"
 msgstr "无法移除指定位置的空白区域"
 
-#: src/timeline2/view/timelinecontroller.cpp:3198
+#: src/timeline2/view/timelinecontroller.cpp:3213
 #, kde-format
 msgid "Cannot remove all spaces"
 msgstr "无法删除所有空白区域"
 
-#: src/timeline2/view/timelinecontroller.cpp:3212
+#: src/timeline2/view/timelinecontroller.cpp:3227
 #, kde-format
 msgid "Cannot remove all clips"
 msgstr "无法移除所有片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:3220
+#: src/timeline2/view/timelinecontroller.cpp:3235
 #, kde-format
 msgid "Select an audio track to activate solo mode"
 msgstr "选择一个音轨以激活单独模式"
 
-#: src/timeline2/view/timelinecontroller.cpp:3272
-#: src/timeline2/view/timelinecontroller.cpp:3277
-#: src/timeline2/view/timelinecontroller.cpp:3303
-#: src/timeline2/view/timelinecontroller.cpp:3308
+#: src/timeline2/view/timelinecontroller.cpp:3287
+#: src/timeline2/view/timelinecontroller.cpp:3292
+#: src/timeline2/view/timelinecontroller.cpp:3318
+#: src/timeline2/view/timelinecontroller.cpp:3323
 #, kde-format
 msgid "No item to edit"
 msgstr "没有可编辑的项目"
 
-#: src/timeline2/view/timelinecontroller.cpp:3314
-#: src/timeline2/view/timelinecontroller.cpp:3451
+#: src/timeline2/view/timelinecontroller.cpp:3329
+#: src/timeline2/view/timelinecontroller.cpp:3466
 #, kde-format
 msgid "Cannot change speed of item(s)"
 msgstr "无法更改所选项目的速度"
 
-#: src/timeline2/view/timelinecontroller.cpp:3511
-#: src/timeline2/view/timelinecontroller.cpp:6148
+#: src/timeline2/view/timelinecontroller.cpp:3526
+#: src/timeline2/view/timelinecontroller.cpp:6171
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "请点击一条轨道的名称标记，为此操作激活一条轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:3777
+#: src/timeline2/view/timelinecontroller.cpp:3796
 #, kde-format
 msgid "Please select a target track by clicking on a track's target zone"
 msgstr "请点击轨道的目标区段以选择目标轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:3804
+#: src/timeline2/view/timelinecontroller.cpp:3823
 #, kde-format
 msgid "Clip not found in project bin"
 msgstr "在项目资源库中未找到剪辑"
 
-#: src/timeline2/view/timelinecontroller.cpp:3812
+#: src/timeline2/view/timelinecontroller.cpp:3831
 #, kde-format
 msgid "No timecode metadata found in clip"
 msgstr "在剪辑中未找到时间码元数据"
 
-#: src/timeline2/view/timelinecontroller.cpp:3818
+#: src/timeline2/view/timelinecontroller.cpp:3837
 #, kde-format
 msgid "Please select a target track"
 msgstr "请选择一个目标轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:3824
+#: src/timeline2/view/timelinecontroller.cpp:3843
 #, kde-format
 msgid "Failed to insert clip at %1 on track %2"
 msgstr "在轨道 %2 的 %1 处插入剪辑失败"
 
-#: src/timeline2/view/timelinecontroller.cpp:3875
+#: src/timeline2/view/timelinecontroller.cpp:3894
 #, kde-format
 msgid "Select a favorite composition"
 msgstr "选择常用合成方案"
 
-#: src/timeline2/view/timelinecontroller.cpp:3946
+#: src/timeline2/view/timelinecontroller.cpp:3965
 #, kde-format
 msgid "No clip found to perform AV split operation"
 msgstr "找不到可进行音频视频拆分操作的片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:3974
-#: src/timeline2/view/timelinecontroller.cpp:4042
-#: src/timeline2/view/timelinecontroller.cpp:4098
+#: src/timeline2/view/timelinecontroller.cpp:3993
+#: src/timeline2/view/timelinecontroller.cpp:4061
+#: src/timeline2/view/timelinecontroller.cpp:4117
 #, kde-format
 msgid "Cannot move clip to frame %1."
 msgstr "无法移动片段到帧 %1。"
 
-#: src/timeline2/view/timelinecontroller.cpp:3995
+#: src/timeline2/view/timelinecontroller.cpp:4014
 #, kde-format
 msgid "Set audio reference before attempting to align"
 msgstr "请在尝试对齐前设置音频辅助线"
 
-#: src/timeline2/view/timelinecontroller.cpp:4069
-#: src/timeline2/view/timelinecontroller.cpp:4091
+#: src/timeline2/view/timelinecontroller.cpp:4088
+#: src/timeline2/view/timelinecontroller.cpp:4110
 #, kde-format
 msgid "No timecode for clip"
 msgstr "片段无时间码"
 
-#: src/timeline2/view/timelinecontroller.cpp:4086
+#: src/timeline2/view/timelinecontroller.cpp:4105
 #, kde-format
 msgid "Set timecode reference before attempting to align"
 msgstr "在尝试对齐前设置时间码基准点"
 
-#: src/timeline2/view/timelinecontroller.cpp:4207
+#: src/timeline2/view/timelinecontroller.cpp:4226
 #, kde-format
 msgid "All streams already assigned, deselect another audio target first"
 msgstr "所有的流均已分配，请先取消选择一个音频目标"
 
-#: src/timeline2/view/timelinecontroller.cpp:4366
+#: src/timeline2/view/timelinecontroller.cpp:4385
 #, kde-format
 msgid "Delete effects"
 msgstr "删除效果"
 
-#: src/timeline2/view/timelinecontroller.cpp:4404
-#: src/timeline2/view/timelinecontroller.cpp:4410
-#: src/timeline2/view/timelinecontroller.cpp:4416
+#: src/timeline2/view/timelinecontroller.cpp:4423
+#: src/timeline2/view/timelinecontroller.cpp:4429
+#: src/timeline2/view/timelinecontroller.cpp:4435
 #, kde-format
 msgid "No information in clipboard"
 msgstr "剪贴板中没有信息"
 
-#: src/timeline2/view/timelinecontroller.cpp:4441
+#: src/timeline2/view/timelinecontroller.cpp:4460
 #, kde-format
 msgid "Paste effects"
 msgstr "粘贴效果"
 
-#: src/timeline2/view/timelinecontroller.cpp:4443
+#: src/timeline2/view/timelinecontroller.cpp:4462
 #, kde-format
 msgid "Cannot paste effect on selected clip"
 msgstr "无法粘贴效果到所选片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:4490
+#: src/timeline2/view/timelinecontroller.cpp:4509
 #, kde-format
 msgid "Open sequence"
 msgstr "打开序列"
 
-#: src/timeline2/view/timelinecontroller.cpp:4512
+#: src/timeline2/view/timelinecontroller.cpp:4531
 #, kde-format
 msgid "Item is not a title clip"
 msgstr "该项目不是标题片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:4604
+#: src/timeline2/view/timelinecontroller.cpp:4623
 #, kde-format
 msgid "%1 items selected (%2) |"
 msgstr "已选中 %1 项 (%2) |"
 
-#: src/timeline2/view/timelinecontroller.cpp:4713
+#: src/timeline2/view/timelinecontroller.cpp:4733
 #, kde-format
 msgid ""
 "No replacement clip selected in project bin. Select a clip in the bin and "
@@ -37123,50 +37141,50 @@ msgstr ""
 "未在项目资源库中选择替换剪辑。请在资源库中选择一个剪辑并重试此操作，或导入一"
 "个新剪辑。"
 
-#: src/timeline2/view/timelinecontroller.cpp:4714
-#: src/timeline2/view/timelinecontroller.cpp:4770
+#: src/timeline2/view/timelinecontroller.cpp:4734
+#: src/timeline2/view/timelinecontroller.cpp:4790
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "替换剪辑"
 
-#: src/timeline2/view/timelinecontroller.cpp:4714
+#: src/timeline2/view/timelinecontroller.cpp:4734
 #, kde-format
 msgid "Import New Clip"
 msgstr "导入新剪辑"
 
-#: src/timeline2/view/timelinecontroller.cpp:4757
+#: src/timeline2/view/timelinecontroller.cpp:4777
 #, kde-format
 msgid "Incompatible clip types for replacement"
 msgstr "用于替换的剪辑类型不兼容"
 
-#: src/timeline2/view/timelinecontroller.cpp:4764
+#: src/timeline2/view/timelinecontroller.cpp:4784
 #, kde-format
 msgid "Replace clip <b>%1</b> with <b>%2</b>?"
 msgstr "将剪辑 <b>%1</b> 替换为 <b>%2</b>？"
 
-#: src/timeline2/view/timelinecontroller.cpp:4767
+#: src/timeline2/view/timelinecontroller.cpp:4787
 #, kde-format
 msgid "Replace <b>%1</b> clip with <b>%2</b>?"
 msgid_plural "Replace <b>%1</b> clips with <b>%2</b>?"
 msgstr[0] "将 <b>%1</b> 个剪辑替换为 <b>%2</b>？"
 
-#: src/timeline2/view/timelinecontroller.cpp:4770
+#: src/timeline2/view/timelinecontroller.cpp:4790
 #, kde-format
 msgid "Replace Clip"
 msgstr "替换剪辑"
 
-#: src/timeline2/view/timelinecontroller.cpp:4994
+#: src/timeline2/view/timelinecontroller.cpp:5014
 #, kde-format
 msgid "Move item"
 msgstr "移动项目"
 
-#: src/timeline2/view/timelinecontroller.cpp:5569
+#: src/timeline2/view/timelinecontroller.cpp:5592
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "无法在已锁定轨道上进行捕获"
 
-#: src/timeline2/view/timelinecontroller.cpp:5580
+#: src/timeline2/view/timelinecontroller.cpp:5603
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -37175,43 +37193,43 @@ msgstr ""
 "无法在此捕获：捕获操作可能会覆盖片段。请移除当前位置之后的片段，或选择另一条"
 "轨道。"
 
-#: src/timeline2/view/timelinecontroller.cpp:5674
+#: src/timeline2/view/timelinecontroller.cpp:5697
 #, kde-format
 msgid "Record audio"
 msgstr "录制音频"
 
-#: src/timeline2/view/timelinecontroller.cpp:5823
+#: src/timeline2/view/timelinecontroller.cpp:5846
 #, kde-format
 msgid "Expand clip"
 msgstr "延长片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:5826
+#: src/timeline2/view/timelinecontroller.cpp:5849
 #, kde-format
 msgid "Could not expand clip"
 msgstr "无法延长片段"
 
-#: src/timeline2/view/timelinecontroller.cpp:5881
+#: src/timeline2/view/timelinecontroller.cpp:5904
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
 msgstr[0] "插入轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:5949
+#: src/timeline2/view/timelinecontroller.cpp:5972
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "当前项目中没有字幕。无法导出。"
 
-#: src/timeline2/view/timelinecontroller.cpp:5960
+#: src/timeline2/view/timelinecontroller.cpp:5983
 #, kde-format
 msgid "Export subtitle file"
 msgstr "导出字幕文件"
 
-#: src/timeline2/view/timelinecontroller.cpp:5961
+#: src/timeline2/view/timelinecontroller.cpp:5984
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "Sub Station Alpha v4.00+ 文件 (*.ass);;SubRip 字幕文件 (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:5975
+#: src/timeline2/view/timelinecontroller.cpp:5998
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -37223,12 +37241,12 @@ msgstr ""
 "有位于最下方图层的字幕会被保留。这可能会造成导出的文件中丢失部分字幕。您想要"
 "继续吗？"
 
-#: src/timeline2/view/timelinecontroller.cpp:5980
+#: src/timeline2/view/timelinecontroller.cpp:6003
 #, kde-format
 msgid "Warning"
 msgstr "警告"
 
-#: src/timeline2/view/timelinecontroller.cpp:6018
+#: src/timeline2/view/timelinecontroller.cpp:6041
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -37236,40 +37254,40 @@ msgid ""
 msgstr ""
 "需要 avfilter.subtitles 滤镜，但无法在本机找到。字幕功能可能无法正常工作。"
 
-#: src/timeline2/view/timelinecontroller.cpp:6035
+#: src/timeline2/view/timelinecontroller.cpp:6058
 #, kde-format
 msgid "Show subtitle track"
 msgstr "显示字幕轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:6035
+#: src/timeline2/view/timelinecontroller.cpp:6058
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "隐藏字幕轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:6058
+#: src/timeline2/view/timelinecontroller.cpp:6081
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "解除锁定字幕轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:6058
+#: src/timeline2/view/timelinecontroller.cpp:6081
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "锁定字幕轨道"
 
-#: src/timeline2/view/timelinecontroller.cpp:6225
-#: src/timeline2/view/timelinecontroller.cpp:6234
+#: src/timeline2/view/timelinecontroller.cpp:6248
+#: src/timeline2/view/timelinecontroller.cpp:6257
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "字幕"
 
-#: src/timeline2/view/timelinecontroller.cpp:6236
+#: src/timeline2/view/timelinecontroller.cpp:6259
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "管理字幕"
 
-#: src/timeline2/view/timelinecontroller.cpp:6467
+#: src/timeline2/view/timelinecontroller.cpp:6490
 #, kde-format
 msgid "No range guide found at position"
 msgstr "在位置没有找到范围辅助线"
@@ -37315,12 +37333,7 @@ msgstr "不改变大小"
 msgid "Close %1"
 msgstr "关闭 %1"
 
-#: src/timeline2/view/timelinetabs.cpp:436
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "启用从混音器到录音的音频监视"
-
-#: src/timeline2/view/timelinetabs.cpp:598
+#: src/timeline2/view/timelinetabs.cpp:599
 #, kde-format
 msgid "Rename Sequence"
 msgstr "重命名序列"
