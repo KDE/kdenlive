@@ -336,7 +336,7 @@ void VideoWidget::slotZoomReset()
 
 void VideoWidget::refreshRect()
 {
-    resizeVideo(width(), height());
+    resizeVideo(width(), height(), true);
 }
 
 void VideoWidget::updateRulerHeight(int addedHeight)
