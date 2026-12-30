@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:58+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-06-16 22:40+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -7558,7 +7558,7 @@ msgid "Duration"
 msgstr "Időtartam"
 
 #. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
+#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:90
 #: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
@@ -21724,7 +21724,7 @@ msgid "Delete keyframe"
 msgstr "Kulcskép törlése"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:599
-#: src/assets/keyframes/model/keyframemodellist.cpp:472
+#: src/assets/keyframes/model/keyframemodellist.cpp:473
 #, fuzzy, kde-format
 #| msgid "Delete keyframe"
 msgctxt "@action"
@@ -21733,9 +21733,9 @@ msgstr "Kulcskép törlése"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:631
 #: src/assets/keyframes/model/keyframemodellist.cpp:395
-#: src/assets/keyframes/model/keyframemodellist.cpp:421
-#: src/assets/keyframes/model/keyframemodellist.cpp:486
-#: src/assets/keyframes/model/keyframemodellist.cpp:582
+#: src/assets/keyframes/model/keyframemodellist.cpp:422
+#: src/assets/keyframes/model/keyframemodellist.cpp:487
+#: src/assets/keyframes/model/keyframemodellist.cpp:583
 #: src/assets/keyframes/view/keyframeview.cpp:222
 #, fuzzy, kde-format
 #| msgid "Delete keyframe"
@@ -21743,32 +21743,32 @@ msgctxt "@action"
 msgid "Move keyframe"
 msgstr "Kulcskép törlése"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:703
+#: src/assets/keyframes/model/keyframemodel.cpp:707
 #: src/assets/keyframes/view/keyframeview.cpp:175
 #, fuzzy, kde-format
 #| msgid "Edit keyframe"
 msgid "Update keyframe"
 msgstr "Kulcskép szerkesztés"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1180
+#: src/assets/keyframes/model/keyframemodel.cpp:1184
 #: src/assets/keyframes/model/keyframemodellist.cpp:339
 #, fuzzy, kde-format
 #| msgid "Reset all keyframes"
 msgid "Delete all keyframes"
 msgstr "Minden kulcsképkocka visszaállítása"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1341
+#: src/assets/keyframes/model/keyframemodel.cpp:1345
 #, kde-format
 msgid "effect"
 msgstr "Effektus"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1350
+#: src/assets/keyframes/model/keyframemodel.cpp:1354
 #, fuzzy, kde-format
 #| msgid "Reset"
 msgid "Reset %1"
 msgstr "Visszaállítás"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1606
+#: src/assets/keyframes/model/keyframemodel.cpp:1640
 #, kde-format
 msgid "Reset effect"
 msgstr "Effektus eltávolítás"
@@ -21779,25 +21779,25 @@ msgstr "Effektus eltávolítás"
 msgid "Delete keyframes"
 msgstr "Kulcskép törlése"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:803
+#: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1924
 #, fuzzy, kde-format
 #| msgid "Paste Effects"
 msgid "Update effect"
 msgstr "Effektek beillesztése"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1024
+#: src/assets/keyframes/model/keyframemodellist.cpp:1028
 #, kde-format
 msgid "Missing keyframe detected at %1, automatically re-added"
 msgstr ""
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1178
+#: src/assets/keyframes/model/keyframemodellist.cpp:1182
 #, fuzzy, kde-format
 #| msgid "Edit keyframe"
 msgid "Scale keyframes"
 msgstr "Kulcskép szerkesztés"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1184
+#: src/assets/keyframes/model/keyframemodellist.cpp:1188
 #, fuzzy, kde-format
 #| msgid "Delete keyframe"
 msgid "Failed to move keyframe"
@@ -22891,7 +22891,7 @@ msgid ""
 msgstr ""
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:420
+#: src/bin/model/subtitlemodel.cpp:422
 #, fuzzy, kde-format
 #| msgid "The clip %1 is invalid."
 msgid "The selected file %1 is invalid."
@@ -24085,29 +24085,29 @@ msgstr "Színek megfordítása"
 msgid "Add range marker"
 msgstr "Jelölő hozzáadása"
 
-#: src/bin/model/subtitlemodel.cpp:111
+#: src/bin/model/subtitlemodel.cpp:112
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Edit global subtitle style"
 msgstr "Segédpont hozzáadása"
 
-#: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
-#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
-#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
-#: src/bin/model/subtitlemodel.cpp:2452
+#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
+#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
+#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
+#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
+#: src/bin/model/subtitlemodel.cpp:2454
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Edit subtitle"
 msgstr "Segédpont hozzáadása"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
+#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Klip kivágása"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
+#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, fuzzy, kde-format
 #| msgid "Delete clip"
@@ -24115,14 +24115,14 @@ msgstr "Klip kivágása"
 msgid "Resize subtitle"
 msgstr "Klip törlése "
 
-#: src/bin/model/subtitlemodel.cpp:1095
+#: src/bin/model/subtitlemodel.cpp:1097
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, fuzzy, kde-format
 #| msgid "Move guide"
 msgid "Move subtitle"
 msgstr "Segédpont áthelyezése"
 
-#: src/bin/model/subtitlemodel.cpp:1262
+#: src/bin/model/subtitlemodel.cpp:1264
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -24135,24 +24135,24 @@ msgstr ""
 "A(z) „%1” fájl már létezik.\n"
 "Felül kívánja írni a létező fájlt?"
 
-#: src/bin/model/subtitlemodel.cpp:1318
+#: src/bin/model/subtitlemodel.cpp:1320
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary file"
 msgid "Could not write to subtitles file: %1"
 msgstr "Nem hozható létre átmeneti fájl"
 
-#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Szöveg hozzáadása"
 
-#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Add subtitle"
 msgstr "Segédpont hozzáadása"
 
-#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, fuzzy, kde-format
 #| msgid "Delete clip"
@@ -24160,33 +24160,33 @@ msgstr "Segédpont hozzáadása"
 msgid "Delete subtitle"
 msgstr "Klip törlése "
 
-#: src/bin/model/subtitlemodel.cpp:1844
+#: src/bin/model/subtitlemodel.cpp:1846
 #, fuzzy, kde-format
 #| msgid "Delete clip"
 #| msgid_plural "Delete clips"
 msgid "Delete subtitle layer"
 msgstr "Klip törlése "
 
-#: src/bin/model/subtitlemodel.cpp:1871
+#: src/bin/model/subtitlemodel.cpp:1873
 #, fuzzy, kde-format
 #| msgid "Create new profile"
 msgid "Create subtitle layer"
 msgstr "Új profil létrehozása"
 
-#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
+#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
 #, fuzzy, kde-format
 #| msgid "untitled"
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "névtelen"
 
-#: src/bin/model/subtitlemodel.cpp:2097
+#: src/bin/model/subtitlemodel.cpp:2099
 #, fuzzy, kde-format
 #| msgid "Cannot cut a transition"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Átmenet nem vágható meg"
 
-#: src/bin/model/subtitlemodel.cpp:2289
+#: src/bin/model/subtitlemodel.cpp:2291
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr ""

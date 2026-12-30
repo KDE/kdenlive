@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:58+0000\n"
-"PO-Revision-Date: 2026-12-26 06:41+0100\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"PO-Revision-Date: 2026-12-29 06:02+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -2623,16 +2623,13 @@ msgstr "კომპონენტები"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid ""
 "None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
-"არცერთი,Y (განათებულობა),U (ფერის ინტენსივობის წითლის სხვაობა),YU,V (ფერის "
-"ინტენსივობის ლურჯისს სხვაობა),YV,UV,All,ალფა"
+"არცერთი,Y (განათებულობა),U (ფერის ინტენსივობის ლურჯის სხვაობა),YU,V (ფერის "
+"ინტენსივობის წითლის სხვაობა),YV,UV,All,ალფა"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
 #, kde-format
@@ -7252,7 +7249,7 @@ msgid "Duration"
 msgstr "ხანგრძლოვობა"
 
 #. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
+#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:90
 #: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
@@ -20773,7 +20770,7 @@ msgid "Delete keyframe"
 msgstr "ძირითადი კადრის წაშლა"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:599
-#: src/assets/keyframes/model/keyframemodellist.cpp:472
+#: src/assets/keyframes/model/keyframemodellist.cpp:473
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframes"
@@ -20781,38 +20778,38 @@ msgstr "ძირითადი კადრების გადატან�
 
 #: src/assets/keyframes/model/keyframemodel.cpp:631
 #: src/assets/keyframes/model/keyframemodellist.cpp:395
-#: src/assets/keyframes/model/keyframemodellist.cpp:421
-#: src/assets/keyframes/model/keyframemodellist.cpp:486
-#: src/assets/keyframes/model/keyframemodellist.cpp:582
+#: src/assets/keyframes/model/keyframemodellist.cpp:422
+#: src/assets/keyframes/model/keyframemodellist.cpp:487
+#: src/assets/keyframes/model/keyframemodellist.cpp:583
 #: src/assets/keyframes/view/keyframeview.cpp:222
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframe"
 msgstr "ძირითადი კადრის გადატანა"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:703
+#: src/assets/keyframes/model/keyframemodel.cpp:707
 #: src/assets/keyframes/view/keyframeview.cpp:175
 #, kde-format
 msgid "Update keyframe"
 msgstr "ძირითადი კადრის განახლება"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1180
+#: src/assets/keyframes/model/keyframemodel.cpp:1184
 #: src/assets/keyframes/model/keyframemodellist.cpp:339
 #, kde-format
 msgid "Delete all keyframes"
 msgstr "ყვლა საკვანძო კადრის წაშლა"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1341
+#: src/assets/keyframes/model/keyframemodel.cpp:1345
 #, kde-format
 msgid "effect"
 msgstr "ეფექტი"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1350
+#: src/assets/keyframes/model/keyframemodel.cpp:1354
 #, kde-format
 msgid "Reset %1"
 msgstr "%1-ის ჩამოყრა"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1606
+#: src/assets/keyframes/model/keyframemodel.cpp:1640
 #, kde-format
 msgid "Reset effect"
 msgstr "ეფექტის ჩამოყრა"
@@ -20822,23 +20819,23 @@ msgstr "ეფექტის ჩამოყრა"
 msgid "Delete keyframes"
 msgstr "საკვანძო კადრების წაშლა"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:803
+#: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "ეფექტის განახლება"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1024
+#: src/assets/keyframes/model/keyframemodellist.cpp:1028
 #, kde-format
 msgid "Missing keyframe detected at %1, automatically re-added"
 msgstr "აღმოჩენილია ნაკლული საკვანძო კადრი მისამართზე %1. ავტომატურად დაემატა"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1178
+#: src/assets/keyframes/model/keyframemodellist.cpp:1182
 #, kde-format
 msgid "Scale keyframes"
 msgstr "საკვანძო კადრების დამასშტაბება"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1184
+#: src/assets/keyframes/model/keyframemodellist.cpp:1188
 #, kde-format
 msgid "Failed to move keyframe"
 msgstr "საკვანძო კადრების გადატანა ჩავარდა"
@@ -21841,7 +21838,7 @@ msgstr ""
 "ჩამნაცვლებელი %1 კადრით მოკლეა."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:420
+#: src/bin/model/subtitlemodel.cpp:422
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "მონიშნული ფაილი %1 არასწორია."
@@ -22910,39 +22907,39 @@ msgstr "გადაყვანა შუალედის მარკერ�
 msgid "Add range marker"
 msgstr "შუალედის მარკერის დამატება"
 
-#: src/bin/model/subtitlemodel.cpp:111
+#: src/bin/model/subtitlemodel.cpp:112
 #, kde-format
 msgid "Edit global subtitle style"
 msgstr "გლობალური სუბტიტრის სტილის ჩასწორება"
 
-#: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
-#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
-#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
-#: src/bin/model/subtitlemodel.cpp:2452
+#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
+#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
+#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
+#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
+#: src/bin/model/subtitlemodel.cpp:2454
 #, kde-format
 msgid "Edit subtitle"
 msgstr "სუბტიტრის ჩასწორება"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
+#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "კლიპის ამოჭრა"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
+#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "სუბტიტრის ზომის შეცვლა"
 
-#: src/bin/model/subtitlemodel.cpp:1095
+#: src/bin/model/subtitlemodel.cpp:1097
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "სუბტიტრის გადატანა"
 
-#: src/bin/model/subtitlemodel.cpp:1262
+#: src/bin/model/subtitlemodel.cpp:1264
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -22955,49 +22952,49 @@ msgstr ""
 "ფაილი %1 უკვე არსებობს.\n"
 "გნებავთ, გადააწეროთ?"
 
-#: src/bin/model/subtitlemodel.cpp:1318
+#: src/bin/model/subtitlemodel.cpp:1320
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "სუბტიტრის ფაილში ჩაწერა შეუძლებელია: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "ტექსტის დამატება"
 
-#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "სუბტიტრის დამატება"
 
-#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "სუბტიტრების წაშლა"
 
-#: src/bin/model/subtitlemodel.cpp:1844
+#: src/bin/model/subtitlemodel.cpp:1846
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "სუბტიტრების ფენის წაშლა"
 
-#: src/bin/model/subtitlemodel.cpp:1871
+#: src/bin/model/subtitlemodel.cpp:1873
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "სუბტიტრების ფენის შექმნა"
 
-#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
+#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "სუბტიტრი %1"
 
-#: src/bin/model/subtitlemodel.cpp:2097
+#: src/bin/model/subtitlemodel.cpp:2099
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "სუბტიტრებში %1 ფენაზე მეტს ვერ შექმნით."
 
-#: src/bin/model/subtitlemodel.cpp:2289
+#: src/bin/model/subtitlemodel.cpp:2291
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "ახალი სტილის მინიჭება სუბტიტრისთვის."

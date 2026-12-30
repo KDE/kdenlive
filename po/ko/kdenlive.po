@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:58+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2024-02-10 00:08+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -7584,7 +7584,7 @@ msgid "Duration"
 msgstr "지속 시간"
 
 #. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
+#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:90
 #: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
@@ -21664,7 +21664,7 @@ msgid "Delete keyframe"
 msgstr "키프레임 삭제"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:599
-#: src/assets/keyframes/model/keyframemodellist.cpp:472
+#: src/assets/keyframes/model/keyframemodellist.cpp:473
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframes"
@@ -21672,38 +21672,38 @@ msgstr "키프레임 이동"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:631
 #: src/assets/keyframes/model/keyframemodellist.cpp:395
-#: src/assets/keyframes/model/keyframemodellist.cpp:421
-#: src/assets/keyframes/model/keyframemodellist.cpp:486
-#: src/assets/keyframes/model/keyframemodellist.cpp:582
+#: src/assets/keyframes/model/keyframemodellist.cpp:422
+#: src/assets/keyframes/model/keyframemodellist.cpp:487
+#: src/assets/keyframes/model/keyframemodellist.cpp:583
 #: src/assets/keyframes/view/keyframeview.cpp:222
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframe"
 msgstr "키프레임 이동"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:703
+#: src/assets/keyframes/model/keyframemodel.cpp:707
 #: src/assets/keyframes/view/keyframeview.cpp:175
 #, kde-format
 msgid "Update keyframe"
 msgstr "키프레임 업데이트"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1180
+#: src/assets/keyframes/model/keyframemodel.cpp:1184
 #: src/assets/keyframes/model/keyframemodellist.cpp:339
 #, kde-format
 msgid "Delete all keyframes"
 msgstr "모든 키프레임 삭제"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1341
+#: src/assets/keyframes/model/keyframemodel.cpp:1345
 #, kde-format
 msgid "effect"
 msgstr "효과"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1350
+#: src/assets/keyframes/model/keyframemodel.cpp:1354
 #, kde-format
 msgid "Reset %1"
 msgstr "%1 초기화"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1606
+#: src/assets/keyframes/model/keyframemodel.cpp:1640
 #, kde-format
 msgid "Reset effect"
 msgstr "효과 초기화"
@@ -21713,25 +21713,25 @@ msgstr "효과 초기화"
 msgid "Delete keyframes"
 msgstr "키프레임 삭제"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:803
+#: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1924
 #, fuzzy, kde-format
 #| msgid "Paste effect"
 msgid "Update effect"
 msgstr "효과 붙여넣기"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1024
+#: src/assets/keyframes/model/keyframemodellist.cpp:1028
 #, kde-format
 msgid "Missing keyframe detected at %1, automatically re-added"
 msgstr "%1에서 누락된 키프레임이 감지되었습니다. 자동으로 다시 추가됩니다"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1178
+#: src/assets/keyframes/model/keyframemodellist.cpp:1182
 #, fuzzy, kde-format
 #| msgid "Update keyframe"
 msgid "Scale keyframes"
 msgstr "키프레임 업데이트"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1184
+#: src/assets/keyframes/model/keyframemodellist.cpp:1188
 #, fuzzy, kde-format
 #| msgid "Remove keyframe"
 #| msgid_plural "Remove keyframes"
@@ -22775,7 +22775,7 @@ msgstr ""
 "대체 클립은 %1 프레임만큼 짧습니다."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:420
+#: src/bin/model/subtitlemodel.cpp:422
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "선택한 파일 %1이(가) 올바르지 않습니다."
@@ -23895,40 +23895,40 @@ msgstr "색 반전"
 msgid "Add range marker"
 msgstr "마커 추가"
 
-#: src/bin/model/subtitlemodel.cpp:111
+#: src/bin/model/subtitlemodel.cpp:112
 #, fuzzy, kde-format
 #| msgid "Edit subtitle"
 msgid "Edit global subtitle style"
 msgstr "자막 편집"
 
-#: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
-#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
-#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
-#: src/bin/model/subtitlemodel.cpp:2452
+#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
+#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
+#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
+#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
+#: src/bin/model/subtitlemodel.cpp:2454
 #, kde-format
 msgid "Edit subtitle"
 msgstr "자막 편집"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
+#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "클립 잘라내기"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
+#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "자막 크기 조정"
 
-#: src/bin/model/subtitlemodel.cpp:1095
+#: src/bin/model/subtitlemodel.cpp:1097
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "자막 이동"
 
-#: src/bin/model/subtitlemodel.cpp:1262
+#: src/bin/model/subtitlemodel.cpp:1264
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23941,54 +23941,54 @@ msgstr ""
 "파일 %1이(가) 이미 존재합니다.\n"
 "덮어쓰시겠습니까?"
 
-#: src/bin/model/subtitlemodel.cpp:1318
+#: src/bin/model/subtitlemodel.cpp:1320
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary file"
 msgid "Could not write to subtitles file: %1"
 msgstr "임시 파일을 만들 수 없음"
 
-#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "텍스트 추가"
 
-#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "자막 추가"
 
-#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "자막 삭제"
 
-#: src/bin/model/subtitlemodel.cpp:1844
+#: src/bin/model/subtitlemodel.cpp:1846
 #, fuzzy, kde-format
 #| msgid "Delete subtitle"
 msgid "Delete subtitle layer"
 msgstr "자막 삭제"
 
-#: src/bin/model/subtitlemodel.cpp:1871
+#: src/bin/model/subtitlemodel.cpp:1873
 #, fuzzy, kde-format
 #| msgid "Create title template"
 msgid "Create subtitle layer"
 msgstr "타이틀 템플릿 만들기"
 
-#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
+#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
 #, fuzzy, kde-format
 #| msgid "Subtitles"
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "자막"
 
-#: src/bin/model/subtitlemodel.cpp:2097
+#: src/bin/model/subtitlemodel.cpp:2099
 #, fuzzy, kde-format
 #| msgid "Cannot set rating on this item"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "이 항목의 등급을 설정할 수 없음"
 
-#: src/bin/model/subtitlemodel.cpp:2289
+#: src/bin/model/subtitlemodel.cpp:2291
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr ""

@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive Trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:58+0000\n"
-"PO-Revision-Date: 2026-12-26 09:53+0100\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"PO-Revision-Date: 2026-12-29 12:44+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -2701,15 +2701,12 @@ msgstr "Komponente"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid ""
 "None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
-"brez,Y (svetilnost),U (kroma, rdeča-razlika),YU,V (kroma, modra-razlika),YV,"
+"brez,Y (svetilnost),U (kroma, modra-razlika),YU,V (kroma, rdeča-razlika),YV,"
 "UV,vse,alfa"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
@@ -7500,7 +7497,7 @@ msgid "Duration"
 msgstr "Trajanje"
 
 #. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
+#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:90
 #: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
@@ -21636,7 +21633,7 @@ msgid "Delete keyframe"
 msgstr "Izbriši ključno sličico"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:599
-#: src/assets/keyframes/model/keyframemodellist.cpp:472
+#: src/assets/keyframes/model/keyframemodellist.cpp:473
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframes"
@@ -21644,38 +21641,38 @@ msgstr "Prenesi ključne sličice"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:631
 #: src/assets/keyframes/model/keyframemodellist.cpp:395
-#: src/assets/keyframes/model/keyframemodellist.cpp:421
-#: src/assets/keyframes/model/keyframemodellist.cpp:486
-#: src/assets/keyframes/model/keyframemodellist.cpp:582
+#: src/assets/keyframes/model/keyframemodellist.cpp:422
+#: src/assets/keyframes/model/keyframemodellist.cpp:487
+#: src/assets/keyframes/model/keyframemodellist.cpp:583
 #: src/assets/keyframes/view/keyframeview.cpp:222
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframe"
 msgstr "Prenesi ključno sličico"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:703
+#: src/assets/keyframes/model/keyframemodel.cpp:707
 #: src/assets/keyframes/view/keyframeview.cpp:175
 #, kde-format
 msgid "Update keyframe"
 msgstr "Posodobi ključno sličico"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1180
+#: src/assets/keyframes/model/keyframemodel.cpp:1184
 #: src/assets/keyframes/model/keyframemodellist.cpp:339
 #, kde-format
 msgid "Delete all keyframes"
 msgstr "Izbriši vse ključne sličice"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1341
+#: src/assets/keyframes/model/keyframemodel.cpp:1345
 #, kde-format
 msgid "effect"
 msgstr "učinek"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1350
+#: src/assets/keyframes/model/keyframemodel.cpp:1354
 #, kde-format
 msgid "Reset %1"
 msgstr "Ponastavi %1"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1606
+#: src/assets/keyframes/model/keyframemodel.cpp:1640
 #, kde-format
 msgid "Reset effect"
 msgstr "Ponastavi učinek"
@@ -21685,23 +21682,23 @@ msgstr "Ponastavi učinek"
 msgid "Delete keyframes"
 msgstr "Izbriši ključne sličice"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:803
+#: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "Osveži učinek"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1024
+#: src/assets/keyframes/model/keyframemodellist.cpp:1028
 #, kde-format
 msgid "Missing keyframe detected at %1, automatically re-added"
 msgstr "Odkrita manjkajoča ključna sličica pri %1 in samodejno ponovno dodana"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1178
+#: src/assets/keyframes/model/keyframemodellist.cpp:1182
 #, kde-format
 msgid "Scale keyframes"
 msgstr "Spremeni velikost ključnih sličic"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1184
+#: src/assets/keyframes/model/keyframemodellist.cpp:1188
 #, kde-format
 msgid "Failed to move keyframe"
 msgstr "Premik ključne sličice je spodletel"
@@ -22710,7 +22707,7 @@ msgstr ""
 "Zamenjava je za %1 sličic krajša."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:420
+#: src/bin/model/subtitlemodel.cpp:422
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Izbrana datoteka %1 je neveljavna."
@@ -23793,39 +23790,39 @@ msgstr "Pretvori v označevalnik obsega"
 msgid "Add range marker"
 msgstr "Dodaj označevalnik obsega"
 
-#: src/bin/model/subtitlemodel.cpp:111
+#: src/bin/model/subtitlemodel.cpp:112
 #, kde-format
 msgid "Edit global subtitle style"
 msgstr "Uredi splošni slog podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
-#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
-#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
-#: src/bin/model/subtitlemodel.cpp:2452
+#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
+#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
+#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
+#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
+#: src/bin/model/subtitlemodel.cpp:2454
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Uredi podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
+#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Odreži posnetek"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
+#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Spremeni velikost podnaslova"
 
-#: src/bin/model/subtitlemodel.cpp:1095
+#: src/bin/model/subtitlemodel.cpp:1097
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Premakni podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1262
+#: src/bin/model/subtitlemodel.cpp:1264
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23838,49 +23835,49 @@ msgstr ""
 "Datoteka %1 že obstaja.\n"
 "Ali jo želite prepisati?"
 
-#: src/bin/model/subtitlemodel.cpp:1318
+#: src/bin/model/subtitlemodel.cpp:1320
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Ni možno zapisati datoteke podnaslovov: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Dodaj besedilo"
 
-#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Dodaj podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Izbriši podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1844
+#: src/bin/model/subtitlemodel.cpp:1846
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Izbriši plast podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:1871
+#: src/bin/model/subtitlemodel.cpp:1873
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Ustvari plast podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
+#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Podnaslov %1"
 
-#: src/bin/model/subtitlemodel.cpp:2097
+#: src/bin/model/subtitlemodel.cpp:2099
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "V podnapisih ni možno ustvariti več kot %1 plasti."
 
-#: src/bin/model/subtitlemodel.cpp:2289
+#: src/bin/model/subtitlemodel.cpp:2291
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Dodelite novi slog podnaslovu."

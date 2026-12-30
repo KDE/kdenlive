@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:58+0000\n"
-"PO-Revision-Date: 2026-12-22 19:05+0100\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"PO-Revision-Date: 2026-12-26 18:12+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -3157,8 +3157,8 @@ msgstr "Deessing massimo"
 msgid ""
 "Set amount of ducking on treble part of sound. Allowed range is from 0 to 1."
 msgstr ""
-"Imposta la quantità di ducking sui suoni alti. L'intervallo consentito varia "
-"da 0 a 1."
+"Imposta la quantità di abbassamento automatico sui suoni alti. L'intervallo "
+"consentito varia da 0 a 1."
 
 #: data/effects/avfilter/avfilter_deesser.xml:16
 #: data/effects/avfilter/avfilter_vibrato.xml:8
@@ -7591,7 +7591,7 @@ msgid "Duration"
 msgstr "Durata"
 
 #. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
+#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:90
 #: src/core.cpp:1297 src/kdenliveui.rc:196 src/mainwindow.cpp:277
 #: src/project/dialogs/archivewidget.cpp:149
 #: src/project/dialogs/projectsettings.cpp:431
@@ -7626,6 +7626,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Intensità della sfocatura orizzontale, relativa alla larghezza "
+"dell'immagine: 100% è un raggio di sfocatura del 10% della larghezza "
+"dell'immagine, 0% significa nessuna sfocatura orizzontale."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7633,6 +7636,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Intensità della sfocatura verticale, anche relativa alla larghezza "
+"dell'immagine: 100% è un raggio di sfocatura del 10% della larghezza "
+"dell'immagine, 0% significa nessuna sfocatura verticale."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7640,28 +7646,24 @@ msgid "Preserve alpha"
 msgstr "Mantieni alfa"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Crea un canale alfa (trasparenza) basato su un'altra risorsa"
+msgstr "Se abilitato, il canale alfa (trasparenza) non viene sfocato."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Valori video (SOSTITUITO)"
+msgstr "Rettangolo di sfocatura (SOSTITUITO)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Misura i valori video.<br>\n"
-"    Questo effetto è stato sostituito da <em>frei0r.measure_pr0be</em>"
+"Rettangolo di sfocatura (separa la sfocatura orizzontale da quella "
+"verticale).<br>\n"
+"    Questo effetto è stato sostituito da <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7673,6 +7675,8 @@ msgstr "Moltiplicatore orizzontale"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Moltiplicato per il fattore di sfocatura per ottenere il raggio di sfocatura "
+"orizzontale in pixel."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7684,6 +7688,8 @@ msgstr "Moltiplicatore verticale"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Moltiplicato per il fattore di sfocatura per ottenere il raggio di sfocatura "
+"verticale in pixel."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7696,6 +7702,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Raggio di sfocatura di base in pixel, moltiplicato per i moltiplicatori "
+"orizzontale e verticale. 0 indica nessuna sfocatura."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -20584,22 +20592,22 @@ msgstr ""
 #: data/transitions/autoduck.xml:8
 #, kde-format
 msgid "Ducking Threshold"
-msgstr "Soglia del ducking"
+msgstr "Soglia di abbassamento automatico"
 
 #: data/transitions/autoduck.xml:11
 #, kde-format
 msgid "Ducking Attenuation"
-msgstr "Attenuazione del ducking"
+msgstr "Attenuazione dell'abbassamento automatico"
 
 #: data/transitions/autoduck.xml:14
 #, kde-format
 msgid "Ducking Fade In"
-msgstr "Dissolvenza in entrata del ducking"
+msgstr "Dissolvenza in entrata dell'abbassamento automatico"
 
 #: data/transitions/autoduck.xml:17
 #, kde-format
 msgid "Ducking Fade Out"
-msgstr "Dissolvenza in uscita del ducking"
+msgstr "Dissolvenza in uscita dall'abbassamento automatico"
 
 #: data/transitions/composite.xml:4
 #, kde-format
@@ -21881,7 +21889,7 @@ msgid "Delete keyframe"
 msgstr "Elimina fotogramma chiave"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:599
-#: src/assets/keyframes/model/keyframemodellist.cpp:472
+#: src/assets/keyframes/model/keyframemodellist.cpp:473
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframes"
@@ -21889,38 +21897,38 @@ msgstr "Sposta fotogrammi chiave"
 
 #: src/assets/keyframes/model/keyframemodel.cpp:631
 #: src/assets/keyframes/model/keyframemodellist.cpp:395
-#: src/assets/keyframes/model/keyframemodellist.cpp:421
-#: src/assets/keyframes/model/keyframemodellist.cpp:486
-#: src/assets/keyframes/model/keyframemodellist.cpp:582
+#: src/assets/keyframes/model/keyframemodellist.cpp:422
+#: src/assets/keyframes/model/keyframemodellist.cpp:487
+#: src/assets/keyframes/model/keyframemodellist.cpp:583
 #: src/assets/keyframes/view/keyframeview.cpp:222
 #, kde-format
 msgctxt "@action"
 msgid "Move keyframe"
 msgstr "Sposta fotogramma chiave"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:703
+#: src/assets/keyframes/model/keyframemodel.cpp:707
 #: src/assets/keyframes/view/keyframeview.cpp:175
 #, kde-format
 msgid "Update keyframe"
 msgstr "Aggiorna fotogramma chiave"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1180
+#: src/assets/keyframes/model/keyframemodel.cpp:1184
 #: src/assets/keyframes/model/keyframemodellist.cpp:339
 #, kde-format
 msgid "Delete all keyframes"
 msgstr "Elimina tutti i fotogrammi chiave"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1341
+#: src/assets/keyframes/model/keyframemodel.cpp:1345
 #, kde-format
 msgid "effect"
 msgstr "effetto"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1350
+#: src/assets/keyframes/model/keyframemodel.cpp:1354
 #, kde-format
 msgid "Reset %1"
 msgstr "Ripristina %1"
 
-#: src/assets/keyframes/model/keyframemodel.cpp:1606
+#: src/assets/keyframes/model/keyframemodel.cpp:1640
 #, kde-format
 msgid "Reset effect"
 msgstr "Ripristina effetto"
@@ -21930,23 +21938,23 @@ msgstr "Ripristina effetto"
 msgid "Delete keyframes"
 msgstr "Elimina i fotogrammi chiave"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:803
+#: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1924
 #, kde-format
 msgid "Update effect"
 msgstr "Aggiorna effetto"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1024
+#: src/assets/keyframes/model/keyframemodellist.cpp:1028
 #, kde-format
 msgid "Missing keyframe detected at %1, automatically re-added"
 msgstr "Fotogramma chiave mancante rilevato a %1, ripristinato automaticamente"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1178
+#: src/assets/keyframes/model/keyframemodellist.cpp:1182
 #, kde-format
 msgid "Scale keyframes"
 msgstr "Ridimensiona i fotogrammi chiave"
 
-#: src/assets/keyframes/model/keyframemodellist.cpp:1184
+#: src/assets/keyframes/model/keyframemodellist.cpp:1188
 #, kde-format
 msgid "Failed to move keyframe"
 msgstr "Impossibile spostare il fotogramma chiave"
@@ -22955,7 +22963,7 @@ msgstr ""
 "La sostituta è più breve di %1 fotogrammi."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:420
+#: src/bin/model/subtitlemodel.cpp:422
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Il file selezionato %1 non è valido."
@@ -24040,39 +24048,39 @@ msgstr "Converti in marcatore di intervallo"
 msgid "Add range marker"
 msgstr "Aggiungi marcatore di intervallo"
 
-#: src/bin/model/subtitlemodel.cpp:111
+#: src/bin/model/subtitlemodel.cpp:112
 #, kde-format
 msgid "Edit global subtitle style"
 msgstr "Modifica lo stile globale dei sottotitoli"
 
-#: src/bin/model/subtitlemodel.cpp:430 src/bin/model/subtitlemodel.cpp:652
-#: src/bin/model/subtitlemodel.cpp:1647 src/bin/model/subtitlemodel.cpp:2253
-#: src/bin/model/subtitlemodel.cpp:2320 src/bin/model/subtitlemodel.cpp:2353
-#: src/bin/model/subtitlemodel.cpp:2386 src/bin/model/subtitlemodel.cpp:2419
-#: src/bin/model/subtitlemodel.cpp:2452
+#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
+#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
+#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
+#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
+#: src/bin/model/subtitlemodel.cpp:2454
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Modifica sottotitolo"
 
-#: src/bin/model/subtitlemodel.cpp:710 src/bin/model/subtitlemodel.cpp:1748
+#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Taglia clip"
 
-#: src/bin/model/subtitlemodel.cpp:894 src/bin/model/subtitlemodel.cpp:1670
+#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Ridimensiona sottotitolo"
 
-#: src/bin/model/subtitlemodel.cpp:1095
+#: src/bin/model/subtitlemodel.cpp:1097
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Sposta sottotitolo"
 
-#: src/bin/model/subtitlemodel.cpp:1262
+#: src/bin/model/subtitlemodel.cpp:1264
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -24085,49 +24093,49 @@ msgstr ""
 "Il file %1 esiste già.\n"
 "Vuoi sovrascriverlo?"
 
-#: src/bin/model/subtitlemodel.cpp:1318
+#: src/bin/model/subtitlemodel.cpp:1320
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Impossibile scrivere nel file dei sottotitoli: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Aggiungi testo"
 
-#: src/bin/model/subtitlemodel.cpp:1708 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Aggiungi sottotitolo"
 
-#: src/bin/model/subtitlemodel.cpp:1772 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Elimina sottotitolo"
 
-#: src/bin/model/subtitlemodel.cpp:1844
+#: src/bin/model/subtitlemodel.cpp:1846
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Elimina livello sottotitoli"
 
-#: src/bin/model/subtitlemodel.cpp:1871
+#: src/bin/model/subtitlemodel.cpp:1873
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Crea livello sottotitoli"
 
-#: src/bin/model/subtitlemodel.cpp:1983 src/bin/model/subtitlemodel.cpp:1986
+#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Sottotitolo %1"
 
-#: src/bin/model/subtitlemodel.cpp:2097
+#: src/bin/model/subtitlemodel.cpp:2099
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Impossibile creare più di %1 livelli nei sottotitoli."
 
-#: src/bin/model/subtitlemodel.cpp:2289
+#: src/bin/model/subtitlemodel.cpp:2291
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Assegna un nuovo stile a un sottotitolo."
