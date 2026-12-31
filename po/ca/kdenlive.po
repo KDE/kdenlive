@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-20 12:17+0100\n"
+"PO-Revision-Date: 2026-12-30 18:16+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -23932,10 +23932,9 @@ msgstr ""
 "Voleu sobreescriure'l?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "No s'ha pogut crear el fitxer temporal de subtítols"
+msgstr "No s'ha pogut escriure al fitxer de subtítols: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24236,10 +24235,9 @@ msgid "Monitoring through %1"
 msgstr "S'està fent el monitoratge mitjançant %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "No s'ha pogut llegir la carpeta %1"
+msgstr "No s'ha pogut enregistrar a %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

@@ -10,14 +10,14 @@ msgstr ""
 "Project-Id-Version: nl\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-16 15:52+0100\n"
+"PO-Revision-Date: 2026-12-30 18:29+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -23842,10 +23842,9 @@ msgstr ""
 "Wilt u het overschrijven?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Kon geen tijdelijk bestand voor ondertitels maken"
+msgstr "Het schrijven naar het ondertitelingsbestand is mislukt: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24145,10 +24144,9 @@ msgid "Monitoring through %1"
 msgstr "Monitoren via %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Kan map %1 niet lezen"
+msgstr "Kan niet opnemen naar %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

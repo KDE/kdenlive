@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-11-16 20:09+0200\n"
+"PO-Revision-Date: 2026-12-30 22:17+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -23867,10 +23867,9 @@ msgstr ""
 "Перезаписати?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Не вдалося створити тимчасовий файл субтитрів"
+msgstr "Не вдалося виконати запис до файла субтитрів: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24175,10 +24174,9 @@ msgid "Monitoring through %1"
 msgstr "Спостереження за допомогою %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Не вдалося прочитати теку %1"
+msgstr "Не вдалося записати до %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

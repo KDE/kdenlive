@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-09 16:26+0100\n"
+"PO-Revision-Date: 2026-12-30 20:59+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -5789,9 +5789,9 @@ msgid ""
 "Highlights,Solar,Nominal,Preferred,Total,Spectral,Cool,Heat,Fiery,Blues,"
 "Green,Helix"
 msgstr ""
-"Няма, Magma, Inferno, Plasma, Viridis, Turbo, Cividis, Обхват 1, Обхват 2, "
-"Сенки, Светли части, Solar, Номинален, Предпочитан, Общ, Spectral, Cool, "
-"Heat, Fiery, Blues, Green, Helix"
+"Няма,Magma,Inferno,Plasma,Viridis,Turbo,Cividis,Диапазон 1,Диапазон 2,Сенки,"
+"Светли тонове,Слънчева,Номинална,Предпочитана,Обща,Спектрална,Студена,"
+"Топлина,Огнена,Синя гама,Зелена,Спирала"
 
 #: data/effects/avfilter/avfilter_random.xml:4
 #, kde-format
@@ -7582,7 +7582,7 @@ msgstr "Правоъгълно размазване"
 #: data/effects/boxblur.xml:5
 #, kde-format
 msgid "Box blur (separate horizontal and vertical blur)"
-msgstr "Размазване тип \"Box\" (отделно хоризонтално и вертикално размазване)"
+msgstr "Равномерно размазване (отделно хоризонтално и вертикално размазване)"
 
 #: data/effects/box_blur.xml:9 data/effects/box_blur.xml:23
 #: data/effects/boxblur.xml:8
@@ -23830,10 +23830,9 @@ msgstr ""
 "Желаете ли да бъде презаписан?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Неуспешно създаване на временен файл за субтитри"
+msgstr "Неуспешно записване във файла за субтитри: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24133,10 +24132,9 @@ msgid "Monitoring through %1"
 msgstr "Наблюдение на входа от %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Няма възможност за четене на папката %1"
+msgstr "Не може да се запише в %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

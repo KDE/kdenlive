@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-17 07:53-0300\n"
+"PO-Revision-Date: 2026-12-30 03:32-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -23823,10 +23823,9 @@ msgstr ""
 "Deseja sobrescrevê-lo?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Não foi possível criar o arquivo temporário de legenda"
+msgstr "Não foi possível gravar no arquivo de legendas: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24126,10 +24125,9 @@ msgid "Monitoring through %1"
 msgstr "Monitoramento por meio de %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Não foi possível ler a pasta %1"
+msgstr "Não foi possível gravar para %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
