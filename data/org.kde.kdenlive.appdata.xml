@@ -95,6 +95,7 @@
     <p xml:lang="bg">Kdenlive е приложение за редактиране на видео с поддръжка на множество аудио и видео формати. То предлага разширени функции за редактиране, разнообразие от ефекти и преходи, корекция на цветовете, инструменти за аудио постпродукция и субтитри. Допълнително осигурява гъвкавост при рендирането практически във всеки избран формат.</p>
     <p xml:lang="ca">El Kdenlive és una aplicació d'edició de vídeo amb suport per a molts formats d'àudio i vídeo. Ofereix funcions avançades d'edició, una gran varietat d'efectes i transicions, correcció de color, postproducció d'àudio i eines de subtitulació. A més, proporciona la flexibilitat per a convertir pràcticament a qualsevol format de la vostra elecció.</p>
     <p xml:lang="ca-valencia">Kdenlive és una aplicació d'edició de vídeo amb suport per a molts formats d'àudio i vídeo. Oferix característiques avançades d'edició, una gran varietat d'efectes i transicions, correcció de color, postproducció d'àudio i eines de subtitulació. A més, proporciona la flexibilitat per a convertir pràcticament a qualsevol format de la vostra elecció.</p>
+    <p xml:lang="cs">Kdenlive je aplikace pro střih videa, která podporuje řadu zvukových a video formátů. Nabízí pokročilé funkce pro střih, širokou škálu efektů a přechodů, korekci barev, nástroje pro postprodukci zvuku a tvorbu titulků. Navíc umožňuje flexibilní výstup do prakticky jakéhokoli formátu podle vašeho výběru.</p>
     <p xml:lang="de">Kdenlive ist ein Videobearbeitungsprogramm, das viele Audio- und Videoformate unterstützt. Es bietet erweiterte Bearbeitungsfunktionen, eine Vielzahl von Effekten und Übergängen, Farbkorrektur, Audio-Nachbearbeitung und Untertitelungswerkzeuge. Darüber hinaus bietet es die Flexibilität, ein Video in praktisch jedes Format Ihrer Wahl zu rendern.</p>
     <p xml:lang="en-GB">Kdenlive is a video editing application with support for many audio and video formats. It offers advanced editing features, a variety of effects and transitions, colour correction, audio post-production and subtitling tools. Additionally, it provides the flexibility to render into practically any format of your choice.</p>
     <p xml:lang="eo">Kdenlive estas videoredakta aplikaĵo kun subteno por multaj audaĵaj kaj vidaĵaj formatoj. Ĝi ofertas altnivelajn redaktajn funkciojn, diversajn efektojn kaj transirojn, kolorkorektado, aŭda postproduktado kaj subtitolaj iloj. Aldone, ĝi provizas la flekseblecon por redoni en preskaŭ ajna formato de via elekto.</p>
@@ -175,6 +176,7 @@
       <li xml:lang="bg">Вложени последователности</li>
       <li xml:lang="ca">Seqüències imbricades</li>
       <li xml:lang="ca-valencia">Seqüències imbricades</li>
+      <li xml:lang="cs">Vnořené sekvence</li>
       <li xml:lang="de">Verschachtelte Sequenzen</li>
       <li xml:lang="en-GB">Nested Sequences</li>
       <li xml:lang="eo">Ingitaj Sinsekvoj</li>
@@ -209,6 +211,7 @@
       <li xml:lang="bg">Интерфейс с възможност за потребителски настройки и клавишни комбинации</li>
       <li xml:lang="ca">Interfície i dreceres configurables</li>
       <li xml:lang="ca-valencia">Interfície i dreceres configurables</li>
+      <li xml:lang="cs">Nastavitelné rozhraní a klávesové zkratky</li>
       <li xml:lang="de">Konfigurierbare Benutzeroberfläche und Kurzbefehle</li>
       <li xml:lang="en-GB">Configurable interface and shortcuts</li>
       <li xml:lang="eo">Agordeblaj interfaco kaj ŝparvojoj</li>
@@ -243,6 +246,7 @@
       <li xml:lang="bg">Инструменти за анализ: хистограма, вектороскоп, RGB парад, осцилограма и аудиометър</li>
       <li xml:lang="ca">Vectoscopis: Histograma, Vectoscopi, Histograma RGB, Forma d'ona i Mesurador d'àudio</li>
       <li xml:lang="ca-valencia">Vectoscopis: Histograma, Vectoscopi, Histograma RGB, Forma d'ona i Mesurador d'àudio</li>
+      <li xml:lang="cs">Nástroje pro analýzu: histogram, vektorskop, RGB parade, průběh signálu (waveform) a měřič úrovně zvuku</li>
       <li xml:lang="de">Anzeigen: Histogramm, Vektorskop, RGB-Parade, Wellenform und Audiometer</li>
       <li xml:lang="en-GB">Scopes: Histogram, Vectorscope, RGB Parade, Waveform and Audio Meter</li>
       <li xml:lang="eo">Ampleksoj: Histogramo, Vectorscope, RGB Parade, Ondoformo kaj Aŭdmezurilo</li>
@@ -310,6 +314,7 @@
       <li xml:lang="bg">Безплатни онлайн ресурси и шаблони</li>
       <li xml:lang="ca">Actius i plantilles lliures en línia</li>
       <li xml:lang="ca-valencia">Actius i plantilles lliures en línia</li>
+      <li xml:lang="cs">Bezplatné online materiály a šablony</li>
       <li xml:lang="de">Kostenlose Online-Ressourcen und -Vorlagen</li>
       <li xml:lang="en-GB">Free online assets and templates</li>
       <li xml:lang="eo">Liberaj enretaj valoraĵoj kaj ŝablonoj</li>
@@ -343,6 +348,7 @@
       <li xml:lang="bg">Проследяване на движение</li>
       <li xml:lang="ca">Seguiment de moviment</li>
       <li xml:lang="ca-valencia">Seguiment de moviment</li>
+      <li xml:lang="cs">Sledování pohybu</li>
       <li xml:lang="de">Bewegungsverfolgung</li>
       <li xml:lang="en-GB">Motion tracking</li>
       <li xml:lang="eo">Moviĝospurado</li>
@@ -377,6 +383,7 @@
       <li xml:lang="bg">Инструменти с изкуствен интелект</li>
       <li xml:lang="ca">Eines que funcionen amb IA</li>
       <li xml:lang="ca-valencia">Eines que funcionen amb IA</li>
+      <li xml:lang="cs">Nástroje využívající AI</li>
       <li xml:lang="de">KI-gestützte Werkzeuge</li>
       <li xml:lang="en-GB">AI powered tools</li>
       <li xml:lang="eo">AI-pelitaj iloj</li>
@@ -416,6 +423,7 @@
         <p xml:lang="bg">Подобрения и нови функции:</p>
         <p xml:lang="ca">Millores i característiques noves:</p>
         <p xml:lang="ca-valencia">Millores i característiques noves:</p>
+        <p xml:lang="cs">Vylepšení a nové funkce:</p>
         <p xml:lang="es">Mejoras y nuevas funciones:</p>
         <p xml:lang="he">שיפורים ויכולות חדשות:</p>
         <p xml:lang="it">Miglioramenti e nuove funzionalità:</p>
@@ -435,6 +443,7 @@
           <li xml:lang="bg">Редактор на заглавия: добавена поддръжка на отмяна/повтаряне, копиране/поставяне и пускане на изображения</li>
           <li xml:lang="ca">Creador de títols: afegeix la implementació de desfer/refer, copiar/enganxar i deixar anar imatges</li>
           <li xml:lang="ca-valencia">Creador de títols: afig la implementació de desfer/refer, copiar/apegar i deixar anar imatges</li>
+          <li xml:lang="cs">Titulkovač: přidání podpory pro zpět/znovu, kopírování/vkládání a přetažení obrázků</li>
           <li xml:lang="es">Titulador: Se agregó soporte para deshacer/rehacer, copiar/pegar y arrastrar y soltar imágenes</li>
           <li xml:lang="he">עורך הכותרות: נוספה תמיכה בהסגה/ביצוע מחדש, העתקה/הדבקה וגרירת תמונות</li>
           <li xml:lang="it">Titolatrice: aggiunta del supporto Annulla/rifai, copia/incolla e rilascia immagine</li>
@@ -453,6 +462,7 @@
           <li xml:lang="bg">Редактор на заглавия: позволяване на множество стилове във всеки текстов блок</li>
           <li xml:lang="ca">Creador de títols: permet diversos estils en cada bloc de text</li>
           <li xml:lang="ca-valencia">Creador de títols: permet diversos estils en cada bloc de text</li>
+          <li xml:lang="cs">Titulkovač: umožňuje použití více stylů v každém textovém bloku</li>
           <li xml:lang="es">Titulador: Ahora se permiten múltiples estilos en cada bloque de texto</li>
           <li xml:lang="he">עורך הכותרות: לאפשר מגוון סגנונות באותו מקטע טקסט</li>
           <li xml:lang="it">Titolatrice: permetti l'uso di più stili in ogni blocco di testo</li>
@@ -471,6 +481,7 @@
           <li xml:lang="bg">Редактор на заглавия: относителни пътища за изображения</li>
           <li xml:lang="ca">Creador de títols: camins relatius de les imatges</li>
           <li xml:lang="ca-valencia">Creador de títols: camins relatius de les imatges</li>
+          <li xml:lang="cs">Titulkovač: relativní cesty k obrázkům</li>
           <li xml:lang="es">Titulador: Ahora se permiten rutas relativas para las imágenes</li>
           <li xml:lang="he">עורך הכותרות: נתיבים יחסיים לתמונות</li>
           <li xml:lang="it">Titolatrice: percorsi relativi per le immagini</li>
@@ -489,6 +500,7 @@
           <li xml:lang="bg">Файл на проекта: подобрена поддръжка на папка на проекта</li>
           <li xml:lang="ca">Fitxer de projecte: implementació millorada de la carpeta del projecte</li>
           <li xml:lang="ca-valencia">Fitxer de projecte: implementació millorada de la carpeta del projecte</li>
+          <li xml:lang="cs">Soubor projektu: vylepšená podpora pro složku projektu</li>
           <li xml:lang="es">Archivo de proyecto: Se mejoró el soporte para la carpeta de trabajo</li>
           <li xml:lang="he">קובץ מיזם: תמיכה משופרת בתיקיית מיזם</li>
           <li xml:lang="it">File di progetto: supporto migliorato per la cartella del progetto</li>
@@ -507,6 +519,7 @@
           <li xml:lang="bg">Файл на проекта: относителни пътища за всички медии</li>
           <li xml:lang="ca">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
           <li xml:lang="ca-valencia">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
+          <li xml:lang="cs">Soubor projektu: relativní cesty ke všem mediálním souborům</li>
           <li xml:lang="es">Archivo de proyecto: Se permiten rutas relativas para todos los medios</li>
           <li xml:lang="he">קובץ מיזם: נתיבים יחסיים לכל המדיה</li>
           <li xml:lang="it">File di progetto: percorsi relativi per tutti i file multimediali</li>
@@ -525,6 +538,7 @@
           <li xml:lang="bg">Файл на проекта: относителни пътища за всички медии</li>
           <li xml:lang="ca">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
           <li xml:lang="ca-valencia">Fitxer del projecte: camins relatius de tots els elements multimèdia</li>
+          <li xml:lang="cs">Soubor projektu: relativní cesty ke všem mediálním souborům</li>
           <li xml:lang="es">Archivo de proyecto: Se permiten rutas relativas para todos los medios</li>
           <li xml:lang="he">קובץ מיזם: נתיבים יחסיים לכל המדיה</li>
           <li xml:lang="it">File di progetto: percorsi relativi per tutti i file multimediali</li>
@@ -543,6 +557,7 @@
           <li xml:lang="bg">Времева линия: добавяне на преход с автоматично заглушаване</li>
           <li xml:lang="ca">Línia de temps: afegeix la transició automàtica d'ànec</li>
           <li xml:lang="ca-valencia">Línia de temps: afig la transició automàtica d'ànec</li>
+          <li xml:lang="cs">Časová osa: přidán přechod s automatickým ztlumením</li>
           <li xml:lang="es">Línea de tiempo: Se agregó una transición de Atenuación automática de audio</li>
           <li xml:lang="he">ציר זמן: נוסף מעברון התכופפות אוטומטי</li>
           <li xml:lang="it">Linea temporale: aggiunta della transizione Abbassamento automatico</li>
@@ -561,6 +576,7 @@
           <li xml:lang="bg">Ефекти: преоразмеряване на позициите на ключови кадри</li>
           <li xml:lang="ca">Efectes: torna a escalar les posicions dels fotogrames clau</li>
           <li xml:lang="ca-valencia">Efectes: torna a escalar les posicions dels fotogrames clau</li>
+          <li xml:lang="cs">Efekty: změna měřítka pozic klíčových snímků</li>
           <li xml:lang="es">Efectos: Se permite el escalado de las posiciones de los fotogramas clave</li>
           <li xml:lang="he">אפקטים: התאמת יחס של מקומות תמוניות מפתח</li>
           <li xml:lang="it">Effetti: ridimensiona le posizioni dei fotogrammi chiave</li>
@@ -579,6 +595,7 @@
           <li xml:lang="bg">Производителност: множество забележителни подобрения в производителността при операции с ключови кадри и отмяна/повторение</li>
           <li xml:lang="ca">Rendiment: diverses millores notables de rendiment en les operacions de fotogrames clau i desfer/refer</li>
           <li xml:lang="ca-valencia">Rendiment: diverses millores notables de rendiment en les operacions de fotogrames clau i desfer/refer</li>
+          <li xml:lang="cs">Výkon: řada významných vylepšení výkonu při operacích s klíčovými snímky a při funkcích zpět/znovu</li>
           <li xml:lang="es">Rendimiento: Se introdujeron varias mejoras notables en las operaciones con fotogramas clave y las funciones deshacer/rehacer</li>
           <li xml:lang="he">ביצועים: מגוון שיפורים משמעותיים בפעולות על תמוניות מפתח והסגה/ביצוע מחדש</li>
           <li xml:lang="it">Prestazioni: numerosi miglioramenti significativi nelle prestazioni relative alle operazioni sui fotogrammi chiave e alle funzioni annulla/rifai</li>
@@ -606,6 +623,7 @@
         <p xml:lang="bg">Издание предимно с поправки на грешки и подобрения в използваемостта. Ето някои от подобренията</p>
         <p xml:lang="ca">Principalment, un llançament de correcció d'errors i d'usabilitat, aquí hi ha alguna de les millores</p>
         <p xml:lang="ca-valencia">Principalment, un llançament d'esmena d'errors i d'usabilitat, ací hi ha alguna de les millores</p>
+        <p xml:lang="cs">Jedná se především o verzi zaměřenou na opravy chyb a zlepšení uživatelského komfortu. Zde je několik vylepšení</p>
         <p xml:lang="es">Se trata mayormente de una versión con correcciones de errores y mejoras en la usabilidad, a continuación algunas de las mejoras</p>
         <p xml:lang="he">מהדורה שעיקרה תיקון תקלות ושיפור שימושיות, הנה כמה מהשיפורים</p>
         <p xml:lang="it">È principalmente una versione dedicata alla correzione di bug e al miglioramento dell'usabilità; ecco alcuni dei miglioramenti</p>
@@ -626,6 +644,7 @@
           <li xml:lang="bg">Времева линия: възможност за преместване на пътеки нагоре и надолу</li>
           <li xml:lang="ca">Línia de temps: permet moure les pistes amunt i avall</li>
           <li xml:lang="ca-valencia">Línia de temps: permet moure les pistes amunt i avall</li>
+          <li xml:lang="cs">Časová osa: umožněno přesouvání stop nahoru a dolů</li>
           <li xml:lang="es">Línea de tiempo: Ahora es posible mover las pistas hacia arriba/abajo</li>
           <li xml:lang="he">ציר זמן: מתן אפשרות להעביר רצועות ולמעלה ולמטה</li>
           <li xml:lang="it">Linea temporale: viene permesso lo spostamento delle tracce in su e in giù</li>
@@ -645,6 +664,7 @@
           <li xml:lang="bg">Времева линия: автоматично добавяне на маркери за обхват при празнини</li>
           <li xml:lang="ca">Línia de temps: afegeix automàticament marcadors d'interval a les separacions</li>
           <li xml:lang="ca-valencia">Línia de temps: afig automàticament marcadors d'interval a les separacions</li>
+          <li xml:lang="cs">Časová osa: automatické přidávání značek rozsahu do mezer</li>
           <li xml:lang="es">Línea de tiempo: Adición automática de marcadores de rango en huecos</li>
           <li xml:lang="he">ציר זמן: להוסיף סמני טווח במרווחים</li>
           <li xml:lang="it">Linea temporale: i marcatori di intervallo vengono aggiunti automaticamente negli spazi vuoti</li>
@@ -664,6 +684,7 @@
           <li xml:lang="bg">Времева линия: добавяне на клип чрез вграден времеви код</li>
           <li xml:lang="ca">Línia de temps: afegeix la inserció de clip utilitzant el seu codi de temps incrustat</li>
           <li xml:lang="ca-valencia">Línia de temps: afig la inserció de clip utilitzant el seu codi de temps incrustat</li>
+          <li xml:lang="cs">Časová osa: přidán klip s využitím jeho vloženého časového kódu</li>
           <li xml:lang="es">Línea de tiempo: Ahora es posible insertar un clip usando su código de tiempo incorporado</li>
           <li xml:lang="he">ציר זמן: נוספה אפשרות להוסיף סרטון באמצעות קוד הזמן המובנה שלו</li>
           <li xml:lang="it">Linea temporale: è stata aggiunto l'inserimento di una clip utilizzando il suo codice temporale incorporato</li>
@@ -683,6 +704,7 @@
           <li xml:lang="bg">Времева линия: опция за връщане на курсора на възпроизвеждане в начална позиция при спиране</li>
           <li xml:lang="ca">Línia de temps: afegeix una opció per retornar el capçal de reproducció a la posició d'inici en aturar-se</li>
           <li xml:lang="ca-valencia">Línia de temps: afig una opció per retornar el capçal de reproducció a la posició d'inici en parar-se</li>
+          <li xml:lang="cs">Časová osa: přidána možnost vrátit přehrávací kurzor do výchozí polohy po zastavení přehrávání</li>
           <li xml:lang="es">Línea de tiempo: Se agregó un opción para que el cursor de tiempo regrese a la posición inicial al detener la reproducción</li>
           <li xml:lang="he">ציר זמן: נוספה אפשרות להחזיר את ראש הנגינה להתחלה לאחר עצירה</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per riportare l'indicatore di riproduzione nella posizione iniziale al termine</li>
@@ -702,6 +724,7 @@
           <li xml:lang="bg">Времева линия: възможност за дублиране на клип</li>
           <li xml:lang="ca">Línia de temps: afegeix l'opció de duplicar un clip</li>
           <li xml:lang="ca-valencia">Línia de temps: afig l'opció de duplicar un clip</li>
+          <li xml:lang="cs">Časová osa: přidána možnost duplikovat klip</li>
           <li xml:lang="es">Línea de tiempo: Se agregó una opción para duplicar clips</li>
           <li xml:lang="he">ציר זמן: נוספה אפשרות לשכפל סרטון</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per duplicare una clip</li>
@@ -721,6 +744,7 @@
           <li xml:lang="bg">Времева линия: позволяване на преместване на маркери на клипове с мишката</li>
           <li xml:lang="ca">Línia de temps: permet moure els marcadors de clip amb el ratolí</li>
           <li xml:lang="ca-valencia">Línia de temps: permet moure els marcadors de clip amb el ratolí</li>
+          <li xml:lang="cs">Časová osa: umožněno přesouvání značek klipů pomocí myši</li>
           <li xml:lang="es">Línea de tiempo: Ahora es posible mover marcadores de clips con el ratón</li>
           <li xml:lang="he">ציר זמן: מתן אפשרות להעביר סמני סרטונים עם העכבר</li>
           <li xml:lang="it">Linea temporale: viene permesso lo spostamento dei marcatori delle tracce col mouse</li>
@@ -740,6 +764,7 @@
           <li xml:lang="bg">Времева линия: опция за копиране на селекцията в нова последователност (без промяна на оригинала)</li>
           <li xml:lang="ca">Línia de temps: afegeix una opció per copiar la selecció a una seqüència nova (sense modificar l'original)</li>
           <li xml:lang="ca-valencia">Línia de temps: afig una opció per copiar la selecció a una seqüència nova (sense modificar l'original)</li>
+          <li xml:lang="cs">Časová osa: přidána možnost zkopírovat výběr do nové sekvence (bez úpravy původní)</li>
           <li xml:lang="es">Línea de tiempo: Se agregó una opción para copiar una selección de clips a una nueva secuencia (sin modificar los originales)</li>
           <li xml:lang="he">ציר זמן: נוספה אפשרות להעתיק את הבחירה לרצף חדש (מבלי לשנות את המקורי)</li>
           <li xml:lang="it">Linea temporale: è stata aggiunta un'opzione per copiare la selezione in una nuova sequenza (senza modificare l'originale)</li>
@@ -759,6 +784,7 @@
           <li xml:lang="bg">Времева линия: превключване на стандартния преход към „разтваряне“, тъй като вече се обработва правилно алфа каналът</li>
           <li xml:lang="ca">Línia de temps: canvia la transició predeterminada a dissoldre ara que gestiona correctament l'alfa</li>
           <li xml:lang="ca-valencia">Línia de temps: canvia la transició predeterminada a dissoldre ara que gestiona correctament l'alfa</li>
+          <li xml:lang="cs">Časová osa: výchozí přechod změněn na prolnutí, jelikož nyní správně pracuje s alfa kanálem</li>
           <li xml:lang="es">Línea de tiempo: Se modificó la transición predeterminada a Disolver, ahora que es capaz de manipular correctamente el canal alfa</li>
           <li xml:lang="he">ציר זמן: מעברון ברירת המחדל הוחלף להתמוססות מעתה כשהוא יודע לטפל בשקיפות בצורה נכונה</li>
           <li xml:lang="it">Linea temporale: la transizione predefinita passa a dissolvenza, dato che adesso alfa viene gestito correttamente </li>
@@ -778,6 +804,7 @@
           <li xml:lang="bg">Аудио миксер: Shift + клик за слушане на няколко избрани пътеки в соло режим</li>
           <li xml:lang="ca">Mesclador d'àudio: majúscules i clic per escoltar diverses pistes seleccionades en mode individual</li>
           <li xml:lang="ca-valencia">Mesclador d'àudio: majúscules i clic per escoltar diverses pistes seleccionades en mode individual</li>
+          <li xml:lang="cs">Audio mixážní pult: klikněte s podržením klávesy Shift pro poslech více vybraných stop v režimu sólo</li>
           <li xml:lang="es">Mezclador de audio: Mayús + clic para escuchar varias pistas seleccionadas en modo Solo</li>
           <li xml:lang="he">מערבל שמע: shift ולחיצה כדי להאזין למגוון רצועות שנבחרו במצב פרטני</li>
           <li xml:lang="it">Mixer audio: in modalità solitaria fai clic tenendo premuto il tasto Maiusc per ascoltare più brani selezionati</li>
@@ -797,6 +824,7 @@
           <li xml:lang="bg">Ефекти: добавяне на avfilter.curves, позволяващо настройка на всички канали в един ефект</li>
           <li xml:lang="ca">Efectes: afegeix avfilter.curves, que permet ajustar tots els canals en un efecte</li>
           <li xml:lang="ca-valencia">Efectes: afig avfilter.curves, que permet ajustar tots els canals en un efecte</li>
+          <li xml:lang="cs">Efekty: přidán avfilter.curves, který umožňuje úpravu všech kanálů v rámci jednoho efektu</li>
           <li xml:lang="es">Efectos: Se agregó el efecto Curvas (avfilter), que permite ajustar todos los canales usando un único efecto</li>
           <li xml:lang="he">אפקטים: נוסף avfilter.curves (עקומות), מה שמאפשר לכוון את כל הערוצים באפקט אחד</li>
           <li xml:lang="it">Effetti: è stato aggiunto avfilter.curves, che permette di regolare tutti i canali in un unico effetto</li>
@@ -816,6 +844,7 @@
           <li xml:lang="bg">Ефекти: подобряване на филтъра за градиентна карта, позволяващо до 32 стопа в градиента</li>
           <li xml:lang="ca">Efectes: millora el filtre de mapa de degradats, que permet fins a 32 aturades en el degradat</li>
           <li xml:lang="ca-valencia">Efectes: millora el filtre de mapa de degradats, que permet fins a 32 parades en el degradat</li>
+          <li xml:lang="cs">Efekty: vylepšení filtru mapování přechodu (gradient map), umožňující až 32 stupňů v přechodu</li>
           <li xml:lang="es">Efectos: Se mejoró el efecto Mapear gradiente, permitiendo hasta 32 paradas en el gradiente</li>
           <li xml:lang="he">אפקטים: מסנן מפת מדרגים השתפר, מאפשר עד 32 נקודות עצירה במדרג</li>
           <li xml:lang="it">Effetti: è stato migliorato il filtro gradientmap, che permette fino a 32 punto di arresto del gradiente</li>
@@ -835,6 +864,7 @@
           <li xml:lang="bg">Редактор на заглавия: добавяне на копиране/поставяне на елементи</li>
           <li xml:lang="ca">Creador de títols: afegeix la copia/enganxament d'elements</li>
           <li xml:lang="ca-valencia">Creador de títols: afig la copia/apegades d'elements</li>
+          <li xml:lang="cs">Titulkovač: přidání kopírování a vkládání prvků</li>
           <li xml:lang="es">Titulador: Se agregó la posibilidad de copiar/pegar objetos</li>
           <li xml:lang="he">עורך הכותרות: נוספה העתקת/הדבקת פריטים</li>
           <li xml:lang="it">Titolatrice: sono state aggiunte la copia e l'incollaggio degli elementi</li>
@@ -854,6 +884,7 @@
           <li xml:lang="bg">Редактор на заглавия: добавяне на прилепване към други обекти</li>
           <li xml:lang="ca">Creador de títols: afegeix l'ajust a altres elements</li>
           <li xml:lang="ca-valencia">Creador de títols: afig l'ajust a altres elements</li>
+          <li xml:lang="cs">Titulkovač: přidání přichytávání k ostatním objektům</li>
           <li xml:lang="es">Titulador: Se agregó una función de adherencia a otros objetos</li>
           <li xml:lang="he">עורך הכותרות: נוספה הצמדה לעצמים אחרים</li>
           <li xml:lang="it">Titolatrice: è stato aggiunto l'aggancio agli altri oggetti</li>
@@ -873,6 +904,7 @@
           <li xml:lang="bg">Редактор на заглавия: добавяне на правоъгълници с заоблени ъгли</li>
           <li xml:lang="ca">Creador de títols: afegeix rectangles amb cantonades arrodonides</li>
           <li xml:lang="ca-valencia">Creador de títols: afig rectangles amb cantons arredonits</li>
+          <li xml:lang="cs">Titulkovač: přidání obdélníků se zaoblenými rohy</li>
           <li xml:lang="es">Titulador: Se agregó la posibilidad de crear rectángulos con esquinas redondeadas</li>
           <li xml:lang="he">עורך הכותרות: נוספו מרובעים עם פינות מעוגלות</li>
           <li xml:lang="it">Titolatrice: sono stati aggiunti dei rettangoli con gli angoli arrotondati</li>
@@ -892,6 +924,7 @@
           <li xml:lang="bg">Редактор на заглавия: при редактиране на заглавие във времевата линия, възможност за запис като ново заглавие в контейнера за лесна модификация само на него</li>
           <li xml:lang="ca">Creador de títols: en editar un títol de la línia de temps, permet desar-lo com un títol nou de la safata per a modificar-lo fàcilment només aquest</li>
           <li xml:lang="ca-valencia">Creador de títols: en editar un títol de la línia de temps, permet guardar-lo com un títol nou de la safata per a modificar-lo amb facilitat només este</li>
+          <li xml:lang="cs">Titulkovač: při úpravě titulku na časové ose umožněno jeho uložení jako nového titulku v přihrádce (binu), aby bylo možné snadno upravit pouze tento konkrétní titulek</li>
           <li xml:lang="es">Titulador: Al editar un título en la línea de tiempo, ahora se permite guardarlo como un nuevo título en el panel Medios, para poder modificarlo de forma independiente</li>
           <li xml:lang="he">עורך הכותרות: בעת עריכת כותרת בציר הזמן, יש אפשרות לשמור אותה ככותרת חדשה בסל כדי לשנות את זאת בקלות</li>
           <li xml:lang="it">Titolatrice: nella modifica di un titolo nella linea temporale adesso è possibile salvarlo come titolo nel contenitore, per poterlo modificare facilmente</li>
@@ -986,6 +1019,7 @@
         <p xml:lang="bg">Това е първата версия с корекции на грешки за версия 24.02. Някои от най-забележимите корекции:</p>
         <p xml:lang="ca">Aquesta és la primera versió de correcció d'errors de la versió 24.02. Algunes de les esmenes més destacades:</p>
         <p xml:lang="ca-valencia">Esta és la primera versió d'esmena d'errors de la versió 24.02. Algunes de les esmenes més destacades:</p>
+        <p xml:lang="cs">Toto je první vydání s opravami chyb pro verzi 24.02. Mezi nejvýznamnější opravy patří:</p>
         <p xml:lang="es">Esta es la primera actualización de corrección de errores para la versión 24.02. Algunas de las correcciones más destacadas son:</p>
         <p xml:lang="fi">Tämä on ensimmäinen viankorjausjulkaisu 24.02-versioon. Huomattavimpia korjauksia:</p>
         <p xml:lang="fr">Il s'agit de la première correction de bogues pour la version 24.02. Voici les corrections les plus remarquables :</p>
@@ -1009,6 +1043,7 @@
           <li xml:lang="bg">Корекция на изкривен шрифт в някои части на потребителския интерфейс</li>
           <li xml:lang="ca">Corregeix la lletra distorsionada en algunes parts de la interfície d'usuari</li>
           <li xml:lang="ca-valencia">Corregix la lletra distorsionada en algunes parts de la interfície d'usuari</li>
+          <li xml:lang="cs">Oprava zkresleného písma v některých částech uživatelského rozhraní</li>
           <li xml:lang="es">Se corrigió la fuente distorsionada en algunas partes de la interfaz de usuario</li>
           <li xml:lang="fi">korjattu vääristynyt fontti joissakin käyttöliittymän osissa</li>
           <li xml:lang="fr">Correction de la police déformée dans certaines parties de l'interface utilisateur</li>
@@ -1031,6 +1066,7 @@
           <li xml:lang="bg">Корекция на срив при редактиране на градиенти в редактора на заглавия</li>
           <li xml:lang="ca">Corregeix una fallada editant els degradats al creador de títols</li>
           <li xml:lang="ca-valencia">Corregix una fallada editant els degradats al creador de títols</li>
+          <li xml:lang="cs">Oprava pádu úprav přechodů v titulku</li>
           <li xml:lang="es">Se corrigió un cierre inesperado al editar gradientes en el titulador</li>
           <li xml:lang="fr">Correction du plantage lors de l'édition des dégradés dans l'outil de titrage</li>
           <li xml:lang="he">תוקנה קריסה בעת עריכת מדרגים בעורך הכותרות</li>
@@ -1052,6 +1088,7 @@
           <li xml:lang="bg">Корекция на проблем при добавяне на микс към групиран клип, който може да измести съществуващ срез</li>
           <li xml:lang="ca">Corregeix l'addició d'una barreja a un clip agrupat que podria moure un retall existent</li>
           <li xml:lang="ca-valencia">Corregix l'addició d'una barreja a un clip agrupat que podria moure un retall existent</li>
+          <li xml:lang="cs">Oprava chyby, při které přidání mixu do seskupeného klipu mohlo přesunout existující střih</li>
           <li xml:lang="es">Se corrigió un problema al agregar una mezcla a un clip agrupado, que podía llegar a mover el corte existente</li>
           <li xml:lang="fr">Correction de l'ajout d'un mixage à une vidéo regroupée, qui pouvait déplacer une coupe existante</li>
           <li xml:lang="he">תוקנה בעיה שהוספת סרטונים מקובצים הייתה עלולה להזיז חיתוך קיים</li>
@@ -1073,6 +1110,7 @@
           <li xml:lang="bg">Корекция при преместване и изтриване на единичен елемент в група</li>
           <li xml:lang="ca">Corregeix el moure i suprimir un element individual en un grup</li>
           <li xml:lang="ca-valencia">Corregix el moure i suprimir un element individual en un grup</li>
+          <li xml:lang="cs">Oprava přesouvání a mazání jednotlivé položky ve skupině</li>
           <li xml:lang="es">Se corrigió un problema al intentar mover y eliminar un único elemento de un grupo</li>
           <li xml:lang="fr">Correction du déplacement et de la suppression d'un seul élément dans un groupe</li>
           <li xml:lang="he">תוקנה העברה ומחיקה של פריט בודד בקבוצה</li>
@@ -1094,6 +1132,7 @@
           <li xml:lang="bg">Корекция на срив в инструмента за разстояние при групирани субтитри</li>
           <li xml:lang="ca">Corregeix una fallada a l'eina espaiadora amb subtítols agrupats</li>
           <li xml:lang="ca-valencia">Corregix una fallada a l'eina espaiadora amb subtítols agrupats</li>
+          <li xml:lang="cs">Oprava pádu v nástroji pro úpravu mezer při práci se seskupenými titulky</li>
           <li xml:lang="es">Se corrigió un cierre inesperado al usar la herramienta Espaciar con subtítulos agrupados</li>
           <li xml:lang="fr">Correction du plantage de l'outil séparateur avec des sous-titres groupés</li>
           <li xml:lang="he">תוקנה קריסה בכלי ריווח עם כתוביות מקובצות</li>
@@ -1115,6 +1154,7 @@
           <li xml:lang="bg">Корекция на множество проблеми при клипове в последователност (неправилно записване на промени, недублирани субтитри)</li>
           <li xml:lang="ca">Corregeix problemes diversos en els clips de seqüència (desant incorrectament els canvis, subtítols no duplicats)</li>
           <li xml:lang="ca-valencia">Corregix problemes diversos en els clips de seqüència (guardant incorrectament els canvis, subtítols no duplicats)</li>
+          <li xml:lang="cs">Oprava několika problémů u klipů v sekvenci (nesprávné ukládání změn, nedocházelo ke kopírování titulků)</li>
           <li xml:lang="es">Se han corregido varios problemas en los clips de secuencia (cambios incorrectos al guardar, subtítulos no duplicados).</li>
           <li xml:lang="fr">Correction de plusieurs problèmes sur les vidéos de séquence (enregistrement incorrect des modifications, sous-titres non dupliqués)</li>
           <li xml:lang="he">תוקנו מגוון תקלות על סרטוני רצף (שמירה שגויה של שינויים, כתוביות לא משוכפלות)</li>
@@ -1136,6 +1176,7 @@
           <li xml:lang="bg">Корекция на множество проблеми със субтитрите (неправилно записване или изобразяване на множество пътеки със субтитри)</li>
           <li xml:lang="ca">Corregeix problemes diversos amb els subtítols (pistes de subtítols múltiples no desades o mostrades correctament)</li>
           <li xml:lang="ca-valencia">Corregix problemes diversos amb els subtítols (pistes de subtítols múltiples no guardades o mostrades correctament)</li>
+          <li xml:lang="cs">Oprava několika problémů s titulky (více stop titulků nebylo správně uloženo nebo zobrazeno)</li>
           <li xml:lang="es">Se han corregido varios problemas con los subtítulos (varias pistas de subtítulos no se guardaban ni se mostraban correctamente).</li>
           <li xml:lang="fi">korjattu useita tekstitysongelmia (useampia tekstitysraitoja ei tallennettu tai näytetty oikein)</li>
           <li xml:lang="fr">Correction de plusieurs problèmes avec les sous-titres (les pistes de sous-titres multiples n'étaient pas enregistrées ou affichées correctement)</li>
@@ -1218,6 +1259,7 @@
       <caption xml:lang="bg">Стандартен интерфейс</caption>
       <caption xml:lang="ca">Interfície predeterminada</caption>
       <caption xml:lang="ca-valencia">Interfície predeterminada</caption>
+      <caption xml:lang="cs">Výchozí rozhraní</caption>
       <caption xml:lang="de">Standard-Interface</caption>
       <caption xml:lang="en-GB">Default interface</caption>
       <caption xml:lang="eo">Defaŭlta interfaco</caption>
@@ -1295,6 +1337,7 @@
       <caption xml:lang="bg">Интерфейс с възможност за настройване</caption>
       <caption xml:lang="ca">Interfície configurable</caption>
       <caption xml:lang="ca-valencia">Interfície configurable</caption>
+      <caption xml:lang="cs">Nastavitelné rozhraní</caption>
       <caption xml:lang="de">Konfigurierbares Interface</caption>
       <caption xml:lang="en-GB">Configurable interface</caption>
       <caption xml:lang="eo">Agordebla interfaco</caption>
@@ -1332,6 +1375,7 @@
       <caption xml:lang="bg">Надписи и заглавия</caption>
       <caption xml:lang="ca">Titulació</caption>
       <caption xml:lang="ca-valencia">Titulació</caption>
+      <caption xml:lang="cs">Tvorba titulků</caption>
       <caption xml:lang="de">Titelgebung</caption>
       <caption xml:lang="en-GB">Titling</caption>
       <caption xml:lang="eo">Titolado</caption>
@@ -1369,6 +1413,7 @@
       <caption xml:lang="bg">Пренасочване на времето и преходи в същата пътека</caption>
       <caption xml:lang="ca">Reassignació del temps i transicions de la mateixa pista</caption>
       <caption xml:lang="ca-valencia">Reassignació del temps i de les transicions de la mateixa pista</caption>
+      <caption xml:lang="cs">Časové přemapování a přechody v rámci jedné stopy</caption>
       <caption xml:lang="de">Zeit-Neuzuordnung und Übergänge innerhalb der selben Spur</caption>
       <caption xml:lang="en-GB">Time remapping and same-track transitions</caption>
       <caption xml:lang="eo">Tempa remapado kaj samtrakaj transiroj</caption>
