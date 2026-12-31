@@ -583,6 +583,8 @@ void MixerWidget::gotRecLevels(QVector<qreal> levels)
 
 void MixerWidget::updateMonitorState()
 {
+    // Don't save the changes made here as user input. setRange() can already change the value, so block before it
+    QSignalBlocker bk(m_volumeSlider);
     if (m_monitor && m_monitor->isChecked()) {
         connect(pCore->getAudioDevice().get(), &MediaCapture::audioLevels, this, &MixerWidget::gotRecLevels);
         if (m_balanceSlider) {
@@ -598,13 +600,14 @@ void MixerWidget::updateMonitorState()
         m_volumeSlider->setNeutralPosition(KdenliveSettings::audiocapturevolume() * 100);
         m_volumeSpin->setNeutralPosition(KdenliveSettings::audiocapturevolume());
         m_volumeSpin->setValue(KdenliveSettings::audiocapturevolume());
+        m_volumeSlider->setValue(KdenliveSettings::audiocapturevolume() * 100);
     } else {
         disconnect(pCore->getAudioDevice().get(), &MediaCapture::audioLevels, this, &MixerWidget::gotRecLevels);
         if (m_balanceSlider) {
             m_balanceSlider->setEnabled(true);
             m_balanceSpin->setEnabled(true);
         }
-        int level = m_levelFilter->get_int("level");
+        double level = m_levelFilter->get_double("level");
         m_volumeSpin->setRange(-100, 60);
         m_dbLabel->setText(i18n("dB"));
         m_volumeSlider->setValueToSliderFunction([](double dB) { return static_cast<int>(fromDB(dB) * 100.0); });
@@ -613,6 +616,7 @@ void MixerWidget::updateMonitorState()
         m_volumeSlider->setNeutralPosition(fromDB(NEUTRAL_VOLUME) * 100);
         m_volumeSpin->setNeutralPosition(NEUTRAL_VOLUME);
         m_volumeSpin->setValue(level);
+        m_volumeSlider->setValue(fromDB(level) * 100.);
     }
     updateTrackLabelStyle();
 }
