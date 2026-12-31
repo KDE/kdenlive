@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2020-06-05 19:51+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -21721,7 +21721,7 @@ msgid "Delete keyframes"
 msgstr "Kustuta võtmekaadrid"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
-#: src/assets/model/assetparametermodel.cpp:1924
+#: src/assets/model/assetparametermodel.cpp:1940
 #, fuzzy, kde-format
 #| msgid "Paste Effects"
 msgid "Update effect"
@@ -21825,13 +21825,13 @@ msgstr "Muuda %1 võtmekaadrit"
 msgid "Update %1"
 msgstr "Uuenda %1"
 
-#: src/assets/model/assetparametermodel.cpp:1761
-#: src/assets/model/assetparametermodel.cpp:1808
+#: src/assets/model/assetparametermodel.cpp:1777
+#: src/assets/model/assetparametermodel.cpp:1824
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "Valmisseadistuse faili %1 avamine nurjus"
 
-#: src/assets/model/assetparametermodel.cpp:1898
+#: src/assets/model/assetparametermodel.cpp:1914
 #, fuzzy, kde-format
 #| msgid "Failed to create file."
 msgctxt "@info:status"
@@ -22803,7 +22803,7 @@ msgstr ""
 "Asendus on %1 kaadrit lühem."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:422
+#: src/bin/model/subtitlemodel.cpp:425
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Valitud fail %1 on vigane."
@@ -23965,23 +23965,23 @@ msgstr "Markeri lisamine"
 msgid "Edit global subtitle style"
 msgstr "Abijoone lisamine"
 
-#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
-#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
-#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
-#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
-#: src/bin/model/subtitlemodel.cpp:2454
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
+#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
+#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
+#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
+#: src/bin/model/subtitlemodel.cpp:2457
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Edit subtitle"
 msgstr "Abijoone lisamine"
 
-#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
+#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Lõika klipp"
 
-#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
+#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, fuzzy, kde-format
 #| msgid "Delete subclip"
@@ -23989,14 +23989,14 @@ msgstr "Lõika klipp"
 msgid "Resize subtitle"
 msgstr "Alamklipi kustutamine"
 
-#: src/bin/model/subtitlemodel.cpp:1097
+#: src/bin/model/subtitlemodel.cpp:1100
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Move subtitle"
 msgstr "Abijoone lisamine"
 
-#: src/bin/model/subtitlemodel.cpp:1264
+#: src/bin/model/subtitlemodel.cpp:1267
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -24009,24 +24009,24 @@ msgstr ""
 "Fail %1 on juba olemas.\n"
 "Kas kirjutada see üle?"
 
-#: src/bin/model/subtitlemodel.cpp:1320
+#: src/bin/model/subtitlemodel.cpp:1323
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary file"
 msgid "Could not write to subtitles file: %1"
 msgstr "Ajutise faili loomine nurjus"
 
-#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Lisa tekst "
 
-#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
 #, fuzzy, kde-format
 #| msgid "Add guide"
 msgid "Add subtitle"
 msgstr "Abijoone lisamine"
 
-#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, fuzzy, kde-format
 #| msgid "Delete subclip"
@@ -24034,33 +24034,33 @@ msgstr "Abijoone lisamine"
 msgid "Delete subtitle"
 msgstr "Alamklipi kustutamine"
 
-#: src/bin/model/subtitlemodel.cpp:1846
+#: src/bin/model/subtitlemodel.cpp:1849
 #, fuzzy, kde-format
 #| msgid "Delete subclip"
 #| msgid_plural "Delete subclips"
 msgid "Delete subtitle layer"
 msgstr "Alamklipi kustutamine"
 
-#: src/bin/model/subtitlemodel.cpp:1873
+#: src/bin/model/subtitlemodel.cpp:1876
 #, fuzzy, kde-format
 #| msgid "Create title template"
 msgid "Create subtitle layer"
 msgstr "Tiitrimalli loomine"
 
-#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
+#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
 #, fuzzy, kde-format
 #| msgid "untitled"
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "nimetu"
 
-#: src/bin/model/subtitlemodel.cpp:2099
+#: src/bin/model/subtitlemodel.cpp:2102
 #, fuzzy, kde-format
 #| msgid "Cannot cut a transition"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Üleminekut ei saa lõigata"
 
-#: src/bin/model/subtitlemodel.cpp:2291
+#: src/bin/model/subtitlemodel.cpp:2294
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr ""
@@ -24168,7 +24168,7 @@ msgstr "Vigane"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1582
+#: src/timeline2/model/timelinefunctions.cpp:1593
 #, kde-format
 msgid "File already exists"
 msgstr "Fail on juba olemas"
@@ -37871,129 +37871,129 @@ msgstr ""
 msgid "Cannot enable multitrack view on a single track"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Klipi lisamine videoteeki"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Kirjuta videoteegi klipi nimi"
 
-#: src/timeline2/model/timelinefunctions.cpp:1981
+#: src/timeline2/model/timelinefunctions.cpp:1992
 #, kde-format
 msgid "Paste clips"
 msgstr "Klippide asetamine"
 
-#: src/timeline2/model/timelinefunctions.cpp:1995
-#: src/timeline2/model/timelinefunctions.cpp:2169
-#: src/timeline2/model/timelinefunctions.cpp:2192
-#: src/timeline2/model/timelinefunctions.cpp:2229
-#: src/timeline2/model/timelinefunctions.cpp:2650
+#: src/timeline2/model/timelinefunctions.cpp:2006
+#: src/timeline2/model/timelinefunctions.cpp:2180
+#: src/timeline2/model/timelinefunctions.cpp:2203
+#: src/timeline2/model/timelinefunctions.cpp:2240
+#: src/timeline2/model/timelinefunctions.cpp:2661
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Lõikepuhvri asetamiseks pole piisavalt radu"
 
-#: src/timeline2/model/timelinefunctions.cpp:2064
+#: src/timeline2/model/timelinefunctions.cpp:2075
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2077
+#: src/timeline2/model/timelinefunctions.cpp:2088
 #, fuzzy, kde-format
 #| msgid "No information in clipboard"
 msgid "No valid data in clipboard"
 msgstr "Lõikepuhvris teavet ei leidu"
 
-#: src/timeline2/model/timelinefunctions.cpp:2115
+#: src/timeline2/model/timelinefunctions.cpp:2126
 #, fuzzy, kde-format
 #| msgid "Not enough tracks to paste clipboard"
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr "Lõikepuhvri asetamiseks pole piisavalt radu"
 
-#: src/timeline2/model/timelinefunctions.cpp:2258
-#: src/timeline2/model/timelinefunctions.cpp:2279
-#: src/timeline2/model/timelinefunctions.cpp:2310
-#: src/timeline2/model/timelinefunctions.cpp:2315
+#: src/timeline2/model/timelinefunctions.cpp:2269
+#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2321
+#: src/timeline2/model/timelinefunctions.cpp:2326
 #, kde-format
 msgid "Pasted clips"
 msgstr "Klipid asetatud"
 
-#: src/timeline2/model/timelinefunctions.cpp:2299
+#: src/timeline2/model/timelinefunctions.cpp:2310
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
 "project.<br/>Clips or keyframes might be messed up."
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasting Warning"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Aseta"
 
-#: src/timeline2/model/timelinefunctions.cpp:2434
-#: src/timeline2/model/timelinefunctions.cpp:2558
-#: src/timeline2/model/timelinefunctions.cpp:2586
+#: src/timeline2/model/timelinefunctions.cpp:2445
+#: src/timeline2/model/timelinefunctions.cpp:2569
+#: src/timeline2/model/timelinefunctions.cpp:2597
 #, kde-format
 msgid "Could not add bin clip"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2642
+#: src/timeline2/model/timelinefunctions.cpp:2653
 #, fuzzy, kde-format
 #| msgid "Document shared successfully"
 msgid "Not all clips were copied successfully"
 msgstr "Dokumendi jagamine oli edukas"
 
-#: src/timeline2/model/timelinefunctions.cpp:2698
-#: src/timeline2/model/timelinefunctions.cpp:2879
+#: src/timeline2/model/timelinefunctions.cpp:2709
+#: src/timeline2/model/timelinefunctions.cpp:2890
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Elementide asetamine ajateljele nurjus"
 
-#: src/timeline2/model/timelinefunctions.cpp:2903
+#: src/timeline2/model/timelinefunctions.cpp:2914
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Aseta ajatelje klipid"
 
-#: src/timeline2/model/timelinefunctions.cpp:3125
+#: src/timeline2/model/timelinefunctions.cpp:3136
 #, fuzzy, kde-format
 #| msgid "Remove Space On Active Track"
 msgid "Remove space on track"
 msgstr "Eemalda vahe aktiivselt rajalt"
 
-#: src/timeline2/model/timelinefunctions.cpp:3161
+#: src/timeline2/model/timelinefunctions.cpp:3172
 #, fuzzy, kde-format
 #| msgid "Delete track"
 msgid "Delete clips on track"
 msgstr "Kustuta rada"
 
-#: src/timeline2/model/timelinefunctions.cpp:3182
+#: src/timeline2/model/timelinefunctions.cpp:3193
 #, fuzzy, kde-format
 #| msgid "Cannot delete last track in timeline"
 msgid "No clips found in timeline"
 msgstr "Ajatelje viimast rada ei saa kustutada"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
+#: src/timeline2/model/timelinefunctions.cpp:3222
 #, fuzzy, kde-format
 #| msgid "Cannot delete last track in timeline"
 msgid "No gaps found in timeline"
 msgstr "Ajatelje viimast rada ei saa kustutada"
 
-#: src/timeline2/model/timelinefunctions.cpp:3220
-#: src/timeline2/model/timelinefunctions.cpp:3255
+#: src/timeline2/model/timelinefunctions.cpp:3231
+#: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:3248
+#: src/timeline2/model/timelinefunctions.cpp:3259
 #, fuzzy, kde-format
 #| msgid "Cannot paste effect to selected track"
 msgid "No gaps found on selected track"

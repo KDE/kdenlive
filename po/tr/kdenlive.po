@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
-"PO-Revision-Date: 2026-12-30 00:15+0300\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"PO-Revision-Date: 2026-12-30 17:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21676,7 +21676,7 @@ msgid "Delete keyframes"
 msgstr "Anahtar kareleri sil"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
-#: src/assets/model/assetparametermodel.cpp:1924
+#: src/assets/model/assetparametermodel.cpp:1940
 #, kde-format
 msgid "Update effect"
 msgstr "Efekti Güncelle"
@@ -21771,13 +21771,13 @@ msgstr "%1 Anahtar Kareyi Düzenle"
 msgid "Update %1"
 msgstr "%1 Güncelle"
 
-#: src/assets/model/assetparametermodel.cpp:1761
-#: src/assets/model/assetparametermodel.cpp:1808
+#: src/assets/model/assetparametermodel.cpp:1777
+#: src/assets/model/assetparametermodel.cpp:1824
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "Önayar dosyası %1 açılamıyor"
 
-#: src/assets/model/assetparametermodel.cpp:1898
+#: src/assets/model/assetparametermodel.cpp:1914
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -22696,7 +22696,7 @@ msgstr ""
 "Değiştirme %1 kare daha kısa."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:422
+#: src/bin/model/subtitlemodel.cpp:425
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Seçili %1 dosyası geçersiz."
@@ -23777,34 +23777,34 @@ msgstr "Erim imleyicisi ekle"
 msgid "Edit global subtitle style"
 msgstr "Global alt yazı stilini düzenle"
 
-#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
-#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
-#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
-#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
-#: src/bin/model/subtitlemodel.cpp:2454
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
+#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
+#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
+#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
+#: src/bin/model/subtitlemodel.cpp:2457
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Alt yazıyı düzenle"
 
-#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
+#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Klibi kes"
 
-#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
+#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Alt yazıyı yeniden boyutlandır"
 
-#: src/bin/model/subtitlemodel.cpp:1097
+#: src/bin/model/subtitlemodel.cpp:1100
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Alt yazıyı taşı"
 
-#: src/bin/model/subtitlemodel.cpp:1264
+#: src/bin/model/subtitlemodel.cpp:1267
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23817,49 +23817,49 @@ msgstr ""
 "%1 dosyası hâlihazırda var.\n"
 "Üzerine yazmak istiyor musunuz?"
 
-#: src/bin/model/subtitlemodel.cpp:1320
+#: src/bin/model/subtitlemodel.cpp:1323
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Alt yazılar dosyasına yazılamadı: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Metin Ekle"
 
-#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Alt yazı ekle"
 
-#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Alt yazıyı sil"
 
-#: src/bin/model/subtitlemodel.cpp:1846
+#: src/bin/model/subtitlemodel.cpp:1849
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Alt yazı katmanını sil"
 
-#: src/bin/model/subtitlemodel.cpp:1873
+#: src/bin/model/subtitlemodel.cpp:1876
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Alt yazı katmanı oluştur"
 
-#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
+#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Alt yazı %1"
 
-#: src/bin/model/subtitlemodel.cpp:2099
+#: src/bin/model/subtitlemodel.cpp:2102
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Alt yazı olarak %1 katmandan fazlası oluşturulamaz."
 
-#: src/bin/model/subtitlemodel.cpp:2291
+#: src/bin/model/subtitlemodel.cpp:2294
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Bir alt yazıya yeni bir stil atayın."
@@ -23955,7 +23955,7 @@ msgstr "Geçersiz"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1582
+#: src/timeline2/model/timelinefunctions.cpp:1593
 #, kde-format
 msgid "File already exists"
 msgstr "Dosya hâlihazırda var"
@@ -37116,56 +37116,56 @@ msgstr "Bileşikleştirme İzini Değiştir"
 msgid "Cannot enable multitrack view on a single track"
 msgstr "Tek bir izde çoklu iz görünümü etkinleştirilemiyor"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Klibi Kitaplığa Ekle"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Kitaplıktaki klip için bir ad girin"
 
-#: src/timeline2/model/timelinefunctions.cpp:1981
+#: src/timeline2/model/timelinefunctions.cpp:1992
 #, kde-format
 msgid "Paste clips"
 msgstr "Klipleri yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:1995
-#: src/timeline2/model/timelinefunctions.cpp:2169
-#: src/timeline2/model/timelinefunctions.cpp:2192
-#: src/timeline2/model/timelinefunctions.cpp:2229
-#: src/timeline2/model/timelinefunctions.cpp:2650
+#: src/timeline2/model/timelinefunctions.cpp:2006
+#: src/timeline2/model/timelinefunctions.cpp:2180
+#: src/timeline2/model/timelinefunctions.cpp:2203
+#: src/timeline2/model/timelinefunctions.cpp:2240
+#: src/timeline2/model/timelinefunctions.cpp:2661
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Panoyu yapıştırmak için yeterli iz yok"
 
-#: src/timeline2/model/timelinefunctions.cpp:2064
+#: src/timeline2/model/timelinefunctions.cpp:2075
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Başka bir yapıştırma işlemi sürüyor"
 
-#: src/timeline2/model/timelinefunctions.cpp:2077
+#: src/timeline2/model/timelinefunctions.cpp:2088
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Panoda geçerli veri yok"
 
-#: src/timeline2/model/timelinefunctions.cpp:2115
+#: src/timeline2/model/timelinefunctions.cpp:2126
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr ""
 "Panoyu yapıştırmak için yeterli iz yok (%1 ses, %2 video izi gerektirir)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2258
-#: src/timeline2/model/timelinefunctions.cpp:2279
-#: src/timeline2/model/timelinefunctions.cpp:2310
-#: src/timeline2/model/timelinefunctions.cpp:2315
+#: src/timeline2/model/timelinefunctions.cpp:2269
+#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2321
+#: src/timeline2/model/timelinefunctions.cpp:2326
 #, kde-format
 msgid "Pasted clips"
 msgstr "Yapıştırılan klipler"
 
-#: src/timeline2/model/timelinefunctions.cpp:2299
+#: src/timeline2/model/timelinefunctions.cpp:2310
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37174,67 +37174,67 @@ msgstr ""
 "Kaynak projenin kare hızı (%1 fps), geçerli projenizin kare hızından ayrımlı."
 "<br/>Klipler veya anahtar kareler altüst olabilir."
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Yapıştırma Uyarısı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:2434
-#: src/timeline2/model/timelinefunctions.cpp:2558
-#: src/timeline2/model/timelinefunctions.cpp:2586
+#: src/timeline2/model/timelinefunctions.cpp:2445
+#: src/timeline2/model/timelinefunctions.cpp:2569
+#: src/timeline2/model/timelinefunctions.cpp:2597
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Kova klibi eklenemedi"
 
-#: src/timeline2/model/timelinefunctions.cpp:2642
+#: src/timeline2/model/timelinefunctions.cpp:2653
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Tüm klipler başarıyla kopyalanamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2698
-#: src/timeline2/model/timelinefunctions.cpp:2879
+#: src/timeline2/model/timelinefunctions.cpp:2709
+#: src/timeline2/model/timelinefunctions.cpp:2890
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Ögeler, zaman akışına yapıştırılamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:2903
+#: src/timeline2/model/timelinefunctions.cpp:2914
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Zaman akışı kliplerini yapıştır"
 
-#: src/timeline2/model/timelinefunctions.cpp:3125
+#: src/timeline2/model/timelinefunctions.cpp:3136
 #, kde-format
 msgid "Remove space on track"
 msgstr "İzdeki boşluğu kaldır"
 
-#: src/timeline2/model/timelinefunctions.cpp:3161
+#: src/timeline2/model/timelinefunctions.cpp:3172
 #, kde-format
 msgid "Delete clips on track"
 msgstr "İzdeki klipleri sil"
 
-#: src/timeline2/model/timelinefunctions.cpp:3182
+#: src/timeline2/model/timelinefunctions.cpp:3193
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Zaman akışında klip bulunamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
+#: src/timeline2/model/timelinefunctions.cpp:3222
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Zaman akışında boşluk bulunamadı"
 
-#: src/timeline2/model/timelinefunctions.cpp:3220
-#: src/timeline2/model/timelinefunctions.cpp:3255
+#: src/timeline2/model/timelinefunctions.cpp:3231
+#: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
 msgstr "Boşluk"
 
-#: src/timeline2/model/timelinefunctions.cpp:3248
+#: src/timeline2/model/timelinefunctions.cpp:3259
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Seçili izde boşluk bulunamadı"
@@ -41584,13 +41584,13 @@ msgstr "Klipten vekile olan göre:"
 #: src/ui/customcamcorderproxy_ui.ui:44 src/ui/projectsettings_ui.ui:434
 #, kde-format
 msgid "Prefix of clip:"
-msgstr "Klip öneki:"
+msgstr "Klip ön eki:"
 
 #. i18n: ectx: property (text), widget (QLabel, l_suffix_clip)
 #: src/ui/customcamcorderproxy_ui.ui:54 src/ui/projectsettings_ui.ui:417
 #, kde-format
 msgid "Suffix of clip:"
-msgstr "Klip soneki:"
+msgstr "Klip son eki:"
 
 #. i18n: ectx: property (text), widget (QLabel, l_relPathProxyToOrig)
 #: src/ui/customcamcorderproxy_ui.ui:64 src/ui/projectsettings_ui.ui:400
@@ -41602,13 +41602,13 @@ msgstr "Vekilden klibe göreceli yol:"
 #: src/ui/customcamcorderproxy_ui.ui:74 src/ui/projectsettings_ui.ui:383
 #, kde-format
 msgid "Prefix of proxy:"
-msgstr "Vekil öneki:"
+msgstr "Vekil ön eki:"
 
 #. i18n: ectx: property (text), widget (QLabel, l_suffix_proxy)
 #: src/ui/customcamcorderproxy_ui.ui:84 src/ui/projectsettings_ui.ui:366
 #, kde-format
 msgid "Suffix of proxy:"
-msgstr "Vekil soneki:"
+msgstr "Vekil son eki:"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, button_add)
 #: src/ui/customcamcorderproxy_ui.ui:94

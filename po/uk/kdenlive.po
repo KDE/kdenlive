@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2026-12-29 13:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -21806,7 +21806,7 @@ msgid "Delete keyframes"
 msgstr "Вилучити ключові кадри"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
-#: src/assets/model/assetparametermodel.cpp:1924
+#: src/assets/model/assetparametermodel.cpp:1940
 #, kde-format
 msgid "Update effect"
 msgstr "Оновити ефект"
@@ -21903,13 +21903,13 @@ msgstr "Зміна ключового кадру %1"
 msgid "Update %1"
 msgstr "Оновити %1"
 
-#: src/assets/model/assetparametermodel.cpp:1761
-#: src/assets/model/assetparametermodel.cpp:1808
+#: src/assets/model/assetparametermodel.cpp:1777
+#: src/assets/model/assetparametermodel.cpp:1824
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "Не вдалося відкрити файл шаблона %1"
 
-#: src/assets/model/assetparametermodel.cpp:1898
+#: src/assets/model/assetparametermodel.cpp:1914
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -22840,7 +22840,7 @@ msgstr ""
 "Замінник є коротшим на %1 кадрів."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:422
+#: src/bin/model/subtitlemodel.cpp:425
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Вибраний файл %1 є некоректним."
@@ -23930,34 +23930,34 @@ msgstr "Додати позначку діапазону"
 msgid "Edit global subtitle style"
 msgstr "Редагувати загальний стиль субтитрів"
 
-#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
-#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
-#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
-#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
-#: src/bin/model/subtitlemodel.cpp:2454
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
+#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
+#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
+#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
+#: src/bin/model/subtitlemodel.cpp:2457
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Редагувати субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
+#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Розрізати кліп"
 
-#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
+#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Змінити розмір субтитрів"
 
-#: src/bin/model/subtitlemodel.cpp:1097
+#: src/bin/model/subtitlemodel.cpp:1100
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Пересунути субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1264
+#: src/bin/model/subtitlemodel.cpp:1267
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23970,49 +23970,49 @@ msgstr ""
 "Файл %1 вже існує\n"
 "Перезаписати?"
 
-#: src/bin/model/subtitlemodel.cpp:1320
+#: src/bin/model/subtitlemodel.cpp:1323
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Не вдалося виконати запис до файла субтитрів: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Додати текст"
 
-#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Додати субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Вилучити субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1846
+#: src/bin/model/subtitlemodel.cpp:1849
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Вилучити шар субтитрів"
 
-#: src/bin/model/subtitlemodel.cpp:1873
+#: src/bin/model/subtitlemodel.cpp:1876
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Створити шар субтитрів"
 
-#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
+#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Субтитри %1"
 
-#: src/bin/model/subtitlemodel.cpp:2099
+#: src/bin/model/subtitlemodel.cpp:2102
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Не можна створювати більше %1 шарів у субтитрах."
 
-#: src/bin/model/subtitlemodel.cpp:2291
+#: src/bin/model/subtitlemodel.cpp:2294
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Призначити новий стиль до субтитрів."
@@ -24111,7 +24111,7 @@ msgstr "Некоректний"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1582
+#: src/timeline2/model/timelinefunctions.cpp:1593
 #, kde-format
 msgid "File already exists"
 msgstr "Файл з такою назвою вже існує"
@@ -37450,41 +37450,41 @@ msgstr "Зміна доріжки композиції"
 msgid "Cannot enable multitrack view on a single track"
 msgstr "Неможливо увімкнути багатодоріжковий перегляд для окремої доріжки"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Додати до бібліотеки"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Введіть назву кліпу у бібліотеці"
 
-#: src/timeline2/model/timelinefunctions.cpp:1981
+#: src/timeline2/model/timelinefunctions.cpp:1992
 #, kde-format
 msgid "Paste clips"
 msgstr "Вставити кліпи"
 
-#: src/timeline2/model/timelinefunctions.cpp:1995
-#: src/timeline2/model/timelinefunctions.cpp:2169
-#: src/timeline2/model/timelinefunctions.cpp:2192
-#: src/timeline2/model/timelinefunctions.cpp:2229
-#: src/timeline2/model/timelinefunctions.cpp:2650
+#: src/timeline2/model/timelinefunctions.cpp:2006
+#: src/timeline2/model/timelinefunctions.cpp:2180
+#: src/timeline2/model/timelinefunctions.cpp:2203
+#: src/timeline2/model/timelinefunctions.cpp:2240
+#: src/timeline2/model/timelinefunctions.cpp:2661
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Недостатньо доріжок для вставлення з буфера обміну даними"
 
-#: src/timeline2/model/timelinefunctions.cpp:2064
+#: src/timeline2/model/timelinefunctions.cpp:2075
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Вже виконується інша дія зі вставлення"
 
-#: src/timeline2/model/timelinefunctions.cpp:2077
+#: src/timeline2/model/timelinefunctions.cpp:2088
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "У буфері обміну даними немає придатних даних"
 
-#: src/timeline2/model/timelinefunctions.cpp:2115
+#: src/timeline2/model/timelinefunctions.cpp:2126
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -37492,15 +37492,15 @@ msgstr ""
 "Недостатньо доріжок для вставлення з буфера обміну даними (потрібно %1 "
 "звукових доріжок і %2 відеодоріжок)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2258
-#: src/timeline2/model/timelinefunctions.cpp:2279
-#: src/timeline2/model/timelinefunctions.cpp:2310
-#: src/timeline2/model/timelinefunctions.cpp:2315
+#: src/timeline2/model/timelinefunctions.cpp:2269
+#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2321
+#: src/timeline2/model/timelinefunctions.cpp:2326
 #, kde-format
 msgid "Pasted clips"
 msgstr "Вставлені кліпи"
 
-#: src/timeline2/model/timelinefunctions.cpp:2299
+#: src/timeline2/model/timelinefunctions.cpp:2310
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37510,67 +37510,67 @@ msgstr ""
 "вашого поточного проєкту.<br/>Може виникнути проблема із узгодженням кліпів "
 "або ключових кадрів."
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Попередження щодо вставлення"
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Вставити"
 
-#: src/timeline2/model/timelinefunctions.cpp:2434
-#: src/timeline2/model/timelinefunctions.cpp:2558
-#: src/timeline2/model/timelinefunctions.cpp:2586
+#: src/timeline2/model/timelinefunctions.cpp:2445
+#: src/timeline2/model/timelinefunctions.cpp:2569
+#: src/timeline2/model/timelinefunctions.cpp:2597
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Не вдалося додати кліп контейнера"
 
-#: src/timeline2/model/timelinefunctions.cpp:2642
+#: src/timeline2/model/timelinefunctions.cpp:2653
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Не усі кліпи було успішно скопійовано"
 
-#: src/timeline2/model/timelinefunctions.cpp:2698
-#: src/timeline2/model/timelinefunctions.cpp:2879
+#: src/timeline2/model/timelinefunctions.cpp:2709
+#: src/timeline2/model/timelinefunctions.cpp:2890
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Не вдалося вставити записи на монтажний стіл"
 
-#: src/timeline2/model/timelinefunctions.cpp:2903
+#: src/timeline2/model/timelinefunctions.cpp:2914
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Вставити кліпи монтажного стола"
 
-#: src/timeline2/model/timelinefunctions.cpp:3125
+#: src/timeline2/model/timelinefunctions.cpp:3136
 #, kde-format
 msgid "Remove space on track"
 msgstr "Вилучити розпірку на доріжці"
 
-#: src/timeline2/model/timelinefunctions.cpp:3161
+#: src/timeline2/model/timelinefunctions.cpp:3172
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Вилучити кліпи на доріжці"
 
-#: src/timeline2/model/timelinefunctions.cpp:3182
+#: src/timeline2/model/timelinefunctions.cpp:3193
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "На монтажному столі не знайдено жодного кліпу"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
+#: src/timeline2/model/timelinefunctions.cpp:3222
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "На монтажному столі не знайдено прогалин"
 
-#: src/timeline2/model/timelinefunctions.cpp:3220
-#: src/timeline2/model/timelinefunctions.cpp:3255
+#: src/timeline2/model/timelinefunctions.cpp:3231
+#: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
 msgstr "Прогалина"
 
-#: src/timeline2/model/timelinefunctions.cpp:3248
+#: src/timeline2/model/timelinefunctions.cpp:3259
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "У вибраній доріжці не знайдено прогалин"

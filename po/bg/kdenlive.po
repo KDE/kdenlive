@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
-"PO-Revision-Date: 2026-12-24 13:42+0100\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"PO-Revision-Date: 2026-12-30 21:02+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -2721,16 +2721,13 @@ msgstr "Компоненти"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid ""
 "None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
-"Няма, Y (Яркост), U (Хрома разлика - червено), YU, V (Хрома разлика - "
-"синьо), YV, UV, Всички, Алфа"
+"Няма,Y (яркост),U (цветност синя разлика),YU,V (цветност червена разлика),YV,"
+"UV,Всички,Алфа"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
 #, kde-format
@@ -5785,9 +5782,9 @@ msgid ""
 "Highlights,Solar,Nominal,Preferred,Total,Spectral,Cool,Heat,Fiery,Blues,"
 "Green,Helix"
 msgstr ""
-"Няма, Magma, Inferno, Plasma, Viridis, Turbo, Cividis, Обхват 1, Обхват 2, "
-"Сенки, Светли части, Solar, Номинален, Предпочитан, Общ, Spectral, Cool, "
-"Heat, Fiery, Blues, Green, Helix"
+"Няма,Magma,Inferno,Plasma,Viridis,Turbo,Cividis,Диапазон 1,Диапазон 2,Сенки,"
+"Светли тонове,Слънчева,Номинална,Предпочитана,Обща,Спектрална,Студена,"
+"Топлина,Огнена,Синя гама,Зелена,Спирала"
 
 #: data/effects/avfilter/avfilter_random.xml:4
 #, kde-format
@@ -7577,7 +7574,7 @@ msgstr "Правоъгълно размазване"
 #: data/effects/box_blur.xml:6 data/effects/box_blur.xml:23
 #, kde-format
 msgid "Box blur (separate horizontal and vertical blur)"
-msgstr "Размазване тип \"Box\" (отделно хоризонтално и вертикално размазване)"
+msgstr "Равномерно размазване (отделно хоризонтално и вертикално размазване)"
 
 #: data/effects/box_blur.xml:10 data/effects/box_blur.xml:27
 #, no-c-format, kde-format
@@ -7585,6 +7582,9 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"Сила на хоризонталното размазване спрямо ширината на изображението: 100% е "
+"радиус на размазване, равен на 10% от ширината на изображението. 0% означава "
+"липса на хоризонтално размазване."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7592,6 +7592,9 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"Сила на вертикалното размазване, също спрямо ширината на изображението: 100% "
+"е радиус на размазване, равен на 10% от ширината на изображението. 0% "
+"означава липса на вертикално размазване."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7599,28 +7602,23 @@ msgid "Preserve alpha"
 msgstr "Запазване на алфа канал"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "Създаване на алфа канал (прозрачност) въз основа на друг ресурс"
+msgstr "Ако е включено, алфа каналът (прозрачността) не се размазва."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "Видеостойности (ОСТАРЯЛИ)"
+msgstr "Равномерно размазване (ЗАМЕНЕН)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"Измерване на видео стойности.<br>\n"
-"    Този ефект е заменен с <em>frei0r.measure_pr0be</em>"
+"Равномерно размазване (отделно хоризонтално и вертикално размазване).<br>\n"
+"    Този ефект е заменен от <em>box_blur</em>"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7632,6 +7630,8 @@ msgstr "Хоризонтален множител"
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
 msgstr ""
+"Умножава се по коефициента на размазване, за да се получи хоризонталният "
+"радиус на размазване в пиксели."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7643,6 +7643,8 @@ msgstr "Вертикален множител"
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
 msgstr ""
+"Умножава се по коефициента на размазване, за да се получи вертикалният "
+"радиус на размазване в пиксели."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7655,6 +7657,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"Базов радиус на размазване в пиксели, умножен по хоризонталния и вертикалния "
+"множител. 0 означава липса на размазване."
 
 #: data/effects/brightness.xml:4
 #, kde-format
@@ -21781,7 +21785,7 @@ msgid "Delete keyframes"
 msgstr "Изтриване на ключови кадри"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
-#: src/assets/model/assetparametermodel.cpp:1924
+#: src/assets/model/assetparametermodel.cpp:1940
 #, kde-format
 msgid "Update effect"
 msgstr "Обновяване на ефекта"
@@ -21875,13 +21879,13 @@ msgstr "Редактиране на ключов кадър %1"
 msgid "Update %1"
 msgstr "Обновяване на %1"
 
-#: src/assets/model/assetparametermodel.cpp:1761
-#: src/assets/model/assetparametermodel.cpp:1808
+#: src/assets/model/assetparametermodel.cpp:1777
+#: src/assets/model/assetparametermodel.cpp:1824
 #, kde-format
 msgid "Cannot open preset file %1"
 msgstr "Не може да бъде отворен файлът с настройки %1"
 
-#: src/assets/model/assetparametermodel.cpp:1898
+#: src/assets/model/assetparametermodel.cpp:1914
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to load preset %1"
@@ -22804,7 +22808,7 @@ msgstr ""
 "Замяната е с %1 кадъра по-кратка."
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:422
+#: src/bin/model/subtitlemodel.cpp:425
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr "Избраният файл %1 е невалиден."
@@ -23887,34 +23891,34 @@ msgstr "Добавяне на маркер за интервал"
 msgid "Edit global subtitle style"
 msgstr "Редактиране на глобалния стил на субтитрите"
 
-#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
-#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
-#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
-#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
-#: src/bin/model/subtitlemodel.cpp:2454
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
+#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
+#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
+#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
+#: src/bin/model/subtitlemodel.cpp:2457
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Редактиране на субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
+#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Срязване на клип"
 
-#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
+#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Промяна на размера на субтитрите"
 
-#: src/bin/model/subtitlemodel.cpp:1097
+#: src/bin/model/subtitlemodel.cpp:1100
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Преместване на субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1264
+#: src/bin/model/subtitlemodel.cpp:1267
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23927,49 +23931,49 @@ msgstr ""
 "Файлът %1 вече съществува.\n"
 "Желаете ли да бъде презаписан?"
 
-#: src/bin/model/subtitlemodel.cpp:1320
+#: src/bin/model/subtitlemodel.cpp:1323
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Неуспешно записване във файла за субтитри: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Добавяне на текст"
 
-#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Добавяне на субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Изтриване на субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1846
+#: src/bin/model/subtitlemodel.cpp:1849
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Изтриване на слой за субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1873
+#: src/bin/model/subtitlemodel.cpp:1876
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Създаване на слой за субтитри"
 
-#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
+#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Субтитри %1"
 
-#: src/bin/model/subtitlemodel.cpp:2099
+#: src/bin/model/subtitlemodel.cpp:2102
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Не може да се създадат повече от %1 слоя в субтитрите."
 
-#: src/bin/model/subtitlemodel.cpp:2291
+#: src/bin/model/subtitlemodel.cpp:2294
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Приписване на нов стил към субтитър."
@@ -24065,7 +24069,7 @@ msgstr "Невалиден"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1582
+#: src/timeline2/model/timelinefunctions.cpp:1593
 #, kde-format
 msgid "File already exists"
 msgstr "Файлът вече съществува"
@@ -37337,41 +37341,41 @@ msgid "Cannot enable multitrack view on a single track"
 msgstr ""
 "Невъзможно е активирането на изглед с множество пътеки за единична пътека"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Add Clip to Library"
 msgstr "Добавяне на клип към библиотеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "Въведете име за клипа в библиотеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:1981
+#: src/timeline2/model/timelinefunctions.cpp:1992
 #, kde-format
 msgid "Paste clips"
 msgstr "Поставяне на клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:1995
-#: src/timeline2/model/timelinefunctions.cpp:2169
-#: src/timeline2/model/timelinefunctions.cpp:2192
-#: src/timeline2/model/timelinefunctions.cpp:2229
-#: src/timeline2/model/timelinefunctions.cpp:2650
+#: src/timeline2/model/timelinefunctions.cpp:2006
+#: src/timeline2/model/timelinefunctions.cpp:2180
+#: src/timeline2/model/timelinefunctions.cpp:2203
+#: src/timeline2/model/timelinefunctions.cpp:2240
+#: src/timeline2/model/timelinefunctions.cpp:2661
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "Недостатъчни пътеки за поставяне от клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2064
+#: src/timeline2/model/timelinefunctions.cpp:2075
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr "Изпълнява се друга операция по поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2077
+#: src/timeline2/model/timelinefunctions.cpp:2088
 #, kde-format
 msgid "No valid data in clipboard"
 msgstr "Няма валидни данни в клипборда"
 
-#: src/timeline2/model/timelinefunctions.cpp:2115
+#: src/timeline2/model/timelinefunctions.cpp:2126
 #, kde-format
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
@@ -37379,15 +37383,15 @@ msgstr ""
 "Недостатъчно пътеки за поставяне от клипборда (изискват се %1 звукови и %2 "
 "видео пътеки)"
 
-#: src/timeline2/model/timelinefunctions.cpp:2258
-#: src/timeline2/model/timelinefunctions.cpp:2279
-#: src/timeline2/model/timelinefunctions.cpp:2310
-#: src/timeline2/model/timelinefunctions.cpp:2315
+#: src/timeline2/model/timelinefunctions.cpp:2269
+#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2321
+#: src/timeline2/model/timelinefunctions.cpp:2326
 #, kde-format
 msgid "Pasted clips"
 msgstr "Поставени клипове"
 
-#: src/timeline2/model/timelinefunctions.cpp:2299
+#: src/timeline2/model/timelinefunctions.cpp:2310
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
@@ -37396,67 +37400,67 @@ msgstr ""
 "Източникът на проекта има различна честота на кадрите (%1fps) от текущия ви "
 "проект.<br/>Клиповете или ключовите кадри може да бъдат разбъркани."
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasting Warning"
 msgstr "Предупреждение при поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "Поставяне"
 
-#: src/timeline2/model/timelinefunctions.cpp:2434
-#: src/timeline2/model/timelinefunctions.cpp:2558
-#: src/timeline2/model/timelinefunctions.cpp:2586
+#: src/timeline2/model/timelinefunctions.cpp:2445
+#: src/timeline2/model/timelinefunctions.cpp:2569
+#: src/timeline2/model/timelinefunctions.cpp:2597
 #, kde-format
 msgid "Could not add bin clip"
 msgstr "Неуспешно добавяне на клип в контейнера"
 
-#: src/timeline2/model/timelinefunctions.cpp:2642
+#: src/timeline2/model/timelinefunctions.cpp:2653
 #, kde-format
 msgid "Not all clips were copied successfully"
 msgstr "Не всички клипове са копирани успешно"
 
-#: src/timeline2/model/timelinefunctions.cpp:2698
-#: src/timeline2/model/timelinefunctions.cpp:2879
+#: src/timeline2/model/timelinefunctions.cpp:2709
+#: src/timeline2/model/timelinefunctions.cpp:2890
 #, kde-format
 msgid "Could not paste items in timeline"
 msgstr "Грешка при поставяне на елементи във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:2903
+#: src/timeline2/model/timelinefunctions.cpp:2914
 #, kde-format
 msgid "Paste timeline clips"
 msgstr "Поставяне на клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3125
+#: src/timeline2/model/timelinefunctions.cpp:3136
 #, kde-format
 msgid "Remove space on track"
 msgstr "Премахване на празно пространство в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3161
+#: src/timeline2/model/timelinefunctions.cpp:3172
 #, kde-format
 msgid "Delete clips on track"
 msgstr "Изтриване на клипове в пътеката"
 
-#: src/timeline2/model/timelinefunctions.cpp:3182
+#: src/timeline2/model/timelinefunctions.cpp:3193
 #, kde-format
 msgid "No clips found in timeline"
 msgstr "Няма намерени клипове във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
+#: src/timeline2/model/timelinefunctions.cpp:3222
 #, kde-format
 msgid "No gaps found in timeline"
 msgstr "Няма открити празнини във времевата линия"
 
-#: src/timeline2/model/timelinefunctions.cpp:3220
-#: src/timeline2/model/timelinefunctions.cpp:3255
+#: src/timeline2/model/timelinefunctions.cpp:3231
+#: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
 msgstr "Празно пространство"
 
-#: src/timeline2/model/timelinefunctions.cpp:3248
+#: src/timeline2/model/timelinefunctions.cpp:3259
 #, kde-format
 msgid "No gaps found on selected track"
 msgstr "Няма намерени празнини в избраната пътека"
@@ -44507,6 +44511,3 @@ msgstr "%1мин"
 msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ч"
-
-#~ msgid "BoxBlur"
-#~ msgstr "Правоъгълно размазване"

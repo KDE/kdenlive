@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2026-08-27 00:59+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -21333,7 +21333,7 @@ msgid "Delete keyframes"
 msgstr "キーフレームを削除"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
-#: src/assets/model/assetparametermodel.cpp:1924
+#: src/assets/model/assetparametermodel.cpp:1940
 #, kde-format
 msgid "Update effect"
 msgstr "効果を更新"
@@ -21436,14 +21436,14 @@ msgstr "%1 のキーフレームを編集"
 msgid "Update %1"
 msgstr "%1 を更新"
 
-#: src/assets/model/assetparametermodel.cpp:1761
-#: src/assets/model/assetparametermodel.cpp:1808
+#: src/assets/model/assetparametermodel.cpp:1777
+#: src/assets/model/assetparametermodel.cpp:1824
 #, fuzzy, kde-format
 #| msgid "Cannot open project file %1"
 msgid "Cannot open preset file %1"
 msgstr "プロジェクトファイル %1 を開くことができません"
 
-#: src/assets/model/assetparametermodel.cpp:1898
+#: src/assets/model/assetparametermodel.cpp:1914
 #, fuzzy, kde-format
 #| msgid "Failed to create file."
 msgctxt "@info:status"
@@ -22403,7 +22403,7 @@ msgid ""
 msgstr ""
 
 #: src/bin/bin.cpp:2723 src/bin/bin.cpp:2976
-#: src/bin/model/subtitlemodel.cpp:422
+#: src/bin/model/subtitlemodel.cpp:425
 #, kde-format
 msgid "The selected file %1 is invalid."
 msgstr ""
@@ -23490,35 +23490,35 @@ msgstr "マーカーの追加"
 msgid "Edit global subtitle style"
 msgstr "ガイドの追加"
 
-#: src/bin/model/subtitlemodel.cpp:432 src/bin/model/subtitlemodel.cpp:654
-#: src/bin/model/subtitlemodel.cpp:1649 src/bin/model/subtitlemodel.cpp:2255
-#: src/bin/model/subtitlemodel.cpp:2322 src/bin/model/subtitlemodel.cpp:2355
-#: src/bin/model/subtitlemodel.cpp:2388 src/bin/model/subtitlemodel.cpp:2421
-#: src/bin/model/subtitlemodel.cpp:2454
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
+#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
+#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
+#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
+#: src/bin/model/subtitlemodel.cpp:2457
 #, kde-format
 msgid "Edit subtitle"
 msgstr "字幕を編集"
 
-#: src/bin/model/subtitlemodel.cpp:712 src/bin/model/subtitlemodel.cpp:1750
+#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "クリップを切り取り"
 
-#: src/bin/model/subtitlemodel.cpp:896 src/bin/model/subtitlemodel.cpp:1672
+#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, fuzzy, kde-format
 #| msgid "Delete guide"
 msgid "Resize subtitle"
 msgstr "ガイドの削除(D)"
 
-#: src/bin/model/subtitlemodel.cpp:1097
+#: src/bin/model/subtitlemodel.cpp:1100
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "サブタイトルの移動"
 
-#: src/bin/model/subtitlemodel.cpp:1264
+#: src/bin/model/subtitlemodel.cpp:1267
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23531,54 +23531,54 @@ msgstr ""
 "ファイル %1 は既に存在しています。\n"
 "上書きしてよろしいですか？"
 
-#: src/bin/model/subtitlemodel.cpp:1320
+#: src/bin/model/subtitlemodel.cpp:1323
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary file"
 msgid "Could not write to subtitles file: %1"
 msgstr "一時ファイルを作成できません"
 
-#: src/bin/model/subtitlemodel.cpp:1684 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "テキストの追加"
 
-#: src/bin/model/subtitlemodel.cpp:1710 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "字幕の追加"
 
-#: src/bin/model/subtitlemodel.cpp:1774 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "字幕の削除"
 
-#: src/bin/model/subtitlemodel.cpp:1846
+#: src/bin/model/subtitlemodel.cpp:1849
 #, fuzzy, kde-format
 #| msgid "Delete subtitle"
 msgid "Delete subtitle layer"
 msgstr "字幕の削除"
 
-#: src/bin/model/subtitlemodel.cpp:1873
+#: src/bin/model/subtitlemodel.cpp:1876
 #, fuzzy, kde-format
 #| msgid "Create new profile"
 msgid "Create subtitle layer"
 msgstr "新しいプロファイルの作成"
 
-#: src/bin/model/subtitlemodel.cpp:1985 src/bin/model/subtitlemodel.cpp:1988
+#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
 #, fuzzy, kde-format
 #| msgid "Subtitles"
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "字幕"
 
-#: src/bin/model/subtitlemodel.cpp:2099
+#: src/bin/model/subtitlemodel.cpp:2102
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary file"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "一時ファイルを作成できません"
 
-#: src/bin/model/subtitlemodel.cpp:2291
+#: src/bin/model/subtitlemodel.cpp:2294
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr ""
@@ -23683,7 +23683,7 @@ msgstr "正しくないクリップ"
 
 #: src/bin/projectclip.cpp:1408 src/dialogs/clipcreationdialog.cpp:138
 #: src/jobs/cuttask.cpp:169 src/jobs/speedtask.cpp:117
-#: src/timeline2/model/timelinefunctions.cpp:1582
+#: src/timeline2/model/timelinefunctions.cpp:1593
 #, fuzzy, kde-format
 #| msgid "Profile already exists"
 msgid "File already exists"
@@ -37188,135 +37188,135 @@ msgstr "中央位置 (X)"
 msgid "Cannot enable multitrack view on a single track"
 msgstr "施錠されたトラック内では領域を削除できません"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, fuzzy, kde-format
 #| msgid "Add clip to project"
 #| msgid_plural "Add clips to project"
 msgid "Add Clip to Library"
 msgstr "プロジェクトにクリップを追加"
 
-#: src/timeline2/model/timelinefunctions.cpp:1574
+#: src/timeline2/model/timelinefunctions.cpp:1585
 #, kde-format
 msgid "Enter a name for the clip in Library"
 msgstr "ライブラリのクリップ名を入力してください"
 
-#: src/timeline2/model/timelinefunctions.cpp:1981
+#: src/timeline2/model/timelinefunctions.cpp:1992
 #, kde-format
 msgid "Paste clips"
 msgstr "クリップを貼り付け"
 
-#: src/timeline2/model/timelinefunctions.cpp:1995
-#: src/timeline2/model/timelinefunctions.cpp:2169
-#: src/timeline2/model/timelinefunctions.cpp:2192
-#: src/timeline2/model/timelinefunctions.cpp:2229
-#: src/timeline2/model/timelinefunctions.cpp:2650
+#: src/timeline2/model/timelinefunctions.cpp:2006
+#: src/timeline2/model/timelinefunctions.cpp:2180
+#: src/timeline2/model/timelinefunctions.cpp:2203
+#: src/timeline2/model/timelinefunctions.cpp:2240
+#: src/timeline2/model/timelinefunctions.cpp:2661
 #, kde-format
 msgid "Not enough tracks to paste clipboard"
 msgstr "クリップボードに貼り付ける十分なトラックがありません"
 
-#: src/timeline2/model/timelinefunctions.cpp:2064
+#: src/timeline2/model/timelinefunctions.cpp:2075
 #, kde-format
 msgid "Another paste operation is in progress"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2077
+#: src/timeline2/model/timelinefunctions.cpp:2088
 #, fuzzy, kde-format
 #| msgid "Cannot find clip to process filter %1"
 msgid "No valid data in clipboard"
 msgstr "フィルタ %1 を処理すべきクリップが見つかりません"
 
-#: src/timeline2/model/timelinefunctions.cpp:2115
+#: src/timeline2/model/timelinefunctions.cpp:2126
 #, fuzzy, kde-format
 #| msgid "Not enough tracks to paste clipboard"
 msgid ""
 "Not enough tracks to paste clipboard (requires %1 audio, %2 video tracks)"
 msgstr "クリップボードに貼り付ける十分なトラックがありません"
 
-#: src/timeline2/model/timelinefunctions.cpp:2258
-#: src/timeline2/model/timelinefunctions.cpp:2279
-#: src/timeline2/model/timelinefunctions.cpp:2310
-#: src/timeline2/model/timelinefunctions.cpp:2315
+#: src/timeline2/model/timelinefunctions.cpp:2269
+#: src/timeline2/model/timelinefunctions.cpp:2290
+#: src/timeline2/model/timelinefunctions.cpp:2321
+#: src/timeline2/model/timelinefunctions.cpp:2326
 #, kde-format
 msgid "Pasted clips"
 msgstr "貼り付けたクリップ"
 
-#: src/timeline2/model/timelinefunctions.cpp:2299
+#: src/timeline2/model/timelinefunctions.cpp:2310
 #, kde-format
 msgid ""
 "The source project has a different framerate (%1fps) than your current "
 "project.<br/>Clips or keyframes might be messed up."
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #, kde-format
 msgid "Pasting Warning"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:2301
+#: src/timeline2/model/timelinefunctions.cpp:2312
 #: src/titler/titlewidget.cpp:4161
 #, kde-format
 msgid "Paste"
 msgstr "貼り付け"
 
-#: src/timeline2/model/timelinefunctions.cpp:2434
-#: src/timeline2/model/timelinefunctions.cpp:2558
-#: src/timeline2/model/timelinefunctions.cpp:2586
+#: src/timeline2/model/timelinefunctions.cpp:2445
+#: src/timeline2/model/timelinefunctions.cpp:2569
+#: src/timeline2/model/timelinefunctions.cpp:2597
 #, fuzzy, kde-format
 #| msgid "Add clip"
 #| msgid_plural "Add clips"
 msgid "Could not add bin clip"
 msgstr "クリップの追加"
 
-#: src/timeline2/model/timelinefunctions.cpp:2642
+#: src/timeline2/model/timelinefunctions.cpp:2653
 #, fuzzy, kde-format
 #| msgid "All clips were not successfully copied"
 msgid "Not all clips were copied successfully"
 msgstr "すべてのクリップのコピーが成功しませんでした"
 
-#: src/timeline2/model/timelinefunctions.cpp:2698
-#: src/timeline2/model/timelinefunctions.cpp:2879
+#: src/timeline2/model/timelinefunctions.cpp:2709
+#: src/timeline2/model/timelinefunctions.cpp:2890
 #, fuzzy, kde-format
 #| msgid "update values in timeline"
 msgid "Could not paste items in timeline"
 msgstr "タイムライン内で値を更新する"
 
-#: src/timeline2/model/timelinefunctions.cpp:2903
+#: src/timeline2/model/timelinefunctions.cpp:2914
 #, fuzzy, kde-format
 #| msgid "Playlist clips"
 msgid "Paste timeline clips"
 msgstr "プレイリスト・クリップ"
 
-#: src/timeline2/model/timelinefunctions.cpp:3125
+#: src/timeline2/model/timelinefunctions.cpp:3136
 #, fuzzy, kde-format
 #| msgid "Remove Space"
 msgid "Remove space on track"
 msgstr "領域の削除"
 
-#: src/timeline2/model/timelinefunctions.cpp:3161
+#: src/timeline2/model/timelinefunctions.cpp:3172
 #, fuzzy, kde-format
 #| msgid "Delete Track"
 msgid "Delete clips on track"
 msgstr "トラックの削除"
 
-#: src/timeline2/model/timelinefunctions.cpp:3182
+#: src/timeline2/model/timelinefunctions.cpp:3193
 #, fuzzy, kde-format
 #| msgid "Cannot remove space in a locked track"
 msgid "No clips found in timeline"
 msgstr "施錠されたトラック内では領域を削除できません"
 
-#: src/timeline2/model/timelinefunctions.cpp:3211
+#: src/timeline2/model/timelinefunctions.cpp:3222
 #, fuzzy, kde-format
 #| msgid "Cannot remove space in a locked track"
 msgid "No gaps found in timeline"
 msgstr "施錠されたトラック内では領域を削除できません"
 
-#: src/timeline2/model/timelinefunctions.cpp:3220
-#: src/timeline2/model/timelinefunctions.cpp:3255
+#: src/timeline2/model/timelinefunctions.cpp:3231
+#: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
 msgstr ""
 
-#: src/timeline2/model/timelinefunctions.cpp:3248
+#: src/timeline2/model/timelinefunctions.cpp:3259
 #, fuzzy, kde-format
 #| msgid "Cannot paste clip to selected place"
 msgid "No gaps found on selected track"
