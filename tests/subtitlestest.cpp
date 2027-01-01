@@ -187,6 +187,44 @@ TEST_CASE("Read subtitle file", "[Subtitles]")
         REQUIRE(subtitleModel->rowCount() == 0);
     }
 
+    SECTION("Subtitle file of a render zone")
+    {
+        // At 25 fps: "one" from frame 0 to 50, "two" from 50 to 100, "three" from 75 to 150
+        REQUIRE(subtitleModel->addSubtitle(KdenliveTests::getNextId(), {0, GenTime(0, 25)},
+                                           SubtitleEvent(true, GenTime(50, 25), "Default", "", 0, 0, 0, "", QStringLiteral("one")), false, false));
+        REQUIRE(subtitleModel->addSubtitle(KdenliveTests::getNextId(), {0, GenTime(50, 25)},
+                                           SubtitleEvent(true, GenTime(100, 25), "Default", "", 0, 0, 0, "", QStringLiteral("two")), false, false));
+        REQUIRE(subtitleModel->addSubtitle(KdenliveTests::getNextId(), {0, GenTime(75, 25)},
+                                           SubtitleEvent(true, GenTime(150, 25), "Default", "", 0, 0, 0, "", QStringLiteral("three")), false, false));
+        QTemporaryDir dir;
+        REQUIRE(dir.isValid());
+        const QString subtitleFile = dir.filePath(QStringLiteral("zone.srt"));
+        auto zoneFile = [&](int in, int out) {
+            subtitleModel->subtitleFileFromZone(in, out, subtitleFile);
+            QFile file(subtitleFile);
+            REQUIRE(file.open(QIODevice::ReadOnly));
+            return file.readAll().toStdString();
+        };
+        // Zone of the frames 50 to 99, like a render section between guides at 50 and 100: the times are relative to the zone
+        // and the subtitles end with the zone
+        CHECK(zoneFile(50, 99) == R"(1
+00:00:00,000 --> 00:00:02,000
+two
+
+2
+00:00:01,000 --> 00:00:02,000
+three
+
+)");
+        CHECK(zoneFile(100, 149) == R"(1
+00:00:00,000 --> 00:00:02,000
+three
+
+)");
+        subtitleModel->removeAllSubtitles();
+        REQUIRE(subtitleModel->rowCount() == 0);
+    }
+
     SECTION("Load subtitle files with an uppercase extension")
     {
         QTemporaryDir dir;
