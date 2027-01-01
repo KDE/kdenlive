@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-24 10:22+0400\n"
+"PO-Revision-Date: 2026-12-31 10:14+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -2649,15 +2649,12 @@ msgstr "المكوّنات"
 #: data/effects/avfilter/avfilter_prewitt.xml:9
 #: data/effects/avfilter/avfilter_roberts.xml:9
 #: data/effects/avfilter/avfilter_sobel.xml:9
-#, fuzzy, kde-format
-#| msgid ""
-#| "None,Y (Luminance),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,All,"
-#| "Alpha"
+#, kde-format
 msgid ""
 "None,Y (Luminance),U (Chroma blue-diff),YU,V (Chroma red-diff),YV,UV,All,"
 "Alpha"
 msgstr ""
-"لا يوجد,Y (السطوع),U (Chroma red-diff),YU,V (Chroma blue-diff),YV,UV,الكل,"
+"لا شيء،Y (السطوع)،U (فرق الأزرق اللوني)،YU،V (فرق الأحمر اللوني)،YV،UV،الكل،"
 "ألفا"
 
 #: data/effects/avfilter/avfilter_datascope.xml:23
@@ -7409,6 +7406,8 @@ msgid ""
 "Strength of the horizontal blur, relative to the image width: 100% is a blur "
 "radius of 10% of the image width. 0% means no horizontal blur."
 msgstr ""
+"قوة التمويه الأفقي، نسبةً إلى عرض الصورة: 100% تعني نصف قطر تمويه يساوي 10% "
+"من عرض الصورة. 0% تعني عدم وجود تمويه أفقي."
 
 #: data/effects/box_blur.xml:14 data/effects/box_blur.xml:31
 #, no-c-format, kde-format
@@ -7416,6 +7415,8 @@ msgid ""
 "Strength of the vertical blur, also relative to the image width: 100% is a "
 "blur radius of 10% of the image width. 0% means no vertical blur."
 msgstr ""
+"قوة التمويه العمودي، نسبةً إلى عرض الصورة أيضًا: 100% تعني نصف قطر تمويه يساوي "
+"10% من عرض الصورة. 0% تعني عدم وجود تمويه عمودي."
 
 #: data/effects/box_blur.xml:17
 #, kde-format
@@ -7423,28 +7424,23 @@ msgid "Preserve alpha"
 msgstr "أبقِ ألفا"
 
 #: data/effects/box_blur.xml:18
-#, fuzzy, kde-format
-#| msgid "Create an alpha channel (transparency) based on another resource"
+#, kde-format
 msgid "If enabled, the alpha channel (transparency) is not blurred."
-msgstr "أنشئ قناة ألفا (الشفافية) بالاعتماد على مصدر أخر"
+msgstr "إذا كان مفعّلًا، لا تُموّه قناة ألفا (الشفافية)."
 
 #: data/effects/boxblur.xml:4
-#, fuzzy, kde-format
-#| msgid "Video Values (SUPERSEDED)"
+#, kde-format
 msgid "Box Blur (SUPERSEDED)"
-msgstr "قيم الفيديو (مستبدل)"
+msgstr "تمويه الصندوق (مُستبدَل)"
 
 #: data/effects/boxblur.xml:6
-#, fuzzy, kde-format
-#| msgid ""
-#| "Measure video values.<br>\n"
-#| "    This effect has been superseded by <em>frei0r.measure_pr0be</em>"
+#, kde-format
 msgid ""
 "Box blur (separate horizontal and vertical blur).<br>\n"
 "    This effect has been superseded by <em>box_blur</em>"
 msgstr ""
-"قياس قيم الفيديو.<br>\n"
-"    حل <em>frei0r.measure_pr0be</em> مكان هذا التأثير"
+"التمويه المربع (تمويه أفقي ورأسي منفصلان).<br>\n"
+"    حل  box_blur</em><em> محل هذا التأثير"
 
 #: data/effects/boxblur.xml:9
 #, kde-format
@@ -7455,7 +7451,7 @@ msgstr "المضاعف الأفقي"
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the horizontal blur radius in pixels."
-msgstr ""
+msgstr "يُضرب في معامل التمويه للحصول على نصف قطر التمويه الأفقي بالبكسل."
 
 #: data/effects/boxblur.xml:13
 #, kde-format
@@ -7466,7 +7462,7 @@ msgstr "المضاعف العمودي"
 #, kde-format
 msgid ""
 "Multiplied by the blur factor to get the vertical blur radius in pixels."
-msgstr ""
+msgstr "يُضرب في معامل التمويه للحصول على نصف قطر التمويه العمودي بالبكسل."
 
 #: data/effects/boxblur.xml:17
 #, kde-format
@@ -7479,6 +7475,8 @@ msgid ""
 "Base blur radius in pixels, multiplied by the horizontal and vertical "
 "multiplicators. 0 means no blur."
 msgstr ""
+"نصف قطر التمويه الأساسي بالبكسل، مضروبًا في المضاعِفات الأفقية والعمودية. 0 "
+"تعني عدم وجود تمويه."
 
 #: data/effects/brightness.xml:4
 #, kde-format
