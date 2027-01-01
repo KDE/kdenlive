@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive Trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-26 09:53+0100\n"
+"PO-Revision-Date: 2026-12-31 13:36+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -23735,10 +23735,9 @@ msgstr ""
 "Ali jo želite prepisati?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Ni možno ustvariti začasne datoteke podnaslovov"
+msgstr "Ni možno zapisati datoteke podnapisov: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24042,10 +24041,9 @@ msgid "Monitoring through %1"
 msgstr "Ogledovanje prek %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Ni možno brati mape %1"
+msgstr "Ni možno snemati na/v %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

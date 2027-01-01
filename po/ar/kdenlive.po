@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-11-19 16:17+0400\n"
+"PO-Revision-Date: 2026-12-31 10:14+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -23412,10 +23412,9 @@ msgstr ""
 "أتريد الكتابة فوقه؟"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "تعذّر إنشاء ملف ترجمة مؤّقت"
+msgstr "تعذّرت الكتابة إلى ملف ترجمة: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -23723,10 +23722,9 @@ msgid "Monitoring through %1"
 msgstr "المراقبة عبر %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "تعذّر قراءة المجلّد %1"
+msgstr "تعذّر التسجيل إلى %1: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
