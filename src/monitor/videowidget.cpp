@@ -475,7 +475,7 @@ void VideoWidget::mousePressEvent(QMouseEvent *event)
             // Pan view
             m_panStart = event->pos();
             setCursor(Qt::ClosedHandCursor);
-        } else if (getControllerProxy()->dragType() != QLatin1String("-")) {
+        } else if (!m_swallowDrop) {
             m_dragStart = event->pos();
         }
     } else if ((event->button() & Qt::RightButton) != 0u && !m_swallowDrop) {
