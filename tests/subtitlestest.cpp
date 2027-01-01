@@ -411,6 +411,29 @@ surrounded by whitespace
         CHECK(subtitleModel->getItemsInRange(-1, 0, -1).empty());
     }
 
+    SECTION("Groups containing a subtitle are restored from saved data")
+    {
+        const double fps = pCore->getCurrentFps();
+        const QString binId = KdenliveTests::createProducer(pCore->getProjectProfile(), "red", binModel);
+        int clip = -1;
+        REQUIRE(timeline->requestClipInsertion(binId, timeline->getTrackIndexFromPosition(2), 0, clip, true, true, false));
+        const int layer = GENERATE(0, 1);
+        subtitleModel->setMaxLayer(1);
+        const int subtitle = KdenliveTests::getNextId();
+        REQUIRE(subtitleModel->addSubtitle(subtitle, {layer, GenTime(100, fps)},
+                                           SubtitleEvent(true, GenTime(120, fps), "Default", "", 0, 0, 0, "", QStringLiteral("Grouped")), false, false));
+        REQUIRE(timeline->requestClipsGroup({clip, subtitle}, true, GroupType::Normal) > 0);
+        timeline->requestClearSelection();
+        const std::unordered_set<int> expected = timeline->getGroupElements(clip);
+        REQUIRE(expected == std::unordered_set<int>{clip, subtitle});
+        const QString saved = timeline->groupsData();
+        REQUIRE(timeline->requestClipUngroup(clip, true));
+        REQUIRE(timeline->getGroupElements(clip).size() == 1);
+        // Opening a project loads the groups from this data, once the subtitles are there
+        timeline->loadGroups(saved);
+        CHECK(timeline->getGroupElements(clip) == expected);
+    }
+
     SECTION("Read start/end time of the subtitles")
     {
         // srt

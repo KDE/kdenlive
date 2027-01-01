@@ -847,7 +847,7 @@ int GroupsModel::fromJson(const QJsonObject &o, Fun &undo, Fun &redo)
             int trackPos = data.section(":", 0, 0).toInt();
             int trackId = trackPos > -1 ? ptr->getTrackIndexFromPosition(trackPos) : -1;
             int pos = data.section(":", 1, 1).toInt();
-            int subLayer = trackId == -2 ? data.section(":", 2, 2).toInt() : -1;
+            int subLayer = trackPos == -2 ? data.section(":", 2, 2).toInt() : -1;
             int id = -1;
             if (leaf == QLatin1String("clip")) {
                 id = ptr->getClipByStartPosition(trackId, pos);
