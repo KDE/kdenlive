@@ -10,6 +10,7 @@
 #include "definitions.h"
 #include "doc/docundostack.hpp"
 #include "doc/kdenlivedoc.h"
+#include "timeline2/model/timelinefunctions.hpp"
 #include <QTemporaryDir>
 #include <qjsonarray.h>
 
@@ -470,6 +471,39 @@ surrounded by whitespace
         // Opening a project loads the groups from this data, once the subtitles are there
         timeline->loadGroups(saved);
         CHECK(timeline->getGroupElements(clip) == expected);
+    }
+
+    SECTION("Pasting a group where a subtitle already exists")
+    {
+        const double fps = pCore->getCurrentFps();
+        const QString binId = KdenliveTests::createProducer(pCore->getProjectProfile(), "red", binModel);
+        const int track = timeline->getTrackIndexFromPosition(2);
+        const int otherTrack = timeline->getTrackIndexFromPosition(3);
+        int clip = -1;
+        REQUIRE(timeline->requestClipInsertion(binId, track, 0, clip, true, true, false));
+        const int subtitle = KdenliveTests::getNextId();
+        REQUIRE(subtitleModel->addSubtitle(subtitle, {0, GenTime(5, fps)},
+                                           SubtitleEvent(true, GenTime(15, fps), "Default", "", 0, 0, 0, "", QStringLiteral("Grouped")), false, false));
+        REQUIRE(timeline->requestClipsGroup({clip, subtitle}, true, GroupType::Normal) > 0);
+        timeline->requestClearSelection();
+        const std::unordered_set<int> group = timeline->getGroupElements(clip);
+        REQUIRE(group.size() == 2);
+        const QString copied = TimelineFunctions::copyClips(timeline, {clip, subtitle});
+
+        // The subtitle cannot be added at the same position, so nothing is pasted and the existing group is not changed
+        CHECK_FALSE(TimelineFunctions::pasteClips(timeline, copied, otherTrack, 0));
+        CHECK(timeline->getClipsCount() == 1);
+        CHECK(subtitleModel->rowCount() == 1);
+        CHECK(timeline->getGroupElements(clip) == group);
+
+        // At a free position the copy gets its own group
+        REQUIRE(TimelineFunctions::pasteClips(timeline, copied, otherTrack, 100));
+        CHECK(timeline->getClipsCount() == 2);
+        CHECK(subtitleModel->rowCount() == 2);
+        CHECK(timeline->getGroupElements(clip) == group);
+        const int pastedClip = timeline->getClipByStartPosition(otherTrack, 100);
+        REQUIRE(pastedClip > -1);
+        CHECK(timeline->getGroupElements(pastedClip).size() == 2);
     }
 
     SECTION("Read start/end time of the subtitles")
