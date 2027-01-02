@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Kdenlive 18.12\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-12-26 07:48+0200\n"
+"PO-Revision-Date: 2026-12-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -23983,10 +23983,9 @@ msgstr ""
 "Перезаписать его?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "Не удалось создать временный файл с субтитрами"
+msgstr "Не удалось записать файл субтитров: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -24290,10 +24289,9 @@ msgid "Monitoring through %1"
 msgstr "Слежение через %1"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "Не удалось прочитать папку «%1»"
+msgstr "Не удалось выполнить запись в «%1»: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format

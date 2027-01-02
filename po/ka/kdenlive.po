@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 03:48+0000\n"
-"PO-Revision-Date: 2026-11-25 15:39+0100\n"
+"PO-Revision-Date: 2027-01-01 04:30+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -12967,7 +12967,7 @@ msgstr "თაგუნას X"
 #: data/effects/frei0r/frei0r_shadert0y.xml:61
 #, kde-format
 msgid "Normalized mouse X. 0 = left."
-msgstr ""
+msgstr "თაგუნას ნორმალიზებული X. 0 = მარცხენა."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:64
 #, kde-format
@@ -12977,7 +12977,7 @@ msgstr "თაგუნას Y"
 #: data/effects/frei0r/frei0r_shadert0y.xml:65
 #, kde-format
 msgid "Normalized mouse Y. 0 = bottom."
-msgstr ""
+msgstr "თაგუნას ნორმალიზებული Y. 0 = ქვედა."
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:68
 #, kde-format
@@ -22867,10 +22867,9 @@ msgstr ""
 "გნებავთ, გადააწეროთ?"
 
 #: src/bin/model/subtitlemodel.cpp:1318
-#, fuzzy, kde-format
-#| msgid "Could not create temporary subtitle file"
+#, kde-format
 msgid "Could not write to subtitles file: %1"
-msgstr "დროებითი სუბტიტრის ფაილის შექმნა შეუძლებელია"
+msgstr "სუბტიტრის ფაილში ჩაწერა შეუძლებელია: %1"
 
 #: src/bin/model/subtitlemodel.cpp:1682 src/titler/titlewidget.cpp:453
 #, kde-format
@@ -23170,10 +23169,9 @@ msgid "Monitoring through %1"
 msgstr "მონიტორინგი %1-ის გავლით"
 
 #: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
-#, fuzzy, kde-format
-#| msgid "Cannot read folder %1"
+#, kde-format
 msgid "Cannot record to %1: %2"
-msgstr "საქაღალდის (%1) წაკითხვის შეცდომა"
+msgstr "%1-ში ჩაწერა შეუძლებელია: %2"
 
 #: src/capture/mediacapture.cpp:323
 #, kde-format
