@@ -30,6 +30,7 @@ set(KdenliveTest_SOURCES
     movetest.cpp
     nestingtest.cpp
     projectpathstest.cpp
+    proxytasktest.cpp
     otiotest.cpp
     regressions.cpp
     rendermodeltest.cpp

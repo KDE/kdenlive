@@ -15,10 +15,32 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #include <QImageReader>
 #include <QProcess>
+#include <QRegularExpression>
 #include <QTemporaryFile>
 #include <QThread>
 
 #include <KLocalizedString>
+
+static QString nvencFallbackParameters(const QString &parameters)
+{
+    static const QRegularExpression inputOption(QStringLiteral("(?:^| )-i(?: |$)"));
+    static const QRegularExpression decoderResize(QStringLiteral("(?:^| )-resize %frameSize(?: |$)"));
+    static const QRegularExpression outputFilterOrSize(QStringLiteral("(?:^| )-(?:vf|filter_complex|(?:filter|s)(?::[vV](?::[^ ]+)?|:[0-9]+)?)(?: |$)"));
+    static const QRegularExpression videoStreamCopy(QStringLiteral("(?:^| )-(?:vcodec|(?:c|codec)(?::[vV](?::[^ ]+)?|:[0-9]+)?) copy(?: |$)"));
+
+    const auto input = inputOption.match(parameters);
+    if (!input.hasMatch()) {
+        return {};
+    }
+    const QString decoderParameters = parameters.left(input.capturedStart());
+    QString outputParameters = parameters.mid(input.capturedEnd());
+    if (decoderResize.match(decoderParameters).hasMatch() && !outputFilterOrSize.match(outputParameters).hasMatch() &&
+        !videoStreamCopy.match(outputParameters).hasMatch()) {
+        // Replace the discarded decoder resize with the software profile's scale.
+        outputParameters.prepend(QStringLiteral("-vf scale=%width:-2 "));
+    }
+    return outputParameters;
+}
 
 ProxyTask::ProxyTask(const ObjectId &owner, QObject *object)
     : AbstractTask(owner, AbstractTask::PROXYJOB, object)
@@ -113,10 +135,10 @@ void ProxyTask::run()
                 parameter = pCore->currentDoc()->getAutoProxyProfile();
                 bool nvenc = parameter.contains(QStringLiteral("%nvcodec"));
                 if (nvenc) {
-                    parameter = parameter.section(QStringLiteral("-i"), 1);
+                    parameter = nvencFallbackParameters(parameter);
                     parameter.replace(QStringLiteral("scale_cuda"), QStringLiteral("scale"));
                     parameter.replace(QStringLiteral("scale_npp"), QStringLiteral("scale"));
-                    parameter.prepend(QStringLiteral("-pix_fmt yuv420p"));
+                    parameter.prepend(QStringLiteral("-pix_fmt yuv420p "));
                 }
             }
         }
@@ -362,7 +384,7 @@ void ProxyTask::run()
                     codec.append(QStringLiteral("_cuvid"));
                     proxyParams.replace(QStringLiteral("%nvcodec"), codec);
                 } else {
-                    proxyParams = proxyParams.section(QStringLiteral("-i "), 1);
+                    proxyParams = nvencFallbackParameters(proxyParams);
                     if (!supportedPixFmts.contains(pix_fmt)) {
                         proxyParams.prepend(QStringLiteral("-pix_fmt yuv420p "));
                     }

@@ -155,4 +155,9 @@ public:
     static bool effectFilterName(EffectFilter &filter, std::shared_ptr<TreeItem> item);
     static void updateProjectProfile(KdenliveDoc *doc, bool reloadProducers = false) { doc->updateProjectProfile(reloadProducers, false); }
     static const QString folderForProjectFiles(KdenliveDoc *doc) { return doc->folderForProjectFiles(); }
+    static void setAutoProxyProfile(KdenliveDoc *doc, const QString &params, const QString &extension)
+    {
+        doc->m_proxyParams = params;
+        doc->m_proxyExtension = extension;
+    }
 };
