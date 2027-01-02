@@ -3,32 +3,35 @@
 # SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2024 Vít Pelčák <vit@pelcak.org>
 # Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012, 2013.
 # SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2027 Libor Filípek <libor.filipek@gmail.com>
 #
 # SPDX-FileCopyrightText: 2025 Jan Papez (honyczek)
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2025-05-16 15:05+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"POT-Creation-Date: 2027-01-02 00:59+0000\n"
+"PO-Revision-Date: 2027-01-01 22:21+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Jan Drábek, Vít Pelčák, Petr Šimáček"
+msgstr "Jan Drábek,Vít Pelčák,Petr Šimáček,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "repli2dev@gmail.com, vit@pelcak.org, petr.simacek@gmail.com"
+msgstr ""
+"repli2dev@gmail.com,vit@pelcak.org,petr.simacek@gmail.com,libor."
+"filipek@gmail.com"
 
 #. i18n: file: data/layouts/editing.json
 #. i18n: file: data/layouts/editing_vertical.json
@@ -60,39 +63,40 @@ msgstr "Úrovně zvuku"
 #: data/effects/audiolevel.xml:5
 #, kde-format
 msgid "Compute the audio amplitude."
-msgstr ""
+msgstr "Vypočítat amplitudu zvuku."
 
 #: data/effects/audiolevel.xml:8
 #, kde-format
 msgid "Use IEC 60268-18 Scale "
-msgstr ""
+msgstr "Použít stupnici IEC 60268-18 "
 
 #: data/effects/audiolevelgraph.xml:4
 #, kde-format
 msgid "Audio Level Visualization Filter"
-msgstr ""
+msgstr "Filtr pro vizualizaci úrovně zvuku"
 
 #: data/effects/audiolevelgraph.xml:5
 #, kde-format
 msgid ""
 "An audio visualization filter that draws an audio level meter on the image."
 msgstr ""
+"Filtr pro vizualizaci zvuku, který na obrázek vykresluje měřič hlasitosti."
 
 #: data/effects/audiolevelgraph.xml:8 data/effects/audiospectrum.xml:9
 #: data/effects/gpsgraphic.xml:32
 #, kde-format
 msgid "Graph type"
-msgstr "Typ graf"
+msgstr "Typ grafu"
 
 #: data/effects/audiolevelgraph.xml:9
 #, kde-format
 msgid "The type of graph to display the levels."
-msgstr ""
+msgstr "Typ grafu pro zobrazení úrovní."
 
 #: data/effects/audiolevelgraph.xml:10
 #, kde-format
 msgid "Segment,Bar"
-msgstr ""
+msgstr "Segment,pás"
 
 #: data/effects/audiolevelgraph.xml:13 data/effects/audiospectrum.xml:14
 #: data/effects/audiowaveform.xml:7
@@ -107,7 +111,7 @@ msgstr "Barva pozadí"
 #: data/effects/audiolevelgraph.xml:14
 #, kde-format
 msgid "The background color to be applied to the entire frame."
-msgstr ""
+msgstr "Barva pozadí, která se má použít na celý snímek."
 
 #: data/effects/audiolevelgraph.xml:17
 #, kde-format
@@ -118,7 +122,7 @@ msgstr "Barvy přechodu 1"
 #: data/effects/audiolevelgraph.xml:26
 #, kde-format
 msgid "The color of the waveform gradient."
-msgstr ""
+msgstr "Barva přechodu vlnové křivky."
 
 #: data/effects/audiolevelgraph.xml:21
 #, kde-format
@@ -139,7 +143,7 @@ msgstr "Tloušťka čáry"
 #: data/effects/audiolevelgraph.xml:30
 #, kde-format
 msgid "The thickness of the bar or segments."
-msgstr ""
+msgstr "Tloušťka pásu nebo segmentů."
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #. i18n: ectx: property (text), widget (QTreeWidget, styleList)
@@ -154,7 +158,7 @@ msgstr "Úhel"
 #: data/effects/audiowaveform.xml:17
 #, kde-format
 msgid "The rotation angle to be applied to the waveform."
-msgstr ""
+msgstr "Úhel natočení, který má být aplikován na vlnovou křivku."
 
 #: data/effects/audiolevelgraph.xml:37 data/effects/audiospectrum.xml:30
 #: data/effects/audiowaveform.xml:20
@@ -178,7 +182,7 @@ msgstr "Obdélník"
 #: data/effects/audiolevelgraph.xml:38 data/effects/audiospectrum.xml:31
 #, kde-format
 msgid "Defines the rectangle that the waveform(s) should be drawn in."
-msgstr ""
+msgstr "Určuje obdélník, do kterého se mají vykreslit vlnové křivky."
 
 #: data/effects/audiolevelgraph.xml:41 data/effects/audiospectrum.xml:38
 #: data/effects/avfilter/avfilter_waveform.xml:20
@@ -189,7 +193,7 @@ msgstr "Zrcadlit"
 #: data/effects/audiolevelgraph.xml:42 data/effects/audiospectrum.xml:39
 #, kde-format
 msgid "Mirror the spectrum about the center of the rectangle."
-msgstr ""
+msgstr "Zrcadlově obrátit spektrum vzhledem ke středu obdélníku."
 
 #: data/effects/audiolevelgraph.xml:45 data/effects/audiospectrum.xml:42
 #: data/effects/frei0r/frei0r_slitscan0r.xml:28
@@ -202,7 +206,7 @@ msgstr "Obrátit směr"
 #: data/effects/audiolevelgraph.xml:46
 #, kde-format
 msgid "Draw the points starting with the right channel first."
-msgstr ""
+msgstr "Vykreslit body tak, že se začne nejprve s pravým kanálem."
 
 #: data/effects/audiolevelgraph.xml:49
 #, kde-format
@@ -212,12 +216,12 @@ msgstr "Orientace přechodu"
 #: data/effects/audiolevelgraph.xml:50
 #, kde-format
 msgid "Direction of the color gradient."
-msgstr ""
+msgstr "Směr barevného přechodu."
 
 #: data/effects/audiolevelgraph.xml:51
 #, kde-format
 msgid "Vertical,Horizontal"
-msgstr "Svislé,Vodorovné"
+msgstr "Svisle,Vodorovně"
 
 #: data/effects/audiolevelgraph.xml:54 data/kdenliveeffectscategory.rc:90
 #, kde-format
@@ -227,22 +231,22 @@ msgstr "Kanály"
 #: data/effects/audiolevelgraph.xml:55
 #, kde-format
 msgid "The number of channels to show."
-msgstr ""
+msgstr "Počet kanálů, které se mají zobrazit."
 
 #: data/effects/audiolevelgraph.xml:58
 #, kde-format
 msgid "Segment Gap"
-msgstr ""
+msgstr "Mezery mezi segmenty"
 
 #: data/effects/audiolevelgraph.xml:59
 #, kde-format
 msgid "The space in pixels between the segments."
-msgstr ""
+msgstr "Vzdálenost mezi segmenty v pixelech."
 
 #: data/effects/audiomap.xml:4 data/effects/audiomap.xml:5
 #, kde-format
 msgid "audiomap"
-msgstr ""
+msgstr "audiomapa"
 
 #: data/effects/audiomap.xml:8
 #, kde-format
@@ -331,16 +335,17 @@ msgstr "Filtr spektra zvuku"
 msgid ""
 "An audio visualization filter that draws an audio spectrum on the image."
 msgstr ""
+"Filtr pro vizualizaci zvuku, který na obrázek vykresluje zvukové spektrum."
 
 #: data/effects/audiospectrum.xml:10
 #, kde-format
 msgid "The type of graph to display the spectrum."
-msgstr ""
+msgstr "Typ grafu pro zobrazení spektra."
 
 #: data/effects/audiospectrum.xml:11
 #, kde-format
 msgid "Line,Bar"
-msgstr ""
+msgstr "Čára,pruh"
 
 #: data/effects/audiospectrum.xml:15
 #, kde-format
@@ -348,6 +353,7 @@ msgid ""
 "The background color to be applied to the entire frame. The default color is "
 "transparent."
 msgstr ""
+"Barva pozadí, která se použije na celý snímek. Výchozí barva je průhledná."
 
 #: data/effects/audiospectrum.xml:18 data/effects/gpstext.xml:80
 #, kde-format
@@ -357,7 +363,7 @@ msgstr "Barva písma"
 #: data/effects/audiospectrum.xml:19
 #, kde-format
 msgid "The color of the waveform."
-msgstr ""
+msgstr "Barva vlnové křivky."
 
 #: data/effects/audiospectrum.xml:23
 #, kde-format
@@ -384,12 +390,12 @@ msgstr "Vyplnění oblasti pod křivkou. Platí jen pro linkový graf."
 #: data/effects/audiospectrum.xml:43
 #, kde-format
 msgid "Draw the points starting with the highest frequency first."
-msgstr ""
+msgstr "Vykreslit body tak, že se začne od těch s nejvyšší frekvencí."
 
 #: data/effects/audiospectrum.xml:46
 #, kde-format
 msgid "Line Tension"
-msgstr ""
+msgstr "Napětí čáry"
 
 #: data/effects/audiospectrum.xml:47
 #, kde-format
@@ -399,6 +405,9 @@ msgid ""
 "Values < 0 and > 100 will cause loops in the lines. Only applies to line "
 "graph type."
 msgstr ""
+"Ovlivňuje míru zakřivení čáry interpolující mezi body. 0,0 = přímka mezi "
+"body. 100 = velmi zakřivené čáry mezi body. Hodnoty < 0 a > 100 způsobí "
+"vznik smyček v čarách. Platí pouze pro čárový graf."
 
 #: data/effects/audiospectrum.xml:50
 #, kde-format
@@ -411,6 +420,8 @@ msgid ""
 "The number of bands to draw in the spectrum. Each band shows up as a data "
 "point in the graph."
 msgstr ""
+"Počet pásem, která se mají vykreslit ve spektru. Každé pásmo se v grafu "
+"zobrazí jako datový bod."
 
 #: data/effects/audiospectrum.xml:54 data/effects/dance.xml:8
 #, kde-format
@@ -420,7 +431,7 @@ msgstr "Nízká frekvence"
 #: data/effects/audiospectrum.xml:55
 #, kde-format
 msgid "The low end of the frequency range to be used for the graph."
-msgstr ""
+msgstr "Dolní hranice frekvenčního rozsahu, který se má použít pro graf."
 
 #: data/effects/audiospectrum.xml:58 data/effects/dance.xml:11
 #, kde-format
@@ -430,7 +441,7 @@ msgstr "Vysoká frekvence"
 #: data/effects/audiospectrum.xml:59
 #, kde-format
 msgid "The high end of the frequency range to be used for the graph."
-msgstr ""
+msgstr "Horní hranice frekvenčního rozsahu, který se má použít pro graf."
 
 #: data/effects/audiospectrum.xml:62 data/effects/dance.xml:14
 #, kde-format
@@ -443,6 +454,8 @@ msgid ""
 "The minimum amplitude of sound that must occur within the frequency range to "
 "cause the value to be applied."
 msgstr ""
+"Minimální amplituda zvuku, která se musí vyskytnout v daném frekvenčním "
+"rozsahu, aby se daná hodnota uplatnila."
 
 #: data/effects/audiospectrum.xml:66 data/effects/dance.xml:44
 #, kde-format
@@ -459,6 +472,11 @@ msgid ""
 "performed as a sliding window so that the most recent samples are always "
 "transformed."
 msgstr ""
+"Počet vzorků, na kterých bude provedena FFT. Pokud je velikost okna menší "
+"než počet vzorků ve snímku, budou nadbytečné vzorky ignorovány. Pokud je "
+"velikost okna větší než počet vzorků ve snímku, budou do okna doplněny "
+"vzorky z předchozích snímků. Doplňování se provádí formou posuvného okna, "
+"takže jsou vždy transformovány nejnovější vzorky."
 
 #: data/effects/audiowave.xml:4
 #, kde-format
@@ -483,7 +501,7 @@ msgstr "Barva popředí"
 #: data/effects/audiowaveform.xml:26
 #, kde-format
 msgid "Channel to draw"
-msgstr ""
+msgstr "Kanál pro vykreslení"
 
 #: data/effects/audiowaveform.xml:27
 #, kde-format
@@ -552,17 +570,17 @@ msgstr "Vydání"
 #: data/effects/avfilter/acompressor.xml:23 data/effects/avfilter/agate.xml:26
 #, kde-format
 msgid "Make Up Gain"
-msgstr ""
+msgstr "Kompenzace zesílení"
 
 #: data/effects/avfilter/acompressor.xml:26 data/effects/avfilter/agate.xml:29
 #, kde-format
 msgid "Knee"
-msgstr ""
+msgstr "Koleno"
 
 #: data/effects/avfilter/acompressor.xml:29 data/effects/avfilter/agate.xml:36
 #, kde-format
 msgid "Link Type"
-msgstr ""
+msgstr "Typ odkazu"
 
 #: data/effects/avfilter/acompressor.xml:30 data/effects/avfilter/agate.xml:37
 #, kde-format
@@ -577,12 +595,12 @@ msgstr "Rozpoznání"
 #: data/effects/avfilter/acompressor.xml:34 data/effects/avfilter/agate.xml:33
 #, kde-format
 msgid "Peak,Rms"
-msgstr ""
+msgstr "Vrchol,Rms"
 
 #: data/effects/avfilter/acompressor.xml:37
 #, kde-format
 msgid "Sidechain Gain"
-msgstr ""
+msgstr "Zisk bočního řetězce"
 
 #: data/effects/avfilter/acompressor.xml:40
 #: data/effects/avfilter/avfilter_acrusher.xml:20
@@ -605,17 +623,17 @@ msgstr "Smíchat"
 #: data/effects/avfilter/aecho.xml:4
 #, kde-format
 msgid "Echo (avfilter)"
-msgstr ""
+msgstr "Echo (avfilter)"
 
 #: data/effects/avfilter/aecho.xml:5
 #, kde-format
 msgid "Add Echo"
-msgstr ""
+msgstr "Přidat echo"
 
 #: data/effects/avfilter/aecho.xml:11
 #, kde-format
 msgid "Output Gain"
-msgstr ""
+msgstr "Zesílení výstupu"
 
 #: data/effects/avfilter/aecho.xml:14
 #: data/effects/avfilter/avfilter_flanger.xml:8
@@ -640,12 +658,12 @@ msgstr "Zchátrání"
 #: data/effects/avfilter/agate.xml:4
 #, kde-format
 msgid "Gate (avfilter)"
-msgstr ""
+msgstr "Brána (avfilter)"
 
 #: data/effects/avfilter/agate.xml:5
 #, kde-format
 msgid "Audio Gate"
-msgstr ""
+msgstr "Zvuková brána"
 
 #: data/effects/avfilter/agate.xml:11
 #: data/effects/avfilter/avfilter_crossfeed.xml:16
@@ -659,12 +677,12 @@ msgstr "Rozsah"
 #: data/effects/avfilter/avfilter_acontrast.xml:4
 #, kde-format
 msgid "Simple Compressor/Expander"
-msgstr ""
+msgstr "Jednoduchý kompresor/expandér"
 
 #: data/effects/avfilter/avfilter_acontrast.xml:5
 #, kde-format
 msgid "Simple audio dynamic range compression/expansion filter."
-msgstr ""
+msgstr "Jednoduchý filtr pro kompresi/expanzi dynamického rozsahu zvuku."
 
 #: data/effects/avfilter/avfilter_acontrast.xml:8
 #: data/effects/avfilter/avfilter_ciescope.xml:32
@@ -678,12 +696,12 @@ msgstr "Kontrast"
 #: data/effects/avfilter/avfilter_acrusher.xml:4
 #, kde-format
 msgid "Crusher"
-msgstr ""
+msgstr "Crusher"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:5
 #, kde-format
 msgid "Reduce audio bit resolution."
-msgstr ""
+msgstr "Snížení rozlišení audio bitů."
 
 #: data/effects/avfilter/avfilter_acrusher.xml:8
 #: data/effects/avfilter/avfilter_alimiter.xml:8
@@ -713,7 +731,7 @@ msgstr "Omezení"
 #: data/effects/avfilter/avfilter_acrusher.xml:17
 #, kde-format
 msgid "Bit reduction"
-msgstr ""
+msgstr "Redukce bitů"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:23
 #: data/effects/avfilter/avfilter_apulsator.xml:14
@@ -740,12 +758,12 @@ msgstr "Režim"
 #: data/effects/avfilter/avfilter_histogram.xml:19
 #, kde-format
 msgid "Linear,Logarithmic"
-msgstr ""
+msgstr "Lineární,Logaritmické"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:27
 #, kde-format
 msgid "DC"
-msgstr ""
+msgstr "DC"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:30
 #, kde-format
@@ -755,23 +773,23 @@ msgstr "Vyhlazování"
 #: data/effects/avfilter/avfilter_acrusher.xml:33
 #, kde-format
 msgid "Sample reduction"
-msgstr ""
+msgstr "Redukce vzorku"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:36
 #, kde-format
 msgid "Enable LFO"
-msgstr ""
+msgstr "Povolit LFO"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:39
 #: data/effects/ladspa/ladspa_1438.xml:18
 #, kde-format
 msgid "LFO depth"
-msgstr ""
+msgstr "Hloubka LFO"
 
 #: data/effects/avfilter/avfilter_acrusher.xml:42
 #, kde-format
 msgid "LFO rate"
-msgstr ""
+msgstr "Frekvence LFO"
 
 #: data/effects/avfilter/avfilter_alimiter.xml:4
 #: data/effects/avfilter/avfilter_limiter.xml:4
@@ -783,27 +801,27 @@ msgstr "Omezovač"
 #: data/effects/avfilter/avfilter_aphaser.xml:5
 #, kde-format
 msgid "Audio lookahead limiter."
-msgstr ""
+msgstr "Zvukový omezovač s předběžným hodnocením."
 
 #: data/effects/avfilter/avfilter_alimiter.xml:23
 #, kde-format
 msgid "Enable ASC"
-msgstr ""
+msgstr "Povolit ASC"
 
 #: data/effects/avfilter/avfilter_alimiter.xml:26
 #, kde-format
 msgid "ASC level"
-msgstr ""
+msgstr "Úroveň ASC"
 
 #: data/effects/avfilter/avfilter_alimiter.xml:29
 #, kde-format
 msgid "Normalize to 0dB"
-msgstr ""
+msgstr "Normalizovat na 0 dB"
 
 #: data/effects/avfilter/avfilter_allpass.xml:4
 #, kde-format
 msgid "Allpass"
-msgstr ""
+msgstr "Všesměrový"
 
 #: data/effects/avfilter/avfilter_allpass.xml:5
 #, kde-format
@@ -812,6 +830,9 @@ msgid ""
 "all-pass filter changes the audio’s frequency to phase relationship without "
 "changing its frequency to amplitude relationship."
 msgstr ""
+"Použít dvoupólový všesměrový filtr s centrální frekvencí a šířkou pásma. "
+"Všesměrový filtr mění vztah mezi frekvencí a fází zvukového signálu, aniž by "
+"měnil vztah mezi frekvencí a amplitudou."
 
 #: data/effects/avfilter/avfilter_allpass.xml:8
 #: data/effects/avfilter/avfilter_bandpass.xml:8
@@ -824,7 +845,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_lowshelf.xml:8
 #, kde-format
 msgid "Central Frequency"
-msgstr ""
+msgstr "Centrální frekvence"
 
 #: data/effects/avfilter/avfilter_allpass.xml:11
 #: data/effects/avfilter/avfilter_bandpass.xml:14
@@ -845,7 +866,7 @@ msgstr "Metoda"
 #: data/effects/avfilter/avfilter_lowshelf.xml:12
 #, kde-format
 msgid "Hz,Q-Factor,Octave,Slope,kHz"
-msgstr ""
+msgstr "Hz,Q-faktor,oktáva,sklon,kHz"
 
 #: data/effects/avfilter/avfilter_allpass.xml:15
 #: data/effects/avfilter/avfilter_bandpass.xml:18
@@ -857,7 +878,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_lowshelf.xml:15
 #, kde-format
 msgid "Filter-width"
-msgstr ""
+msgstr "Šířka filtru"
 
 #: data/effects/avfilter/avfilter_allpass.xml:21
 #: data/effects/avfilter/avfilter_bandpass.xml:24
@@ -888,7 +909,7 @@ msgstr "Pořadí"
 #: data/effects/avfilter/avfilter_lowshelf.xml:22
 #, kde-format
 msgid "1,2"
-msgstr ""
+msgstr "1,2"
 
 #: data/effects/avfilter/avfilter_allpass.xml:28
 #: data/effects/avfilter/avfilter_bandpass.xml:27
@@ -899,10 +920,9 @@ msgstr ""
 #: data/effects/avfilter/avfilter_highshelf.xml:31
 #: data/effects/avfilter/avfilter_lowpass.xml:28
 #: data/effects/avfilter/avfilter_lowshelf.xml:31
-#, fuzzy, kde-format
-#| msgid "Transform"
+#, kde-format
 msgid "Transform Type"
-msgstr "Transformovat"
+msgstr "Typ transformace"
 
 #: data/effects/avfilter/avfilter_allpass.xml:29
 #: data/effects/avfilter/avfilter_bandpass.xml:28
@@ -916,6 +936,8 @@ msgstr "Transformovat"
 #, kde-format
 msgid "DI,DII,TDII,LATT,State Variable Filter (SVF),Zero Delay Filter (ZDF)"
 msgstr ""
+"DI,DII,TDII,LATT,filtr s proměnnou stavovou veličinou (SVF),filtr s nulovým "
+"zpožděním (ZDF)"
 
 #: data/effects/avfilter/avfilter_allpass.xml:32
 #: data/effects/avfilter/avfilter_bandpass.xml:31
@@ -926,10 +948,9 @@ msgstr ""
 #: data/effects/avfilter/avfilter_highshelf.xml:35
 #: data/effects/avfilter/avfilter_lowpass.xml:32
 #: data/effects/avfilter/avfilter_lowshelf.xml:35
-#, fuzzy, kde-format
-#| msgid "File Extension"
+#, kde-format
 msgid "Filter Precision"
-msgstr "Typ souboru"
+msgstr "Přesnost filtru"
 
 #: data/effects/avfilter/avfilter_allpass.xml:33
 #: data/effects/avfilter/avfilter_bandpass.xml:32
@@ -943,6 +964,8 @@ msgstr "Typ souboru"
 #, kde-format
 msgid "Auto,Signed 16-bit,Signed 32-bit,Float 32-bit,Float 64-bit"
 msgstr ""
+"Automaticky,podepsané 16-bit, podepsané 32-bit,s plovoucí desetinnou čárkou "
+"32-bit,s plovoucí desetinnou čárkou 64-bit"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:4
 #: data/effects/ladspa/ladspa_phaser.xml:4
@@ -953,53 +976,53 @@ msgstr "Rozkolísání"
 #: data/effects/avfilter/avfilter_aphaser.xml:14
 #, kde-format
 msgid "Delay in milliseconds"
-msgstr ""
+msgstr "Zpoždění v milisekundách"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:23
 #, kde-format
 msgid "Modulation type"
-msgstr ""
+msgstr "Typ modulace"
 
 #: data/effects/avfilter/avfilter_aphaser.xml:24
 #: data/effects/avfilter/avfilter_flanger.xml:30
 #, kde-format
 msgid "Triangular,Sinusoidal"
-msgstr ""
+msgstr "Trojúhelníkový,sinusový"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:4
 #, kde-format
 msgid "Pulsator"
-msgstr ""
+msgstr "Pulzátor"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:5
 #, kde-format
 msgid " Audio pulsator."
-msgstr ""
+msgstr " Zvukový pulzátor."
 
 #: data/effects/avfilter/avfilter_apulsator.xml:15
 #, kde-format
 msgid "sine,triangle,square,sawup,sawdown"
-msgstr ""
+msgstr "sinusový,trojúhelníkový,čtvercový,pilový vzestupný,pilový sestupný"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:18
 #, kde-format
 msgid "Modulation"
-msgstr ""
+msgstr "Modulace"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:21
 #, kde-format
 msgid "Offset L"
-msgstr ""
+msgstr "Posun L"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:24
 #, kde-format
 msgid "Offset R"
-msgstr ""
+msgstr "Posun R"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:27
 #, kde-format
 msgid "Pulse width"
-msgstr ""
+msgstr "Šířka impulzu"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:30
 #, kde-format
@@ -1009,7 +1032,7 @@ msgstr "Časování"
 #: data/effects/avfilter/avfilter_apulsator.xml:31
 #, kde-format
 msgid "bpm,ms,Hz"
-msgstr ""
+msgstr "bpm,ms,Hz"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:34
 #, kde-format
@@ -1024,67 +1047,68 @@ msgstr "Milisekundy"
 #: data/effects/avfilter/avfilter_apulsator.xml:40
 #, kde-format
 msgid "Frequency in Hz"
-msgstr ""
+msgstr "Frekvence v Hz"
 
 #: data/effects/avfilter/avfilter_apulsator.xml:41
 #, kde-format
 msgid "Only used if timing is set to hz."
-msgstr ""
+msgstr "Používá se pouze v případě, že je časování nastaveno na Hz."
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:4
 #, kde-format
 msgid "Adaptive Temporal Averaging Denoiser"
-msgstr ""
+msgstr "Adaptivní odšumovač s časovým průměrováním"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:5
 #, kde-format
 msgid "Apply an Adaptive Temporal Averaging Denoiser to the video input. "
 msgstr ""
+"Na vstupní video signál použít adaptivní odšumovač s časovým průměrováním. "
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:8
 #, kde-format
 msgid "A threshold for 1st plane"
-msgstr ""
+msgstr "Prahová hodnota A pro 1. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:11
 #, kde-format
 msgid "B threshold for 1st plane"
-msgstr ""
+msgstr "Prahová hodnota B pro 1. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:14
 #, kde-format
 msgid "A threshold for 2nd plane"
-msgstr ""
+msgstr "Prahová hodnota A pro 2. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:17
 #, kde-format
 msgid "B threshold for 2nd plane"
-msgstr ""
+msgstr "Prahová hodnota B pro 2. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:20
 #, kde-format
 msgid "A threshold for 3rd plane"
-msgstr ""
+msgstr "Prahová hodnota A pro 3. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:23
 #, kde-format
 msgid "B threshold for 3rd plane"
-msgstr ""
+msgstr "Prahová hodnota B pro 3. rovinu"
 
 #: data/effects/avfilter/avfilter_atadenoise.xml:26
 #, kde-format
 msgid "Number of frames for averaging"
-msgstr ""
+msgstr "Počet snímků pro výpočet průměru"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:4
 #, kde-format
 msgid "Average Blur"
-msgstr ""
+msgstr "Průměrné rozostření"
 
 #: data/effects/avfilter/avfilter_avgblur.xml:5
 #, kde-format
 msgid "Apply average blur filter. "
-msgstr ""
+msgstr "Použít filtr průměrného rozostření. "
 
 #: data/effects/avfilter/avfilter_avgblur.xml:8
 #, kde-format
@@ -1114,29 +1138,28 @@ msgstr "Velikost Y"
 #: data/effects/avfilter/avfilter_vaguedenoiser.xml:26
 #, kde-format
 msgid "Planes"
-msgstr ""
+msgstr "Roviny"
 
+# Nedávat čárky, rozděluje se to podle nich do rozbalovacího seznamu.
 #: data/effects/avfilter/avfilter_avgblur.xml:15
 #, kde-format
 msgid "Alpha,Y,U,V,Red,Green,Blue,All"
-msgstr ""
+msgstr "Alfa,Y,U,V,červená,zelená,modrá,vše"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:4
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgid "Background Key"
-msgstr "Pozadí"
+msgstr "Klíč pozadí"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:5
 #, kde-format
 msgid "Turns a static background into transparency"
-msgstr ""
+msgstr "Změní statické pozadí na průhledné"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:9
-#, fuzzy, kde-format
-#| msgid "Change threshold"
+#, kde-format
 msgid "Set the scene change threshold"
-msgstr "Změnit práh"
+msgstr "Nastavit prahovou hodnotu pro změnu scény"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:12
 #: data/effects/avfilter/avfilter_chromahold.xml:12
@@ -1148,10 +1171,9 @@ msgid "Similarity"
 msgstr "Podobnost"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:13
-#, fuzzy, kde-format
-#| msgid "Similarity"
+#, kde-format
 msgid "Set the similarity"
-msgstr "Podobnost"
+msgstr "Nastavit míru podobnosti"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:16
 #: data/effects/avfilter/avfilter_chromahold.xml:17
@@ -1161,18 +1183,17 @@ msgstr "Podobnost"
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:18 data/effects/hsl_range.xml:16
 #, kde-format
 msgid "Blend"
-msgstr "Mísení"
+msgstr "Prolnutí"
 
 #: data/effects/avfilter/avfilter_backgroundkey.xml:17
-#, fuzzy, kde-format
-#| msgid "Failed to filter source."
+#, kde-format
 msgid "Set the blend value"
-msgstr "Nelze filtrovat zdroj."
+msgstr "Nastavit hodnotu prolnutí"
 
 #: data/effects/avfilter/avfilter_bandpass.xml:4
 #, kde-format
 msgid "Band-pass"
-msgstr ""
+msgstr "Pásmová propust"
 
 #: data/effects/avfilter/avfilter_bandpass.xml:5
 #, kde-format
@@ -1182,17 +1203,20 @@ msgid ""
 "gain = Q) instead of the default: constant 0dB peak gain. The filter roll "
 "off at 6dB per octave (20dB per decade). "
 msgstr ""
+"Použít dvoupólový Butterworthův pásmový filtr se střední frekvencí a šířkou "
+"pásma (bod 3 dB). Volba CSG nastaví konstantní zisk v okrajových oblastech "
+"(špičkový zisk = Q) namísto výchozího nastavení: konstantní špičkový zisk 0 "
+"dB. Filtr má pokles 6 dB na oktávu (20 dB na dekádu). "
 
 #: data/effects/avfilter/avfilter_bandpass.xml:11
-#, fuzzy, kde-format
-#| msgid "Start Gain"
+#, kde-format
 msgid "Constant Skirt Gain"
-msgstr "Začátek zesílení"
+msgstr "Konstantní zesílení na okrajích pásma"
 
 #: data/effects/avfilter/avfilter_bandreject.xml:4
 #, kde-format
 msgid "Band-Reject"
-msgstr ""
+msgstr "Pásmové potlačení"
 
 #: data/effects/avfilter/avfilter_bandreject.xml:5
 #, kde-format
@@ -1201,6 +1225,9 @@ msgid ""
 "(3dB-point) band-width. The filter roll off at 6dB per octave (20dB per "
 "decade)."
 msgstr ""
+"Použít dvoupólový Butterworthův pásmově potlačující filtr s centrální "
+"frekvencí a šířkou pásma (v bodě 3 dB). Filtr má pokles 6 dB na oktávu (20 "
+"dB na dekádu)."
 
 #: data/effects/avfilter/avfilter_bass.xml:4
 #, kde-format
@@ -1214,6 +1241,9 @@ msgid ""
 "shelving filter with a response similar to that of a standard hi-fi’s tone-"
 "controls. This is also known as shelving equalisation (EQ)"
 msgstr ""
+"Zesílit nebo potlačit nízké frekvence zvuku pomocí dvoupólového policového "
+"filtru s charakteristikou podobnou standardním tónovým ovládacím prvkům hi-"
+"fi systémů. Tento postup se také nazývá policová ekvalizace (EQ)."
 
 #: data/effects/avfilter/avfilter_bass.xml:8
 #: data/effects/avfilter/avfilter_compand.xml:20
@@ -1253,37 +1283,37 @@ msgstr "Zesílení"
 #: data/effects/avfilter/avfilter_lowshelf.xml:21
 #, kde-format
 msgid "Poles"
-msgstr ""
+msgstr "Póly"
 
 #: data/effects/avfilter/avfilter_bilateral.xml:4
 #, kde-format
 msgid "Bilateral"
-msgstr ""
+msgstr "Oboustranný"
 
 #: data/effects/avfilter/avfilter_bilateral.xml:5
 #, kde-format
 msgid "Apply bilateral filter, spatial smoothing while preserving edges."
-msgstr ""
+msgstr "Použít oboustranný filtr, prostorové vyhlazení se zachováním hran."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:8
 #, kde-format
 msgid "Spatial sigma"
-msgstr ""
+msgstr "Prostorová sigma"
 
 #: data/effects/avfilter/avfilter_bilateral.xml:9
 #, kde-format
 msgid "Set sigma of gaussian function to calculate spatial weight."
-msgstr ""
+msgstr "Nastavit hodnotu sigma gaussovy funkce pro výpočet prostorové váhy."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:12
 #, kde-format
 msgid "Range sigma"
-msgstr ""
+msgstr "Rozsah sigma"
 
 #: data/effects/avfilter/avfilter_bilateral.xml:13
 #, kde-format
 msgid "Set sigma of gaussian function to calculate range weight."
-msgstr ""
+msgstr "Nastavit hodnotu sigma gaussovy funkce pro výpočet váhy rozsahu."
 
 #: data/effects/avfilter/avfilter_bilateral.xml:17
 #: data/effects/avfilter/avfilter_cas.xml:13
@@ -1293,12 +1323,12 @@ msgstr ""
 #: data/effects/avfilter/avfilter_oscilloscope.xml:46
 #, kde-format
 msgid "None,Y,U,YU,V,YV,UV,All"
-msgstr ""
+msgstr "Nic,Y,U,YU,V,YV,UV,vše"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:4
 #, kde-format
 msgid "Planes Blur"
-msgstr ""
+msgstr "Rozostření plochy"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:5
 #, kde-format
@@ -1306,83 +1336,85 @@ msgid ""
 "Set an expression for the box radius in pixels used for blurring the "
 "corresponding input plane."
 msgstr ""
+"Nastavit výraz pro poloměr rámečku v pixelech, který se použije k rozostření "
+"příslušné vstupní plochy."
 
 #: data/effects/avfilter/avfilter_boxblur.xml:8
 #: data/effects/avfilter/avfilter_sab.xml:8
 #, kde-format
 msgid "Luma Radius"
-msgstr ""
+msgstr "Poloměr luma"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:9
 #, kde-format
 msgid "Radius of the luma blurring box"
-msgstr ""
+msgstr "Poloměr oblasti rozostření luma"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:12
 #, kde-format
 msgid "Luma Power"
-msgstr ""
+msgstr "Síla luma"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:13
 #, kde-format
 msgid "How many times should the boxblur be applied to luma"
-msgstr ""
+msgstr "Kolikrát by se měl na luma aplikovat efekt rozostření"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:16
 #: data/effects/avfilter/avfilter_sab.xml:17
 #, kde-format
 msgid "Chroma Radius"
-msgstr ""
+msgstr "Poloměr barevnosti"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:17
 #, kde-format
 msgid "Radius of the chroma blurring box"
-msgstr ""
+msgstr "Poloměr oblasti rozostření barevnosti"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:20
 #, kde-format
 msgid "Chroma Power"
-msgstr ""
+msgstr "Síla barevnosti"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:21
 #, kde-format
 msgid "How many times should the boxblur be applied to chroma"
-msgstr ""
+msgstr "Kolikrát by se měl na barevnost aplikovat efekt rozostření"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:24
 #, kde-format
 msgid "Alpha Radius"
-msgstr ""
+msgstr "Poloměr alfa"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:25
 #, kde-format
 msgid "Radius of the alpha blurring box"
-msgstr ""
+msgstr "Poloměr oblasti rozostření alfa"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:28
 #, kde-format
 msgid "Alpha Power"
-msgstr ""
+msgstr "Síla alfa"
 
 #: data/effects/avfilter/avfilter_boxblur.xml:29
 #, kde-format
 msgid "How many times should the boxblur be applied to alpha"
-msgstr ""
+msgstr "Kolikrát by se měl na alfa aplikovat efekt rozostření"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:4
 #, kde-format
 msgid "Stereo to binaural"
-msgstr ""
+msgstr "Stereo na binaurální"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:5
 #, kde-format
 msgid "Bauer stereo to binaural transformation."
-msgstr ""
+msgstr "Bauerova transformace ze stereofonního signálu na binaurální."
 
 #: data/effects/avfilter/avfilter_bs2b.xml:8
 #, kde-format
 msgid "Pre-defined crossfeed level"
-msgstr ""
+msgstr "Přednastavená úroveň křížového přenosu"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:9
 #, kde-format
@@ -1390,21 +1422,23 @@ msgid ""
 "Default level (fcut=700 feed=50),Chu Moy circuit (fcut=700 feed=60),Jan "
 "Meier circuit (fcut=650 feed=95)"
 msgstr ""
+"Výchozí úroveň (fcut=700, feed=50), okruh Chu Moy (fcut=700, feed=60), okruh "
+"Jan Meier (fcut=650, feed=95)"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:12
 #, kde-format
 msgid "Lowpass Cut frequency"
-msgstr ""
+msgstr "Mezní frekvence dolnopásmového filtru"
 
 #: data/effects/avfilter/avfilter_bs2b.xml:15
 #, kde-format
 msgid "Feed level"
-msgstr ""
+msgstr "Úroveň zdroje"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:4
 #, kde-format
 msgid "Bob Weaver Deinterlacer"
-msgstr ""
+msgstr "Odstraňovač prokládání Bob Weaver"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:5
 #, kde-format
@@ -1412,11 +1446,13 @@ msgid ""
 "Motion adaptive deinterlacing based on yadif with the use of w3fdif and "
 "cubic interpolation algorithms. "
 msgstr ""
+"Adaptivní odstraňování prokládání na základě algoritmu yadif s využitím "
+"algoritmů w3fdif a kubické interpolace. "
 
 #: data/effects/avfilter/avfilter_bwdif.xml:9
 #, kde-format
 msgid "Send frame,Send field"
-msgstr ""
+msgstr "Odeslat snímek,Odeslat pole"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:12
 #: data/effects/avfilter/avfilter_yadif.xml:12
@@ -1427,29 +1463,31 @@ msgstr "Parita"
 #: data/effects/avfilter/avfilter_bwdif.xml:13
 #, kde-format
 msgid "Top field first,Bottomfield first,Auto"
-msgstr ""
+msgstr "Nejprve horní pole,nejprve dolní pole,automaticky"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:16
 #: data/effects/avfilter/avfilter_yadif.xml:16
 #, kde-format
 msgid "Deinterlace"
-msgstr "Zrušit proklad"
+msgstr "Odstranit prokládání"
 
 #: data/effects/avfilter/avfilter_bwdif.xml:17
 #: data/effects/avfilter/avfilter_yadif.xml:17
 #, kde-format
 msgid "Deint all frames,Deint interlaced frames only"
 msgstr ""
+"Odstranit prokládání u všech snímků,odstranit prokládání pouze u "
+"prokládaných snímků"
 
 #: data/effects/avfilter/avfilter_cas.xml:4
 #, kde-format
 msgid "Contrast Adaptive Sharpen"
-msgstr ""
+msgstr "Adaptivní kontrastní zaostření"
 
 #: data/effects/avfilter/avfilter_cas.xml:5
 #, kde-format
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
-msgstr ""
+msgstr "Na video proud použít filtr Adaptivní kontrastní zaostření."
 
 #: data/effects/avfilter/avfilter_cas.xml:8
 #: data/effects/avfilter/avfilter_crossfeed.xml:10
@@ -1471,17 +1509,19 @@ msgstr "Síla"
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
 msgid "Set the sharpening strength."
-msgstr ""
+msgstr "Nastavit intenzitu zaostření."
 
 #: data/effects/avfilter/avfilter_chromahold.xml:4
 #, kde-format
 msgid "Chroma Hold"
-msgstr "Podržení Chromy"
+msgstr "Podržení barevnosti"
 
 #: data/effects/avfilter/avfilter_chromahold.xml:5
 #, kde-format
 msgid "Remove all color information for all colors except for certain one. "
 msgstr ""
+"Odstranit všechny informace o barvách u všech barev s výjimkou jedné "
+"konkrétní. "
 
 #: data/effects/avfilter/avfilter_chromahold.xml:8
 #: data/effects/avfilter/avfilter_colorhold.xml:8 data/effects/chroma.xml:8
@@ -1493,7 +1533,7 @@ msgstr "Barevný klíč"
 #: data/effects/avfilter/avfilter_chromahold.xml:9
 #, kde-format
 msgid "The color which will not be replaced with neutral chroma"
-msgstr ""
+msgstr "Barva, která nebude nahrazena neutrální barevností"
 
 #: data/effects/avfilter/avfilter_chromahold.xml:14
 #, kde-format
@@ -1501,6 +1541,9 @@ msgid ""
 "Similarity percentage with the select color<br>\n"
 "        0.01 matches only the exact key color, while 1.0 matches everything."
 msgstr ""
+"Procento podobnosti s vybranou barvou <br>\n"
+"        Hodnota 0,01 odpovídá pouze přesné klíčové barvě, zatímco hodnota "
+"1,0 odpovídá všem barvám."
 
 #: data/effects/avfilter/avfilter_chromahold.xml:19
 #, kde-format
@@ -1509,61 +1552,65 @@ msgid ""
 "<br>\n"
 "        Higher values result in more preserved color."
 msgstr ""
+"Procento prolnutí. Hodnota 0,0 nastaví pixely buď zcela šedé, nebo vůbec ne "
+"šedé.<br>\n"
+"        Čím vyšší hodnota, tím více se zachová původní barva."
 
 #: data/effects/avfilter/avfilter_chromahold.xml:22
 #, kde-format
 msgid "YUV color"
-msgstr ""
+msgstr "Barevný prostor YUV"
 
 #: data/effects/avfilter/avfilter_chromahold.xml:23
 #, kde-format
 msgid "Select this if the clip has YUV data instead of RGB."
 msgstr ""
+"Tuto možnost vyberte, pokud klip obsahuje data ve formátu YUV namísto RGB."
 
 #: data/effects/avfilter/avfilter_chromanr.xml:4
 #, kde-format
 msgid "Chroma Noise Reduction"
-msgstr ""
+msgstr "Redukce šumu barevnosti"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:5
 #, kde-format
 msgid "Reduce chrominance noise."
-msgstr ""
+msgstr "Snížit chrominanční šum."
 
 #: data/effects/avfilter/avfilter_chromanr.xml:8
 #, kde-format
 msgid "Y+U+V Threshold"
-msgstr ""
+msgstr "Prahová hodnota Y+U+V"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:11
 #, kde-format
 msgid "Horizontal size"
-msgstr ""
+msgstr "Vodorovná velikost"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:14
 #, kde-format
 msgid "Vertical size"
-msgstr ""
+msgstr "Svislá velikost"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:17
 #, kde-format
 msgid "Horizontal step"
-msgstr ""
+msgstr "Vodorovný stupeň"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:20
 #, kde-format
 msgid "Y threshold"
-msgstr ""
+msgstr "Prahová hodnota Y"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:23
 #, kde-format
 msgid "U threshold"
-msgstr ""
+msgstr "Prahová hodnota U"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:26
 #, kde-format
 msgid "V threshold"
-msgstr ""
+msgstr "Prahová hodnota V"
 
 #: data/effects/avfilter/avfilter_chromanr.xml:29
 #, kde-format
@@ -1573,37 +1620,37 @@ msgstr "Vzdálenost"
 #: data/effects/avfilter/avfilter_chromanr.xml:30
 #, kde-format
 msgid "Manhattan,Euclidean"
-msgstr ""
+msgstr "Manhattan,euklidovský"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:4
 #, kde-format
 msgid "Chroma Shift"
-msgstr ""
+msgstr "Posun barevnosti"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:5
 #, kde-format
 msgid "Shift chroma pixels horizontally and/or vertically. "
-msgstr ""
+msgstr "Posunout pixely barev vodorovně a/nebo svisle. "
 
 #: data/effects/avfilter/avfilter_chromashift.xml:8
 #, kde-format
 msgid "Blue horizontal shift"
-msgstr ""
+msgstr "Modrý vodorovný posun"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:11
 #, kde-format
 msgid "Blue vertical shift"
-msgstr ""
+msgstr "Modrý svislý posun"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:14
 #, kde-format
 msgid "Red horizontal shift"
-msgstr ""
+msgstr "Červený vodorovný posun"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:17
 #, kde-format
 msgid "Red vertical shift"
-msgstr ""
+msgstr "Červený svislý posun"
 
 #: data/effects/avfilter/avfilter_chromashift.xml:20
 #: data/effects/frei0r/frei0r_select0r.xml:32
@@ -1617,28 +1664,27 @@ msgstr "Režim hrany"
 #: data/effects/avfilter/avfilter_rgbashift.xml:33
 #, kde-format
 msgid "Smear,Wrap"
-msgstr ""
+msgstr "Rozetřít,zabalit"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:4
 #, kde-format
 msgid "CIE Scope"
-msgstr ""
+msgstr "Rozsah působnosti CIE"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:5
 #, kde-format
 msgid "Display CIE color diagram with pixels overlaid onto it"
-msgstr ""
+msgstr "Zobrazit barevný diagram CIE s překryvnými pixely"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:8
 #, kde-format
 msgid "Color System"
-msgstr ""
+msgstr "Barevný systém"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:9
-#, fuzzy, kde-format
-#| msgid "Select border color"
+#, kde-format
 msgid "Select the color system"
-msgstr "Vybrat barvu čáry"
+msgstr "Vyberte barevný systém"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:10
 #: data/effects/avfilter/avfilter_ciescope.xml:20
@@ -1647,32 +1693,33 @@ msgid ""
 "NTSC,BT.470M,EBU,BT.470BG,SMPTE,BT.240M,Apple,Wide RGB,CIE 1931,HD TV,Rec. "
 "709,UHD TV,Rec. 2020,DCI-P3"
 msgstr ""
+"NTSC,BT.470M,EBU,BT.470BG,SMPTE,BT.240M,Apple,Wide RGB,CIE 1931,HD TV,Rec. "
+"709,UHD TV,Rec. 2020,DCI-P3"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:13
 #, kde-format
 msgid "CIE System"
-msgstr ""
+msgstr "Systém CIE"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:14
-#, fuzzy, kde-format
-#| msgid "Select border color"
+#, kde-format
 msgid "Select the CIE color space"
-msgstr "Vybrat barvu čáry"
+msgstr "Vyberte barevný prostor CIE"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:15
 #, kde-format
 msgid "xyY,UCS,LUV"
-msgstr ""
+msgstr "xyY,UCS,LUV"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:18
 #, kde-format
 msgid "Gamuts to Draw"
-msgstr ""
+msgstr "Gamuty k vykreslení"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:19
 #, kde-format
 msgid "Set what gamuts to draw"
-msgstr ""
+msgstr "Nastavit, které gamuty se mají vykreslit"
 
 #. i18n: Filesize
 #. i18n: Filesize
@@ -1693,10 +1740,9 @@ msgid "Size"
 msgstr "Velikost"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:24
-#, fuzzy, kde-format
-#| msgid "Set the shape color of the second detected face."
+#, kde-format
 msgid "Set the size of the scope on screen"
-msgstr "Nastavit barvu útvaru u druhé detekované tváře."
+msgstr "Nastavit velikost rozsahu na obrazovce"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:27
 #: data/effects/avfilter/avfilter_crystalizer.xml:9
@@ -1716,6 +1762,8 @@ msgid ""
 "Set the intensity used to<br>\n"
 "       \tmap input pixel values to CIE diagram"
 msgstr ""
+"Nastavit použitou intenzitu na <br>\n"
+"       \tmapování hodnot vstupních pixelů na diagram CIE"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:34
 #, kde-format
@@ -1723,46 +1771,51 @@ msgid ""
 "Set contrast used to draw<br>\n"
 "       \ttongue colors that are out of active color system gamut"
 msgstr ""
+"Nastavit kontrast používaný při vykreslování<br>\n"
+"       \tbarev jazyka, které leží mimo barevný prostor aktivního barevného "
+"systému"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:37
 #, kde-format
 msgid "Display Correct Gamma"
-msgstr ""
+msgstr "Zobrazit správnou hodnotu gama"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:38
 #, kde-format
 msgid "Correct gamma displayed on scope, by default enabled"
-msgstr ""
+msgstr "Správné zobrazení gama na osciloskopu, ve výchozím nastavení zapnuto"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:41
 #, kde-format
 msgid "Show White Point"
-msgstr ""
+msgstr "Zobrazit bílý bod"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:42
 #, kde-format
 msgid "Show white point on CIE diagram, by default disabled"
-msgstr ""
+msgstr "Zobrazit bílý bod na diagramu CIE, ve výchozím nastavení vypnuto"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:45
 #, kde-format
 msgid "Input Gamma"
-msgstr ""
+msgstr "Vstupní gama"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:46
 #, kde-format
 msgid "Set input gamma. Used only with XYZ input color space."
 msgstr ""
+"Nastavit vstupní hodnotu gama. Používá se pouze u vstupního barevného "
+"prostoru XYZ."
 
 #: data/effects/avfilter/avfilter_ciescope.xml:49
 #, kde-format
 msgid "Fill with CIE Colors"
-msgstr ""
+msgstr "Vyplnit barvami CIE"
 
 #: data/effects/avfilter/avfilter_ciescope.xml:50
 #, kde-format
 msgid "Fill with CIE colors. By default is enabled."
-msgstr ""
+msgstr "Vyplnit barvami CIE. Ve výchozím nastavení je zapnuto."
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:4
 #, kde-format
@@ -1774,63 +1827,65 @@ msgstr "Vyvážení barev"
 msgid ""
 "Modify intensity of primary colors (red, green and blue) of input frames. "
 msgstr ""
+"Upravit intenzitu základních barev (červené, zelené a modré) vstupních "
+"snímků. "
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:8
 #, kde-format
 msgid "Red Shadow"
-msgstr ""
+msgstr "Červený stín"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:11
 #, kde-format
 msgid "Green Shadow"
-msgstr ""
+msgstr "Zelený stín"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:14
 #, kde-format
 msgid "Blue Shadow"
-msgstr ""
+msgstr "Modrý stín"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:17
 #, kde-format
 msgid "Red Midtones"
-msgstr ""
+msgstr "Červené střední tóny"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:20
 #, kde-format
 msgid "Green Midtones"
-msgstr ""
+msgstr "Zelené střední tóny"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:23
 #, kde-format
 msgid "Blue Midtones"
-msgstr ""
+msgstr "Modré střední tóny"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:26
 #, kde-format
 msgid "Red Highlights"
-msgstr ""
+msgstr "Červené zvýraznění"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:29
 #, kde-format
 msgid "Green Highlights"
-msgstr ""
+msgstr "Zelené zvýraznění"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:32
 #, kde-format
 msgid "Blue Highlights"
-msgstr ""
+msgstr "Modré zvýraznění"
 
 #: data/effects/avfilter/avfilter_colorbalance.xml:35
 #: data/effects/avfilter/avfilter_colortemperature.xml:17
 #: data/effects/avfilter/avfilter_huesaturation.xml:31
 #, kde-format
 msgid "Preserve lightness"
-msgstr ""
+msgstr "Zachovat lehkost"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:4
 #, kde-format
 msgid "Color Channel Mixer"
-msgstr ""
+msgstr "Směšovač barevných kanálů"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:5
 #, kde-format
@@ -1838,11 +1893,13 @@ msgid ""
 "Modifies a color channel by adding the values associated to the other "
 "channels of the same pixels"
 msgstr ""
+"Upraví barevný kanál přidáním hodnot přiřazených ostatním kanálům týchž "
+"pixelů"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:8
 #, kde-format
 msgid "Red-Red"
-msgstr ""
+msgstr "Červená-Červená"
 
 #: data/effects/avfilter/avfilter_colorchannelmixer.xml:11
 #, kde-format
@@ -1892,47 +1949,47 @@ msgstr "Barevný kontrast"
 #: data/effects/avfilter/avfilter_colorcontrast.xml:5
 #, kde-format
 msgid "Adjust color contrast between RGB components."
-msgstr ""
+msgstr "Upravit barevný kontrast mezi složkami RGB."
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:8
 #, kde-format
 msgid "Red-Cyan contrast"
-msgstr ""
+msgstr "Kontrast červená-azurová"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:11
 #, kde-format
 msgid "Green-Magenta contrast"
-msgstr ""
+msgstr "Kontrast zelená-purpurová"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:14
 #, kde-format
 msgid "Blue-Yellow contrast"
-msgstr ""
+msgstr "Kontrast modrá-žlutá"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:17
 #, kde-format
 msgid "Red-Cyan weight"
-msgstr ""
+msgstr "Váha červená-azurová"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:20
 #, kde-format
 msgid "Green-Magenta weight"
-msgstr ""
+msgstr "Váha zelená-purpurová"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:23
 #, kde-format
 msgid "Blue-Yellow weight"
-msgstr ""
+msgstr "Váha modrá-žlutá"
 
 #: data/effects/avfilter/avfilter_colorcontrast.xml:26
 #, kde-format
 msgid "Preserving lightness"
-msgstr ""
+msgstr "Zachování lehkosti"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:4
 #, kde-format
 msgid "Color Correct"
-msgstr ""
+msgstr "Korekce barev"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:5
 #, kde-format
@@ -1940,26 +1997,28 @@ msgid ""
 "Adjust color white balance selectively for blacks and whites.This filter "
 "operates in YUV colorspace."
 msgstr ""
+"Selektivně upravit vyvážení bílé pro černé a bílé tóny. Tento filtr pracuje "
+"v barevném prostoru YUV."
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:8
 #, kde-format
 msgid "Red shadow spot"
-msgstr ""
+msgstr "Červená stínová oblast"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:11
 #, kde-format
 msgid "Blue shadow spot"
-msgstr ""
+msgstr "Modrá stínová oblast"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:14
 #, kde-format
 msgid "Red highlight spot"
-msgstr ""
+msgstr "Červeně zvýrazněná oblast"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:17
 #, kde-format
 msgid "Blue highlight spot"
-msgstr ""
+msgstr "Modře zvýrazněná oblast"
 
 # Viz saturation
 #: data/effects/avfilter/avfilter_colorcorrect.xml:20
@@ -1980,33 +2039,35 @@ msgstr "Nasycení"
 #: data/effects/avfilter/avfilter_colorcorrect.xml:23
 #, kde-format
 msgid "Analyze mode"
-msgstr ""
+msgstr "Režim analýzy"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:24
 #, kde-format
 msgid "Manual,Average,Minimax,Median"
-msgstr ""
+msgstr "Manuální,průměr,minimax,medián"
 
 #: data/effects/avfilter/avfilter_colorhold.xml:4
 #, kde-format
 msgid "Color Hold"
-msgstr ""
+msgstr "Podržení barvy"
 
 #: data/effects/avfilter/avfilter_colorhold.xml:5
 #, kde-format
 msgid ""
 "Remove all color information for all RGB colors except for certain one. "
 msgstr ""
+"Odstranit všechny barevné informace pro všechny barvy RGB s výjimkou jedné "
+"konkrétní barvy. "
 
 #: data/effects/avfilter/avfilter_colorize.xml:4
 #, kde-format
 msgid "Color Overlay"
-msgstr ""
+msgstr "Barevný překryv"
 
 #: data/effects/avfilter/avfilter_colorize.xml:5
 #, kde-format
 msgid "Overlay a solid color on the video stream with mixing feature."
-msgstr ""
+msgstr "Pomocí funkce prolínání překrýt video proud jednobarevným pozadím."
 
 #: data/effects/avfilter/avfilter_colorize.xml:8
 #: data/effects/avfilter/avfilter_hsvhold.xml:8
@@ -2027,72 +2088,72 @@ msgstr "Jas"
 #: data/effects/avfilter/avfilter_colorlevels.xml:4
 #, kde-format
 msgid "Color levels"
-msgstr ""
+msgstr "Úrovně barev"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:5
 #, kde-format
 msgid "Adjust video input frames using levels. "
-msgstr ""
+msgstr "Nastavit snímky video vstupu pomocí úrovní. "
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:8
 #, kde-format
 msgid "Red black input"
-msgstr ""
+msgstr "Červeno-černý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:11
 #, kde-format
 msgid "Red white input"
-msgstr ""
+msgstr "Červeno-bílý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:14
 #, kde-format
 msgid "Red black output"
-msgstr ""
+msgstr "Červeno-černý výstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:17
 #, kde-format
 msgid "Red white output"
-msgstr ""
+msgstr "Červeno-bílý výstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:20
 #, kde-format
 msgid "Green black input"
-msgstr ""
+msgstr "Zeleno-černý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:23
 #, kde-format
 msgid "Green white input"
-msgstr ""
+msgstr "Zeleno-bílý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:26
 #, kde-format
 msgid "Green black output"
-msgstr ""
+msgstr "Zeleno-černý výstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:29
 #, kde-format
 msgid "Green white output"
-msgstr ""
+msgstr "Zeleno-bílý výstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:32
 #, kde-format
 msgid "Blue black input"
-msgstr ""
+msgstr "Modro-černý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:35
 #, kde-format
 msgid "Blue white input"
-msgstr ""
+msgstr "Modro-bílý vstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:38
 #, kde-format
 msgid "Blue black output"
-msgstr ""
+msgstr "Modro-černý výstup"
 
 #: data/effects/avfilter/avfilter_colorlevels.xml:41
 #, kde-format
 msgid "Blue white output"
-msgstr ""
+msgstr "Modro-bílý výstup"
 
 #: data/effects/avfilter/avfilter_colormatrix.xml:4
 #, kde-format
@@ -2102,7 +2163,7 @@ msgstr "Matice barev"
 #: data/effects/avfilter/avfilter_colormatrix.xml:5
 #, kde-format
 msgid "Convert color matrix."
-msgstr ""
+msgstr "Převést barevnou matici."
 
 #: data/effects/avfilter/avfilter_colormatrix.xml:8
 #, kde-format
@@ -2338,7 +2399,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_compand.xml:24
 #, kde-format
 msgid "Initial volume"
-msgstr ""
+msgstr "Počáteční hlasitost"
 
 #: data/effects/avfilter/avfilter_compand.xml:25
 #, kde-format
@@ -2601,7 +2662,7 @@ msgstr "Zobrazit osy"
 #: src/widgets/geometrywidget.cpp:180
 #, kde-format
 msgid "Opacity"
-msgstr "Krytí"
+msgstr "Průhlednost"
 
 #: data/effects/avfilter/avfilter_datascope.xml:32 data/effects/timer.xml:56
 #, kde-format
@@ -2728,7 +2789,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_deblock.xml:12
 #, kde-format
 msgid "Block size"
-msgstr ""
+msgstr "Velikost bloku"
 
 #: data/effects/avfilter/avfilter_deband.xml:4
 #, kde-format
@@ -2809,7 +2870,7 @@ msgstr ""
 #: data/effects/tracker.xml:31
 #, kde-format
 msgid "Blur"
-msgstr "Rozostření "
+msgstr "Rozostření"
 
 #: data/effects/avfilter/avfilter_deband.xml:40
 #, kde-format
@@ -2847,7 +2908,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_deblock.xml:8
 #, kde-format
 msgid "Filter strength"
-msgstr ""
+msgstr "Síla filtru"
 
 #: data/effects/avfilter/avfilter_deblock.xml:9
 #, kde-format
@@ -2978,7 +3039,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_deflate.xml:4
 #, kde-format
 msgid "Deflate"
-msgstr ""
+msgstr "Deflate"
 
 #: data/effects/avfilter/avfilter_deflate.xml:5
 #, kde-format
@@ -3080,7 +3141,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_despill.xml:9
 #, kde-format
 msgid "Green,Blue"
-msgstr ""
+msgstr "Zelená, modrá"
 
 #: data/effects/avfilter/avfilter_despill.xml:12
 #, kde-format
@@ -3517,7 +3578,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_equalizer.xml:15
 #, kde-format
 msgid "Band Width"
-msgstr ""
+msgstr "Šířka pásma"
 
 #: data/effects/avfilter/avfilter_erosion.xml:4
 #, kde-format
@@ -4128,7 +4189,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_highpass.xml:4
 #, kde-format
 msgid "High-pass"
-msgstr ""
+msgstr "Horní propust"
 
 #: data/effects/avfilter/avfilter_highpass.xml:5
 #, kde-format
@@ -4253,7 +4314,7 @@ msgstr "Krytí pozadí"
 #: data/effects/avfilter/avfilter_histogram.xml:32
 #, kde-format
 msgid "Colors Mode"
-msgstr ""
+msgstr "Barevný režim"
 
 #: data/effects/avfilter/avfilter_histogram.xml:33
 #, kde-format
@@ -4494,7 +4555,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_il.xml:8
 #, kde-format
 msgid "Luma Mode"
-msgstr ""
+msgstr "Režim luma"
 
 #: data/effects/avfilter/avfilter_il.xml:9
 #: data/effects/avfilter/avfilter_il.xml:13
@@ -4543,22 +4604,22 @@ msgstr ""
 #: data/effects/avfilter/avfilter_inflate.xml:8
 #, kde-format
 msgid "threshold0"
-msgstr ""
+msgstr "práh0"
 
 #: data/effects/avfilter/avfilter_inflate.xml:11
 #, kde-format
 msgid "threshold1"
-msgstr ""
+msgstr "práh1"
 
 #: data/effects/avfilter/avfilter_inflate.xml:14
 #, kde-format
 msgid "threshold2"
-msgstr ""
+msgstr "práh2"
 
 #: data/effects/avfilter/avfilter_inflate.xml:17
 #, kde-format
 msgid "threshold3"
-msgstr ""
+msgstr "práh3"
 
 #: data/effects/avfilter/avfilter_kerneldeint.xml:4
 #, kde-format
@@ -4818,7 +4879,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_lowpass.xml:4
 #, kde-format
 msgid "Low-pass"
-msgstr ""
+msgstr "Dolní pásmová propust"
 
 #: data/effects/avfilter/avfilter_lowpass.xml:5
 #, kde-format
@@ -4920,7 +4981,7 @@ msgstr ""
 #: data/effects/box_blur.xml:26
 #, kde-format
 msgid "Horizontal radius"
-msgstr ""
+msgstr "Vodorovný poloměr"
 
 #: data/effects/avfilter/avfilter_median.xml:9
 #, kde-format
@@ -4931,7 +4992,7 @@ msgstr ""
 #: data/effects/box_blur.xml:30
 #, kde-format
 msgid "Vertical radius"
-msgstr ""
+msgstr "Svislý poloměr"
 
 #: data/effects/avfilter/avfilter_median.xml:14
 #, kde-format
@@ -5007,7 +5068,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_noise.xml:4
 #, kde-format
 msgid "Video Noise Generator"
-msgstr ""
+msgstr "Generátor šumu videa"
 
 #: data/effects/avfilter/avfilter_noise.xml:5
 #, kde-format
@@ -5047,10 +5108,9 @@ msgid "<b><u>Component #0</u></b> Noise Seed"
 msgstr ""
 
 #: data/effects/avfilter/avfilter_noise.xml:25
-#, fuzzy, kde-format
-#| msgid "Strength"
+#, kde-format
 msgid " Strength"
-msgstr "Síla"
+msgstr " Síla"
 
 #: data/effects/avfilter/avfilter_noise.xml:36
 #, kde-format
@@ -5606,7 +5666,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_selectivecolor.xml:4
 #, kde-format
 msgid "CMYK adjust"
-msgstr ""
+msgstr "Úprava CMYK"
 
 #: data/effects/avfilter/avfilter_selectivecolor.xml:5
 #, kde-format
@@ -5684,7 +5744,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_setrange.xml:4
 #, kde-format
 msgid "Set Range"
-msgstr ""
+msgstr "Nastavit rozsah"
 
 #: data/effects/avfilter/avfilter_setrange.xml:5
 #, kde-format
@@ -6370,7 +6430,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_swapuv.xml:4
 #, kde-format
 msgid "Swap UV"
-msgstr ""
+msgstr "Prohodit UV"
 
 #: data/effects/avfilter/avfilter_swapuv.xml:5
 #, kde-format
@@ -6567,12 +6627,12 @@ msgstr ""
 #: data/effects/avfilter/avfilter_waveform.xml:73
 #, kde-format
 msgid "Tint 1"
-msgstr ""
+msgstr "Tónování 1"
 
 #: data/effects/avfilter/avfilter_vectorscope.xml:15
 #, kde-format
 msgid "Tint 2"
-msgstr ""
+msgstr "Tónování 2"
 
 #: data/effects/avfilter/avfilter_vectorscope.xml:18
 #, kde-format
@@ -6762,7 +6822,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_waveform.xml:12
 #, kde-format
 msgid "Row,Column"
-msgstr ""
+msgstr "Řádek,Sloupec"
 
 #: data/effects/avfilter/avfilter_waveform.xml:17
 #, kde-format
@@ -6866,7 +6926,7 @@ msgstr "Krytí pozadí"
 #: data/effects/avfilter/avfilter_waveform.xml:68
 #, kde-format
 msgid "Tint 0"
-msgstr ""
+msgstr "Tónování 0"
 
 #: data/effects/avfilter/avfilter_waveform.xml:70
 #: data/effects/avfilter/avfilter_waveform.xml:75
@@ -6923,7 +6983,7 @@ msgstr ""
 #: data/effects/avfilter/avfilter_weave.xml:9
 #, kde-format
 msgid "Top,Bottom"
-msgstr ""
+msgstr "Nahoře,Dole"
 
 #: data/effects/avfilter/avfilter_xbr.xml:4
 #, kde-format
@@ -8042,7 +8102,7 @@ msgstr "Zobrazení a manipulace s alfa kanálem"
 #: data/effects/frei0r/frei0r_alpha0ps_alpha0ps.xml:12
 #, kde-format
 msgid "Display Input Alpha"
-msgstr ""
+msgstr "Zobrazit vstupní alfa kanál"
 
 #: data/effects/frei0r/frei0r_alpha0ps_alpha0ps.xml:22
 #, kde-format
@@ -8510,7 +8570,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_eq_cap.xml:56
 #, kde-format
 msgid "comment"
-msgstr "Komentář"
+msgstr "komentář"
 
 #: data/effects/frei0r/frei0r_bigsh0t_eq_cap.xml:59
 #, kde-format
@@ -8664,7 +8724,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_eq_to_stereo.xml:24
 #, kde-format
 msgid "Nearest-neighbor,Bilinear"
-msgstr ""
+msgstr "Nejbližší soused,bilineární"
 
 #: data/effects/frei0r/frei0r_bigsh0t_eq_wrap.xml:4
 #, kde-format
@@ -8782,7 +8842,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:32
 #, kde-format
 msgid "Lens radius"
-msgstr ""
+msgstr "Poloměr čočky"
 
 #: data/effects/frei0r/frei0r_bigsh0t_hemi_to_eq.xml:33
 #, kde-format
@@ -9066,7 +9126,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_bigsh0t_stabilize_360.xml:17
 #, kde-format
 msgid "Start offset"
-msgstr ""
+msgstr "Začátek posunu"
 
 #: data/effects/frei0r/frei0r_bigsh0t_stabilize_360.xml:19
 #, kde-format
@@ -9253,7 +9313,7 @@ msgstr "Přizpůsobit jas zdrojového obrázku"
 #: data/effects/frei0r/frei0r_bw0r.xml:4
 #, kde-format
 msgid "BW0r"
-msgstr ""
+msgstr "BW0r"
 
 #: data/effects/frei0r/frei0r_bw0r.xml:5
 #, kde-format
@@ -9397,7 +9457,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_cairogradient.xml:18
 #, kde-format
 msgid "End Color"
-msgstr "Konečná barva:"
+msgstr "Konečná barva"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:21
 #, kde-format
@@ -9407,22 +9467,22 @@ msgstr ""
 #: data/effects/frei0r/frei0r_cairogradient.xml:24
 #, kde-format
 msgid "Start X"
-msgstr ""
+msgstr "Start X"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:27
 #, kde-format
 msgid "Start Y"
-msgstr ""
+msgstr "Start Y"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:30
 #, kde-format
 msgid "End X"
-msgstr ""
+msgstr "Konec X"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:33
 #, kde-format
 msgid "End Y"
-msgstr ""
+msgstr "Konec Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: data/effects/frei0r/frei0r_cairogradient.xml:36
@@ -9938,7 +9998,7 @@ msgstr "Odstranění rybího oka"
 #, kde-format
 msgid "Non rectilinear lens mappings"
 msgstr ""
-"Úprava zobrazení jiných než rektilineárních objektivů, například rybího oka."
+"Úprava zobrazení jiných než rektilineárních objektivů, například rybího oka"
 
 #: data/effects/frei0r/frei0r_defish0r.xml:11
 #, kde-format
@@ -10099,12 +10159,12 @@ msgstr "Rychlost"
 #, kde-format
 msgctxt "Dither Effect Name"
 msgid "Dither"
-msgstr ""
+msgstr "Dither"
 
 #: data/effects/frei0r/frei0r_dither.xml:6
 #, kde-format
 msgid "Dithers the image and reduces the number of available colors"
-msgstr ""
+msgstr "Provede dithering obrázku a sníží počet dostupných barev"
 
 #: data/effects/frei0r/frei0r_dither.xml:9
 #: data/effects/frei0r/frei0r_levels.xml:36
@@ -10124,7 +10184,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_dither.xml:13
 #, kde-format
 msgid "Matrix ID"
-msgstr ""
+msgstr "Matrix ID"
 
 #: data/effects/frei0r/frei0r_dither.xml:14
 #, kde-format
@@ -10811,13 +10871,13 @@ msgstr "Posun tónu"
 #: data/effects/frei0r/frei0r_hueshift0r.xml:5
 #, kde-format
 msgid "Shifts the hue of a source image"
-msgstr "Umožní posunout zabarvení zdrojového obrazu."
+msgstr "Umožní posunout zabarvení zdrojového obrazu"
 
 #: data/effects/frei0r/frei0r_iirblur.xml:4
 #, kde-format
 msgctxt "Blur Effect name"
 msgid "Blur"
-msgstr "Rozostření "
+msgstr "Rozostření"
 
 #: data/effects/frei0r/frei0r_iirblur.xml:5
 #, kde-format
@@ -11032,17 +11092,17 @@ msgstr "Snižuje viditelnost klíčových barev při rozlití do chroma klíčov
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:8
 #, kde-format
 msgid "Key Color"
-msgstr ""
+msgstr "Klíčová barva"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:11
 #, kde-format
 msgid "Target Color"
-msgstr ""
+msgstr "Barva cíle"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:14
 #, kde-format
 msgid "Mask Type"
-msgstr ""
+msgstr "Typ masky"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:15
 #, kde-format
@@ -11057,12 +11117,12 @@ msgstr "Tolerance"
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:24
 #, kde-format
 msgid "Hue Gate"
-msgstr ""
+msgstr "Brána odstínu"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:27
 #, kde-format
 msgid "Saturation Threshold"
-msgstr ""
+msgstr "Práh saturace"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:30
 #, kde-format
@@ -11093,7 +11153,7 @@ msgstr "Množství 2"
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:44
 #, kde-format
 msgid "Show Mask"
-msgstr ""
+msgstr "Zobrazit masku"
 
 #: data/effects/frei0r/frei0r_keyspillm0pup.xml:47
 #, kde-format
@@ -11584,13 +11644,13 @@ msgstr ""
 #: data/effects/frei0r/frei0r_pr0be.xml:19
 #, kde-format
 msgid "X Size"
-msgstr ""
+msgstr "Velikost X"
 
 #: data/effects/frei0r/frei0r_measure_pr0be.xml:21
 #: data/effects/frei0r/frei0r_pr0be.xml:22
 #, kde-format
 msgid "Y Size"
-msgstr ""
+msgstr "Velikost Y"
 
 #: data/effects/frei0r/frei0r_measure_pr0be.xml:24
 #: data/effects/frei0r/frei0r_measure_pr0file.xml:81
@@ -11782,7 +11842,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_pr0file.xml:62
 #, kde-format
 msgid "Alpha Trace"
-msgstr ""
+msgstr "Vykreslit alfa kanál"
 
 #: data/effects/frei0r/frei0r_measure_pr0file.xml:62
 #: data/effects/frei0r/frei0r_pr0file.xml:63
@@ -11868,7 +11928,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_pr0file.xml:91
 #, kde-format
 msgid "Crosshair Color"
-msgstr ""
+msgstr "Barva zaměřovacího kříže"
 
 #: data/effects/frei0r/frei0r_measure_pr0file.xml:91
 #: data/effects/frei0r/frei0r_pr0file.xml:92
@@ -11922,10 +11982,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:9
-#, fuzzy, kde-format
-#| msgid "Select font"
+#, kde-format
 msgid "Select mode"
-msgstr "Vybrat písmo"
+msgstr "Vybrat režim"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:10
 #, kde-format
@@ -11933,10 +11992,9 @@ msgid "Negative overlay,Absolute difference,Motion mask"
 msgstr ""
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:13
-#, fuzzy, kde-format
-#| msgid "Time offset:"
+#, kde-format
 msgid "Time Offset"
-msgstr "Posun času:"
+msgstr "Posun času"
 
 #: data/effects/frei0r/frei0r_motiondiff0r.xml:15
 #, kde-format
@@ -11974,7 +12032,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_ndvi.xml:4
 #, kde-format
 msgid "NDVI"
-msgstr ""
+msgstr "NDVI"
 
 #: data/effects/frei0r/frei0r_ndvi.xml:5
 #, kde-format
@@ -12050,13 +12108,11 @@ msgstr "4 kanály"
 msgid "The channel to use for the visible component"
 msgstr ""
 
-# Nedávat čárky, rozděluje se to podle nich do rozbalovacího seznamu.
 #: data/effects/frei0r/frei0r_ndvi.xml:36
 #: data/effects/frei0r/frei0r_ndvi.xml:41
-#, fuzzy, kde-format
-#| msgid "Red,Green,Blue,Luma"
+#, kde-format
 msgid "Red,Green,Blue"
-msgstr "Červená,Zelená,Modrá,Luma"
+msgstr "Červená,Zelená,Modrá"
 
 #: data/effects/frei0r/frei0r_ndvi.xml:39
 #, fuzzy, kde-format
@@ -12115,7 +12171,7 @@ msgstr "Přeskakuje nervózně mezi snímky tam a zpět"
 #, kde-format
 msgctxt "Levels Effect Name"
 msgid "Normaliz0r"
-msgstr ""
+msgstr "Normaliz0r"
 
 #: data/effects/frei0r/frei0r_normaliz0r.xml:5
 #, kde-format
@@ -12125,12 +12181,12 @@ msgstr ""
 #: data/effects/frei0r/frei0r_normaliz0r.xml:8
 #, kde-format
 msgid "Black point"
-msgstr ""
+msgstr "Černý bod"
 
 #: data/effects/frei0r/frei0r_normaliz0r.xml:12
 #, kde-format
 msgid "White point"
-msgstr ""
+msgstr "Bílý bod"
 
 #: data/effects/frei0r/frei0r_normaliz0r.xml:21
 #, kde-format
@@ -12147,7 +12203,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_nosync0r.xml:4
 #, kde-format
 msgid "nosync0r"
-msgstr "Svislý posun (frei0r)"
+msgstr "nosync0r"
 
 #: data/effects/frei0r/frei0r_nosync0r.xml:5
 #, kde-format
@@ -12157,12 +12213,12 @@ msgstr "Pokažená TV"
 #: data/effects/frei0r/frei0r_nosync0r.xml:8
 #, kde-format
 msgid "HSync"
-msgstr "Svislý posun"
+msgstr "HSync"
 
 #: data/effects/frei0r/frei0r_nosync0r.xml:11
 #, kde-format
 msgid "VSync"
-msgstr ""
+msgstr "VSync"
 
 #: data/effects/frei0r/frei0r_ntsc.xml:4
 #, kde-format
@@ -12250,10 +12306,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_pixels0rt.xml:17
-#, fuzzy, kde-format
-#| msgid "Reverse"
+#, kde-format
 msgid "Reversed"
-msgstr "Obrátit směr"
+msgstr "Obrácené"
 
 #: data/effects/frei0r/frei0r_pixels0rt.xml:18
 #, kde-format
@@ -12495,7 +12550,7 @@ msgstr "Přizpůsobit saturaci zdrojových obrázků"
 #: data/effects/frei0r/frei0r_scale0tilt.xml:4
 #, kde-format
 msgid "Crop, Scale, and Tilt"
-msgstr ""
+msgstr "Ořez, měřítko a náklon"
 
 #: data/effects/frei0r/frei0r_scale0tilt.xml:5
 #, kde-format
@@ -12505,22 +12560,22 @@ msgstr ""
 #: data/effects/frei0r/frei0r_scale0tilt.xml:8
 #, kde-format
 msgid "Crop Left"
-msgstr ""
+msgstr "Ořezat zleva"
 
 #: data/effects/frei0r/frei0r_scale0tilt.xml:11
 #, kde-format
 msgid "Crop Right"
-msgstr ""
+msgstr "Ořezat zprava"
 
 #: data/effects/frei0r/frei0r_scale0tilt.xml:14
 #, kde-format
 msgid "Crop Top"
-msgstr ""
+msgstr "Ořezat shora"
 
 #: data/effects/frei0r/frei0r_scale0tilt.xml:17
 #, kde-format
 msgid "Crop Bottom"
-msgstr ""
+msgstr "Ořezat zespodu"
 
 #. i18n: ectx: property (text), widget (QLabel, labelScaleX)
 #: data/effects/frei0r/frei0r_scale0tilt.xml:20
@@ -12648,7 +12703,7 @@ msgstr "Rozmazat"
 #: data/effects/frei0r/frei0r_shadert0y.xml:4
 #, kde-format
 msgid "Shadert0y"
-msgstr ""
+msgstr "Shadert0y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:5
 #, kde-format
@@ -12730,10 +12785,9 @@ msgid "iChannel3"
 msgstr "Kanál"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:41
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 0"
-msgstr "Soubor"
+msgstr "Soubor 0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:42
 #, kde-format
@@ -12742,10 +12796,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:46
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 1"
-msgstr "Soubor"
+msgstr "Soubor 1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:47
 #, kde-format
@@ -12754,10 +12807,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:51
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 2"
-msgstr "Soubor"
+msgstr "Soubor 2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:52
 #, kde-format
@@ -12766,10 +12818,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:56
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File 3"
-msgstr "Soubor"
+msgstr "Soubor 3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:57
 #, kde-format
@@ -12778,10 +12829,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:60
-#, fuzzy, kde-format
-#| msgid "Mouse cursor:"
+#, kde-format
 msgid "Mouse X"
-msgstr "Kurzor myši:"
+msgstr "Myš X"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:61
 #, kde-format
@@ -12789,10 +12839,9 @@ msgid "Normalized mouse X. 0 = left."
 msgstr ""
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:64
-#, fuzzy, kde-format
-#| msgid "Mouse cursor:"
+#, kde-format
 msgid "Mouse Y"
-msgstr "Kurzor myši:"
+msgstr "Myš Y"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:65
 #, kde-format
@@ -12826,7 +12875,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:76
 #, kde-format
 msgid "iParam0"
-msgstr ""
+msgstr "iParam0"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:77
 #, kde-format
@@ -12836,7 +12885,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:80
 #, kde-format
 msgid "iParam1"
-msgstr ""
+msgstr "iParam1"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:81
 #, kde-format
@@ -12846,7 +12895,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:84
 #, kde-format
 msgid "iParam2"
-msgstr ""
+msgstr "iParam2"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:85
 #, kde-format
@@ -12856,7 +12905,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:88
 #, kde-format
 msgid "iParam3"
-msgstr ""
+msgstr "iParam3"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:89
 #, kde-format
@@ -12866,7 +12915,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:92
 #, kde-format
 msgid "iParam4"
-msgstr ""
+msgstr "iParam4"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:93
 #, kde-format
@@ -12876,7 +12925,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:96
 #, kde-format
 msgid "iParam5"
-msgstr ""
+msgstr "iParam5"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:97
 #, kde-format
@@ -12886,7 +12935,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:100
 #, kde-format
 msgid "iParam6"
-msgstr ""
+msgstr "iParam6"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:101
 #, kde-format
@@ -12896,7 +12945,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shadert0y.xml:104
 #, kde-format
 msgid "iParam7"
-msgstr ""
+msgstr "iParam7"
 
 #: data/effects/frei0r/frei0r_shadert0y.xml:105
 #, kde-format
@@ -12906,7 +12955,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shake0scillate.xml:4
 #, kde-format
 msgid "Shake0scillate"
-msgstr ""
+msgstr "Shake0scillate"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:5
 #, kde-format
@@ -12919,36 +12968,32 @@ msgstr ""
 #: data/effects/frei0r/frei0r_shake0scillate.xml:8
 #, kde-format
 msgid "X Movement"
-msgstr ""
+msgstr "Pohyb X"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:11
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "X Speed"
-msgstr "Rychlost"
+msgstr "Rychlost X"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:14
 #, kde-format
 msgid "Y Movement"
-msgstr ""
+msgstr "Pohyb Y"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:17
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Y Speed"
-msgstr "Rychlost"
+msgstr "Rychlost Y"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:23
-#, fuzzy, kde-format
-#| msgid "Rotation"
+#, kde-format
 msgid "Rotation Speed"
-msgstr "Rotace"
+msgstr "Rychlost rotace"
 
 #: data/effects/frei0r/frei0r_shake0scillate.xml:32
-#, fuzzy, kde-format
-#| msgid "Mirror"
+#, kde-format
 msgid "Mirrored"
-msgstr "Zrcadlit"
+msgstr "Zrcadleno"
 
 #: data/effects/frei0r/frei0r_sharpness.xml:4
 #, kde-format
@@ -13346,22 +13391,19 @@ msgid "Adjust color balance with 3 color points"
 msgstr "Vyrovná barvy podle 3 bodů"
 
 #: data/effects/frei0r/frei0r_three_point_balance.xml:8
-#, fuzzy, kde-format
-#| msgid "Black color"
+#, kde-format
 msgid "Black Color"
-msgstr "Černá"
+msgstr "Černá barva"
 
 #: data/effects/frei0r/frei0r_three_point_balance.xml:11
-#, fuzzy, kde-format
-#| msgid "Gray color"
+#, kde-format
 msgid "Gray Color"
-msgstr "Šedá"
+msgstr "Šedá barva"
 
 #: data/effects/frei0r/frei0r_three_point_balance.xml:14
-#, fuzzy, kde-format
-#| msgid "White color"
+#, kde-format
 msgid "White Color"
-msgstr "Bílá"
+msgstr "Bílá barva"
 
 #: data/effects/frei0r/frei0r_three_point_balance.xml:17
 #, kde-format
@@ -13396,7 +13438,7 @@ msgstr "Ukazatel časového limitu"
 #: data/effects/frei0r/frei0r_timeout.xml:8
 #, kde-format
 msgid "Indicator Color"
-msgstr ""
+msgstr "Barva ukazatele"
 
 #: data/effects/frei0r/frei0r_timeout.xml:11
 #, kde-format
@@ -13419,11 +13461,13 @@ msgstr "Namapuje světlost zdrojového obrazu doprostřed dvou vybraných barev"
 msgid "Tint amount"
 msgstr "Síla tónování"
 
+# Přechod sklouznutí má posunovače, kde vlevo (žádný výběr) znamená průhlednost a vpravo (výběr 100 %) znamená neprůhlednost.
+# Opačně to nedává smysl.
 #: data/effects/frei0r/frei0r_transparency.xml:4
 #, kde-format
 msgctxt "Transparency"
 msgid "Transparency"
-msgstr ""
+msgstr "Průhlednost"
 
 #: data/effects/frei0r/frei0r_transparency.xml:5
 #, kde-format
@@ -13483,7 +13527,7 @@ msgstr "Vinětace"
 #: data/effects/frei0r/frei0r_vignette.xml:5
 #, kde-format
 msgid "Natural lens vignetting effect"
-msgstr "Snížení jasu na okrajích obrazu, simulace přirozené vady objektivu."
+msgstr "Snížení jasu na okrajích obrazu, simulace přirozené vady objektivu"
 
 #: data/effects/frei0r/frei0r_vignette.xml:8
 #, kde-format
@@ -13507,7 +13551,7 @@ msgstr "Jemnost"
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:4
 #, kde-format
 msgid "Whirl and Pinch"
-msgstr ""
+msgstr "Dostředný vír"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:5
 #, kde-format
@@ -13517,7 +13561,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:8
 #, kde-format
 msgid "Whirl"
-msgstr ""
+msgstr "Vír"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:9
 #, kde-format
@@ -13529,7 +13573,7 @@ msgstr ""
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:12
 #, kde-format
 msgid "Pinch"
-msgstr ""
+msgstr "Dostřednost"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:13
 #, kde-format
@@ -13544,33 +13588,29 @@ msgid "Radius. 1 means the entire frame is affected."
 msgstr ""
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:20
-#, fuzzy, kde-format
-#| msgid "Center"
+#, kde-format
 msgid "Center X"
-msgstr "Střed"
+msgstr "Střed X"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:21
-#, fuzzy, kde-format
-#| msgid "Horizontal offset:"
+#, kde-format
 msgid "Horizontal position"
-msgstr "Vodorovný posuv:"
+msgstr "Vodorovná pozice"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:24
-#, fuzzy, kde-format
-#| msgid "Center"
+#, kde-format
 msgid "Center Y"
-msgstr "Střed"
+msgstr "Střed Y"
 
 #: data/effects/frei0r/frei0r_whirlpinch0r.xml:25
-#, fuzzy, kde-format
-#| msgid "Vertical offset:"
+#, kde-format
 msgid "Vertical position"
-msgstr "Svislý posuv:"
+msgstr "Svislá pozice"
 
 #: data/effects/frei0r/mask_start_frei0r_alphaspot.xml:4
 #, kde-format
 msgid "Alpha Shapes (Mask)"
-msgstr "Tvary v alfa kanálu (Maska)"
+msgstr "Tvary v alfa kanálu (maska)"
 
 #: data/effects/frei0r/mask_start_frei0r_alphaspot.xml:5
 #: data/effects/mask_start_frei0r_alphaspot.xml:5
@@ -14703,10 +14743,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1203.xml:9
-#, fuzzy, kde-format
-#| msgid "Input gain (dB)"
+#, kde-format
 msgid "Gain (dB)"
-msgstr "Vstupní zesílení (dB)"
+msgstr "Zesílení (dB)"
 
 #: data/effects/ladspa/ladspa_1203.xml:10
 #, kde-format
@@ -14714,10 +14753,9 @@ msgid "The attenuation/gain of the eq"
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1203.xml:13
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency (Hz)"
-msgstr "Frekvence"
+msgstr "Frekvence (Hz)"
 
 #: data/effects/ladspa/ladspa_1203.xml:15
 #, kde-format
@@ -14803,52 +14841,44 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1218.xml:9
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency 1"
-msgstr "Frekvence"
+msgstr "Frekvence 1"
 
 #: data/effects/ladspa/ladspa_1218.xml:12
-#, fuzzy, kde-format
-#| msgid "Feedback"
+#, kde-format
 msgid "Feedback 1"
-msgstr "Zpětná vazba"
+msgstr "Zpětná vazba 1"
 
 #: data/effects/ladspa/ladspa_1218.xml:15
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency 2"
-msgstr "Frekvence"
+msgstr "Frekvence 2"
 
 #: data/effects/ladspa/ladspa_1218.xml:18
-#, fuzzy, kde-format
-#| msgid "Feedback"
+#, kde-format
 msgid "Feedback 2"
-msgstr "Zpětná vazba"
+msgstr "Zpětná vazba 2"
 
 #: data/effects/ladspa/ladspa_1218.xml:21
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency 3"
-msgstr "Frekvence"
+msgstr "Frekvence 3"
 
 #: data/effects/ladspa/ladspa_1218.xml:24
-#, fuzzy, kde-format
-#| msgid "Feedback"
+#, kde-format
 msgid "Feedback 3"
-msgstr "Zpětná vazba"
+msgstr "Zpětná vazba 3"
 
 #: data/effects/ladspa/ladspa_1218.xml:27
-#, fuzzy, kde-format
-#| msgid "Frequency"
+#, kde-format
 msgid "Frequency 4"
-msgstr "Frekvence"
+msgstr "Frekvence 4"
 
 #: data/effects/ladspa/ladspa_1218.xml:30
-#, fuzzy, kde-format
-#| msgid "Feedback"
+#, kde-format
 msgid "Feedback 4"
-msgstr "Zpětná vazba"
+msgstr "Zpětná vazba 4"
 
 #: data/effects/ladspa/ladspa_1219.xml:4
 #, fuzzy, kde-format
@@ -15032,10 +15062,9 @@ msgstr ""
 
 #: data/effects/ladspa/ladspa_1403.xml:13
 #: data/effects/ladspa/ladspa_1913.xml:19
-#, fuzzy, kde-format
-#| msgid "Release time (s)"
+#, kde-format
 msgid "Release Time"
-msgstr "Čas uvolnění (s)"
+msgstr "Čas vydání"
 
 #: data/effects/ladspa/ladspa_1403.xml:15
 #, kde-format
@@ -15050,10 +15079,9 @@ msgid "Fast Compression Ratio"
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1403.xml:21
-#, fuzzy, kde-format
-#| msgid "Compressor (avfilter)"
+#, kde-format
 msgid "Compression Ratio"
-msgstr "Komprimátor (avfilter)"
+msgstr "Poměr komprese"
 
 #: data/effects/ladspa/ladspa_1404.xml:4
 #, kde-format
@@ -15302,8 +15330,7 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1423.xml:9
-#, fuzzy, kde-format
-#| msgid "Reverb time"
+#, kde-format
 msgid "Reverb Time"
 msgstr "Délka dozvuku"
 
@@ -15446,10 +15473,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1433.xml:14
-#, fuzzy, kde-format
-#| msgid "Buffer Size:"
+#, kde-format
 msgid "Buffer Size"
-msgstr "Velikost zásobníku:"
+msgstr "Velikost zásobníku"
 
 #: data/effects/ladspa/ladspa_1433.xml:16
 #, kde-format
@@ -15552,8 +15578,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1896.xml:12
 #: data/effects/ladspa/ladspa_1897.xml:12
 #: data/effects/ladspa/ladspa_1900.xml:12
-#, fuzzy, kde-format
-#| msgid "Delay time"
+#, kde-format
 msgid "Delay Time"
 msgstr "Čas zpoždění"
 
@@ -15608,10 +15633,9 @@ msgstr ""
 #: data/effects/ladspa/ladspa_1890.xml:9 data/effects/ladspa/ladspa_1891.xml:9
 #: data/effects/ladspa/ladspa_1902.xml:8 data/effects/ladspa/ladspa_1903.xml:8
 #: data/effects/ladspa/ladspa_1904.xml:8
-#, fuzzy, kde-format
-#| msgid "Low Frequency"
+#, kde-format
 msgid "Cutoff Frequency"
-msgstr "Nízká frekvence"
+msgstr "Mezní frekvence"
 
 #: data/effects/ladspa/ladspa_1890.xml:12
 #: data/effects/ladspa/ladspa_1891.xml:12
@@ -15758,10 +15782,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1901.xml:9 data/effects/ladspa/ladspa_1907.xml:9
-#, fuzzy, kde-format
-#| msgid "Sox Gain"
+#, kde-format
 msgid "Lo Gain"
-msgstr "Zesílení (Sox)"
+msgstr "Nízké zesílení"
 
 #: data/effects/ladspa/ladspa_1901.xml:10
 #: data/effects/ladspa/ladspa_1907.xml:10
@@ -15771,10 +15794,9 @@ msgstr ""
 
 #: data/effects/ladspa/ladspa_1901.xml:13
 #: data/effects/ladspa/ladspa_1907.xml:13
-#, fuzzy, kde-format
-#| msgid "Mid gain"
+#, kde-format
 msgid "Mid Gain"
-msgstr "Středně zesílit"
+msgstr "Střední zesílení"
 
 #: data/effects/ladspa/ladspa_1901.xml:14
 #: data/effects/ladspa/ladspa_1907.xml:14
@@ -15784,10 +15806,9 @@ msgstr ""
 
 #: data/effects/ladspa/ladspa_1901.xml:17
 #: data/effects/ladspa/ladspa_1907.xml:17
-#, fuzzy, kde-format
-#| msgid "Gain"
+#, kde-format
 msgid "Hi Gain"
-msgstr "Zesílení"
+msgstr "Vysoké zesílení"
 
 #: data/effects/ladspa/ladspa_1901.xml:18
 #: data/effects/ladspa/ladspa_1907.xml:18
@@ -15875,8 +15896,7 @@ msgid "33 1/3,45,78"
 msgstr ""
 
 #: data/effects/ladspa/ladspa_1905.xml:19
-#, fuzzy, kde-format
-#| msgid "Surface warping"
+#, kde-format
 msgid "Surface Warping"
 msgstr "Povrchová deformace"
 
@@ -15891,7 +15911,7 @@ msgstr ""
 #: data/effects/ladspa/ladspa_vinyl.xml:17
 #, kde-format
 msgid "Crackle"
-msgstr "Praskání v obraze"
+msgstr "Praskání v obrazu"
 
 #: data/effects/ladspa/ladspa_1905.xml:26
 #, kde-format
@@ -16088,7 +16108,7 @@ msgstr "Všechny soubory"
 #: data/effects/ladspa/ladspa_2142.xml:24
 #, kde-format
 msgid "Bandpass Filter"
-msgstr ""
+msgstr "Pásmový propustný filtr"
 
 #: data/effects/ladspa/ladspa_2142.xml:27
 #, fuzzy, kde-format
@@ -16408,16 +16428,14 @@ msgstr ""
 #: data/effects/ladspa/ladspa_2151.xml:60
 #: data/effects/ladspa/ladspa_2151.xml:69
 #: data/effects/ladspa/ladspa_2151.xml:78
-#, fuzzy, kde-format
-#| msgid "B"
+#, kde-format
 msgid "BW"
-msgstr "Modrá"
+msgstr "BW"
 
 #: data/effects/ladspa/ladspa_2151.xml:30
-#, fuzzy, kde-format
-#| msgid "Gain"
+#, kde-format
 msgid "<Gain"
-msgstr "Zesílení"
+msgstr "<Zesílení"
 
 #: data/effects/ladspa/ladspa_2152.xml:4
 #, kde-format
@@ -17934,7 +17952,7 @@ msgstr ""
 #: data/effects/scratchlines.xml:8
 #, kde-format
 msgid "Width of Line"
-msgstr ""
+msgstr "Šířka čáry"
 
 #: data/effects/scratchlines.xml:9
 #, fuzzy, kde-format
@@ -17946,7 +17964,7 @@ msgstr ""
 #: data/effects/scratchlines.xml:12
 #, kde-format
 msgid "Max Number of Lines"
-msgstr ""
+msgstr "Maximální počet čar"
 
 #: data/effects/scratchlines.xml:13
 #, kde-format
@@ -17956,7 +17974,7 @@ msgstr ""
 #: data/effects/scratchlines.xml:16
 #, kde-format
 msgid "Max Darker"
-msgstr ""
+msgstr "Maximální ztmavení"
 
 #: data/effects/scratchlines.xml:17
 #, kde-format
@@ -17966,7 +17984,7 @@ msgstr ""
 #: data/effects/scratchlines.xml:20
 #, kde-format
 msgid "Max Lighter"
-msgstr ""
+msgstr "Maximální zesvětlení"
 
 #: data/effects/scratchlines.xml:21
 #, kde-format
@@ -18008,7 +18026,7 @@ msgstr ""
 #, kde-format
 msgctxt "Affine Transform Effect Name"
 msgid "Shear"
-msgstr ""
+msgstr "Zkosit"
 
 #: data/effects/shear.xml:5
 #, kde-format
@@ -18187,7 +18205,7 @@ msgstr "Ozvěna (Sox)"
 #: data/effects/sox/sox_reverb.xml:5
 #, kde-format
 msgid "Sox reverb audio effect"
-msgstr "Vytvoří ozvěnu zvuku."
+msgstr "Vytvoří ozvěnu zvuku"
 
 #: data/effects/sox/sox_reverb.xml:8
 #, kde-format
@@ -18309,7 +18327,7 @@ msgstr "Binarizovat"
 #: data/effects/threshold.xml:5
 #, kde-format
 msgid "Make monochrome clip"
-msgstr "Zobrazit klip černobíle (pouze černá nebo bílá)."
+msgstr "Zobrazit klip černobíle (pouze černá nebo bílá)"
 
 #: data/effects/threshold.xml:8
 #, kde-format
@@ -18356,12 +18374,12 @@ msgstr ""
 #: data/effects/timer.xml:76
 #, kde-format
 msgid "HH:MM:SS.SSS"
-msgstr ""
+msgstr "HH:MM:SS.SSS"
 
 #: data/effects/timer.xml:66
 #, kde-format
 msgid "Duration (HH:MM:SS.SSS)"
-msgstr ""
+msgstr "Doba trvání (HH:MM:SS.SSS)"
 
 #: data/effects/timer.xml:68
 #, kde-format
@@ -18440,10 +18458,9 @@ msgid ""
 msgstr ""
 
 #: data/effects/timer.xml:105
-#, fuzzy, kde-format
-#| msgid "Down"
+#, kde-format
 msgid "Up,Down"
-msgstr "Dolů"
+msgstr "Nahoru,Dolů"
 
 #: data/effects/tracker.xml:4
 #, kde-format
@@ -19432,7 +19449,7 @@ msgstr "Práh odlišnosti"
 #: data/transitions/frei0r/frei0r_grain_extract.xml:4
 #, kde-format
 msgid "Grain Extract"
-msgstr ""
+msgstr "Extrakce zrnitosti"
 
 #: data/transitions/frei0r/frei0r_grain_extract.xml:5
 #, kde-format
@@ -19442,7 +19459,7 @@ msgstr ""
 #: data/transitions/frei0r/frei0r_grain_merge.xml:4
 #, kde-format
 msgid "Grain Merge"
-msgstr ""
+msgstr "Sloučení zrnitosti"
 
 #: data/transitions/frei0r/frei0r_grain_merge.xml:5
 #, kde-format
@@ -20200,7 +20217,7 @@ msgctxt "@info:whatsthis"
 msgid "Toggles the display of keyframes in the clip on the timeline"
 msgstr ""
 
-#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2129
+#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2128
 #, kde-format
 msgid "Exit Mask Mode ?"
 msgstr ""
@@ -20395,7 +20412,7 @@ msgstr "Restartovat efekt"
 #: src/assets/keyframes/model/keyframemodellist.cpp:363
 #, kde-format
 msgid "Delete keyframes"
-msgstr ""
+msgstr "Smazat klíčové snímky"
 
 #: src/assets/keyframes/model/keyframemodellist.cpp:804
 #: src/assets/model/assetparametermodel.cpp:1940
@@ -20743,7 +20760,7 @@ msgstr[2] "Odstranit klíčový snímek"
 #: src/assets/view/widgets/keyframeimport.cpp:45
 #, kde-format
 msgid "Data to import:"
-msgstr ""
+msgstr "Data pro import:"
 
 #: src/assets/view/widgets/keyframeimport.cpp:176
 #, kde-format
@@ -20903,8 +20920,7 @@ msgid "None (Dissolve)"
 msgstr "Žádné (Rozplynutí)"
 
 #: src/assets/view/widgets/pointparamwidget.cpp:55
-#, fuzzy, kde-format
-#| msgid "Position:"
+#, kde-format
 msgctxt "Position as the x,y coordinate for a point"
 msgid "Position:"
 msgstr "Pozice:"
@@ -20948,19 +20964,19 @@ msgstr ""
 #, kde-format
 msgctxt "L as in Left"
 msgid "L: "
-msgstr ""
+msgstr "L: "
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:418
 #, kde-format
 msgctxt "R as in Right"
 msgid "R: "
-msgstr ""
+msgstr "R: "
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:421
 #, kde-format
 msgctxt "CH as in Channel"
 msgid "CH"
-msgstr ""
+msgstr "CH"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:427
 #: src/bin/previewpanel.cpp:382
@@ -20969,7 +20985,7 @@ msgid "No audio"
 msgstr ""
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:612
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -20992,13 +21008,13 @@ msgstr ""
 #, kde-format
 msgctxt "Gain in dB, positive"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: src/audiomixer/mixerwidget.cpp:141
 #, kde-format
 msgctxt "Gain in dB, zero or negative"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: src/audiomixer/mixerwidget.cpp:166 src/audiomixer/mixerwidget.cpp:191
 #, kde-kuit-format
@@ -21013,19 +21029,19 @@ msgstr ""
 #, kde-format
 msgctxt "Balance left"
 msgid "L"
-msgstr ""
+msgstr "L"
 
 #: src/audiomixer/mixerwidget.cpp:174
 #, kde-format
 msgctxt "Balance right"
 msgid "R"
-msgstr ""
+msgstr "R"
 
 #: src/audiomixer/mixerwidget.cpp:175
 #, kde-format
 msgctxt "Balance center"
 msgid "C"
-msgstr ""
+msgstr "C"
 
 #: src/audiomixer/mixerwidget.cpp:181
 #, kde-format
@@ -21274,10 +21290,9 @@ msgid "Show Rating"
 msgstr "Zobrazit hodnocení"
 
 #: src/bin/bin.cpp:1996
-#, fuzzy, kde-format
-#| msgid "Show"
+#, kde-format
 msgid "Show FPS"
-msgstr "Zobrazit"
+msgstr "Zobrazit FPS"
 
 #: src/bin/bin.cpp:2008
 #, kde-format
@@ -21377,7 +21392,7 @@ msgstr ""
 #: src/bin/bin.cpp:2677
 #, kde-format
 msgid "Unable to parse file %1"
-msgstr ""
+msgstr "Nelze zpracovat soubor %1"
 
 #: src/bin/bin.cpp:2688
 #, kde-format
@@ -21543,7 +21558,7 @@ msgstr "Duplikovat klip"
 #: src/bin/bin.cpp:3318
 #, kde-format
 msgid "Clear Filters"
-msgstr ""
+msgstr "Vymazat filtry"
 
 #: src/bin/bin.cpp:3324
 #, kde-format
@@ -21607,7 +21622,7 @@ msgstr ""
 #: src/ui/projectsettings_ui.ui:205 src/ui/renderwidget_ui.ui:643
 #, kde-format
 msgid "Audio"
-msgstr "Zvuk "
+msgstr "Zvuk"
 
 #: src/bin/bin.cpp:3384 src/mltcontroller/clippropertiescontroller.cpp:395
 #, kde-format
@@ -21635,12 +21650,12 @@ msgstr "Sekvence"
 #: src/bin/bin.cpp:3400 src/project/dialogs/projectsettings.cpp:213
 #, kde-format
 msgid "Title"
-msgstr "Titul"
+msgstr "Název"
 
 #: src/bin/bin.cpp:3404
 #, kde-format
 msgid "Title Template"
-msgstr ""
+msgstr "Šablona názvu"
 
 #: src/bin/bin.cpp:3445
 #, kde-format
@@ -21746,7 +21761,7 @@ msgstr "Vytvořit animaci…"
 #: src/bin/bin.cpp:4753
 #, kde-format
 msgid "Add Sequence…"
-msgstr "Přidat sekvenci..."
+msgstr "Přidat sekvenci…"
 
 #: src/bin/bin.cpp:4757 src/mainwindow.cpp:323
 #, kde-format
@@ -21777,7 +21792,7 @@ msgstr "Vložit aktuální časový kód"
 #: src/bin/bin.cpp:4782
 #, kde-format
 msgid "Replace Clip…"
-msgstr "Nahradit klip..."
+msgstr "Nahradit klip…"
 
 #: src/bin/bin.cpp:4788
 #, kde-format
@@ -22265,7 +22280,7 @@ msgstr "Oddálit"
 #: src/bin/mediabrowser.cpp:68
 #, kde-format
 msgid "Import Selection"
-msgstr ""
+msgstr "Importovat výběr"
 
 #: src/bin/mediabrowser.cpp:70
 #, kde-format
@@ -22276,7 +22291,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:checkbox enable automatic playback"
 msgid "Autoplay"
-msgstr ""
+msgstr "Automaticky přehrát"
 
 #: src/bin/mediabrowser.cpp:96
 #, kde-format
@@ -22445,34 +22460,34 @@ msgstr ""
 msgid "Edit global subtitle style"
 msgstr "Upravit globální styl titulků"
 
-#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
-#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
-#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
-#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
-#: src/bin/model/subtitlemodel.cpp:2457
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:662
+#: src/bin/model/subtitlemodel.cpp:1661 src/bin/model/subtitlemodel.cpp:2267
+#: src/bin/model/subtitlemodel.cpp:2334 src/bin/model/subtitlemodel.cpp:2367
+#: src/bin/model/subtitlemodel.cpp:2400 src/bin/model/subtitlemodel.cpp:2433
+#: src/bin/model/subtitlemodel.cpp:2466
 #, kde-format
 msgid "Edit subtitle"
 msgstr ""
 
-#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
+#: src/bin/model/subtitlemodel.cpp:720 src/bin/model/subtitlemodel.cpp:1762
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Rozdělit klip"
 
-#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
+#: src/bin/model/subtitlemodel.cpp:904 src/bin/model/subtitlemodel.cpp:1684
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr ""
 
-#: src/bin/model/subtitlemodel.cpp:1100
+#: src/bin/model/subtitlemodel.cpp:1105
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr ""
 
-#: src/bin/model/subtitlemodel.cpp:1267
+#: src/bin/model/subtitlemodel.cpp:1276
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -22485,51 +22500,51 @@ msgstr ""
 "Soubor %1 již existuje.\n"
 "Přejete si jej přepsat?"
 
-#: src/bin/model/subtitlemodel.cpp:1323
+#: src/bin/model/subtitlemodel.cpp:1332
 #, fuzzy, kde-format
 #| msgid "Could not create temporary subtitle file"
 msgid "Could not write to subtitles file: %1"
 msgstr "Nelze vytvořit dočasný soubor titulků"
 
-#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1696 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Přidat text"
 
-#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1722 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Přidat titulky"
 
-#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1786 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr ""
 
-#: src/bin/model/subtitlemodel.cpp:1849
+#: src/bin/model/subtitlemodel.cpp:1858
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Smazat vrstvu s titulky"
 
-#: src/bin/model/subtitlemodel.cpp:1876
+#: src/bin/model/subtitlemodel.cpp:1885
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Vytvořit vrstvu s titulky"
 
-#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
+#: src/bin/model/subtitlemodel.cpp:1997 src/bin/model/subtitlemodel.cpp:2000
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Titulky %1"
 
-#: src/bin/model/subtitlemodel.cpp:2102
+#: src/bin/model/subtitlemodel.cpp:2111
 #, fuzzy, kde-format
 #| msgid "Cannot create temporary files"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "Nelze vytvořit dočasné soubory"
 
-#: src/bin/model/subtitlemodel.cpp:2294
+#: src/bin/model/subtitlemodel.cpp:2303
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr ""
@@ -22548,7 +22563,7 @@ msgstr "Počet sekvencí"
 #, kde-format
 msgctxt "@info:tooltip play a video or audio file"
 msgid "Play media"
-msgstr ""
+msgstr "Přehrát média"
 
 #: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
 #, kde-format
@@ -22564,46 +22579,46 @@ msgstr "Ztlumit"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Mute audio"
-msgstr ""
+msgstr "Ztlumit zvuk"
 
 #: src/bin/previewpanel.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unmute audio"
-msgstr ""
+msgstr "Povolit zvuk"
 
 #: src/bin/previewpanel.cpp:107 src/bin/previewpanel.cpp:198
 #, kde-format
 msgctxt "@action:button"
 msgid "Import File"
-msgstr ""
+msgstr "Importovat soubor"
 
 #: src/bin/previewpanel.cpp:193
 #, kde-format
 msgctxt "@action:button"
 msgid "Import %1 Files"
-msgstr ""
+msgstr "Importovat %1 souborů"
 
 #: src/bin/previewpanel.cpp:196
 #, kde-format
 msgctxt "@action:button"
 msgid "Import Folder"
-msgstr ""
+msgstr "Importovat složku"
 
 #: src/bin/previewpanel.cpp:374
 #, kde-format
 msgctxt "@info:label fps as frames per second shortcut"
 msgid "fps"
-msgstr ""
+msgstr "fps"
 
 #: src/bin/previewpanel.cpp:385
 #, kde-format
 msgctxt "@info:label indicate the number of audio tracks (streams) in a file"
 msgid "1 audio track"
 msgid_plural "%1 audio tracks"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "1 zvuková stopa"
+msgstr[1] "%1 zvukové stopy"
+msgstr[2] "%1 zvukových stop"
 
 #: src/bin/projectclip.cpp:252
 #, kde-format
@@ -22724,7 +22739,7 @@ msgstr ""
 #: src/bin/projectitemmodel.cpp:1589
 #, kde-format
 msgid "Loading project clips…"
-msgstr "Načítání klipů projektu..."
+msgstr "Načítání klipů projektu…"
 
 #: src/bin/projectsubclip.cpp:42 src/doc/documentvalidator.cpp:2485
 #, kde-format
@@ -22769,52 +22784,52 @@ msgstr "Přidat značku"
 msgid "New tag"
 msgstr "Nová značka"
 
-#: src/capture/mediacapture.cpp:142
+#: src/capture/mediacapture.cpp:140
 #, fuzzy, kde-format
 #| msgid "Audio device:"
 msgid "No audio device found"
 msgstr "Zařízení zvuku:"
 
-#: src/capture/mediacapture.cpp:152
+#: src/capture/mediacapture.cpp:150
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:224
+#: src/capture/mediacapture.cpp:219
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "Zpracování %1"
 
-#: src/capture/mediacapture.cpp:233
+#: src/capture/mediacapture.cpp:227
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "Monitor %1"
 
-#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#: src/capture/mediacapture.cpp:280 src/capture/mediacapture.cpp:334
 #, fuzzy, kde-format
 #| msgid "Cannot read folder %1"
 msgid "Cannot record to %1: %2"
 msgstr "Nelze přečíst složku %1"
 
-#: src/capture/mediacapture.cpp:323
+#: src/capture/mediacapture.cpp:303 src/timeline2/view/timelinetabs.cpp:437
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr ""
+
+#: src/capture/mediacapture.cpp:309
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
 "end."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr ""
-
-#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:394 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
-msgstr ""
+msgstr "snímání"
 
 #: src/capture/wavfilewriter.cpp:54
 #, fuzzy, kde-format
@@ -22970,7 +22985,7 @@ msgstr "Čtverec 2"
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Cloud"
-msgstr ""
+msgstr "Cloud"
 
 #: src/core.cpp:903
 #, kde-format
@@ -23006,7 +23021,7 @@ msgstr "Závěs"
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Burst"
-msgstr ""
+msgstr "Dávka"
 
 #: src/core.cpp:909
 #, kde-format
@@ -23054,7 +23069,7 @@ msgstr ""
 #, kde-format
 msgctxt "Luma transition name"
 msgid "Diagonal Top Left"
-msgstr ""
+msgstr "Úhlopříčně zleva nahoře"
 
 #: src/core.cpp:918
 #, kde-format
@@ -23590,8 +23605,8 @@ msgstr ""
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6031
-#: src/timeline2/view/timelinecontroller.cpp:6036
+#: src/timeline2/view/timelinecontroller.cpp:6033
+#: src/timeline2/view/timelinecontroller.cpp:6038
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -23670,7 +23685,7 @@ msgstr ""
 #: src/dialogs/importsubtitle.cpp:36
 #, kde-format
 msgid "Character encoding used to save the subtitle file."
-msgstr "Kódování použité pro uložení souboru s titulky"
+msgstr "Kódování použité pro uložení souboru s titulky."
 
 #: src/dialogs/importsubtitle.cpp:37
 #, kde-kuit-format
@@ -23921,7 +23936,7 @@ msgstr ""
 #: src/dialogs/proxytest.cpp:50
 #, kde-format
 msgid "Starting process"
-msgstr "Spouštím proces"
+msgstr "Spouštění procesu"
 
 #: src/dialogs/proxytest.cpp:115 src/dialogs/proxytest.cpp:152
 #, kde-format
@@ -24264,11 +24279,10 @@ msgid ""
 msgstr ""
 
 #: src/dialogs/renderwidget.cpp:997
-#, fuzzy, kde-format
-#| msgid "Render…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Render"
-msgstr "Renderovat…"
+msgstr "Renderovat"
 
 #: src/dialogs/renderwidget.cpp:1007 src/project/dialogs/archivewidget.cpp:1016
 #, kde-format
@@ -24316,7 +24330,7 @@ msgstr "Zvuk bez video stopy"
 #: src/dialogs/renderwidget.cpp:1243 src/main.cpp:566
 #, kde-format
 msgid "Rendering %1 started"
-msgstr ""
+msgstr "Renderování %1 spuštěno"
 
 #: src/dialogs/renderwidget.cpp:1300 src/monitor/monitor.cpp:1562
 #, kde-format
@@ -24355,7 +24369,7 @@ msgstr "Zbývající čas "
 msgid "%1 day "
 msgid_plural "%1 days "
 msgstr[0] "%1 den "
-msgstr[1] "%1 dny"
+msgstr[1] "%1 dny "
 msgstr[2] "%1 dnů "
 
 #: src/dialogs/renderwidget.cpp:1750
@@ -24391,7 +24405,7 @@ msgstr ""
 #: src/dialogs/renderwidget.cpp:1900
 #, kde-format
 msgid "<strong>Rendering crashed</strong><br />"
-msgstr ""
+msgstr "<strong>Renderování selhalo</strong><br />"
 
 #: src/dialogs/renderwidget.cpp:1902
 #, kde-format
@@ -24468,14 +24482,9 @@ msgid "Copy Command"
 msgstr "Zkopírovat do schránky"
 
 #: src/dialogs/renderwidget.cpp:2141
-#, fuzzy, kde-format
-#| msgid ""
-#| "Output file %1 already exists.\n"
-#| "Do you want to overwrite it?"
+#, kde-format
 msgid "Output file %1 already exists. Do you want to overwrite it?"
-msgstr ""
-"Výstupní soubor %1 již existuje.\n"
-"Přejete si jej přepsat?"
+msgstr "Výstupní soubor %1 již existuje. Chcete jej přepsat?"
 
 #: src/dialogs/renderwidget.cpp:2189
 #, kde-format
@@ -24705,25 +24714,24 @@ msgid "48000 Hz"
 msgstr "48000 Hz"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:599
-#, fuzzy, kde-format
-#| msgid "5000 Hz"
+#, kde-format
 msgid "96000 Hz"
-msgstr "5000 Hz"
+msgstr "96000 Hz"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:612
 #, kde-format
 msgid "Unsigned 8 bit"
-msgstr ""
+msgstr "Nepodepsané 8-bitové"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:615
 #, kde-format
 msgid "Signed 16 bit"
-msgstr ""
+msgstr "Podepsané 16-bitové"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:618
 #, kde-format
 msgid "Signed 32 bit"
-msgstr ""
+msgstr "Podepsané 32-bitové"
 
 #: src/dialogs/settings/kdenlivesettingsdialog.cpp:621
 #, kde-format
@@ -24864,19 +24872,19 @@ msgstr "Stáhnout (1.4Gb)"
 #: src/dialogs/settings/pluginssettings.cpp:91
 #, kde-format
 msgid "Installing multilingual data…"
-msgstr "Instaluji vícejazyčná data..."
+msgstr "Instalace vícejazyčných dat…"
 
 #: src/dialogs/settings/pluginssettings.cpp:141
 #: src/dialogs/settings/pluginssettings.cpp:144
 #: src/dialogs/settings/pluginssettings.cpp:147
 #, kde-format
 msgid "Probing..."
-msgstr "Sonduji..."
+msgstr "Zjišťování..."
 
 #: src/dialogs/settings/pluginssettings.cpp:168
 #, kde-format
 msgid "Downloading multilingual model…"
-msgstr "Stahuji vícejazyčný model…"
+msgstr "Stahování vícejazyčného modelu…"
 
 #: src/dialogs/settings/pluginssettings.cpp:195
 #: src/dialogs/settings/pluginssettings.cpp:899
@@ -24951,12 +24959,12 @@ msgstr "Všechny modely jsou již nainstalovány"
 #: src/dialogs/settings/pluginssettings.cpp:627
 #, kde-format
 msgid "Downloading…"
-msgstr "Stahuji…"
+msgstr "Stahování…"
 
 #: src/dialogs/settings/pluginssettings.cpp:637
 #, kde-format
 msgid "Downloading smallest model…"
-msgstr "Stahuji nejmenší model…"
+msgstr "Stahování nejmenšího modelu…"
 
 #. i18n: ectx: property (text), widget (QPushButton, downloadSamButton)
 #: src/dialogs/settings/pluginssettings.cpp:656 src/ui/configspeech_ui.ui:832
@@ -24984,7 +24992,7 @@ msgstr ""
 #: src/dialogs/settings/pluginssettings.cpp:788
 #, kde-format
 msgid "Downloading model…"
-msgstr "Stahuji model…"
+msgstr "Stahování modelu…"
 
 #: src/dialogs/settings/pluginssettings.cpp:798
 #, kde-format
@@ -25071,9 +25079,7 @@ msgid "Kdenlive crashed on last start."
 msgstr ""
 
 #: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Reset Configuration"
+#, kde-format
 msgid "Reset Configuration"
 msgstr "Obnovit nastavení"
 
@@ -25563,7 +25569,7 @@ msgstr "Nyanja"
 #: src/dialogs/speechdialog.cpp:567
 #, kde-format
 msgid "Odia"
-msgstr ""
+msgstr "Odia"
 
 #: src/dialogs/speechdialog.cpp:568
 #: src/pythoninterfaces/speechtotextwhisper.cpp:132
@@ -25748,75 +25754,69 @@ msgid "Zulu"
 msgstr "Zulu"
 
 #: src/dialogs/Splash.qml:24
-#, fuzzy, kde-format
-#| msgid "4K UHD 2160"
+#, kde-format
 msgid "4K UHD 3840x2160"
-msgstr "4K UHD 2160"
+msgstr "4K UHD 3840x2160"
 
 #: src/dialogs/Splash.qml:24
-#, fuzzy, kde-format
-#| msgid "4K DCI 2160"
+#, kde-format
 msgid "4K DCI 4096x2160"
-msgstr "4K DCI 2160"
+msgstr "4K DCI 4096x2160"
 
 #: src/dialogs/Splash.qml:24
-#, fuzzy, kde-format
-#| msgid "2.5K QHD 1440"
+#, kde-format
 msgid "2.5K QHD 2560x1440"
-msgstr "2.5K QHD 1440"
+msgstr "2.5K QHD 2560x1440"
 
 #: src/dialogs/Splash.qml:24
-#, fuzzy, kde-format
-#| msgid "Full HD 1080"
+#, kde-format
 msgid "Full HD 1920x1080"
-msgstr "Full HD 1080"
+msgstr "Full HD 1920x1080"
 
 #: src/dialogs/Splash.qml:24
 #, kde-format
 msgid "HD 1280x720"
-msgstr ""
+msgstr "HD 1280x720"
 
 #: src/dialogs/Splash.qml:24
 #, kde-format
 msgid "SD NTSC Wide 720x480"
-msgstr ""
+msgstr "SD NTSC Wide 720x480"
 
 #: src/dialogs/Splash.qml:24
 #, kde-format
 msgid "SD NTSC 720x480"
-msgstr ""
+msgstr "SD NTSC 720x480"
 
 #: src/dialogs/Splash.qml:24
 #, kde-format
 msgid "SD PAL Wide 720x576"
-msgstr ""
+msgstr "SD PAL Wide 720x576"
 
 #: src/dialogs/Splash.qml:24
 #, kde-format
 msgid "SD PAL 720x576"
-msgstr ""
+msgstr "SD PAL 720x576"
 
 #: src/dialogs/Splash.qml:25
-#, fuzzy, kde-format
-#| msgid "Full HD 1080"
+#, kde-format
 msgid "Full HD 1080x1920"
-msgstr "Full HD 1080"
+msgstr "Full HD 1080x1920"
 
 #: src/dialogs/Splash.qml:25
-#, fuzzy, kde-format
-#| msgid "HD 720"
+#, kde-format
 msgid "HD 720x1280"
-msgstr "HD 720"
+msgstr "HD 720x1280"
 
 #: src/dialogs/Splash.qml:26
 #, kde-format
 msgid "23.98 fps"
-msgstr ""
+msgstr "23.98 fps"
 
 #: src/dialogs/Splash.qml:27
 #, kde-format
 msgid "24 fps"
-msgstr ""
+msgstr "24 fps"
 
 #: src/dialogs/Splash.qml:27 src/dialogs/Splash.qml:28
 #, kde-format
@@ -25826,12 +25826,12 @@ msgstr "25 fps"
 #: src/dialogs/Splash.qml:27
 #, kde-format
 msgid "29.97 fps"
-msgstr ""
+msgstr "29.97 fps"
 
 #: src/dialogs/Splash.qml:27 src/dialogs/Splash.qml:28
 #, kde-format
 msgid "30 fps"
-msgstr ""
+msgstr "30 fps"
 
 #: src/dialogs/Splash.qml:27
 #, kde-format
@@ -25841,18 +25841,17 @@ msgstr "50 fps"
 #: src/dialogs/Splash.qml:27
 #, kde-format
 msgid "59.94 fps"
-msgstr ""
+msgstr "59.94 fps"
 
 #: src/dialogs/Splash.qml:27 src/dialogs/Splash.qml:28
 #, kde-format
 msgid "60 fps"
-msgstr ""
+msgstr "60 fps"
 
 #: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
+#, kde-format
 msgid "Open Project…"
-msgstr "Archivovat projekt…"
+msgstr "Otevřít projekt…"
 
 #: src/dialogs/Splash.qml:334
 #, kde-format
@@ -25871,10 +25870,9 @@ msgid "Remove file from list"
 msgstr "Odstranit z oblíbených"
 
 #: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
+#, kde-format
 msgid "New Project…"
-msgstr "Archivovat projekt…"
+msgstr "Nový projekt…"
 
 #: src/dialogs/Splash.qml:505
 #, fuzzy, kde-format
@@ -25895,10 +25893,9 @@ msgid "Remove profile from list"
 msgstr "Odstranit zástupný klip"
 
 #: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Go to Zone Start"
+#, kde-format
 msgid "Show on Startup"
-msgstr "Jít na začátek výběru"
+msgstr "Zobrazovat při spuštění"
 
 #: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
 #, kde-format
@@ -25918,7 +25915,7 @@ msgstr "Přispívejte…"
 #: src/dialogs/Splash.qml:771
 #, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "Přispět…"
 
 #: src/dialogs/Splash.qml:824
 #, fuzzy, kde-format
@@ -25960,10 +25957,9 @@ msgid "Interlaced"
 msgstr "Prokládané"
 
 #: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks:"
+#, kde-format
 msgid "Video Tracks"
-msgstr "Video stopy:"
+msgstr "Video stopy"
 
 #: src/dialogs/Splash.qml:1037
 #, kde-format
@@ -26345,7 +26341,7 @@ msgstr ""
 #: src/dialogs/textbasededit.cpp:716
 #, kde-format
 msgid "Search in text"
-msgstr "Hledat v textu:"
+msgstr "Hledat v textu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/dialogs/textbasededit.cpp:717 src/ui/speechdialog_ui.ui:124
@@ -26434,7 +26430,7 @@ msgstr ""
 #: src/dialogs/textbasededit.cpp:1329
 #, kde-format
 msgid "Speech recognition finished."
-msgstr ""
+msgstr "Rozpoznávání řeči dokončeno."
 
 #: src/dialogs/textbasededit.cpp:1566
 #, kde-format
@@ -26519,7 +26515,7 @@ msgstr ""
 #: src/dialogs/titletemplatedialog.cpp:98
 #, kde-format
 msgid "Cannot read file %1."
-msgstr ""
+msgstr "Nelze načíst soubor %1."
 
 #: src/dialogs/wizard.cpp:63
 #, kde-format
@@ -26974,26 +26970,25 @@ msgstr ""
 #, kde-format
 msgctxt "status of a missing clip; fixed as in repaired"
 msgid "Fixed"
-msgstr ""
+msgstr "Pevné"
 
 #: src/doc/documentchecker.cpp:2056
 #, kde-format
 msgctxt "action that will be performed on a missing clip"
 msgid "Reload"
-msgstr ""
+msgstr "Obnovit"
 
 #: src/doc/documentchecker.cpp:2058
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "status of a remote clip"
 msgid "Remote"
-msgstr "Odstranit"
+msgstr "Vzdálené"
 
 #: src/doc/documentchecker.cpp:2060
 #, kde-format
 msgctxt "status of a missing clip"
 msgid "Missing"
-msgstr ""
+msgstr "Chybí"
 
 #: src/doc/documentchecker.cpp:2062
 #, kde-format
@@ -27005,13 +27000,13 @@ msgstr ""
 #, kde-format
 msgctxt "status of a missing clip"
 msgid "Placeholder"
-msgstr ""
+msgstr "Prázdné místo"
 
 #: src/doc/documentchecker.cpp:2066
 #, kde-format
 msgctxt "action that will be performed on a missing clip"
 msgid "Remove"
-msgstr ""
+msgstr "Odstranit"
 
 #: src/doc/documentchecker.cpp:2077
 #, kde-format
@@ -27082,10 +27077,11 @@ msgid ""
 "size, making them portable? It is recommended you do this on the computer "
 "they were first created on, or you could have to adjust their size."
 msgstr ""
-"Některé z vašich textových klipů byly uloženy s velikostí, které se na "
-"různých monitorech zobrazí různě. Přejete si je převést do velikosti v "
-"pixelech (doporučujeme provést tento krok na počítači, kde byly klipy "
-"vytvořeny, jinak je zřejmě budete muset všechny ručně upravit)?"
+"Některé z vašich textových klipů byly uloženy s velikostí v bodech, což "
+"znamená, že se jejich velikost na různých displejích liší. Chcete je převést "
+"na velikost v pixelech, aby byly přenositelné? Doporučujeme provést tento "
+"krok na počítači, na kterém byly původně vytvořeny, jinak budete možná muset "
+"jejich velikost upravit."
 
 #: src/doc/documentvalidator.cpp:803
 #, kde-format
@@ -27327,10 +27323,9 @@ msgid ""
 msgstr ""
 
 #: src/doc/kdenlivedoc.cpp:1998
-#, fuzzy, kde-format
-#| msgid "Abort processing"
+#, kde-format
 msgid "Abort Loading"
-msgstr "Přerušit zpracování"
+msgstr "Zastavit načítání"
 
 #: src/doc/kdenlivedoc.cpp:2025
 #, kde-format
@@ -27903,12 +27898,12 @@ msgstr ""
 #: src/effects/effectstack/view/maskmanager.cpp:448
 #, kde-format
 msgid "mask %1"
-msgstr ""
+msgstr "maska %1"
 
 #: src/effects/effectstack/view/maskmanager.cpp:451
 #, kde-format
 msgid "Generating mask %1"
-msgstr "Generuji masku %1"
+msgstr "Generování masky %1"
 
 #: src/effects/effectstack/view/maskmanager.cpp:619
 #, kde-format
@@ -28085,7 +28080,7 @@ msgstr "Nelze přepsat původní klip."
 #: src/jobs/cuttask.cpp:261
 #, kde-format
 msgid "Cut job failed."
-msgstr "Úloha vyjímání selhala"
+msgstr "Úloha vyjímání selhala."
 
 #: src/jobs/filtertask.cpp:42
 #, kde-format
@@ -28100,7 +28095,7 @@ msgstr ""
 #: src/jobs/filtertask.cpp:161
 #, kde-format
 msgid "Cannot open source."
-msgstr "Zdroj nelze otevřít"
+msgstr "Zdroj nelze otevřít."
 
 #: src/jobs/filtertask.cpp:192
 #, kde-format
@@ -28362,7 +28357,7 @@ msgstr "Mezera"
 #: src/kdenliveui.rc:165
 #, kde-format
 msgid "&Current Track"
-msgstr ""
+msgstr "&Aktuální stopa"
 
 #. i18n: ectx: Menu (timeline_tracks)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_raisepropstracks)
@@ -28441,36 +28436,31 @@ msgid "Extra Toolbar"
 msgstr "Extra nástrojový panel"
 
 #: src/layouts/layoutcollection.cpp:27
-#, fuzzy, kde-format
-#| msgid "Logging"
+#, kde-format
 msgctxt "Short layout name for logging interface"
 msgid "Logging"
 msgstr "Záznamy"
 
 #: src/layouts/layoutcollection.cpp:27
-#, fuzzy, kde-format
-#| msgid "Editing"
+#, kde-format
 msgctxt "Short layout name for editing interface"
 msgid "Editing"
 msgstr "Úpravy"
 
 #: src/layouts/layoutcollection.cpp:28
-#, fuzzy, kde-format
-#| msgid "Audio"
+#, kde-format
 msgctxt "Short layout name for audio interface"
 msgid "Audio"
-msgstr "Zvuk "
+msgstr "Zvuk"
 
 #: src/layouts/layoutcollection.cpp:28
-#, fuzzy, kde-format
-#| msgid "Effects"
+#, kde-format
 msgctxt "Short layout name for effects interface"
 msgid "Effects"
 msgstr "Efekty"
 
 #: src/layouts/layoutcollection.cpp:29
-#, fuzzy, kde-format
-#| msgid "Color"
+#, kde-format
 msgctxt "Short layout name for color grading interface"
 msgid "Color"
 msgstr "Barva"
@@ -28592,7 +28582,7 @@ msgstr ""
 #: src/layouts/layoutmanagerdialog.cpp:224
 #, kde-format
 msgid "Import Layout"
-msgstr ""
+msgstr "Importovat rozvržení"
 
 #: src/layouts/layoutmanagerdialog.cpp:207
 #: src/layouts/layoutmanagerdialog.cpp:285
@@ -28857,7 +28847,7 @@ msgstr "Prosím hlaste chyby na <a href=\"%1\">%2</a>"
 #: src/main.cpp:309
 #, kde-format
 msgid "An open source video editor."
-msgstr "Open source editor videí"
+msgstr "Videoeditor s otevřeným zdrojovým kódem."
 
 #: src/main.cpp:310
 #, kde-format
@@ -28929,7 +28919,7 @@ msgstr "Autor verze pro KDE 3. (již neaktivní)"
 #: src/main.cpp:322
 #, kde-format
 msgid "Farid Abdelnour"
-msgstr ""
+msgstr "Farid Abdelnour"
 
 #: src/main.cpp:322
 #, kde-format
@@ -28939,7 +28929,7 @@ msgstr ""
 #: src/main.cpp:323
 #, kde-format
 msgid "balooii"
-msgstr ""
+msgstr "balooii"
 
 #: src/main.cpp:323
 #, kde-format
@@ -28949,7 +28939,7 @@ msgstr ""
 #: src/main.cpp:324
 #, kde-format
 msgid "Nicolas Carion"
-msgstr ""
+msgstr "Nicolas Carion"
 
 #: src/main.cpp:324
 #, kde-format
@@ -28969,7 +28959,7 @@ msgstr ""
 #: src/main.cpp:326
 #, kde-format
 msgid "Darby Johnston"
-msgstr ""
+msgstr "Darby Johnston"
 
 #: src/main.cpp:326
 #, fuzzy, kde-format
@@ -28980,7 +28970,7 @@ msgstr "Přepsat"
 #: src/main.cpp:327
 #, kde-format
 msgid "Bernd Jordan"
-msgstr ""
+msgstr "Bernd Jordan"
 
 #: src/main.cpp:327
 #, kde-format
@@ -29024,11 +29014,10 @@ msgid "Core team member, expert advice, testing"
 msgstr ""
 
 #: src/main.cpp:333
-#, fuzzy, kde-format
-#| msgid "Add Transition"
+#, kde-format
 msgctxt "KDE translation teams"
 msgid "KDE Translation Teams"
-msgstr "Přidat přechod"
+msgstr "Překladatelské týmy KDE"
 
 #: src/main.cpp:338
 #, kde-format
@@ -29051,6 +29040,8 @@ msgid ""
 "A complete, cross-platform solution to record, convert and stream audio and "
 "video."
 msgstr ""
+"Kompletní řešení pro různé platformy určené k nahrávání, převodu a "
+"streamování zvuku a videa."
 
 #: src/main.cpp:358
 #, kde-format
@@ -29606,12 +29597,12 @@ msgstr "Převodníky"
 #: src/mainwindow.cpp:2832
 #, kde-format
 msgid "-merged"
-msgstr ""
+msgstr "-merged"
 
 #: src/mainwindow.cpp:2835
 #, kde-format
 msgid "-stream-%1"
-msgstr ""
+msgstr "-stream-%1"
 
 #: src/mainwindow.cpp:2868 src/mainwindow.cpp:3206
 #, kde-format
@@ -29632,13 +29623,12 @@ msgstr ""
 #: src/mainwindow.cpp:3121
 #, kde-format
 msgid "Archiving project"
-msgstr "Archivuji projekt"
+msgstr "Archivace projektu"
 
 #: src/mainwindow.cpp:3220
-#, fuzzy, kde-format
-#| msgid "Disable %1"
+#, kde-format
 msgid "Raise %1"
-msgstr "Zakázat %1"
+msgstr "Do popředí %1"
 
 #: src/mainwindow.cpp:3291
 #, kde-format
@@ -30130,7 +30120,7 @@ msgstr "Aktivní režim nástrojů a úprav"
 #: src/ui/editrenderpreset_ui.ui:693 src/ui/renderwidget_ui.ui:784
 #, kde-format
 msgid "Auto"
-msgstr "Automaticky "
+msgstr "Automaticky"
 
 #: src/mainwindow_actions.cpp:607
 #, kde-format
@@ -30268,7 +30258,7 @@ msgstr "Plné rozlišení (1:1)"
 #: src/mainwindow_actions.cpp:730 src/monitor/monitor.cpp:233
 #, kde-format
 msgid "1080p"
-msgstr ""
+msgstr "1080p"
 
 #: src/mainwindow_actions.cpp:734 src/monitor/monitor.cpp:233
 #, kde-format
@@ -30626,7 +30616,7 @@ msgstr "Upravit délku trvání"
 #: src/mainwindow_actions.cpp:948
 #, kde-format
 msgid "Change Speed"
-msgstr ""
+msgstr "Změnit rychlost"
 
 #: src/mainwindow_actions.cpp:951
 #, kde-format
@@ -30776,7 +30766,7 @@ msgid "Fit all Tracks in View"
 msgstr ""
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5756
+#: src/timeline2/view/timelinecontroller.cpp:5758
 #, fuzzy, kde-format
 #| msgid "Sequence count"
 msgid "Sequence effects"
@@ -30854,7 +30844,7 @@ msgstr ""
 #: src/mainwindow_actions.cpp:1109
 #, kde-format
 msgid "Export Markers…"
-msgstr ""
+msgstr "Exportovat značky…"
 
 #: src/mainwindow_actions.cpp:1110
 #, kde-format
@@ -31219,7 +31209,7 @@ msgstr "Povolit video"
 #: src/mltcontroller/clippropertiescontroller.cpp:735
 #, kde-format
 msgid "Video stream"
-msgstr "Video proud "
+msgstr "Video proud"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:788
 #, kde-format
@@ -31239,7 +31229,7 @@ msgstr "Celá (JPEG)"
 #: src/mltcontroller/clippropertiescontroller.cpp:794
 #, kde-format
 msgid "Color range:"
-msgstr "Rozsah barev"
+msgstr "Rozsah barev:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:799
 #, kde-format
@@ -31263,7 +31253,7 @@ msgid "Audio streams"
 msgstr "Zvukové proudy"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:869
-#: src/monitor/monitor.cpp:2256
+#: src/monitor/monitor.cpp:2255
 #, kde-format
 msgid "Merge all streams"
 msgstr ""
@@ -31370,7 +31360,7 @@ msgstr "Barevná hloubka:"
 #: src/mltcontroller/clippropertiescontroller.cpp:1407
 #, kde-format
 msgid "%1-bit"
-msgstr ""
+msgstr "%1-bit"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1412
 #, kde-format
@@ -31435,7 +31425,7 @@ msgstr "Velikost obrázku:"
 #: src/mltcontroller/clippropertiescontroller.cpp:1515
 #, kde-format
 msgid "Image duration:"
-msgstr ""
+msgstr "Doba trvání snímku:"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:1522
 #, kde-format
@@ -31695,7 +31685,7 @@ msgstr "Uložit obrázek"
 msgid "Export image using source resolution"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2241 src/monitor/monitor.cpp:2367
+#: src/monitor/monitor.cpp:2240 src/monitor/monitor.cpp:2366
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
@@ -31703,13 +31693,13 @@ msgstr[0] "%1 zvukový proud"
 msgstr[1] "%1 zvukové proudy"
 msgstr[2] "%1 zvukových proudů"
 
-#: src/monitor/monitor.cpp:2685
+#: src/monitor/monitor.cpp:2684
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr ""
 "Nelze inicializovat Správce GLSL Movit, prosím deaktivujte službu Movit"
 
-#: src/monitor/monitor.cpp:2727 src/monitor/monitor.cpp:2784
+#: src/monitor/monitor.cpp:2726 src/monitor/monitor.cpp:2783
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
@@ -31718,17 +31708,17 @@ msgstr ""
 "Pro tuto funkci je vyžadován filtr alphagrad, nainstalujte prosím frei0r a "
 "restartujte Kdenlive"
 
-#: src/monitor/monitor.cpp:2747
+#: src/monitor/monitor.cpp:2746
 #, kde-format
 msgid "Clip has no effects"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2749
+#: src/monitor/monitor.cpp:2748
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr ""
 
-#: src/monitor/monitor.cpp:2791
+#: src/monitor/monitor.cpp:2790
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
@@ -31737,40 +31727,40 @@ msgstr ""
 "Pro tuto funkci je nutný přechod cairoblend, nainstalujte prosím frei0r a "
 "restartujte Kdenlive"
 
-#: src/monitor/monitor.cpp:2871
+#: src/monitor/monitor.cpp:2870
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3362
+#: src/monitor/monitor.cpp:3361
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3383
+#: src/monitor/monitor.cpp:3382
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6555
+#: src/monitor/monitor.cpp:3464 src/monitor/monitor.cpp:3495
+#: src/timeline2/view/timelinecontroller.cpp:6557
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
 
-#: src/monitor/monitor.cpp:3475
+#: src/monitor/monitor.cpp:3474
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6570
+#: src/monitor/monitor.cpp:3480 src/monitor/monitor.cpp:3501
+#: src/timeline2/view/timelinecontroller.cpp:6572
 #, kde-format
 msgid "Range marker created from zone"
 msgstr ""
 
-#: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6573
+#: src/monitor/monitor.cpp:3482 src/monitor/monitor.cpp:3503
+#: src/timeline2/view/timelinecontroller.cpp:6575
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr ""
@@ -31918,7 +31908,7 @@ msgid "Go to Zone End"
 msgstr "Jít na konec výběru"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6564
 #, kde-format
 msgid "Zone marker"
 msgstr ""
@@ -32017,12 +32007,12 @@ msgstr ""
 msgid "Click to refresh audio waveform"
 msgstr "Vrstva monitoru Zvukových křivek"
 
-#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:179
 #, kde-format
 msgid "%1fps"
 msgstr "%1fps"
 
-#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:210
 #, kde-format
 msgid "In Point"
 msgstr "Počáteční bod"
@@ -32032,7 +32022,7 @@ msgstr "Počáteční bod"
 msgid "In/Out Point"
 msgstr ""
 
-#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:226
 #, kde-format
 msgid "Out Point"
 msgstr "Koncový bod"
@@ -32095,7 +32085,7 @@ msgstr ""
 #: src/monitor/view/SceneToolBar.qml:114
 #, kde-format
 msgid "Move Toolbar"
-msgstr ""
+msgstr "Panel tahů"
 
 #: src/monitor/view/EffectToolBar.qml:172
 #, fuzzy, kde-format
@@ -32111,7 +32101,7 @@ msgstr "Vygenerovat masku"
 #: src/monitor/view/MaskToolBar.qml:74
 #, kde-format
 msgid "Change Opacity (0% - 25% - 50% - 100%)"
-msgstr ""
+msgstr "Změnit průhlednost (0% - 25% - 50% - 100%)"
 
 #: src/monitor/view/MaskToolBar.qml:88
 #, kde-format
@@ -32150,7 +32140,7 @@ msgstr "Generování obrazových masek"
 #: src/monitor/view/MonitorAutomask.qml:350
 #, kde-format
 msgid "Generating video mask"
-msgstr "Generuji video masku"
+msgstr "Generování video masky"
 
 #: src/monitor/view/MonitorAutomask.qml:361
 #, kde-format
@@ -32264,7 +32254,7 @@ msgid ""
 "for toolbar, <b>Wheel</b> or <b>arrows</b> to seek, <b>Ctrl wheel</b> to zoom"
 msgstr ""
 
-#: src/monitor/view/ProjectMonitor.qml:277
+#: src/monitor/view/ProjectMonitor.qml:279
 #, kde-format
 msgctxt "@tooltip Transform, a tool to resize"
 msgid "Enable Transform"
@@ -32596,7 +32586,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:status  explanation for sleep inhibit during playback"
 msgid "Playing video"
-msgstr ""
+msgstr "Přehrává video"
 
 #: src/powermanagementinterface.cpp:309
 #, kde-format
@@ -32893,7 +32883,7 @@ msgstr ""
 #: src/project/dialogs/archivewidget.cpp:725
 #, kde-format
 msgid "Archiving…"
-msgstr "Probíhá archivování..."
+msgstr "Probíhá archivování…"
 
 #: src/project/dialogs/archivewidget.cpp:757
 #: src/project/dialogs/archivewidget.cpp:868
@@ -33150,7 +33140,7 @@ msgstr ""
 #: src/project/dialogs/guideslist.cpp:259
 #, kde-format
 msgid "Delete marker."
-msgstr ""
+msgstr "Smazat značku."
 
 #: src/project/dialogs/guideslist.cpp:260
 #, kde-kuit-format
@@ -33287,7 +33277,7 @@ msgstr "Fps:"
 #, kde-format
 msgctxt "@label Scanning as the video method: interlaced or progressive"
 msgid "Scanning:"
-msgstr ""
+msgstr "Skenování:"
 
 #: src/project/dialogs/profilewidget.cpp:175
 #, kde-format
@@ -33966,7 +33956,7 @@ msgstr ""
 #: src/project/projectmanager.cpp:1697
 #, kde-format
 msgid "Moving project folder"
-msgstr "Přesunuji složku projektu"
+msgstr "Přesouvání složky projektu"
 
 #: src/project/projectmanager.cpp:1798 src/project/projectmanager.cpp:1854
 #: src/project/projectmanager.cpp:1858
@@ -34127,12 +34117,12 @@ msgstr ""
 #: src/pythoninterfaces/abstractpythoninterface.cpp:99
 #, kde-format
 msgid "Check for update"
-msgstr ""
+msgstr "Zkontrolovat aktualizace"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:156
 #, kde-format
 msgid "Checking configuration…"
-msgstr "Zkontroluji nastavení..."
+msgstr "Kontrola nastavení…"
 
 #: src/pythoninterfaces/abstractpythoninterface.cpp:218
 #, kde-format
@@ -34292,7 +34282,7 @@ msgstr "Vyberte nové modely ke stažení"
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:41
 #, kde-format
 msgid "Installing model %1"
-msgstr "Instaluji model %1"
+msgstr "Instalace modelu %1"
 
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:50
 #, kde-format
@@ -34332,7 +34322,7 @@ msgstr "Celková velikost stažení: %1"
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:317
 #, kde-format
 msgid "Checking models integrity…"
-msgstr "Kontroluje se neporušenost modelů..."
+msgstr "Kontroluje se neporušenost modelů…"
 
 #: src/pythoninterfaces/dialogs/whisperdownload.cpp:387
 #, kde-format
@@ -34681,8 +34671,7 @@ msgid ""
 msgstr ""
 
 #: src/renderpresets/renderpresetrepository.cpp:98
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgctxt "Custom render preset category"
 msgid "Custom"
 msgstr "Vlastní"
@@ -34691,7 +34680,7 @@ msgstr "Vlastní"
 #, kde-format
 msgctxt "10 Bit color depth category"
 msgid "10 Bit"
-msgstr ""
+msgstr "10 Bit"
 
 #: src/renderpresets/renderpresetrepository.cpp:100
 #, fuzzy, kde-format
@@ -34707,8 +34696,7 @@ msgid "Custom"
 msgstr "Vlastní"
 
 #: src/renderpresets/renderpresetrepository.cpp:234
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgctxt "Custom render preset category name"
 msgid "Custom"
 msgstr "Vlastní"
@@ -34716,7 +34704,7 @@ msgstr "Vlastní"
 #: src/renderpresets/renderpresetrepository.cpp:287
 #, kde-format
 msgid "10 Bit"
-msgstr ""
+msgstr "10 Bit"
 
 #: src/renderpresets/renderpresetrepository.cpp:397
 #, kde-format
@@ -35535,7 +35523,7 @@ msgstr "Zobrazit %1 v časové ose"
 #: src/timeline2/model/timelinefunctions.cpp:3266
 #, kde-format
 msgid "Gap"
-msgstr ""
+msgstr "Gap"
 
 #: src/timeline2/model/timelinefunctions.cpp:3259
 #, kde-format
@@ -35938,7 +35926,7 @@ msgstr ""
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:137
 #, kde-format
 msgid "Editing duration for %1 clips."
-msgstr "Upravuji délku pro %1 klipy."
+msgstr "Úprava délky pro %1 klipy."
 
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:144
 #: src/timeline2/view/dialogs/clipdurationdialog.cpp:150
@@ -36026,9 +36014,9 @@ msgstr ""
 msgctxt "Spinbox suffix"
 msgid " track"
 msgid_plural " tracks"
-msgstr[0] "skladba"
-msgstr[1] "skladby"
-msgstr[2] "skladeb"
+msgstr[0] " stopa"
+msgstr[1] " stopy"
+msgstr[2] " stop"
 
 #: src/timeline2/view/dialogs/trackdialog.cpp:108
 #, kde-format
@@ -36397,7 +36385,7 @@ msgid "Could not duplicate clip"
 msgstr "Duplikovat klip"
 
 #: src/timeline2/view/timelinecontroller.cpp:1055
-#: src/timeline2/view/timelinecontroller.cpp:5919
+#: src/timeline2/view/timelinecontroller.cpp:5921
 #, kde-format
 msgid "Could not insert track"
 msgstr ""
@@ -36488,7 +36476,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "Tento typ klipu nelze analyzovat."
 
 #: src/timeline2/view/timelinecontroller.cpp:3539
-#: src/timeline2/view/timelinecontroller.cpp:6184
+#: src/timeline2/view/timelinecontroller.cpp:6186
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr ""
@@ -36609,8 +36597,7 @@ msgstr ""
 
 #: src/timeline2/view/timelinecontroller.cpp:4747
 #: src/timeline2/view/timelinecontroller.cpp:4803
-#, fuzzy, kde-format
-#| msgid "Replace clip"
+#, kde-format
 msgctxt "@title:window"
 msgid "Replace Clip"
 msgstr "Nahradit klip"
@@ -36649,34 +36636,34 @@ msgstr "Nahradit klip"
 msgid "Move item"
 msgstr "Přesunout položku"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5607
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:5616
+#: src/timeline2/view/timelinecontroller.cpp:5618
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
 "clips after the current position or choose a different track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:5710
+#: src/timeline2/view/timelinecontroller.cpp:5712
 #, kde-format
 msgid "Record audio"
 msgstr "Nahrávat zvuk"
 
-#: src/timeline2/view/timelinecontroller.cpp:5859
+#: src/timeline2/view/timelinecontroller.cpp:5861
 #, kde-format
 msgid "Expand clip"
 msgstr "Rozvinout klip"
 
-#: src/timeline2/view/timelinecontroller.cpp:5862
+#: src/timeline2/view/timelinecontroller.cpp:5864
 #, kde-format
 msgid "Could not expand clip"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:5917
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -36684,22 +36671,22 @@ msgstr[0] "Vložit stopu"
 msgstr[1] "Vložit stopu"
 msgstr[2] "Vložit stopu"
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5987
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:5996
+#: src/timeline2/view/timelinecontroller.cpp:5998
 #, kde-format
 msgid "Export subtitle file"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:5999
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6011
+#: src/timeline2/view/timelinecontroller.cpp:6013
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -36708,52 +36695,52 @@ msgid ""
 "of some subtitles in the exported file. Do you wish to continue?"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6016
+#: src/timeline2/view/timelinecontroller.cpp:6018
 #, kde-format
 msgid "Warning"
 msgstr "Varování"
 
-#: src/timeline2/view/timelinecontroller.cpp:6054
+#: src/timeline2/view/timelinecontroller.cpp:6056
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
 "feature will probably not work as expected."
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Show subtitle track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Hide subtitle track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Lock subtitle track"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
-#: src/timeline2/view/timelinecontroller.cpp:6270
+#: src/timeline2/view/timelinecontroller.cpp:6263
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Titulky"
 
-#: src/timeline2/view/timelinecontroller.cpp:6272
+#: src/timeline2/view/timelinecontroller.cpp:6274
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr ""
 
-#: src/timeline2/view/timelinecontroller.cpp:6503
+#: src/timeline2/view/timelinecontroller.cpp:6505
 #, kde-format
 msgid "No range guide found at position"
 msgstr ""
@@ -36884,9 +36871,10 @@ msgid ""
 "different sizes on different displays. They will be converted to pixel size, "
 "making them portable, but you could have to adjust their size."
 msgstr ""
-"Některé z vašich textových klipů byly uloženy s velikostí, které se na "
-"různých monitorech zobrazí různě. Přejete si je převést do velikosti v "
-"pixelech?"
+"Některé z vašich textových klipů byly uloženy s velikostí v bodech, což "
+"znamená, že se na různých displejích zobrazují v odlišné velikosti. Budou "
+"převedeny na velikost v pixelech, díky čemuž budou přenositelné, ale možná "
+"budete muset jejich velikost upravit."
 
 #: src/titler/titledocument.cpp:718
 #, kde-format
@@ -37162,7 +37150,7 @@ msgstr "Zachovat poměr"
 msgid ""
 "Do you really want to load a new template? Changes in this title will be "
 "lost!"
-msgstr "Opravdu si přejete načíst novou šablonu? Veškeré změny budou ztraceny."
+msgstr "Opravdu si přejete načíst novou šablonu? Veškeré změny budou ztraceny!"
 
 #: src/titler/titlewidget.cpp:1035
 #, kde-format
@@ -37182,16 +37170,14 @@ msgstr "Přidat obrázek"
 #: src/titler/titlewidget.cpp:1399 src/titler/titlewidget.cpp:3296
 #: src/titler/titlewidget.cpp:3314 src/titler/titlewidget.cpp:3327
 #: src/titler/titlewidget.cpp:3345
-#, fuzzy, kde-format
-#| msgid "Z-Index:"
+#, kde-format
 msgid "Z-Index"
-msgstr "Z-Index:"
+msgstr "Z-Index"
 
 #: src/titler/titlewidget.cpp:1638
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "Change Value"
-msgstr "Kanál"
+msgstr "Změnit hodnotu"
 
 #: src/titler/titlewidget.cpp:1903
 #, kde-format
@@ -37216,10 +37202,9 @@ msgid "+Y"
 msgstr "+Y"
 
 #: src/titler/titlewidget.cpp:1975
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgid "Change Background"
-msgstr "Pozadí"
+msgstr "Změnit pozadí"
 
 #: src/titler/titlewidget.cpp:2150
 #, kde-format
@@ -37282,10 +37267,9 @@ msgid "Update Text"
 msgstr "Aktualizovat textové klipy"
 
 #: src/titler/titlewidget.cpp:2348
-#, fuzzy, kde-format
-#| msgid "Update %1"
+#, kde-format
 msgid "Update Shape"
-msgstr "Aktualizovat %1"
+msgstr "Aktualizovat tvar"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotate)
 #: src/titler/titlewidget.cpp:2416 src/ui/titlewidget_ui.ui:526
@@ -37690,10 +37674,9 @@ msgid "Some of your favorite compositions are invalid and were removed: %1"
 msgstr ""
 
 #: src/transitions/transitionsrepository.cpp:58
-#, fuzzy, kde-format
-#| msgid "Luma file"
+#, kde-format
 msgid "Luma file :"
-msgstr "Soubor Luma"
+msgstr "Soubor luma :"
 
 #: src/transitions/view/mixstackview.cpp:35 src/widgets/geometrywidget.cpp:131
 #, kde-format
@@ -37740,7 +37723,7 @@ msgstr "Název skladby:"
 #: src/ui/addtrack_ui.ui:75
 #, kde-format
 msgid " track"
-msgstr "skladba"
+msgstr " stopa"
 
 #. i18n: ectx: property (text), widget (QRadioButton, video_track)
 #: src/ui/addtrack_ui.ui:90
@@ -38994,7 +38977,7 @@ msgstr "Po spouštění načíst poslední otevřený projekt"
 #: src/ui/configmisc_ui.ui:37
 #, kde-format
 msgid "Every"
-msgstr ""
+msgstr "Každý"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_autosave_time)
 #: src/ui/configmisc_ui.ui:44
@@ -39012,7 +38995,7 @@ msgstr "nebo"
 #: src/ui/configmisc_ui.ui:64
 #, kde-format
 msgid " operations"
-msgstr ""
+msgstr " operace"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: src/ui/configmisc_ui.ui:86
@@ -39255,13 +39238,13 @@ msgstr "Povolit zástupné klipy"
 #: src/ui/configproxy_ui.ui:43
 #, kde-format
 msgid "Generate for videos larger than:"
-msgstr ""
+msgstr "Generovat pro videa větší než:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/ui/configproxy_ui.ui:63
 #, kde-format
 msgid "Proxy video resize (width):"
-msgstr ""
+msgstr "Změna velikosti videa pomocí proxy (šířka):"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: src/ui/configproxy_ui.ui:103
@@ -39273,13 +39256,13 @@ msgstr ""
 #: src/ui/configproxy_ui.ui:120
 #, kde-format
 msgid "Generate for images larger than:"
-msgstr ""
+msgstr "Generovat pro obrázky větší než:"
 
 #. i18n: ectx: property (text), widget (QLabel, image_label)
 #: src/ui/configproxy_ui.ui:143
 #, kde-format
 msgid "Proxy image size:"
-msgstr ""
+msgstr "Velikost zástupného obrázku:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_externalproxy)
 #: src/ui/configproxy_ui.ui:173
@@ -39395,7 +39378,7 @@ msgstr "Nástroj pro mluvu"
 #: src/ui/configspeech_ui.ui:78
 #, kde-format
 msgid "VOS&K"
-msgstr "Tento klip má alfa kanál. "
+msgstr "VOS&K"
 
 #. i18n: ectx: property (text), widget (QRadioButton, engine_whisper)
 #: src/ui/configspeech_ui.ui:85
@@ -39414,13 +39397,13 @@ msgstr "Složka modelů"
 #: src/ui/configspeech_ui.ui:170
 #, kde-format
 msgid "Remove Model"
-msgstr ""
+msgstr "Odstranit model"
 
 #. i18n: ectx: property (text), widget (QPushButton, button_add)
 #: src/ui/configspeech_ui.ui:180
 #, kde-format
 msgid "Add Model"
-msgstr ""
+msgstr "Přidat model"
 
 #. i18n: ectx: property (text), widget (QCheckBox, custom_vosk_folder)
 #: src/ui/configspeech_ui.ui:206
@@ -39639,7 +39622,7 @@ msgstr "Rolování:"
 #: src/ui/configtimeline_ui.ui:122
 #, kde-format
 msgid "Autoscroll while playing"
-msgstr "Automatický posun při přehrávání "
+msgstr "Automatický posun při přehrávání"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_centeredplayhead)
 #: src/ui/configtimeline_ui.ui:129
@@ -39682,7 +39665,7 @@ msgstr "Všechny zvukové proudy"
 #: src/ui/configtimeline_ui.ui:195
 #, kde-format
 msgid "First Audio Stream"
-msgstr "První zvukový proud "
+msgstr "První zvukový proud"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_multistream)
 #: src/ui/configtimeline_ui.ui:200
@@ -39706,7 +39689,7 @@ msgstr "Zkontrolovat jestli projekt obsahuje dost stop"
 #: src/ui/configtimeline_ui.ui:225
 #, kde-format
 msgid "Developer:"
-msgstr ""
+msgstr "Vývojář:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_uiDebugMode)
 #: src/ui/configtimeline_ui.ui:232
@@ -40540,7 +40523,7 @@ msgstr "Celková data v mezipaměti:"
 #: src/ui/managecache_ui.ui:512 src/ui/managecache_ui.ui:609
 #, kde-format
 msgid "Calculating..."
-msgstr "Počítám..."
+msgstr "Počítání..."
 
 #. i18n: ectx: property (text), widget (QLabel, qSelectedLabel)
 #: src/ui/managecache_ui.ui:408
@@ -41288,7 +41271,7 @@ msgstr "Oblíb&ené"
 #: src/ui/renderwidget_ui.ui:183
 #, kde-format
 msgid "Edit preset"
-msgstr ""
+msgstr "Upravit přednastavení"
 
 #. i18n: ectx: property (text), widget (QToolButton, buttonEdit)
 #: src/ui/renderwidget_ui.ui:186
@@ -41330,7 +41313,7 @@ msgstr "Výstupní soubor"
 #: src/ui/renderwidget_ui.ui:297
 #, kde-format
 msgid "Select output destination"
-msgstr "Vybrat cíl výstupu "
+msgstr "Vybrat cíl výstupu"
 
 #. i18n: ectx: property (text), widget (QRadioButton, render_full)
 #: src/ui/renderwidget_ui.ui:331
@@ -41486,7 +41469,7 @@ msgstr ""
 #: src/ui/renderwidget_ui.ui:794
 #, kde-format
 msgid "Parallel Processing"
-msgstr ""
+msgstr "Paralelní zpracování"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, processing_warning)
 #: src/ui/renderwidget_ui.ui:817
@@ -42070,10 +42053,9 @@ msgstr "&Přechod:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, plain_color)
 #: src/ui/titlewidget_ui.ui:1004
-#, fuzzy, kde-format
-#| msgid "So&lid color:"
+#, kde-format
 msgid "Solid color:"
-msgstr "P&lná barva:"
+msgstr "Plná barva:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, typewriterBox)
 #: src/ui/titlewidget_ui.ui:1034
@@ -42122,7 +42104,7 @@ msgstr "Vlas&tní"
 #: src/ui/titlewidget_ui.ui:1099
 #, kde-format
 msgid "Frame step:"
-msgstr ""
+msgstr "Krok snímku:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_seed)
 #: src/ui/titlewidget_ui.ui:1113
@@ -42168,11 +42150,9 @@ msgstr "Okraj "
 
 #. i18n: ectx: property (text), widget (QLabel, label_cornerRadius)
 #: src/ui/titlewidget_ui.ui:1433
-#, fuzzy, kde-format
-#| msgctxt "Corners Effect Name"
-#| msgid "Corners"
+#, kde-format
 msgid "Corner radius"
-msgstr "Rohy"
+msgstr "Poloměr rohu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, preserveAspectRatio)
 #: src/ui/titlewidget_ui.ui:1481
@@ -42214,7 +42194,7 @@ msgstr "Změnit velikost"
 #: src/ui/titlewidget_ui.ui:1641
 #, no-c-format, kde-format
 msgid "50%"
-msgstr "50%   "
+msgstr "50%"
 
 #. i18n: ectx: property (text), widget (QToolButton, resize100)
 #: src/ui/titlewidget_ui.ui:1648
@@ -42232,7 +42212,7 @@ msgstr "200%"
 #: src/ui/titlewidget_ui.ui:1695
 #, kde-format
 msgid "Load template:"
-msgstr ""
+msgstr "Načíst šablonu:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/ui/titlewidget_ui.ui:1717

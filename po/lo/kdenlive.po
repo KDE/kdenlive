@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"POT-Creation-Date: 2027-01-02 00:59+0000\n"
 "PO-Revision-Date: 2025-12-06 21:49+0700\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
@@ -21087,7 +21087,7 @@ msgctxt "@info:whatsthis"
 msgid "Toggles the display of keyframes in the clip on the timeline"
 msgstr "ສະລັບການສະແດງຄີເຟຣມໃນຄລິບເທິງເສັ້ນເວລາ"
 
-#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2129
+#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2128
 #, kde-format
 msgid "Exit Mask Mode ?"
 msgstr "ອອກຈາກໂໝດໜ້າກາກ ບໍ່?"
@@ -21858,7 +21858,7 @@ msgid "No audio"
 msgstr "ບໍ່ມີສຽງ"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:612
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -23349,34 +23349,34 @@ msgstr "ເພີ່ມເຄື່ອງໝາຍຊ່ວງ"
 msgid "Edit global subtitle style"
 msgstr "ແກ້ໄຂຮູບແບບຄຳບັນຍາຍທົ່ວໄປ"
 
-#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
-#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
-#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
-#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
-#: src/bin/model/subtitlemodel.cpp:2457
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:662
+#: src/bin/model/subtitlemodel.cpp:1661 src/bin/model/subtitlemodel.cpp:2267
+#: src/bin/model/subtitlemodel.cpp:2334 src/bin/model/subtitlemodel.cpp:2367
+#: src/bin/model/subtitlemodel.cpp:2400 src/bin/model/subtitlemodel.cpp:2433
+#: src/bin/model/subtitlemodel.cpp:2466
 #, kde-format
 msgid "Edit subtitle"
 msgstr "ແກ້ໄຂຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
+#: src/bin/model/subtitlemodel.cpp:720 src/bin/model/subtitlemodel.cpp:1762
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "ຕັດຄລິບ"
 
-#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
+#: src/bin/model/subtitlemodel.cpp:904 src/bin/model/subtitlemodel.cpp:1684
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "ປັບຂະໜາດຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1100
+#: src/bin/model/subtitlemodel.cpp:1105
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "ຍ້າຍຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1267
+#: src/bin/model/subtitlemodel.cpp:1276
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23389,52 +23389,52 @@ msgstr ""
 "ໄຟລ %1 ມີຢູ່ແລ້ວ.\n"
 "ເຈົ້າຕ້ອງການຂຽນທັບມັນບໍ່?"
 
-#: src/bin/model/subtitlemodel.cpp:1323
+#: src/bin/model/subtitlemodel.cpp:1332
 #, fuzzy, kde-format
 #| msgid "Could not create temporary subtitle file"
 msgid "Could not write to subtitles file: %1"
 msgstr "ບໍ່ສາມາດສ້າງຟາຍຄຳບັນຍາຍຊົ່ວຄາວ"
 
-#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1696 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "ເພີ່ມຂໍ້ຄວາມ"
 
-#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1722 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "ເພີ່ມຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1786 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "ລຶບຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1849
+#: src/bin/model/subtitlemodel.cpp:1858
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "ລຶບຊັ້ນຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1876
+#: src/bin/model/subtitlemodel.cpp:1885
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "ສ້າງຊັ້ນຄຳບັນຍາຍ"
 
-#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
+#: src/bin/model/subtitlemodel.cpp:1997 src/bin/model/subtitlemodel.cpp:2000
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "ຄຳບັນຍາຍ %1"
 
-#: src/bin/model/subtitlemodel.cpp:2102
+#: src/bin/model/subtitlemodel.cpp:2111
 #, fuzzy, kde-format
 #| msgctxt "@info:status"
 #| msgid "Cannot cut overlapping subtitles"
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "ບໍ່ສາມາດຕັດຄຳບັນຍາຍທີ່ທັບຊ້ອນກັນໄດ້"
 
-#: src/bin/model/subtitlemodel.cpp:2294
+#: src/bin/model/subtitlemodel.cpp:2303
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "ກຳນົດຮູບແບບໃໝ່ໃຫ້ກັບຄຳບັນຍາຍ."
@@ -23672,36 +23672,41 @@ msgstr "ເພີ່ມແທັກ"
 msgid "New tag"
 msgstr "ແທັກໃໝ່"
 
-#: src/capture/mediacapture.cpp:142
+#: src/capture/mediacapture.cpp:140
 #, fuzzy, kde-format
 #| msgid "No audio track found"
 msgid "No audio device found"
 msgstr "ບໍ່ພົບແທຣັກສຽງ"
 
-#: src/capture/mediacapture.cpp:152
+#: src/capture/mediacapture.cpp:150
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr ""
 
-#: src/capture/mediacapture.cpp:224
+#: src/capture/mediacapture.cpp:219
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "ກຳລັງປະມວນຜົນ %1"
 
-#: src/capture/mediacapture.cpp:233
+#: src/capture/mediacapture.cpp:227
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "ຈໍມໍນິເຕີ %1"
 
-#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#: src/capture/mediacapture.cpp:280 src/capture/mediacapture.cpp:334
 #, fuzzy, kde-format
 #| msgid "Cannot read folder %1"
 msgid "Cannot record to %1: %2"
 msgstr "ບໍ່ສາມາດອ່ານໂຟນເດີ %1 ໄດ້"
 
-#: src/capture/mediacapture.cpp:323
+#: src/capture/mediacapture.cpp:303 src/timeline2/view/timelinetabs.cpp:437
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "ເປີດໃຊ້ການກວດສອບສຽງຈາກ Mixer ເພື່ອບັນທຶກ"
+
+#: src/capture/mediacapture.cpp:309
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23709,12 +23714,7 @@ msgid ""
 msgstr ""
 "ກຳລັງ Monitor ສຽງ. ກົດ <b>Space</b> ເພື່ອເລີ່ມ/ຢຸດຊົ່ວຄາວ ການບັນທຶກ, <b>Esc</b> ເພື່ອຈົບ."
 
-#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "ເປີດໃຊ້ການກວດສອບສຽງຈາກ Mixer ເພື່ອບັນທຶກ"
-
-#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:394 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
@@ -24520,8 +24520,8 @@ msgstr "ສົ່ງອອກຂໍ້ມູນຕົວໝາຍ"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6031
-#: src/timeline2/view/timelinecontroller.cpp:6036
+#: src/timeline2/view/timelinecontroller.cpp:6033
+#: src/timeline2/view/timelinecontroller.cpp:6038
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -31775,7 +31775,7 @@ msgid "Fit all Tracks in View"
 msgstr "ປັບທຸກແທຣັກໃຫ້ພໍດີກັບມຸມມອງ"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5756
+#: src/timeline2/view/timelinecontroller.cpp:5758
 #, kde-format
 msgid "Sequence effects"
 msgstr "ເອັບເຟັກຂອງຊີເຄວນ"
@@ -32262,7 +32262,7 @@ msgid "Audio streams"
 msgstr "ສະຕຣີມສຽງ"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:869
-#: src/monitor/monitor.cpp:2256
+#: src/monitor/monitor.cpp:2255
 #, kde-format
 msgid "Merge all streams"
 msgstr "ຮວມທຸກສະຕຣີມ"
@@ -32697,75 +32697,75 @@ msgstr "ບັນທຶກຮູບພາບ"
 msgid "Export image using source resolution"
 msgstr "ສົ່ງອອກຮູບພາບໂດຍໃຊ້ຄວາມລະອຽດຕົ້ນທາງ"
 
-#: src/monitor/monitor.cpp:2241 src/monitor/monitor.cpp:2367
+#: src/monitor/monitor.cpp:2240 src/monitor/monitor.cpp:2366
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
 msgstr[0] "%1 ສະຕຣີມສຽງ"
 
-#: src/monitor/monitor.cpp:2685
+#: src/monitor/monitor.cpp:2684
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr "ບໍ່ສາມາດເລີ່ມຕົ້ນຕົວຈັດການ GLSL ຂອງ Movit, ກະລຸນາປິດການໃຊ້ງານ Movit"
 
-#: src/monitor/monitor.cpp:2727 src/monitor/monitor.cpp:2784
+#: src/monitor/monitor.cpp:2726 src/monitor/monitor.cpp:2783
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
 "restart Kdenlive"
 msgstr "ຟີເຈີນີ້ຕ້ອງການຟfilter alphagrad, ກະລຸນາຕິດຕັ້ງ frei0r ແລະ ເປີດ Kdenlive ໃໝ່"
 
-#: src/monitor/monitor.cpp:2747
+#: src/monitor/monitor.cpp:2746
 #, kde-format
 msgid "Clip has no effects"
 msgstr "ຄລິບບໍ່ມີເອັບເຟັກ"
 
-#: src/monitor/monitor.cpp:2749
+#: src/monitor/monitor.cpp:2748
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr "ເລືອກຄລິບໃນຖັງໂຄງການເພື່ອປຽບທຽບເອັບເຟັກ"
 
-#: src/monitor/monitor.cpp:2791
+#: src/monitor/monitor.cpp:2790
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
 "frei0r and restart Kdenlive"
 msgstr "ຟີເຈີນີ້ຕ້ອງການການປ່ຽນຜ່ານ cairoblend, ກະລຸນາຕິດຕັ້ງ frei0r ແລະ ເປີດ Kdenlive ໃໝ່"
 
-#: src/monitor/monitor.cpp:2871
+#: src/monitor/monitor.cpp:2870
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr "ເປີດໂໝດແກ້ໄຂໃນຈໍມໍນິເຕີເພື່ອແກ້ໄຂເອັບເຟັກ"
 
-#: src/monitor/monitor.cpp:3362
+#: src/monitor/monitor.cpp:3361
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr "ບໍ່ມີຄລິບຖືກເລືອກໃນຈໍມໍນິເຕີຄລິບ"
 
-#: src/monitor/monitor.cpp:3383
+#: src/monitor/monitor.cpp:3382
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr "ບໍ່ສາມາດຮັບ producer ສຳລັບຈໍມໍນິເຕີຄລິບ"
 
-#: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6555
+#: src/monitor/monitor.cpp:3464 src/monitor/monitor.cpp:3495
+#: src/timeline2/view/timelinecontroller.cpp:6557
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "ບໍ່ມີເຂດທີ່ຖືກຕ້ອງ. ກະລຸນາຕັ້ງຈຸດເຂົ້າ/ອອກກ່ອນ."
 
-#: src/monitor/monitor.cpp:3475
+#: src/monitor/monitor.cpp:3474
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr "ສ້າງຕົວໝາຍຊ່ວງຈາກເຂດ"
 
-#: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6570
+#: src/monitor/monitor.cpp:3480 src/monitor/monitor.cpp:3501
+#: src/timeline2/view/timelinecontroller.cpp:6572
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "ສ້າງຕົວໝາຍຊ່ວງຈາກເຂດແລ້ວ"
 
-#: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6573
+#: src/monitor/monitor.cpp:3482 src/monitor/monitor.cpp:3503
+#: src/timeline2/view/timelinecontroller.cpp:6575
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "ລົ້ມເຫຼວໃນການສ້າງຕົວໝາຍຊ່ວງຈາກເຂດ"
@@ -32913,7 +32913,7 @@ msgid "Go to Zone End"
 msgstr "ໄປທີ່ຈຸດສິ້ນສຸດເຂດ"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6564
 #, kde-format
 msgid "Zone marker"
 msgstr "ຕົວໝາຍເຂດ"
@@ -33010,12 +33010,12 @@ msgstr ""
 msgid "Click to refresh audio waveform"
 msgstr "ຄລິກເພື່ອຣີເຊັດການຊູມຄື້ນສຽງ"
 
-#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:179
 #, kde-format
 msgid "%1fps"
 msgstr "%1fps"
 
-#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:210
 #, kde-format
 msgid "In Point"
 msgstr "ຈຸດເຂົ້າ (In Point)"
@@ -33025,7 +33025,7 @@ msgstr "ຈຸດເຂົ້າ (In Point)"
 msgid "In/Out Point"
 msgstr "ຈຸດເຂົ້າ/ອອກ"
 
-#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:226
 #, kde-format
 msgid "Out Point"
 msgstr "ຈຸດອອກ (Out Point)"
@@ -33290,7 +33290,7 @@ msgstr ""
 "<b>ຄລິກ</b> ເພື່ອຫຼິ້ນ, <b>ດັບເບິລຄລິກ</b> ເພື່ອເບິ່ງເຕັມຈໍ, <b>ຊີ້ເມົ້າສ໌ໄປທາງຂວາ</b> "
 "ສຳລັບແຖບເຄື່ອງມື, <b>Wheel</b> ຫຼື <b>ລູກສອນ</b> ເພື່ອເລື່ອນຫາ, <b>Ctrl wheel</b> ເພື່ອຊູມ"
 
-#: src/monitor/view/ProjectMonitor.qml:277
+#: src/monitor/view/ProjectMonitor.qml:279
 #, kde-format
 msgctxt "@tooltip Transform, a tool to resize"
 msgid "Enable Transform"
@@ -37484,7 +37484,7 @@ msgid "Could not duplicate clip"
 msgstr "ບໍ່ສາມາດຊອກຫາຄລິບຫຼັກ"
 
 #: src/timeline2/view/timelinecontroller.cpp:1055
-#: src/timeline2/view/timelinecontroller.cpp:5919
+#: src/timeline2/view/timelinecontroller.cpp:5921
 #, kde-format
 msgid "Could not insert track"
 msgstr "ບໍ່ສາມາດແຊກຮ່ອງໄດ້"
@@ -37576,7 +37576,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "ການປ່ຽນຄວາມໄວລົ້ມເຫຼວ"
 
 #: src/timeline2/view/timelinecontroller.cpp:3539
-#: src/timeline2/view/timelinecontroller.cpp:6184
+#: src/timeline2/view/timelinecontroller.cpp:6186
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "ກະລຸນາເປີດໃຊ້ງານຮ່ອງສຳລັບການດຳເນີນການນີ້ ໂດຍການຄິກທີ່ປ້າຍຊື່ຂອງມັນ"
@@ -37742,12 +37742,12 @@ msgstr "ແທນທີ່ຄລິບ"
 msgid "Move item"
 msgstr "ຍ້າຍລາຍການ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5607
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "ບໍ່ສາມາດຈັບພາບໃນຮ່ອງທີ່ຖືກລັອກໄດ້"
 
-#: src/timeline2/view/timelinecontroller.cpp:5616
+#: src/timeline2/view/timelinecontroller.cpp:5618
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -37755,44 +37755,44 @@ msgid ""
 msgstr ""
 "ບໍ່ສາມາດຈັບພາບທີ່ນີ້ໄດ້: ການຈັບພາບອາດຈະທັບຄລິບທີ່ມີຢູ່. ກະລຸນາລຶບຄລິບຫຼັງຈາກຕຳແໜ່ງປັດຈຸບັນ ຫຼື ເລືອກຮ່ອງອື່ນ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5710
+#: src/timeline2/view/timelinecontroller.cpp:5712
 #, kde-format
 msgid "Record audio"
 msgstr "ບັນທຶກສຽງ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5859
+#: src/timeline2/view/timelinecontroller.cpp:5861
 #, kde-format
 msgid "Expand clip"
 msgstr "ຂະຫຍາຍຄລິບ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5862
+#: src/timeline2/view/timelinecontroller.cpp:5864
 #, kde-format
 msgid "Could not expand clip"
 msgstr "ບໍ່ສາມາດຂະຫຍາຍຄລິບໄດ້"
 
-#: src/timeline2/view/timelinecontroller.cpp:5917
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
 msgstr[0] "ແຊກຮ່ອງ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5987
 #, fuzzy, kde-format
 #| msgid "No subtitles in current project"
 msgid "No subtitles in current project. Export not possible."
 msgstr "ບໍ່ມີຄຳບັນຍາຍໃນໂຄງການປະຈຸບັນ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5996
+#: src/timeline2/view/timelinecontroller.cpp:5998
 #, kde-format
 msgid "Export subtitle file"
 msgstr "ສົ່ງອອກໄຟລ໌ຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:5999
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "ໄຟລ໌ Sub Station Alpha v4.00+ (*.ass);;ໄຟລ໌ຄຳບັນຍາຍ SubRip (*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:6011
+#: src/timeline2/view/timelinecontroller.cpp:6013
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -37804,12 +37804,12 @@ msgstr ""
 "ຈະເກັບຮັກສາສະເພາະຄຳບັນຍາຍຈາກຊັ້ນຕ່ຳສຸດເທົ່ານັ້ນ. "
 "ສິ່ງນີ້ອາດເຮັດໃຫ້ຄຳບັນຍາຍບາງສ່ວນເສຍໄປໃນໄຟລ໌ທີ່ສົ່ງອອກ. ເຈົ້າຕ້ອງການດຳເນີນການຕໍ່ບໍ່?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6016
+#: src/timeline2/view/timelinecontroller.cpp:6018
 #, kde-format
 msgid "Warning"
 msgstr "ຄຳເຕືອນ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6054
+#: src/timeline2/view/timelinecontroller.cpp:6056
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -37817,40 +37817,40 @@ msgid ""
 msgstr ""
 "ຕ້ອງການຟິວເຕີ avfilter.subtitles, ແຕ່ບໍ່ພົບ. ຄຸນສົມບັດຄຳບັນຍາຍອາດຈະບໍ່ເຮັດວຽກຕາມທີ່ຄາດໄວ້."
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Show subtitle track"
 msgstr "ສະແດງຮ່ອງຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "ເຊື່ອງຮ່ອງຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "ປົດລັອກຮ່ອງຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "ລັອກຮ່ອງຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
-#: src/timeline2/view/timelinecontroller.cpp:6270
+#: src/timeline2/view/timelinecontroller.cpp:6263
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "ຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6272
+#: src/timeline2/view/timelinecontroller.cpp:6274
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "ຈັດການຄຳບັນຍາຍ"
 
-#: src/timeline2/view/timelinecontroller.cpp:6503
+#: src/timeline2/view/timelinecontroller.cpp:6505
 #, kde-format
 msgid "No range guide found at position"
 msgstr "ບໍ່ພົບເສັ້ນນຳທາງຊ່ວງທີ່ຕຳແໜ່ງນີ້"

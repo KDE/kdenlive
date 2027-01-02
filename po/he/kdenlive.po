@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenlive\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"POT-Creation-Date: 2027-01-02 00:59+0000\n"
 "PO-Revision-Date: 2026-12-31 09:46+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -20476,7 +20476,7 @@ msgctxt "@info:whatsthis"
 msgid "Toggles the display of keyframes in the clip on the timeline"
 msgstr "מחליף את תצוגת תמוניות המפתח בסרטון בציר הזמן"
 
-#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2129
+#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2128
 #, kde-format
 msgid "Exit Mask Mode ?"
 msgstr "לצאת ממצב מסכה?"
@@ -21255,7 +21255,7 @@ msgid "No audio"
 msgstr "אין שמע"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:612
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -22770,34 +22770,34 @@ msgstr "הוספת סמן טווח"
 msgid "Edit global subtitle style"
 msgstr "עריכת סגנון כתוביות מקיף"
 
-#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
-#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
-#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
-#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
-#: src/bin/model/subtitlemodel.cpp:2457
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:662
+#: src/bin/model/subtitlemodel.cpp:1661 src/bin/model/subtitlemodel.cpp:2267
+#: src/bin/model/subtitlemodel.cpp:2334 src/bin/model/subtitlemodel.cpp:2367
+#: src/bin/model/subtitlemodel.cpp:2400 src/bin/model/subtitlemodel.cpp:2433
+#: src/bin/model/subtitlemodel.cpp:2466
 #, kde-format
 msgid "Edit subtitle"
 msgstr "עריכת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
+#: src/bin/model/subtitlemodel.cpp:720 src/bin/model/subtitlemodel.cpp:1762
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "גזירת סרטון"
 
-#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
+#: src/bin/model/subtitlemodel.cpp:904 src/bin/model/subtitlemodel.cpp:1684
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "שינוי גודל כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1100
+#: src/bin/model/subtitlemodel.cpp:1105
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "העברת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1267
+#: src/bin/model/subtitlemodel.cpp:1276
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -22810,50 +22810,50 @@ msgstr ""
 "הקובץ %1 קיים.\n"
 "לדרוס אותו?"
 
-#: src/bin/model/subtitlemodel.cpp:1323
+#: src/bin/model/subtitlemodel.cpp:1332
 #, fuzzy, kde-format
 #| msgid "Could not create temporary subtitle file"
 msgid "Could not write to subtitles file: %1"
 msgstr "לא ניתן ליצור קובץ כתוביות זמני"
 
-#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1696 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "הוספת טקסט"
 
-#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1722 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "הוספת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1786 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "מחיקת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1849
+#: src/bin/model/subtitlemodel.cpp:1858
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "מחיקת שכבת כתובית"
 
-#: src/bin/model/subtitlemodel.cpp:1876
+#: src/bin/model/subtitlemodel.cpp:1885
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "יצירת שכבת כתוביות"
 
-#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
+#: src/bin/model/subtitlemodel.cpp:1997 src/bin/model/subtitlemodel.cpp:2000
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "כתובית %1"
 
-#: src/bin/model/subtitlemodel.cpp:2102
+#: src/bin/model/subtitlemodel.cpp:2111
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "לא ניתן ליצור יותר מ־%1 שכבות בכתוביות."
 
-#: src/bin/model/subtitlemodel.cpp:2294
+#: src/bin/model/subtitlemodel.cpp:2303
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "הקצאת סגנון חדש לכתוביות."
@@ -23097,35 +23097,40 @@ msgstr "הוספת תגית"
 msgid "New tag"
 msgstr "תגית חדשה"
 
-#: src/capture/mediacapture.cpp:142
+#: src/capture/mediacapture.cpp:140
 #, kde-format
 msgid "No audio device found"
 msgstr "לא נמצא התקן שמע"
 
-#: src/capture/mediacapture.cpp:152
+#: src/capture/mediacapture.cpp:150
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "תסדיר ההקלטה כוון ל־%1 ערוצים, %2 הרץ."
 
-#: src/capture/mediacapture.cpp:224
+#: src/capture/mediacapture.cpp:219
 #, fuzzy, kde-format
 #| msgid "Processing %1"
 msgid "Error accessing %1"
 msgstr "%1 בעיבוד"
 
-#: src/capture/mediacapture.cpp:233
+#: src/capture/mediacapture.cpp:227
 #, fuzzy, kde-format
 #| msgid "Monitor %1"
 msgid "Monitoring through %1"
 msgstr "צג %1"
 
-#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#: src/capture/mediacapture.cpp:280 src/capture/mediacapture.cpp:334
 #, fuzzy, kde-format
 #| msgid "Cannot read folder %1"
 msgid "Cannot record to %1: %2"
 msgstr "לא ניתן לקרוא את התיקייה %1"
 
-#: src/capture/mediacapture.cpp:323
+#: src/capture/mediacapture.cpp:303 src/timeline2/view/timelinetabs.cpp:437
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "יש להפעיל מעקב שמע מהמערבל כדי להקליט"
+
+#: src/capture/mediacapture.cpp:309
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -23133,12 +23138,7 @@ msgid ""
 msgstr ""
 "שמע במעקב. לחיצה על <b>רווח</b> תתחיל/תשהה את ההקלטה, <b>Esc</b> לסיום."
 
-#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "יש להפעיל מעקב שמע מהמערבל כדי להקליט"
-
-#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:394 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
@@ -23947,8 +23947,8 @@ msgstr "ייצוא נתוני סמנים"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6031
-#: src/timeline2/view/timelinecontroller.cpp:6036
+#: src/timeline2/view/timelinecontroller.cpp:6033
+#: src/timeline2/view/timelinecontroller.cpp:6038
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -31253,7 +31253,7 @@ msgid "Fit all Tracks in View"
 msgstr "התאמת כל הרצועות לתצוגה"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5756
+#: src/timeline2/view/timelinecontroller.cpp:5758
 #, kde-format
 msgid "Sequence effects"
 msgstr "אפקטים על רצפים"
@@ -31737,7 +31737,7 @@ msgid "Audio streams"
 msgstr "תזרימי שמע"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:869
-#: src/monitor/monitor.cpp:2256
+#: src/monitor/monitor.cpp:2255
 #, kde-format
 msgid "Merge all streams"
 msgstr "מיזוג כל התזרימים"
@@ -32172,7 +32172,7 @@ msgstr "שמירת תמונה"
 msgid "Export image using source resolution"
 msgstr "ייצוא תמונה באמצעות רזולוציית המקור"
 
-#: src/monitor/monitor.cpp:2241 src/monitor/monitor.cpp:2367
+#: src/monitor/monitor.cpp:2240 src/monitor/monitor.cpp:2366
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
@@ -32181,12 +32181,12 @@ msgstr[1] "שני תזרימי שמע"
 msgstr[2] "%1 תזרימי שמע"
 msgstr[3] "%1 תזרימי שמע"
 
-#: src/monitor/monitor.cpp:2685
+#: src/monitor/monitor.cpp:2684
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr "לא ניתן להפעיל את מנהל ה־GLSL של Movit, נא להשבית את Movit"
 
-#: src/monitor/monitor.cpp:2727 src/monitor/monitor.cpp:2784
+#: src/monitor/monitor.cpp:2726 src/monitor/monitor.cpp:2783
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
@@ -32194,17 +32194,17 @@ msgid ""
 msgstr ""
 "מסנן alphagrad נחוץ ליכולת הזאת, נא להתקין את frei0r ולהפעיל את Kdenlive מחדש"
 
-#: src/monitor/monitor.cpp:2747
+#: src/monitor/monitor.cpp:2746
 #, kde-format
 msgid "Clip has no effects"
 msgstr "אין אפקטים על הסרטון"
 
-#: src/monitor/monitor.cpp:2749
+#: src/monitor/monitor.cpp:2748
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr "נא לבחור סרטון מסל המיזם כדי להשוות אפקטים"
 
-#: src/monitor/monitor.cpp:2791
+#: src/monitor/monitor.cpp:2790
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
@@ -32213,40 +32213,40 @@ msgstr ""
 "מעברון cairoblend נחוץ ליכולת הזאת, נא להתקין את frei0r ולהפעיל את Kdenlive "
 "מחדש"
 
-#: src/monitor/monitor.cpp:2871
+#: src/monitor/monitor.cpp:2870
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr "יש להפעיל מצב עריכה בצג כדי לערוך אפקט"
 
-#: src/monitor/monitor.cpp:3362
+#: src/monitor/monitor.cpp:3361
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr "לא נבחר אף סרטון בצג הסרטונים"
 
-#: src/monitor/monitor.cpp:3383
+#: src/monitor/monitor.cpp:3382
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr "לא ניתן לקבל את המפיק לצד הסרטונים"
 
-#: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6555
+#: src/monitor/monitor.cpp:3464 src/monitor/monitor.cpp:3495
+#: src/timeline2/view/timelinecontroller.cpp:6557
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr "לא הוגדר אזור תקף. נא להגדיר נקודות כניסה/יציאה קודם."
 
-#: src/monitor/monitor.cpp:3475
+#: src/monitor/monitor.cpp:3474
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr "יצירת סמן טווח מאזור"
 
-#: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6570
+#: src/monitor/monitor.cpp:3480 src/monitor/monitor.cpp:3501
+#: src/timeline2/view/timelinecontroller.cpp:6572
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "נוצר סמן טווח מאזור"
 
-#: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6573
+#: src/monitor/monitor.cpp:3482 src/monitor/monitor.cpp:3503
+#: src/timeline2/view/timelinecontroller.cpp:6575
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "יצירת סמן טווח מאזור נכשלה"
@@ -32393,7 +32393,7 @@ msgid "Go to Zone End"
 msgstr "מעבר לסוף הקטע"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6564
 #, kde-format
 msgid "Zone marker"
 msgstr "סמן אזור"
@@ -32489,12 +32489,12 @@ msgstr ""
 msgid "Click to refresh audio waveform"
 msgstr "לחיצה כאן תרענן את צורת גל השמע"
 
-#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:179
 #, kde-format
 msgid "%1fps"
 msgstr "%1 תמוניות לשנייה"
 
-#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:210
 #, kde-format
 msgid "In Point"
 msgstr "נקודת כניסה"
@@ -32504,7 +32504,7 @@ msgstr "נקודת כניסה"
 msgid "In/Out Point"
 msgstr "נקודת כניסה/יציאה"
 
-#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:226
 #, kde-format
 msgid "Out Point"
 msgstr "נקודת יציאה"
@@ -32770,7 +32770,7 @@ msgstr ""
 "<b>לחיצה</b> להצגה, <b>לחיצה כפולה</b> למסך מלא, <b>ריחוף מעל</b> לשורת "
 "כלים, <b>גלגלת </b> או <b>חץ</b> לחיפוש, <b>Ctrl גלגלת</b> לתקריב"
 
-#: src/monitor/view/ProjectMonitor.qml:277
+#: src/monitor/view/ProjectMonitor.qml:279
 #, kde-format
 msgctxt "@tooltip Transform, a tool to resize"
 msgid "Enable Transform"
@@ -36994,7 +36994,7 @@ msgid "Could not duplicate clip"
 msgstr "לא ניתן לשכפל סרטון"
 
 #: src/timeline2/view/timelinecontroller.cpp:1055
-#: src/timeline2/view/timelinecontroller.cpp:5919
+#: src/timeline2/view/timelinecontroller.cpp:5921
 #, kde-format
 msgid "Could not insert track"
 msgstr "לא ניתן להוסיף רצועה"
@@ -37084,7 +37084,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "לא ניתן לשנות את מהירות הפריטים"
 
 #: src/timeline2/view/timelinecontroller.cpp:3539
-#: src/timeline2/view/timelinecontroller.cpp:6184
+#: src/timeline2/view/timelinecontroller.cpp:6186
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "נא להפעיל את הרצועה לפעולה הזאת על ידי לחיצה על התווית שלה"
@@ -37239,12 +37239,12 @@ msgstr "החלפת סרטון"
 msgid "Move item"
 msgstr "העברת פריט"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5607
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "בלתי אפשרי ללכוד ברצועה נעולה"
 
-#: src/timeline2/view/timelinecontroller.cpp:5616
+#: src/timeline2/view/timelinecontroller.cpp:5618
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -37253,22 +37253,22 @@ msgstr ""
 "אי אפשר לצלם לכאן: הצילום עלול לדרוס סרטונים. נא להסיר את הסרטונים אחרי "
 "הנקודה הנוכחית או לבחור ברצועה אחרת"
 
-#: src/timeline2/view/timelinecontroller.cpp:5710
+#: src/timeline2/view/timelinecontroller.cpp:5712
 #, kde-format
 msgid "Record audio"
 msgstr "הקלטת שמע"
 
-#: src/timeline2/view/timelinecontroller.cpp:5859
+#: src/timeline2/view/timelinecontroller.cpp:5861
 #, kde-format
 msgid "Expand clip"
 msgstr "הרחבת סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:5862
+#: src/timeline2/view/timelinecontroller.cpp:5864
 #, kde-format
 msgid "Could not expand clip"
 msgstr "לא ניתן להרחיב סרטון"
 
-#: src/timeline2/view/timelinecontroller.cpp:5917
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -37277,22 +37277,22 @@ msgstr[1] "הוספת רצועות"
 msgstr[2] "הוספת רצועות"
 msgstr[3] "הוספת רצועות"
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5987
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "אין כתוביות במיזם הנוכחי. אי אפשר לייצא."
 
-#: src/timeline2/view/timelinecontroller.cpp:5996
+#: src/timeline2/view/timelinecontroller.cpp:5998
 #, kde-format
 msgid "Export subtitle file"
 msgstr "ייצוא קובץ כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:5999
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr "קובץ Sub Station Alpha v4.00+‎‏ (‎*.ass);;קובץ כתוביות SubRip‏ (‎*.srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:6011
+#: src/timeline2/view/timelinecontroller.cpp:6013
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -37304,12 +37304,12 @@ msgstr ""
 "את אותו מקום ההתחלה, רק הכתובית מהשכבה הנמוכה יותר תישמר. עלול לגרום לאובדן "
 "של חלק מהכתוביות בקובץ מיוצא. להמשיך?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6016
+#: src/timeline2/view/timelinecontroller.cpp:6018
 #, kde-format
 msgid "Warning"
 msgstr "אזהרה"
 
-#: src/timeline2/view/timelinecontroller.cpp:6054
+#: src/timeline2/view/timelinecontroller.cpp:6056
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -37317,40 +37317,40 @@ msgid ""
 msgstr ""
 "המסנן avfilter.subtitles נחוץ אך לא נמצא. יכולת הכתוביות לא תעבוד כמצופה."
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Show subtitle track"
 msgstr "הצגת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "הסתרת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "שחרור רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "נעילת רצועת כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
-#: src/timeline2/view/timelinecontroller.cpp:6270
+#: src/timeline2/view/timelinecontroller.cpp:6263
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6272
+#: src/timeline2/view/timelinecontroller.cpp:6274
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "ניהול כתוביות"
 
-#: src/timeline2/view/timelinecontroller.cpp:6503
+#: src/timeline2/view/timelinecontroller.cpp:6505
 #, kde-format
 msgid "No range guide found at position"
 msgstr "לא נמצאה הנחיית טווח במקום הזה"

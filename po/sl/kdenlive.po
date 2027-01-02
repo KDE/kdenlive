@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kdenlive Trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"POT-Creation-Date: 2027-01-02 00:59+0000\n"
 "PO-Revision-Date: 2026-12-29 12:44+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -21485,7 +21485,7 @@ msgctxt "@info:whatsthis"
 msgid "Toggles the display of keyframes in the clip on the timeline"
 msgstr "Preklopi prikaz ključnih sličic posnetka na časovnici"
 
-#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2129
+#: src/assets/assetpanel.cpp:278 src/monitor/monitor.cpp:2128
 #, kde-format
 msgid "Exit Mask Mode ?"
 msgstr "Ali želite izstopiti iz načina maske?"
@@ -22261,7 +22261,7 @@ msgid "No audio"
 msgstr "Brez zvoka"
 
 #: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:609
+#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:612
 #: src/mltcontroller/clippropertiescontroller.cpp:1050
 #, kde-format
 msgid "dB"
@@ -23795,34 +23795,34 @@ msgstr "Dodaj označevalnik obsega"
 msgid "Edit global subtitle style"
 msgstr "Uredi splošni slog podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:657
-#: src/bin/model/subtitlemodel.cpp:1652 src/bin/model/subtitlemodel.cpp:2258
-#: src/bin/model/subtitlemodel.cpp:2325 src/bin/model/subtitlemodel.cpp:2358
-#: src/bin/model/subtitlemodel.cpp:2391 src/bin/model/subtitlemodel.cpp:2424
-#: src/bin/model/subtitlemodel.cpp:2457
+#: src/bin/model/subtitlemodel.cpp:435 src/bin/model/subtitlemodel.cpp:662
+#: src/bin/model/subtitlemodel.cpp:1661 src/bin/model/subtitlemodel.cpp:2267
+#: src/bin/model/subtitlemodel.cpp:2334 src/bin/model/subtitlemodel.cpp:2367
+#: src/bin/model/subtitlemodel.cpp:2400 src/bin/model/subtitlemodel.cpp:2433
+#: src/bin/model/subtitlemodel.cpp:2466
 #, kde-format
 msgid "Edit subtitle"
 msgstr "Uredi podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:715 src/bin/model/subtitlemodel.cpp:1753
+#: src/bin/model/subtitlemodel.cpp:720 src/bin/model/subtitlemodel.cpp:1762
 #: src/timeline2/model/timelinefunctions.cpp:294
 #, kde-format
 msgid "Cut clip"
 msgstr "Odreži posnetek"
 
-#: src/bin/model/subtitlemodel.cpp:899 src/bin/model/subtitlemodel.cpp:1675
+#: src/bin/model/subtitlemodel.cpp:904 src/bin/model/subtitlemodel.cpp:1684
 #: src/timeline2/model/timelinemodel.cpp:4115
 #, kde-format
 msgid "Resize subtitle"
 msgstr "Spremeni velikost podnaslova"
 
-#: src/bin/model/subtitlemodel.cpp:1100
+#: src/bin/model/subtitlemodel.cpp:1105
 #: src/timeline2/model/timelinemodel.cpp:1506
 #, kde-format
 msgid "Move subtitle"
 msgstr "Premakni podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1267
+#: src/bin/model/subtitlemodel.cpp:1276
 #: src/effects/effectstack/view/collapsibleeffectview.cpp:732
 #: src/effects/effectstack/view/effectstackview.cpp:790
 #: src/project/cliptranscode.cpp:153 src/project/dialogs/archivewidget.cpp:992
@@ -23835,49 +23835,49 @@ msgstr ""
 "Datoteka %1 že obstaja.\n"
 "Ali jo želite prepisati?"
 
-#: src/bin/model/subtitlemodel.cpp:1323
+#: src/bin/model/subtitlemodel.cpp:1332
 #, kde-format
 msgid "Could not write to subtitles file: %1"
 msgstr "Ni možno zapisati datoteke podnaslovov: %1"
 
-#: src/bin/model/subtitlemodel.cpp:1687 src/titler/titlewidget.cpp:453
+#: src/bin/model/subtitlemodel.cpp:1696 src/titler/titlewidget.cpp:453
 #, kde-format
 msgid "Add Text"
 msgstr "Dodaj besedilo"
 
-#: src/bin/model/subtitlemodel.cpp:1713 src/dialogs/subtitleedit.cpp:289
+#: src/bin/model/subtitlemodel.cpp:1722 src/dialogs/subtitleedit.cpp:289
 #, kde-format
 msgid "Add subtitle"
 msgstr "Dodaj podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1777 src/dialogs/managesubtitles.cpp:730
+#: src/bin/model/subtitlemodel.cpp:1786 src/dialogs/managesubtitles.cpp:730
 #: src/dialogs/subtitleedit.cpp:299
 #, kde-format
 msgid "Delete subtitle"
 msgstr "Izbriši podnaslov"
 
-#: src/bin/model/subtitlemodel.cpp:1849
+#: src/bin/model/subtitlemodel.cpp:1858
 #, kde-format
 msgid "Delete subtitle layer"
 msgstr "Izbriši plast podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:1876
+#: src/bin/model/subtitlemodel.cpp:1885
 #, kde-format
 msgid "Create subtitle layer"
 msgstr "Ustvari plast podnaslovov"
 
-#: src/bin/model/subtitlemodel.cpp:1988 src/bin/model/subtitlemodel.cpp:1991
+#: src/bin/model/subtitlemodel.cpp:1997 src/bin/model/subtitlemodel.cpp:2000
 #, kde-format
 msgctxt "@item:inlistbox subtitle track name"
 msgid "Subtitle %1"
 msgstr "Podnaslov %1"
 
-#: src/bin/model/subtitlemodel.cpp:2102
+#: src/bin/model/subtitlemodel.cpp:2111
 #, kde-format
 msgid "Cannot create more than %1 layers in subtitles."
 msgstr "V podnapisih ni možno ustvariti več kot %1 plasti."
 
-#: src/bin/model/subtitlemodel.cpp:2294
+#: src/bin/model/subtitlemodel.cpp:2303
 #, kde-format
 msgid "Assign a new style to a subtitle."
 msgstr "Dodelite novi slog podnaslovu."
@@ -24121,32 +24121,37 @@ msgstr "Dodaj značko"
 msgid "New tag"
 msgstr "Nova značka"
 
-#: src/capture/mediacapture.cpp:142
+#: src/capture/mediacapture.cpp:140
 #, kde-format
 msgid "No audio device found"
 msgstr "Zvočne naprave ni možno najti"
 
-#: src/capture/mediacapture.cpp:152
+#: src/capture/mediacapture.cpp:150
 #, kde-format
 msgid "Recording format adjusted to %1 channels, %2Hz."
 msgstr "Snemalni zapis prilagojen na %1 kanalov, %2 Hz."
 
-#: src/capture/mediacapture.cpp:224
+#: src/capture/mediacapture.cpp:219
 #, kde-format
 msgid "Error accessing %1"
 msgstr "Napaka pri dostopu do %1"
 
-#: src/capture/mediacapture.cpp:233
+#: src/capture/mediacapture.cpp:227
 #, kde-format
 msgid "Monitoring through %1"
 msgstr "Ogledovanje prek %1"
 
-#: src/capture/mediacapture.cpp:302 src/capture/mediacapture.cpp:344
+#: src/capture/mediacapture.cpp:280 src/capture/mediacapture.cpp:334
 #, kde-format
 msgid "Cannot record to %1: %2"
 msgstr "Ni možno snemati na/v %1: %2"
 
-#: src/capture/mediacapture.cpp:323
+#: src/capture/mediacapture.cpp:303 src/timeline2/view/timelinetabs.cpp:437
+#, kde-format
+msgid "Enable audio monitoring from the Mixer to record"
+msgstr "Omogoči spremljanje zvoka iz mešalnika za snemanje"
+
+#: src/capture/mediacapture.cpp:309
 #, kde-format
 msgid ""
 "Monitoring audio. Press <b>Space</b> to start/pause recording, <b>Esc</b> to "
@@ -24155,12 +24160,7 @@ msgstr ""
 "Nadzor zvoka. Pritisnite <b>preslednico</b> za začetek/premor snemanja, "
 "<b>ubežnico</b> za zaključek."
 
-#: src/capture/mediacapture.cpp:329 src/timeline2/view/timelinetabs.cpp:437
-#, kde-format
-msgid "Enable audio monitoring from the Mixer to record"
-msgstr "Omogoči spremljanje zvoka iz mešalnika za snemanje"
-
-#: src/capture/mediacapture.cpp:430 src/monitor/recmanager.cpp:194
+#: src/capture/mediacapture.cpp:394 src/monitor/recmanager.cpp:194
 #, kde-format
 msgctxt "capture as a prefix to the filename of a recorded audio/video file"
 msgid "capture"
@@ -24983,8 +24983,8 @@ msgstr "Izvozi podatke označevalnikov"
 #: src/render/renderrequest.cpp:323
 #: src/renderpresets/renderpresetrepository.cpp:428
 #: src/renderpresets/renderpresetrepository.cpp:484
-#: src/timeline2/view/timelinecontroller.cpp:6031
-#: src/timeline2/view/timelinecontroller.cpp:6036
+#: src/timeline2/view/timelinecontroller.cpp:6033
+#: src/timeline2/view/timelinecontroller.cpp:6038
 #: src/titler/titlewidget.cpp:2652
 #, kde-format
 msgid "Cannot write to file %1"
@@ -32394,7 +32394,7 @@ msgid "Fit all Tracks in View"
 msgstr "Umeri vse steze na pogled"
 
 #: src/mainwindow_actions.cpp:1048
-#: src/timeline2/view/timelinecontroller.cpp:5756
+#: src/timeline2/view/timelinecontroller.cpp:5758
 #, kde-format
 msgid "Sequence effects"
 msgstr "Učinki zaporedja"
@@ -32880,7 +32880,7 @@ msgid "Audio streams"
 msgstr "Tokovi zvoka"
 
 #: src/mltcontroller/clippropertiescontroller.cpp:869
-#: src/monitor/monitor.cpp:2256
+#: src/monitor/monitor.cpp:2255
 #, kde-format
 msgid "Merge all streams"
 msgstr "Zlij vse tokove"
@@ -33317,7 +33317,7 @@ msgstr "Shrani sliko"
 msgid "Export image using source resolution"
 msgstr "Izvozi sliko v izvorni ločljivosti"
 
-#: src/monitor/monitor.cpp:2241 src/monitor/monitor.cpp:2367
+#: src/monitor/monitor.cpp:2240 src/monitor/monitor.cpp:2366
 #, kde-format
 msgid "%1 audio stream"
 msgid_plural "%1 audio streams"
@@ -33326,12 +33326,12 @@ msgstr[1] "%1 tok zvoka"
 msgstr[2] "%1 tokova zvoka"
 msgstr[3] "%1 tokovi zvoka"
 
-#: src/monitor/monitor.cpp:2685
+#: src/monitor/monitor.cpp:2684
 #, kde-format
 msgid "Cannot initialize Movit's GLSL manager, please disable Movit"
 msgstr "Ni možno začeti upravljalnika GLSL za Movit. Onemogočite Movit"
 
-#: src/monitor/monitor.cpp:2727 src/monitor/monitor.cpp:2784
+#: src/monitor/monitor.cpp:2726 src/monitor/monitor.cpp:2783
 #, kde-format
 msgid ""
 "The alphagrad filter is required for that feature, please install frei0r and "
@@ -33340,17 +33340,17 @@ msgstr ""
 "Za to zmožnost je zahtevan filter alphagrad. Namestite frei0r in znova "
 "zaženite Kdenlive"
 
-#: src/monitor/monitor.cpp:2747
+#: src/monitor/monitor.cpp:2746
 #, kde-format
 msgid "Clip has no effects"
 msgstr "Posnetek nima učinkov"
 
-#: src/monitor/monitor.cpp:2749
+#: src/monitor/monitor.cpp:2748
 #, kde-format
 msgid "Select a clip in project bin to compare effect"
 msgstr "Izberite posnetek v posodi projekta, če želite primerjati učinek"
 
-#: src/monitor/monitor.cpp:2791
+#: src/monitor/monitor.cpp:2790
 #, kde-format
 msgid ""
 "The cairoblend transition is required for that feature, please install "
@@ -33359,41 +33359,41 @@ msgstr ""
 "Za to zmožnost je zahtevan prehod cairoblend. Namestite frei0r in znova "
 "zaženite Kdenlive"
 
-#: src/monitor/monitor.cpp:2871
+#: src/monitor/monitor.cpp:2870
 #, kde-format
 msgid "Enable edit mode in monitor to edit effect"
 msgstr "Omogoči urejanje in nadzoruj učinke urejanja"
 
-#: src/monitor/monitor.cpp:3362
+#: src/monitor/monitor.cpp:3361
 #, kde-format
 msgid "No clip selected in Clip Monitor"
 msgstr "V ogledu posnetka ni izbran noben posnetek"
 
-#: src/monitor/monitor.cpp:3383
+#: src/monitor/monitor.cpp:3382
 #, kde-format
 msgid "Cannot get producer for Clip Monitor"
 msgstr "Ni mogoče pridobiti ustvarjalnika za ogled posnetka"
 
-#: src/monitor/monitor.cpp:3465 src/monitor/monitor.cpp:3496
-#: src/timeline2/view/timelinecontroller.cpp:6555
+#: src/monitor/monitor.cpp:3464 src/monitor/monitor.cpp:3495
+#: src/timeline2/view/timelinecontroller.cpp:6557
 #, kde-format
 msgid "No valid zone defined. Please set in/out points first."
 msgstr ""
 "Veljavno območje ni opredeljeno. Najprej določite vhodne/izhodne točke."
 
-#: src/monitor/monitor.cpp:3475
+#: src/monitor/monitor.cpp:3474
 #, kde-format
 msgid "Create Range Marker from Zone"
 msgstr "Ustvari označevalnik obsega iz območja"
 
-#: src/monitor/monitor.cpp:3481 src/monitor/monitor.cpp:3502
-#: src/timeline2/view/timelinecontroller.cpp:6570
+#: src/monitor/monitor.cpp:3480 src/monitor/monitor.cpp:3501
+#: src/timeline2/view/timelinecontroller.cpp:6572
 #, kde-format
 msgid "Range marker created from zone"
 msgstr "Označevalnik obsega je ustvarjen iz območja"
 
-#: src/monitor/monitor.cpp:3483 src/monitor/monitor.cpp:3504
-#: src/timeline2/view/timelinecontroller.cpp:6573
+#: src/monitor/monitor.cpp:3482 src/monitor/monitor.cpp:3503
+#: src/timeline2/view/timelinecontroller.cpp:6575
 #, kde-format
 msgid "Failed to create range marker from zone"
 msgstr "Ni možno ustvariti označevalnika obsega iz območja"
@@ -33544,7 +33544,7 @@ msgid "Go to Zone End"
 msgstr "Pojdi na konec območja"
 
 #: src/monitor/monitorproxy.cpp:851
-#: src/timeline2/view/timelinecontroller.cpp:6562
+#: src/timeline2/view/timelinecontroller.cpp:6564
 #, kde-format
 msgid "Zone marker"
 msgstr "Označevalnik območja"
@@ -33640,12 +33640,12 @@ msgstr ""
 msgid "Click to refresh audio waveform"
 msgstr "Kliknite za osvežitev valovne oblike zvoka"
 
-#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:177
+#: src/monitor/view/ClipMonitor.qml:339 src/monitor/view/ProjectMonitor.qml:179
 #, kde-format
 msgid "%1fps"
 msgstr "%1sl/s"
 
-#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:208
+#: src/monitor/view/ClipMonitor.qml:378 src/monitor/view/ProjectMonitor.qml:210
 #, kde-format
 msgid "In Point"
 msgstr "Vhodna točka"
@@ -33655,7 +33655,7 @@ msgstr "Vhodna točka"
 msgid "In/Out Point"
 msgstr "Vhodna/izhodna točka"
 
-#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:224
+#: src/monitor/view/ClipMonitor.qml:401 src/monitor/view/ProjectMonitor.qml:226
 #, kde-format
 msgid "Out Point"
 msgstr "Izhodna točka"
@@ -33930,7 +33930,7 @@ msgstr ""
 "postoj</b> za orodno vrstico, <b>kolešček miške</b> ali <b>smerne tipke</b> "
 "za iskanje, <b>krmilka+kolešček</b> za povečavo"
 
-#: src/monitor/view/ProjectMonitor.qml:277
+#: src/monitor/view/ProjectMonitor.qml:279
 #, kde-format
 msgctxt "@tooltip Transform, a tool to resize"
 msgid "Enable Transform"
@@ -38223,7 +38223,7 @@ msgid "Could not duplicate clip"
 msgstr "Ni bilo možno podvojiti posnetka"
 
 #: src/timeline2/view/timelinecontroller.cpp:1055
-#: src/timeline2/view/timelinecontroller.cpp:5919
+#: src/timeline2/view/timelinecontroller.cpp:5921
 #, kde-format
 msgid "Could not insert track"
 msgstr "Steze ni možno vstaviti"
@@ -38315,7 +38315,7 @@ msgid "Cannot change speed of item(s)"
 msgstr "Ni možno spremeniti hitrosti elementov"
 
 #: src/timeline2/view/timelinecontroller.cpp:3539
-#: src/timeline2/view/timelinecontroller.cpp:6184
+#: src/timeline2/view/timelinecontroller.cpp:6186
 #, kde-format
 msgid "Please activate a track for this operation by clicking on its label"
 msgstr "Aktivirajte stezo za ta postopek s klikom na njeno oznako"
@@ -38471,12 +38471,12 @@ msgstr "Zamenjaj posnetek"
 msgid "Move item"
 msgstr "Premakni predmet"
 
-#: src/timeline2/view/timelinecontroller.cpp:5605
+#: src/timeline2/view/timelinecontroller.cpp:5607
 #, kde-format
 msgid "Impossible to capture on a locked track"
 msgstr "Ni možno zajemati na zaklenjeni stezi"
 
-#: src/timeline2/view/timelinecontroller.cpp:5616
+#: src/timeline2/view/timelinecontroller.cpp:5618
 #, kde-format
 msgid ""
 "Impossible to capture here: the capture could override clips. Please remove "
@@ -38485,22 +38485,22 @@ msgstr ""
 "Tukaj ni možno zajemati: zajem bi lahko prepisal druge posnetke. Odstranite "
 "posnetke za trenutnim položajem ali izberite drugo stezo"
 
-#: src/timeline2/view/timelinecontroller.cpp:5710
+#: src/timeline2/view/timelinecontroller.cpp:5712
 #, kde-format
 msgid "Record audio"
 msgstr "Snemaj zvok"
 
-#: src/timeline2/view/timelinecontroller.cpp:5859
+#: src/timeline2/view/timelinecontroller.cpp:5861
 #, kde-format
 msgid "Expand clip"
 msgstr "Razširi posnetek"
 
-#: src/timeline2/view/timelinecontroller.cpp:5862
+#: src/timeline2/view/timelinecontroller.cpp:5864
 #, kde-format
 msgid "Could not expand clip"
 msgstr "Ni možno razširiti posnetka"
 
-#: src/timeline2/view/timelinecontroller.cpp:5917
+#: src/timeline2/view/timelinecontroller.cpp:5919
 #, kde-format
 msgid "Insert Track"
 msgid_plural "Insert Tracks"
@@ -38509,24 +38509,24 @@ msgstr[1] "Vstavi stezo"
 msgstr[2] "Vstavi stezi"
 msgstr[3] "Vstavi steze"
 
-#: src/timeline2/view/timelinecontroller.cpp:5985
+#: src/timeline2/view/timelinecontroller.cpp:5987
 #, kde-format
 msgid "No subtitles in current project. Export not possible."
 msgstr "V trenutnem projektu ni podnaslovov. Izvoz ni možen."
 
-#: src/timeline2/view/timelinecontroller.cpp:5996
+#: src/timeline2/view/timelinecontroller.cpp:5998
 #, kde-format
 msgid "Export subtitle file"
 msgstr "Izvozi datoteko s podnaslovi"
 
-#: src/timeline2/view/timelinecontroller.cpp:5997
+#: src/timeline2/view/timelinecontroller.cpp:5999
 #, kde-format
 msgid "Sub Station Alpha v4.00+ File (*.ass);;SubRip Subtitle File (*.srt)"
 msgstr ""
 "Datoteka Sub Station Alpha v4.00+ (*.ass);;Datoteka s podnaslovi SubRip (*."
 "srt)"
 
-#: src/timeline2/view/timelinecontroller.cpp:6011
+#: src/timeline2/view/timelinecontroller.cpp:6013
 #, kde-format
 msgid ""
 "The current subtitle track contains multiple layers, meaning that if "
@@ -38539,12 +38539,12 @@ msgstr ""
 "podnaslovi iz najnižje plasti. To lahko povzroči izgubo nekaterih "
 "podnaslovov v izvoženi datoteki. Ali želite nadaljevati?"
 
-#: src/timeline2/view/timelinecontroller.cpp:6016
+#: src/timeline2/view/timelinecontroller.cpp:6018
 #, kde-format
 msgid "Warning"
 msgstr "Opozorilo"
 
-#: src/timeline2/view/timelinecontroller.cpp:6054
+#: src/timeline2/view/timelinecontroller.cpp:6056
 #, kde-format
 msgid ""
 "The avfilter.subtitles filter is required, but was not found. The subtitles "
@@ -38553,40 +38553,40 @@ msgstr ""
 "Filter avfilter.subtitles je obvezen, vendar ga ni možno najti. Funkcija "
 "podnaslovov verjetno ne bo delovala na pričakovan način."
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Show subtitle track"
 msgstr "Pokaži stezo za podnaslavljanje"
 
-#: src/timeline2/view/timelinecontroller.cpp:6071
+#: src/timeline2/view/timelinecontroller.cpp:6073
 #, kde-format
 msgid "Hide subtitle track"
 msgstr "Skrij stezo za podnaslavljanje"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Unlock subtitle track"
 msgstr "Odkleni stezo za podnaslavljanje"
 
-#: src/timeline2/view/timelinecontroller.cpp:6094
+#: src/timeline2/view/timelinecontroller.cpp:6096
 #, kde-format
 msgid "Lock subtitle track"
 msgstr "Zakleni stezo za podnaslavljanje"
 
-#: src/timeline2/view/timelinecontroller.cpp:6261
-#: src/timeline2/view/timelinecontroller.cpp:6270
+#: src/timeline2/view/timelinecontroller.cpp:6263
+#: src/timeline2/view/timelinecontroller.cpp:6272
 #, kde-format
 msgctxt "@item:inlistbox name for subtitle track"
 msgid "Subtitles"
 msgstr "Podnaslovi"
 
-#: src/timeline2/view/timelinecontroller.cpp:6272
+#: src/timeline2/view/timelinecontroller.cpp:6274
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Manage Subtitles"
 msgstr "Upravljaj podnaslove"
 
-#: src/timeline2/view/timelinecontroller.cpp:6503
+#: src/timeline2/view/timelinecontroller.cpp:6505
 #, kde-format
 msgid "No range guide found at position"
 msgstr "Na položaju kazalca ni nobenega vodila obsega"
